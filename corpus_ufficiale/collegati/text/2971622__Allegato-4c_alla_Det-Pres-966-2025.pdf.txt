@@ -1,0 +1,32 @@
+                                                                                              Data Scadenza
+ Farmaco                Principio attivo                Titolare AIC          Data inizio                     Data Scadenza CCP    Spesa
+                                                                                                Brevetto
+                                                                             Data efficacia
+FETCROJA    Cefiderocol                      SHIONOGI & CO., LTD.                              27/10/2029        27/10/2034       25.421.173
+                                                                            provvedimento
+                                             PFIZER IRELAND                  Data efficacia
+ZAVICEFTA   Ceftazidima/avibactam                                                              27/01/2023        27/01/2028       22.986.642
+                                             PHARMACEUTICALS                provvedimento
+                                             ASTELLAS PHARMA INC. e
+                                                                             Data efficacia
+ZERBAXA     Ceftolozano/tazobactam           WAKUNAGA PHARMACEUTICAL CO.,                      27/10/2023        27/04/2029       16.700.951
+                                                                            provvedimento
+                                             LTD.
+
+                                                                             Data efficacia
+VABOREM     Meropenem/vaborbactam            MELINTA THERAPEUTICS, INC.                        08/08/2031        22/11/2033       13.964.208
+                                                                            provvedimento
+
+                                                                             Data efficacia
+RECARBRIO   Imipenem/cilastatin/relebactam   MERCK SHARP & DOHME LLC                           15/01/2029        15/01/2034        4.954.580
+                                                                            provvedimento
+
+                                                                             Data efficacia
+SIVEXTRO    Tedizolid                        DONG-A ST CO., LTD                                17/12/2024        17/12/2029         571.927
+                                                                            provvedimento
+
+                                             TETRAPHASE PHARMACEUTICALS,     Data efficacia
+ XERAVA     Eravaciclina                                                                       07/08/2029        24/09/2033         105.747
+                                             INC.                           provvedimento
+                                                                                                                   Totale spesa   84.705.229
+

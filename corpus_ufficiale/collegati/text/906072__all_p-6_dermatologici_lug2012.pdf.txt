@@ -1,0 +1,98 @@
+                                                                                                                                                   ALLEGATO P6 – LUGLIO 2012
+
+                                           FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                              PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+ATC = D (Dermatologici)
+Principio attivo      Indicazione     Posologia     Indicazioni           Uso off-label che Evidenze a sostegno del          presenza    BNF, Guida         Note
+                      pediatrica      pediatrica    terapeutiche          si vuole          bisogno terapeutico              di almeno   Farmaci
+                      autorizzata     autorizzata   autorizzate           autorizzare                                        1 RCT
+                                                                                                                             SI/NO
+IDROCORTISONE         nessuna         no            Dermopatie            Dermopatie          Ashton RE, Catterall M,        SI          Guida: Non         è uno dei cortisonici più
+BUTIRRATO                                           acute, subacute e     acute, subacute e   Morley N, Fairris G, Joseph                licenziato per     usati in età pediatrica
+                                                    croniche di origine   croniche di         DN. A double-blind                         bambini
+                                                    infiammatoria,        origine             comparison of 0.25% and                    BNF 2005:
+                                                    allergica o           infiammatoria,      0.05% desoxymethasone,                     licensed for use
+                                                    eczematosa            allergica o         0.1% betamethasone                         in children 1
+                                                                          eczematosa,         valerate and 1%                            month- 18ys.
+                                                                          malattie            hydrocortisone creams in the               Severe
+                                                                          autoimmuni come     treatment of eczema. J Int                 inflammatory
+                                                                          alopecia areata,    Med Res. 1987 May-                         skin disorders
+                                                                          vitiligine.         Jun;15(3):160-6.                           such as
+                                                                                                                                         eczemas
+                                                                                                                                         unresponsive to
+                                                                                                                                         less potent
+                                                                                                                                         corticosteroids,
+                                                                                                                                         psoriasis
+DESOSSIMETASONE       nessuna         no            Dermatiti             Dermatiti           Ashton RE, Catterall M,      SI            Guida: Non         il particolare eccipiente
+                                                    allergiche quali      allergiche quali    Morley N, Fairris G, Joseph                licenziato per     dell'emulsione la rende
+                                                    dermatiti da          dermatiti da        DN. A double-blind                         bambini            particolarmente indicata
+                                                    contatto ed           contatto ed         comparison of 0.25% and                    BNF 2005: non      nel trattamento delle
+                                                    eczemi; psoriasi.     eczemi; psoriasi.   0.05% desoxymethasone,                     presente           dermatiti del cuoio
+                                                                                              0.1% betamethasone                                            capelluto nel bambino
+                                                                                              valerate and 1%
+                                                                                              hydrocortisone creams in the
+                                                                                              treatment of eczema. J Int
+                                                                                              Med Res. 1987 May-
+                                                                                              Jun;15(3):160-6.
+TACROLIMUS            Popolazione     si            dermatite atopica,    sclerodermia        Reitamo S, Harper J, Bos JD, SI            Guida: SI
+                      pediatrica (di                da moderata a         cutanea e lichen    Cambazard F, Bruijnzeel-                   BNF 2005:
+                      età uguale o                  grave nei bambini     sclerosis nei       Koomen C, Valk P, Smith C,                 Moderate to
+                      superiore a 2                 (dai 2 anni di età    pazienti al di      Moss C, Dobozy A, Palatsi R;               severe atopic
+                      anni).                        in poi)               sopra dei 2 anni    European Tacrolimus                        eczema
+                      Trattamento                                         di età              Ointment Group.0.03%                       unresponsive to
+                      della dermatite                                                         Tacrolimus ointment applied                conventional
+                      atopica, da                                                             once or twice daily is more                therapy (2y-
+                      moderata a                                                              efficacious than 1%                        18y)
+                      grave nei                                                               hydrocortisone acetate in
+
+                                                                                                                                                                                        1
+                                                                                                                                          ALLEGATO P6 – LUGLIO 2012
+
+Principio attivo   Indicazione       Posologia     Indicazioni    Uso off-label che Evidenze a sostegno del           presenza    BNF, Guida   Note
+                   pediatrica        pediatrica    terapeutiche   si vuole          bisogno terapeutico               di almeno   Farmaci
+                   autorizzata       autorizzata   autorizzate    autorizzare                                         1 RCT
+                                                                                                                      SI/NO
+                   bambini che                                                     children with moderate to
+                   non hanno                                                       severe atopic dermatitis:
+                   risposto alle                                                   results of a randomized
+                   terapie                                                         double-blind controlled trial.Br
+                   convenzionali                                                   J Dermatol. 2004
+                   quali i                                                         Dec;151(6):1281; author
+                   corticosteroidi                                                 reply 1281-2. Krueger GG,
+                   topici.                                                         Eichenfield L, Goodman JJ,
+                                                                                   Krafchik BR, Carlin CS, Pang
+                                                                                   ML, Croy R, Holum ME,
+                                                                                   Jaracz E, Sawamoto T,
+                                                                                   Keirns J.Pharmacokinetics of
+                                                                                   tacrolimus following topical
+                                                                                   application of tacrolimus
+                                                                                   ointment in adult and
+                                                                                   pediatric patients with
+                                                                                   moderate to severe atopic
+                                                                                   dermatitis.J Drugs Dermatol.
+                                                                                   2007 Feb;6(2):185-93.
+                                                                                   Wollina U.The role of topical
+                                                                                   calcineurin inhibitors for skin
+                                                                                   diseases other than atopic
+                                                                                   dermatitis.Am J Clin
+                                                                                   Dermatol. 2007;8(3):157-73.
+                                                                                   Carroll CL, Fleischer AB.
+                                                                                   Tacrolimus ointment: the
+                                                                                   treatment of atopic dermatitis
+                                                                                   and other inflammatory
+                                                                                   cutaneous disease. Expert
+                                                                                   Opin Pharmacother. 2004
+                                                                                   Oct;5(10):2127-37. Bergman
+                                                                                   J, Rico MJ. Tacrolimus
+                                                                                   clinical studies for atopic
+                                                                                   dermatitis and other
+                                                                                   conditions. Semin Cutan Med
+                                                                                   Surg. 2001 Dec;20(4):250-9
+                                                                                   Skaehill PA. Tacrolimus in
+                                                                                   dermatologic disorders. Ann
+                                                                                   Pharmacother. 2001
+                                                                                   May;35(5):582-8
+
+
+                                                                                                                                                                 2
+

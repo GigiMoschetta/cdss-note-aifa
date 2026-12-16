@@ -1,0 +1,697 @@
+Principio attivo   Indicazione     Posologia          Uso off-label         Evidenze a sostegno del          Presenza di almeno 1 RCT           BNF for Children 2009,          Note
+                   pediatrica      pediatrica         che si vuole          bisogno terapeutico              SI / NO                            Guida all'Uso dei
+                   autorizzata     autorizzata        autorizzare                                            (referenza)                        Farmaci nei Bambini
+                                                                                                                                                2003
+
+ADENOSINA          Nessuna         Riportata nel      Tachicardia           ° Manole MD, Saladino RA.        NO                                 Non licenziato nei bambini;     Nessun trial per questa indicazione
+                                   BNF e Guida        sopraventricolare     Emergency department             Indicazione in alcune review       Indicazioni riportate: quelle   nel neonato. Solo un trial
+                                   uso farmaci nei                          management of the pediatric      pediatriche su tachicardia         per cui si richiede             pubblicato nel 1996 ha studiato il
+                                   Bambini per un                           patient with supraventricular    sopraventricolare come             l'autorizzazione                trattamento con adenosina verso
+                                   uso e.v., nel                            tachycardia. Pediatr Emerg       farmaco di prima scelta sulla                                      placebo in un gruppo di 18 neonati
+                                   neonato, tra 1                           Care. 2007;23(3):176-85.         base di esperienze                                                 a termine con ipertensione
+                                   mese-12 anni,                            ° D S Kothari. Neonatal          osservazionali non controllate                                     polmonare persistente, in epoca
+                                   12-18 anni                               tachycardias: an update. Arch    (anche per il neonato).                                            pre-NO.
+                                                                            Dis Child - Fetal and Neonatal
+                                                                            Edition 2006;91:F136-F144.
+                                                                            ° Dixon J, Guidelines and
+                                                                            adenosine dosing in
+                                                                            supraventricular tachycardia.
+                                                                            Arch Dis Child 2005;90:1190–
+                                                                            1.
+                                                                            ° Losek JD. Adenosine and
+                                                                            pediatric supraventricular
+                                                                            tachycardia in the emergency
+                                                                            department: multicenter study
+                                                                            and review. Ann Emerg Med.
+                                                                            1999;33(2):185-91.
+
+ADRENALINA         Shock           Riportata nel      Nebulizzazione        Croup: ° Bjornson CL, Lancet     Croup: SI                          Licenziato nei bambini per      Nella laringite di grado moderato-
+                   anafilattico,   BNF e Guida        nel trattamento       2008;371(9609):329-39.           ° Waisman Y, Prospective           shock anafilattico,             severo l'efficacia dell'adrenalina in
+                   angioedema      uso farmaci nei    della bronchiolite                                     randomized double-blind study      rianimazione                    aeresol è dimostrata in RCT. Per il
+                   ;               Bambini per un     grave, laringite      Bronchiolite: ° King TM, Is      comparing L-epinephrine and        cardiopolmonare, bassa          trattamento della bronchiolite
+                   Rianimazion     uso e.v., nel      acuta severa          epinephrine efficacious in the   racemic epinephrine aerosols       gittata cardiaca. Indicato      l'utilizzo dell'aeresol di adrenalina è
+                   e cardio-       neonato, tra 1                           treatment of bronchiolitis? Arch in the treatment of                per il trattamento del          controverso e da riservare a casi
+                   polmonare;      mese-12 anni,                            Pediatr Adolesc Med.             laryngotracheitis (croup).         laringospasmo severo            severi con valutazione dell'efficacia
+                   bassa gittata   12-18 anni.                              2003;157(10):965-8.              Pediatrics. 1992;89(2):302-6                                       su parametri clinici quali la Sat.02,
+                   cardiaca        Indicata per                             (controverso)                                                                                       la dispnea. Nei casi non responder
+                                   somministrazion                                                           Bonchiolite: SI                                                    si sospende.
+                                   e in aereosol                                                             ° Epinephrine for bronchiolitis.
+                                   nel                                                                       Cochrane Database Syst Rev.
+                                   laringospasmo                                                             2004;(1):CD003123
+                                                                                                             ° Plint AC. Epinephrine and
+                                                                                                             dexamethasone in children
+                                                                                                             with bronchiolitis. N Engl J
+                                                                                                             Med. 2009; 360(20): 2079-89.
+
+AMIODARONE         Nessuna         Riportata nel      Aritmia               ° Tibballs J. Paediatric         SI                                 ° BNF: Non licenziato <3        Pubblicato un solo RCT in età
+                                   BNF e Guida        sovraventricolare     cardiopulmonary resuscitation:   ° Saul JP et al. Intravenous       ann                             pediatrica con risultati controversi.
+                                   uso farmaci nei    e ventricolare;       recent changes to guidelines.    amiodarone for incessant           ° Guida uso farmaci nei         Necessità di maggiori studi
+                                   Bambini per un     flutter atriale; in   ° J Paediatr Child Health        tachyarrhythmias in children: a    Bambini: Non licenziato
+                                   uso orale/e.v.,    corso di manovre      2008;44(1-2):67-9.               randomized, double-blind,          nei bambini.
+                                   nel neonato, tra   di rianimazione                                        antiarrhythmic drug
+                                   1 mese-12 anni,    cardiopolmonare.                                       trial.Circulation.
+                                   12-18 anni                                                                2005;112(22):3470-7.
+Principio attivo   Indicazione   Posologia          Uso off-label       Evidenze a sostegno del           Presenza di almeno 1 RCT           BNF for Children 2009,          Note
+                   pediatrica    pediatrica         che si vuole        bisogno terapeutico               SI / NO                            Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                           (referenza)                        Farmaci nei Bambini
+                                                                                                                                             2003
+
+AMLODIPINA         Nessuna       Riportata nel      Ipertensione        ° National High Blood Pressure    SI                                 Non licenziato nei bambini.
+                                 BNF per uso        arteriosa           Education Program Working         ° Flynn JT. A randomized,          Indicazioni riportate: quella
+                                 orale nei                              Group. The fourth report on the   placebo-controlled trial of        per cui si richiede
+                                 pazienti da 1                          diagnosis, evaluation and         amlodipine in children with        l'autorizzazione
+                                 mese -18 anni                          treatment of high blood           hypertension. J Pediatr
+                                                                        pressure in children and          2004;145(3):353-9.
+                                                                        adolescents. Pediatrics 2004;     ° Rogan JW, et al. A
+                                                                        114(suppl): 555-576               randomized prospective
+                                                                                                          crossover trial of amlodipine in
+                                                                                                          pediatric hypertension. Pediatr
+                                                                                                          Nephrol. 2000;14(12):1083-7.
+
+ATORVASTATINA      Nessuna        Riportata nel     Ipercolesterolemi Quelli riportati per la             SI                                 Non licenziato nei bambini;     Le statine approvate dalla FDA per
+                   In scheda      BNF al di sopra   e familiari nei    pravastatina.                      ° Shafiq N, A meta-analysis to     Indicazioni riportate: quelle   il trattamento delle
+                   tecnica        dei 10 anni       pazienti che non                                      evaluate the efficacy of statins   per cui si richiede             ipercolestrolemie familiari sono la
+                   riportato che                    rispondono alla                                       in children with familial          l'autorizzazione                pravastatina, la sinvastatina, la
+                   l'esperienza                     dieta e altri                                         hypercholesterolemia. Int J                                        lovastatina e l'atorvastatina. In età
+                   in pediatria                     presidi e che                                         Clin Pharmacol Ther.                                               pediatrica l'utilizzo delle statine
+                   è limitata ad                    hanno un valore                                       2007;45(10):548.                                                   nelle dislipidemie secondarie
+                   un piccolo                       di colesterolemia                                     ° McCrindle BW, Efficacy and                                       (sindrome nefrosica, post-
+                   numero di                        >300 mg/dl;                                           safety of atorvastatin in                                          trapianto) è controverso e và
+                   pazienti                         ipercolesterolemi                                     children and adolescents with                                      ragionevolmente preso in
+                   (età: 4-17                       e severe nel post-                                    familial hypercholesterolemia                                      considerazione caso per caso.
+                   anni) con                        trapianto,                                            or severe hyperlipidemia: a
+                   dislipidemie                     sindrome                                              multicenter, randomized,
+                   gravi, come                      nefrosica                                             placebo-controlled trial. J
+                   l'ipercoleste-                                                                         Pediatr. 2003 Jul;143(1):74-80.
+                   rolemia
+                   familiare
+                   omozigote.
+Principio attivo   Indicazione   Posologia          Uso off-label   Evidenze a sostegno del            Presenza di almeno 1 RCT        BNF for Children 2009,       Note
+                   pediatrica    pediatrica         che si vuole    bisogno terapeutico                SI / NO                         Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                        (referenza)                     Farmaci nei Bambini
+                                                                                                                                       2003
+
+BOSENTAN           Nessuna       Riportata nel      Ipertensione    ° Rosenzweig EB, et al Effects     No                              Non licenziato nei bambini   Mancano RCT condotti in età
+                                 BNF per uso        arteriosa       of long-term bosentan in           Case series.                    <12 anni.                    pediatrica. Nella metanalisi della
+                                 orale nei          polmonare       children with pulmonary arterial   Nessun trial randomizzato nel   Indicazioni riportate:       Cochrane nel paziante adulto ne è
+                                 pazienti da 3-18   primitiva e     hypertension. J Am Coll            neonato.                        ipertensione primitiva       dimostrata l'efficacia, anche se i
+                                 anni               secondaria      Cardiol. 2005;16;46(4):697-        Nella Cochrane Library solo     polmonare                    lavori non hanno adeguato follow-
+                                                                    704.                               una revisione sistematica                                    up. Diverse case series in età
+                                                                    ° Fasnacht MS, Swiss Society       sull'uso del farmaco negli                                   pediatrica ne dimostrano l'efficacia
+                                                                    for Pulmonary Arterial             adulti -> forse qualche                                      nella riduzione della pressione
+                                                                    Hypertension. The Swiss            beneficio                                                    arteriosa polmonare. Il trattamento
+                                                                    registry for pulmonary arterial                                                                 della ipertensione arteriosa
+                                                                    hypertension: the paediatric                                                                    polmonare del bambino non ha
+                                                                    experience. Swiss Med Wkly.                                                                     farmaci formalmente approvati e
+                                                                    2007;137:510-3.                                                                                 studi clinici randomizzati a
+                                                                    ° Maiya S, et al Response to                                                                    supporto. Tuttavia in assenza di
+                                                                    bosentan in children with                                                                       terapie farmacologiche alternative i
+                                                                    pulmonary hypertension.                                                                         farmaci utilizzati correntemente
+                                                                    Heart. 2006;92(5):664.                                                                          nella pratica (ossido nitrico,
+                                                                    ° Haworth SG. The                                                                               sildenafil, bosentan, esoprostenol)
+                                                                    management of pulmonary                                                                         hanno un loro razionale che
+                                                                    hypertension in children. Arch                                                                  dipende: a) dalla severità della
+                                                                    Dis Child. 2008;93(7):620-5.                                                                    patologia, spesso mortale; b) da
+                                                                    ° Hislop AA. Treatment and                                                                      esperienze sempre più numerose
+                                                                    survival in children with                                                                       osservazionali in lattanti e bambini.
+                                                                    pulmonary arterial                                                                              Per il Bosentan non è riportato nel
+                                                                    hypertension: the UK                                                                            BNF un dosaggio <dei 3 anni.
+                                                                    Pulmonary Hypertension                                                                          L'EMEA ha dato approvazione per
+                                                                    Service for Children 2001-                                                                      l'uso del Bosentan come orphan
+                                                                    2006. Heart. 2009;95(4):312-7.                                                                  drug
+                                                                    ° Beghetti M. Bosentan in                                                                       http://www.emea.europa.eu/pdfs/h
+                                                                    pediatric patients with                                                                         uman/comp/opinion/128003en.pdf
+                                                                    pulmonary arterial
+                                                                    hypertension. Curr Vasc
+                                                                    Pharmacol. 2009;7(2):225-33.
+                                                                    ° De Wolf D. Clinical practice:
+                                                                    pulmonary hypertension in
+                                                                    children. Eur J Pediatr. 2009
+                                                                    May;168(5):515-22.
+Principio attivo   Indicazione   Posologia         Uso off-label       Evidenze a sostegno del            Presenza di almeno 1 RCT            BNF for Children 2009,        Note
+                   pediatrica    pediatrica        che si vuole        bisogno terapeutico                SI / NO                             Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                            (referenza)                         Farmaci nei Bambini
+                                                                                                                                              2003
+
+CAPTOPRIL          Nessuna       Riportata nel     Ipertensione        ° Momma K. ACE inhibitors in       Ipertensione:SI             ° BNF: non licensiato                 L'utilizzo nel neonato richiede
+                                 BNF e Guida       arteriosa,          pediatric patients with heart      ° Sinaiko A et al.          l'utilizzo nei bambini.               particolare attenzione e
+                                 uso farmaci nei   scompenso           failure. Paediatr Drugs.           Antihypertensive effect and Indicazioni riportate: quelle         monitoraggio.
+                                 Bambini per un    cardiaco,           2006;8(1):55-69                                                per cui si chiede
+                                                                                                          elimination kinetics of captopril                                 Documentato il rischio di inefficacia
+                                 uso orale nel     proteinuria nelle   ° Stern H, Captopril in children                               l'autorizzazione
+                                                                                                          in hypertensive children with                                     o di sovradosaggio con le
+                                 neonato, tra 1    nefriti o diabete   with dilated cardiomyopathy:       renal disease. J Pediatr.   ° Guida all'uso dei farmaci           preparazioni del farmaco adattate
+                                 mese -12 anni,                        acute and long-term effects in     1983;103(5):799-805.        bambini: autorizzato l'uso            dalle formulazioni disponibili per
+                                 12-18 anni                            a prospective study of                                         per tutte le età                      l'adulto [Mulla H, et al. Arch Dis
+                                                                       hemodynamic and hormonal           Scompenso Cardico: NO, case nell'ipertensione grave e             Child. 2007;92(5):409-11].
+                                                                       effects. Pediatr Cardiol           series                      nell'insufficienza cardiaca,          Esperienze molto limitate sull'uso
+                                                                       1990;11(1):22–8.                   Proteinuria Diabete: SI     non autorizzato per                   degli ACE inibitori nella nefropatia
+                                                                       ° Fenton M et al                   ° Cook et al. Angiotensin   ipertensione lieve-                   diabetica del bambino
+                                                                       Understanding chronic heart        converting enzyme inhibitor moderata:
+                                                                       failure. Arch Dis Child.           therapy to decrease
+                                                                       2007;92(9):812-6.                  microalbuminuria in
+                                                                       ° Simonetti et al. Effects of      normotensive children with
+                                                                       antihypertensive drugs on          insulin-dependent diabetes
+                                                                       blood pressure and proteinuria     mellitus. J Pediatr
+                                                                       in childhood. J Hypertens.         1990;117:39-45
+                                                                       2007;25(12):2370-6.
+                                                                       ° Robinson RF, et al.              Proteinuria Nefropatia:
+                                                                       Pharmacologic treatment of         No per captopril (case series);
+                                                                       chronic pediatric hypertension.    SI per altri ACE inibitori
+                                                                       Paediatr Drugs. 2005;7(1):27-
+                                                                       40.
+                                                                       ° Almerie MQ, et al. Should
+                                                                       Angiotensin converting
+                                                                       enzyme inhibitors be used in
+                                                                       children with Type 1 diabetes
+                                                                       and Microalbuminuria? Arch
+                                                                       Dis Child. 2008;93(7): 633-5.
+
+CARVEDILOLO        Nessuna       Riportata nel     Ipertensione        ° Greenway SC, Benson LN.          Scompenso: SI                       Non licenziato nei bambini.   Nella terapia dello scompenso
+                                 BNF per uso       arteriosa,          The use of carvedilol in           ° Shaddy RE, Pediatric              Indicazioni riportate:        cardiaco l'utilizzo nell'adulto dei
+                                 orale tra 2-18    scompenso           pediatric heart failure.           Carvedilol Study Group.             scompesno cardiaco            beta-bloccanti può dare risultati
+                                 anni              cardiaco            Cardiovasc Hematol Disord          Carvedilol for children and         (terapia aggiuntiva);         favorevoli. In età pediatrica
+                                                                       Drug Targets. 2006;6(1):35-42.     adolescents with heart failure:     esperienze limitate           l'esperienza prodotta con l'utilizzo
+                                                                       ° Bruns LA, et al. Carvedilol as   a randomized controlled trial.                                    del carvedilolo è limitata. Il trial
+                                                                       therapy in pediatric heart         JAMA 2007;298:1171-9.                                             clinico pubblicato su JAMA 2007
+                                                                       failure: an initial multicenter    Bajcetic M et al. Effects of                                      riporta risultati negativi, anche se
+                                                                       experience. J Pediatr.             carvedilol on left ventricular                                    con il limite di una potenza dello
+                                                                       2001;138(4):505-11.                function and oxidative stress in                                  studio non adeguata per risultati
+                                                                       ° Foerster SR, Pediatric heart     infants and children with                                         conclusivi.
+                                                                       failure therapy with beta-         idiopathic dilated
+                                                                       adrenoceptor antagonists.          cardiomyopathy: a 12-month,
+                                                                       Paediatr Drugs                     two-center, open-label study.
+                                                                       2008;10(2):125-34.                 Clin Ther 2008;30(4):702-14.
+Principio attivo   Indicazione   Posologia         Uso off-label       Evidenze a sostegno del           Presenza di almeno 1 RCT          BNF for Children 2009,          Note
+                   pediatrica    pediatrica        che si vuole        bisogno terapeutico               SI / NO                           Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                           (referenza)                       Farmaci nei Bambini
+                                                                                                                                           2003
+
+DOBUTAMINA         Nessuna       Riportata nel     Supporto inotropo   ° Han YY, et al. Early reversal   SI                                Non licenziato nei bambini;
+                                 BNF e Guida       nel breve periodo   of pediatric-neonatal septic      ° Osborn DA, et al Low            Indicazioni riportate: quelle
+                                 uso farmaci nei   della bassa         shock by community                superior vena cava flow and       per cui si richiede
+                                 Bambini per un    portata cardiaca,   physicians is associated with     effect of inotropes on            l'autorizzazione
+                                 uso e.v., nel     dopo intervento     improved outcome. Pediatrics      neurodevelopment to 3 years
+                                 neonato, tra 1    cardiochirurgico,   2003;112(4):793-9                 in preterm infants. Pediatrics.
+                                 mese-12 anni,     cardiomiopatie,     ° Dellinger et al Surviving       2007;120(2):372-80.
+                                 12-18 anni        shock               Sepsis Campaign: international
+                                                                       guidelines for management of
+                                                                       severe sepsis and septic
+                                                                       shock: 2008.. Crit Care Med.
+                                                                       2008;36(1):296-327.
+
+DOPAMINA           Nessuna       Riportata nel     Trattamento della   ° Dellinger RP et al. Surviving   SI                                Non licenziato nei bambini
+                                 BNF e Guida       bassa portata       Sepsis Campaign: international    ° Subhedar NV, Shaw NJ.           < 12 anni; Indicazioni
+                                 uso farmaci nei   cardiaca dovuta     guidelines for management of      Dopamine versus dobutamine        riportate: quelle per cui si
+                                 Bambini per un    ad ipotensione      severe sepsis and septic          for hypotensive preterm           richiede l'autorizzazione
+                                 uso e.v., nel     acuta, shock,       shock: 2008. Crit Care Med.       infants. Cochrane Database
+                                 neonato, tra 1    insufficienza       2008;36(1):296-327                Syst Rev. 2003;(3):CD001242.
+                                 mese-12 anni,     cardiaca, dopo      ° Han YY et al. Early reversal    ° Mullner M, et al.
+                                 12-18 anni        intervento          of pediatric-neonatal septic      Vasopressors for shock.
+                                                   cardiochirurgico    shock by community                Cochrane Database Syst Rev.
+                                                                       physicians is associated with     2004;(3):CD003709.
+                                                                       improved outcome. Pediatrics.
+                                                                       2003;112(4):793-9.
+Principio attivo   Indicazione   Posologia         Uso off-label       Evidenze a sostegno del           Presenza di almeno 1 RCT           BNF for Children 2009,          Note
+                   pediatrica    pediatrica        che si vuole        bisogno terapeutico               SI / NO                            Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                           (referenza)                        Farmaci nei Bambini
+                                                                                                                                            2003
+
+ENALAPRIL          Nessuna       Riportata nel     Ipertensione        Vedi captopril                    Ipertensione: SI                   ° BNF: non licenziato
+                                 BNF e Guida       arteriosa,                                            ° Wells T, et al ; Enalapril       l'utilizzo nei bambini con
+                                 uso farmaci nei   scompenso                                             Pediatric Hypertension             peso <20Kg per
+                                 Bambini per un    cardiaco,                                             Collaborative Study Group. A       trattamento ipertensione.
+                                 uso orale nel     proteinuria nelle                                     double-blind, placebo-             Non licenziato nei bambini
+                                 neonato, tra 1    nefriti o diabete                                     controlled, dose-response          per scompenso cardiaco,
+                                 mese -12 anni,                                                          study of the effectiveness and     proteinuria nelle nefriti-
+                                 12-18 anni                                                              safety of enalapril for children   diabete; non licenziato per
+                                                                                                         with hypertension. J Clin          il trattamento
+                                                                                                         Pharmacol. 2002;42(8):870-80.      dell'ipertensione nei
+                                                                                                                                            bambini con peso <20kg.
+                                                                                                         Scompenso Cardiaco:SI              Indicazioni riportate: quelle
+                                                                                                         °Silber JH, et al Enalapril to     per cui si chiede
+                                                                                                         prevent cardiac function           l'autorizzazione
+                                                                                                         decline in long-term survivors     ° Guida all'uso dei farmaci
+                                                                                                         of pediatric cancer exposed to     bambini: non autorizzato.
+                                                                                                         anthracyclines. J Clin Oncol.
+                                                                                                         2004;22(5):820-8.
+                                                                                                         Proteinuria Diabete: SI
+                                                                                                         ° Rudberg S, et al Effect of
+                                                                                                         angiotensin converting enzyme
+                                                                                                         inhibitor or beta blocker on
+                                                                                                         glomerular structural changes
+                                                                                                         in young microalbuminuric
+                                                                                                         patients with Type I (insulin-
+                                                                                                         dependent) diabetes
+                                                                                                         mellitus.Diabetologia.
+                                                                                                         1999;42(5):589-95.
+                                                                                                         Proteinuria Nefropatia: SI
+                                                                                                         ° Bagga A, et al. Enalapril
+                                                                                                         dosage in steroid-resistant
+                                                                                                         nephrotic syndrome. Pediatr
+                                                                                                         Nephrol 2004;19(1):45-50
+
+ESMOLOLO           nessuna       Riportata nel     Tachicardie         ° Adamson PC, et al. The          SI                                 Non licenziato nei bambini.
+                                 BNF per uso       sopraventricolari   pharmacokinetics of esmolol in    ° Tabbutt S et al. The safety,     Indicazione riportata:
+                                 e.v. tra 1 mese -                     pediatric subjects with           efficacy, and pharmacokinetics     quella per cui si chiede
+                                 18 anni                               supraventricular arrhythmias.     of esmolol for blood pressure      l'autorizzazione
+                                                                       Pediatr Cardiol                   control immediately after repair
+                                                                       2006;27(4):420-7                  of coarctation of the aorta in
+                                                                       ° Balcells J, et al. Successful   infants and children: a
+                                                                       treatment of long QT              multicenter, double-blind,
+                                                                       syndrome-induced ventricular      randomized trial. J Thorac
+                                                                       tachycardia with esmolol.         Cardiovasc Surg.
+                                                                       Pediatr Cardiol.                  2008;136(2):321-8.
+                                                                       2004;25(2):160
+Principio attivo   Indicazione   Posologia          Uso off-label        Evidenze a sostegno del          Presenza di almeno 1 RCT     BNF for Children 2009,          Note
+                   pediatrica    pediatrica         che si vuole         bisogno terapeutico              SI / NO                      Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                           (referenza)                  Farmaci nei Bambini
+                                                                                                                                       2003
+
+FLECAINIDE         Nessuna       Riportata nel      Tachicardie          ° Paul L et al. Supraventricular NO: Case series              Non licenziato < 12 anni;
+                                 BNF e Guida        sopraventricolari    tachycardia in infants, children                              Indicazioni riportate: quelle
+                                 uso farmaci nei    da rientro (in       and adolescents: diagnosis,                                   per cui si richiede
+                                 bambini per un     particolare          and pharmacological and                                       l'autorizzazione
+                                 uso orale/ e.v.,   tachicardia          interventional therapy. Paediatr
+                                 nel neonato, tra   nodale AV di tipo    Drugs. 2000;2(3):171-81.
+                                 1 mese-12 anni,    reciproco);          ° Luedtke SA, et al.
+                                 12-18 anni         trattamento delle    Pharmacologic management of
+                                                    ectopie              supraventricular tachycardias
+                                                    ventricolari e       in children. Part 2: Atrial flutter,
+                                                    della tachicardia    atrial fibrillation, and junctional
+                                                    ventricolare, in     and atrial ectopic tachycardia.
+                                                    casi resistenti ad   Ann Pharmacother
+                                                    altri trattamenti    1997;31(11):1347-59.
+                                                                         ° Pfammatter JP, Bauersfeld
+                                                                         U. Safety issues in the
+                                                                         treatment of paediatric
+                                                                         supraventricular tachycardias.
+                                                                         Drug Saf 1998;18(5):345-56.
+                                                                         ° Bouhouch R et al.
+                                                                         Pharmacological therapy in
+                                                                         children with nodal reentry
+                                                                         tachycardia: when, how and
+                                                                         how long to treat the affected
+                                                                         patients. Curr Pharm Des.
+                                                                         2008;14(8):766-9.
+
+FUROSEMIDE         Nessuna       Riportata nel      Insufficienza        ° Prandota J. Clinical           SI                           ° BNF: non licensiato per       In letteratura sono stati pubblicati
+                                 BNF e Guida        renale acuta e       pharmacology of furosemide in    ° Dharmaraj R. Randomized    l'uso nei bambini per           pochi studi sull'uso in età
+                                 uso farmaci BB     cronica; sindrome    children: a supplement. Am J     cross-over trial comparing   l'ipertensione.                 pediatrica.
+                                 per un uso orale   nefrosica; edemi:    Ther 2001;8(4):275-89.           albumin and frusemide        ° Guida all'uso dei farmaci     Nella pratica corrente l'uso risulta
+                                 e e.v., nel        di genesi            ° Kapur G. Treatment of          infusions in nephrotic       nei bambini: autorizzato        essere consolidato e molto diffuso
+                                 neonato, tra 1     cardiaca, di         severe edema in children with    syndrome. Pediatr Nephrol.   l'uso nei bambini.              in diverse situazioni
+                                 mese-12 anni,      origine renale,      nephrotic syndrome with          2009;24(4):775-82            Indicazioni riportate: quelle
+                                 12-18 anni         periferici,          diuretics alone--a prospective                                per cui si richiede
+                                                    polmonare            study. Clin J Am Soc Nephrol.                                 l'autorizzazione
+                                                    cronico.             2009;4(5):907-13
+Principio attivo   Indicazione   Posologia         Uso off-label      Evidenze a sostegno del           Presenza di almeno 1 RCT           BNF for Children 2009,          Note
+                   pediatrica    pediatrica        che si vuole       bisogno terapeutico               SI / NO                            Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                          (referenza)                        Farmaci nei Bambini
+                                                                                                                                           2003
+
+IDROCLOROTIAZIDE   Nessuna       Riportata nel     Insufficienza      ° Cheetham T. Diabetes            Ipertensione: SI                   ° BNF: non licensiato per
+                                 BNF e Guida       cardiaca,          insipidus in children:            ° Sorof JM, et al Beta blocker     l'uso nei bambini.
+                                 all'uso dei       ipertensione,      pathophysiology, diagnosis        thiazide combination for           ° Guida all'uso dei farmaci
+                                 farmaci BB nel    edema, diabete     and management. Paediatr          treatment of hypertensive          nei Bambini: autorizzato
+                                 neonato; 1-6      insipido           Drugs 2002;4(12):785-96.          children: a randomized double-     l'uso nei bambini ad ogni
+                                 mesi; 6 mesi -    nefrogenico        ° Kirchlechner V. Treatment of    blind, placebo-controlled trial.   età.
+                                 12 anni; 12-18                       nephrogenic diabetes insipidus    Pediatr Nephrol.                   Indicazioni riportate: quelle
+                                 anni                                 with hydrochlorothiazide and      2002;17(5):345-50.                 per cui si richiede
+                                                                      amiloride. Arch Dis Child.                                           l'autorizzazione
+                                                                      1999;80(6):548-52.
+                                                                      ° National High Blood Pressure
+                                                                      Education Program Working
+                                                                      Group. The fourth report on the
+                                                                      diagnosis, evaluation and
+                                                                      treatment of high blood
+                                                                      pressure in children and
+                                                                      adolescents.Pediatrics
+                                                                      2004;114(suppl): 555-576.
+
+LABETALOLO         nessuna       Riportata nel    Ipertensione e      ° Deal JE, et al Management       NO: Case series                    Non licenziato nei bambini.     Riportato nel National High Blood
+                                 BNF e Guida      crisi ipertensive   of hypertensive emergencies.                                         Indicazioni riportate: quelle   Pressure Education Program
+                                 uso farmaci nei                      Arch Dis Child.                                                      per cui si chiede               Working Group. [The fourth report
+                                 Bambini per un                       1992;67(9):1089-92.                                                  l'autorizzazione                on the diagnosis, evaluation and
+                                 uso orale/e.v.,                      ° Robinson RF, et al.                                                                                treatment of high blood pressure in
+                                 nel neonato, tra                     Pharmacologic treatment of                                                                           children and adolescents.
+                                 1 mese-12 anni,                      chronic pediatric hypertension.                                                                      Pediatrics 2004; 114(suppl): 555-
+                                 12-18 anni                           Paediatr Drugs 2005;7(1):27-                                                                         576] come farmaco indicato per le
+                                                                      40.                                                                                                  crisi ipertensive.
+                                                                      ° Flynn JT, Severe
+                                                                      hypertension in children and
+                                                                      adolescents: pathophysiology
+                                                                      and treatment. Pediatr Nephrol
+                                                                      2009;24(6):1101-12.
+Principio attivo   Indicazione   Posologia          Uso off-label     Evidenze a sostegno del               Presenza di almeno 1 RCT        BNF for Children 2009,          Note
+                   pediatrica    pediatrica         che si vuole      bisogno terapeutico                   SI / NO                         Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                             (referenza)                     Farmaci nei Bambini
+                                                                                                                                            2003
+
+LIDOCAINA          Nessuna       Riportata nel      Aritmia           ° American Heart Association.         NO                              Non licenziato nei bambini      Riportato nelle Linee Guida
+                                 BNF e Guida        ventricolare,     2005 American Heart                                                   < 1 anno;                       dell'American Heart Association
+                                 uso farmaci nei    fibrillazione     Association (AHA) guidelines                                          Indicazioni riportate: quelle   (Pediatrics 2006;117(5):e989-
+                                 Bambini per un     ventricolare      for cardiopulmonary                                                   per cui si richiede             1004) come da prendere in
+                                 uso orale/ e.v.,   durante           resuscitation (CPR) and                                               l'autorizzazione                considerazione nella rianimazione
+                                 nel neonato, tra   rianimazione      emergency cardiovascular                                                                              cardiopolmonare: "Lidocaine is de-
+                                 1 mese -12         cardiopolmonare   care (ECC) of pediatric and                                                                           emphasized, but it can be used for
+                                 anni, 12-18 anni                     neonatal patients: pediatric                                                                          treatment of ventricular
+                                                                      basic life support. Pediatrics                                                                        fibrillation/pulseless ventricular
+                                                                      2006;117(5):e989-1004.                                                                                tachycardia if amiodarone is not
+                                                                                                                                                                            available".
+                                                                                                                                                                            Riportato nelle Linee Guida italiane
+                                                                                                                                                                            della SICP sulla gestione della
+                                                                                                                                                                            ipertensione arteriosa del bambino
+                                                                                                                                                                            (Ital Heart J Suppl 2004; 5 (5): 398-
+                                                                                                                                                                            412)
+
+LISINOPRIL         Nessuna       Riportata nel      Ipertensione      ° Raes A, et al, Lisinopril in        Ipertensione: SI                Non licenziato nei bambini.     Riportato nel National High Blood
+                                 BNF per uso        arteriosa         paediatric medicine: a                ° Soffer B, et al. A double-    Indicazioni riportate: quelle   Pressure Education Program
+                                 orale tra 6-12                       retrospective chart review of         blind, placebo-controlled,      per cui si chiede               Working Group. [The fourth report
+                                 anni e 12-18                         long-term treatment in children.      dose-response study of the      l'autorizzazione                on the diagnosis, evaluation and
+                                 anni                                 J Renin Angiotensin                   effectiveness and safety of                                     treatment of high blood pressure in
+                                                                      Aldosterone Syst. 2007;8(1):3-        lisinopril for children with                                    children and adolescents.
+                                                                      12.                                   hypertension. Am J Hypertens.                                   Pediatrics 2004; 114(suppl): 555-
+                                                                      ° Hogg RJ, et al. A multicenter       2003;16(10):795-800.                                            576] come farmaco di possibile
+                                                                      study of the pharmacokinetics                                                                         impiego nella ipertensione
+                                                                      of lisinopril in pediatric patients                                                                   arteriosa del bambino/adolescente.
+                                                                      with hypertension. Pediatr                                                                            Riportato nelle LG italiane della
+                                                                      Nephrol. 2007;22(5):695-701                                                                           SICP sulla gestione della
+                                                                                                                                                                            ipertensione arteriosa del bambino
+                                                                                                                                                                            (Ital Heart J Suppl 2004; 5 (5): 398-
+                                                                                                                                                                            412).
+                                                                                                                                                                            Esperienze preliminari (con risultati
+                                                                                                                                                                            positivi) sull'uso del farmaco per il
+                                                                                                                                                                            trattamento della proteinuria da
+                                                                                                                                                                            nefropatie : Nakanishi K, et al.
+                                                                                                                                                                            Efficacy and safety of lisinopril for
+                                                                                                                                                                            mild childhood IgA nephropathy: a
+                                                                                                                                                                            pilot study.Pediatr Nephrol.
+                                                                                                                                                                            2009;24(4):845-9.
+Principio attivo   Indicazione   Posologia        Uso off-label    Evidenze a sostegno del             Presenza di almeno 1 RCT          BNF for Children 2009,        Note
+                   pediatrica    pediatrica       che si vuole     bisogno terapeutico                 SI / NO                           Guida all'Uso dei
+                   autorizzata   autorizzata      autorizzare                                          (referenza)                       Farmaci nei Bambini
+                                                                                                                                         2003
+
+LOSARTAN           Nessuna       Riportata nel    Ipertensione     ° Simonetti GD, et al. Effects of   Ipertensione: SI                  Non licenziato nei bambini.   Al 31 marzo 2008 l’EMEA ha
+                                 BNF per uso      arteriosa nel    antihypertensive drugs on           ° Shahinfar S, et al. A double-   Indicazione riportata:        approvato il Losartan (compresse
+                                 orale tra 6-16   bambino;         blood pressure and proteinuria      blind, dose-response study of     quella per cui si chiede      rivestite con film e formulazione
+                                 anni e 16-18     proteinuria da   in childhood. J Hypertens.          losartan in hypertensive          l'autorizzazione              liquida) nel trattamento
+                                 anni             nefropatie       2007;25(12):2370-6.                 children. Am J Hypertens.                                       dell’ipertensione e della proteinuria
+                                                                   °Herder SD et al. Efficacy and      2005;18(2 Pt 1):183-90.                                         nei bambini a partire dai 6 mesi di
+                                                                   safety of angiotensin II                                                                            età. Riportato nel National High
+                                                                   receptor type 1 antagonists in                                                                      Blood Pressure Education Program
+                                                                   children and                                                                                        Working Group. [The fourth report
+                                                                   adolescents.Pediatr Nephrol.                                                                        on the diagnosis, evaluation and
+                                                                   2009 Nov 20.                                                                                        treatment of high blood pressure in
+                                                                                                                                                                       children and adolescents.
+                                                                                                                                                                       Pediatrics 2004; 114(suppl): 555-
+                                                                                                                                                                       576] come farmaco di possibile
+                                                                                                                                                                       impiego nella ipertensione
+                                                                                                                                                                       arteriosa del bambino/adolescente.
+                                                                                                                                                                       Riportato nelle Linee Guida italiane
+                                                                                                                                                                       della SICP sulla gestione della
+                                                                                                                                                                       ipertensione arteriosa del bambino
+                                                                                                                                                                       (Ital Heart J Suppl 2004; 5 (5): 398-
+                                                                                                                                                                       412).
+                                                                                                                                                                       Esperienze limitate su case series
+                                                                                                                                                                       (con risultati positivi) sull'uso del
+                                                                                                                                                                       farmaco da solo o in combinazione
+                                                                                                                                                                       con Ace inibitori per il trattamento
+                                                                                                                                                                       della proteinuria da nefropatie: Ellis
+                                                                                                                                                                       D,et al. Long-term antiproteinuric
+                                                                                                                                                                       and renoprotective efficacy and
+                                                                                                                                                                       safety of losartan in children with
+                                                                                                                                                                       proteinuria. J Pediatr.
+                                                                                                                                                                       2003;143(1):89-97; Ellis D, et al.
+                                                                                                                                                                       Antihypertensive and
+                                                                                                                                                                       renoprotective efficacy and safety
+                                                                                                                                                                       of losartan. A long-term study in
+                                                                                                                                                                       children with renal disorders. Am J
+                                                                                                                                                                       Hypertens. 2004;17(10):928-35.
+                                                                                                                                                                       Litwin M, et al. Add-on therapy with
+                                                                                                                                                                       angiotensin II receptor 1 blocker in
+                                                                                                                                                                       children with chronic kidney
+                                                                                                                                                                       disease already treated with
+                                                                                                                                                                       angiotensin-converting enzyme
+                                                                                                                                                                       inhibitors. Pediatr Nephrol.
+                                                                                                                                                                       2006;21(11):1716-22. Tanaka H et
+                                                                                                                                                                       al. Combined therapy of enalapril
+                                                                                                                                                                       and losartan attenuates histologic
+                                                                                                                                                                       progression in immunoglobulin A
+                                                                                                                                                                       nephropathy. Pediatr Int.
+                                                                                                                                                                       2004;46(5):576-9.
+Principio attivo   Indicazione   Posologia          Uso off-label        Evidenze a sostegno del           Presenza di almeno 1 RCT          BNF for Children 2009,          Note
+                   pediatrica    pediatrica         che si vuole         bisogno terapeutico               SI / NO                           Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                            (referenza)                       Farmaci nei Bambini
+                                                                                                                                             2003
+
+METOPROLOLO        Nessuna       Riportata nel    Ipertensione           °Chesney RW. Is there a role      SI                                Non licenziato nei bambini      Riportato nel National High Blood
+                                 BNF per uso      arteriosa              for beta-adrenergic blockers in   ° Batisky DL, et al. Toprol-XL    Indicazioni riportate: quelle   Pressure Education Program
+                                 orale tra 1 mese                        treating hypertension in          Pediatric Hypertension            per cui si chiede               Working Group. [The fourth report
+                                 -12 anni; 12-18                         children? J Pediatr.              Investigators. Efficacy and       l'autorizzazione                on the diagnosis, evaluation and
+                                 anni                                    2007;150(2):121-2                 safety of extended release                                        treatment of high blood pressure in
+                                                                                                           metoprolol succinate in                                           children and adolescents.
+                                                                                                           hypertensive children 6 to 16                                     Pediatrics 2004; 114(suppl): 555-
+                                                                                                           years of age: a clinical trial                                    576] come farmaco di possibile
+                                                                                                           experience. J Pediatr.                                            impiego nella ipertensione
+                                                                                                           2007;150(2):134-9, 139.e1.                                        arteriosa del bambino/adolescente.
+                                                                                                                                                                             Risultati positivi in termini di
+                                                                                                                                                                             controllo dei valori pressori e
+                                                                                                                                                                             profilo di sicurezza nel RCT
+                                                                                                                                                                             pubblicato su J Pediatrics per
+                                                                                                                                                                             bambini/adolescenti età: 6-16 anni
+
+NIFEDIPINA         Nessuna       Riportata nel      Ipertensione         °Sahney S. A review of            SI                                ° BNF: non licenziato           Riportato nel National High Blood
+                                 BNF e Guida        arteriosa, crisi     calcium channel antagonists in    ° Rogan JW, A randomized          l'utilizzo in età pediatrica;   Pressure Education Program
+                                 uso farmaci BB     ipertensive,         the treatment of pediatric        prospective crossover trial of    ° Guida all'uso dei farmaci:    Working Group. (The fourth report
+                                 per un uso orale   angina in malattia   hypertension. Paediatr Drugs.     amlodipine in pediatric           autorizzato l'uso nei           on the diagnosis, evaluation and
+                                 tra 1 mese-12      di kawasaki o da     2006;8(6):357-73.                 hypertension. Pediatr Nephrol.    bambini                         treatment of high blood pressure in
+                                 anni, 12-18 aa     progeria,                                              2000;14(12):1083-7.                                               children and adolescents.
+                                                    fenomeno di                                                                                                              Pediatrics 2004; 114(suppl): 555-
+                                                    Raynaud                                                                                                                  576) come farmaco di possibile
+                                                                                                                                                                             impiego nel controllo dell'
+                                                                                                                                                                             ipertensione arteriosa e nelle crisi
+                                                                                                                                                                             ipertensive. Non esperienze in
+                                                                                                                                                                             clinical trial (un solo RCT su 11
+                                                                                                                                                                             pazienti comparativo vs
+                                                                                                                                                                             amlodipina)
+
+NITROPRUSSIATO     Nessuna       Riportata nel      Crisi ipertensive    Temple ME, Nahata MC.             SI                                Non licenziato nei bambini.     Il nitroprusiato è uno dei 5 farmaci
+                                 BNF per utilizzo                        Treatment of pediatric            Yaster M. A comparison of         Indicazioni riportate: quelle   riportati dal National High Blood
+                                 con infusione                           hypertension.                     nitroglycerin and nitroprusside   per cui si chiede               Pressure Education Program
+                                 continua nel                            Pharmacotherapy. 2000             for inducing hypotension in       l'autorizzazione                Working Group per il controllo delle
+                                 neonato e da 1                          ;20(2):140-50                     children: a double-blind study.                                   crisi ipertensive severe. Presenta
+                                 m-18 aa                                                                   Anesthesiology                                                    diversi effetti collaterali che vanno
+                                                                                                           1986;65(2):175-9.                                                 monitorati
+Principio attivo   Indicazione   Posologia         Uso off-label      Evidenze a sostegno del       Presenza di almeno 1 RCT   BNF for Children 2009,          Note
+                   pediatrica    pediatrica        che si vuole       bisogno terapeutico           SI / NO                    Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                      (referenza)                Farmaci nei Bambini
+                                                                                                                               2003
+
+NORADRENALINA      Nessuna       Riportata nel     Come inotropo in   °Surviving Sepsis Campaign:     NO                       Non licenziato nei bambini.     L'uso della noradrenalina è
+                                 BNF e Guida       tutti i casi di    international guidelines for                             Indicazioni riportate: quelle   previsto dalla recenti LG sul
+                                 all'uso dei       bassa portata      management of severe sepsis                              per cui si chiede               trattamento dello shock settico
+                                 farmaci BB per    cardiaca (ad es    and septic shock: 2008. Crit                             l'autorizzazione                come farmaco inotropo:
+                                 uso e.v dalla     Shock settico;     Care Med 2008;36(1):296-327.                                                             "vasopressor preference for
+                                 nascita a 18 aa   emergenze da       °Irazuzta J. Pharmacologic                                                               norepinephrine or dopamine to
+                                                   ipotensione        support of infants and children                                                          maintain an initial target of mean
+                                                   acuta)             in septic shock. J Pediatr (Rio                                                          arterial pressure > or = 65 mm Hg
+                                                                      J). 2007;83(2 Suppl):S36-45.                                                             (level of evidence:1C)
+                                                                      °Farand P, Review article:
+                                                                      organ perfusion/permeability-
+                                                                      related effects of
+                                                                      norepinephrine and
+                                                                      vasopressin in sepsis. Can J
+                                                                      Anaesth. 2006;53(9):934-46.
+Principio attivo   Indicazione   Posologia        Uso off-label        Evidenze a sostegno del             Presenza di almeno 1 RCT           BNF for Children 2009,        Note
+                   pediatrica    pediatrica       che si vuole         bisogno terapeutico                 SI / NO                            Guida all'Uso dei
+                   autorizzata   autorizzata      autorizzare                                              (referenza)                        Farmaci nei Bambini
+                                                                                                                                              2003
+
+PRAVASTATINA       Nessuna       Riportata nel    Ipercolesterolemi    ° McCrindle BW et al. Drug          SI                                 ° BNF: Licenziato nei         Le statine approvate dalla FDA per
+                                 BNF per uso      e familiari nei      therapy of high-risk lipid          ° Shafiq N, A meta-analysis to     bambini >8 anni con           il trattamento delle
+                                 orale tra 8-14   pazienti che non     abnormalities in children and       evaluate the efficacy of statins   ipercolesterolemia            ipercolestrolemie familiari sono la
+                                 aa e 14-18 aa;   rispondono alla      adolescents: a scientific           in children with familial          familiare. Indicazione        pravastatina, la sinvastatina, la
+                                 riportata in     dieta e altri        statement from the American         hypercholesterolemia. Int J        riportata: iperlipidemia      lovastatina e l'atorvastatina. In età
+                                 Guida all'uso    presidi e che        Heart Association                   Clin Pharmacol Ther.               compresa                      pediatrica l'utilizzo delle statine
+                                 dei farmaci      hanno un valore      Atherosclerosis, Hypertension,      2007;45(10):548                    l'ipercolesterolemia          nelle dislipidemie secondarie
+                                 bambini età 2-   di colesterolemia    and Obesity in Youth                ° Wiegman A, et al Efficacy        familiare.                    (sindrome nefrosica, post-
+                                 18 aa            >300 mg/dl;          Committee, Council of               and safety of statin therapy in    ° Guida all'uso dei farmaci   trapianto) è controverso e và
+                                                  ipercolesterolemi    Cardiovascular Disease in the       children with familial             bambini: non autorizzato      ragionevolmente preso in
+                                                  e severe nel post-   Young, with the Council on          hypercholesterolemia: a                                          considerazione caso per caso.
+                                                  trapianto,           Cardiovascular Nursing.             randomized controlled
+                                                  sindrome             Circulation 2007;115(14):1948-      trial.JAMA. 2004;292(3):331-7.
+                                                  nefrosica            67.Daniels SR, Greer FR.
+                                                                       Committee on NutritionLipid
+                                                                       screening and cardiovascular
+                                                                       health in childhood. Pediatrics
+                                                                       2008;122(1):198-208.
+                                                                       ° Belay B, et al. The use of
+                                                                       statins in pediatrics: knowledge
+                                                                       base, limitations, and future
+                                                                       directions. Pediatrics.
+                                                                       2007;119(2):370
+                                                                       ° Arambepola C, et al. Statin
+                                                                       treatment for children and
+                                                                       adolescents with heterozygous
+                                                                       familial hypercholesterolaemia:
+                                                                       A systematic review and meta-
+                                                                       analysis. Atherosclerosis.
+                                                                       2007;195(2):339-4
+                                                                       ° Belay B, The use of statins in
+                                                                       pediatrics: knowledge base,
+                                                                       limitations, and future
+                                                                       directions. Pediatrics
+                                                                       2007;119:370-80
+                                                                       ° Prescott WA Jr,et al. The
+                                                                       potential role of HMG-CoA
+                                                                       reductase inhibitors in pediatric
+                                                                       nephrotic syndrome. Ann
+                                                                       Pharmacother.
+                                                                       2004;38(12):2105-14
+                                                                       ° Wiegman A, et al. JAMA
+                                                                       2004; 292(3):331-7
+                                                                       ° Belay B, Pediatrics
+                                                                       2007;119:370-8.
+Principio attivo   Indicazione   Posologia          Uso off-label       Evidenze a sostegno del       Presenza di almeno 1 RCT   BNF for Children 2009,     Note
+                   pediatrica    pediatrica         che si vuole        bisogno terapeutico           SI / NO                    Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                       (referenza)                Farmaci nei Bambini
+                                                                                                                                 2003
+
+PROPAFENONE        Nessuna       Riportata nel      Prevenzione e       °Ito S, et al. Intravenous and NO                        Non licenziato nei bambini; Uso discretamente consolidato
+                                 BNF per età 12-    trattamento di      oral propafenone for treatment Case series               Indicazioni riportate: quelle nella pratica
+                                 18 aa; riportata   tachicardie e       of tachycardia in infants and                            per cui si richiede
+                                 in Guida uso       tachiaritmie        children: pharmacokinetics and                           l'autorizzazione
+                                 farmaci nei        sopraventricolari   clinical response. J Clin
+                                 bambini per uso    e ventricolari      Pharmacol. 1998;38(6):496-
+                                 orale/e.v nel                          501.
+                                 neonato, 1 m-                          °Janousek J, Paul T. Safety of
+                                 2aa, 2-12 aa,                          oral propafenone in the
+                                 12-18 aa                               treatment of arrhythmias in
+                                                                        infants and children (European
+                                                                        retrospective multicenter
+                                                                        study). Working Group on
+                                                                        Pediatric Arrhythmias and
+                                                                        Electrophysiology of the
+                                                                        Association of European
+                                                                        Pediatric Cardiologists. Am J
+                                                                        Cardiol. 1998;81(9):1121-4.
+                                                                        °Ratnasamy C.
+                                                                        Pharmacological therapy in
+                                                                        children with atrioventricular
+                                                                        reentry: which drug? Curr
+                                                                        Pharm Des. 2008;14(8):753-
+                                                                        61.
+Principio attivo   Indicazione   Posologia          Uso off-label      Evidenze a sostegno del           Presenza di almeno 1 RCT         BNF for Children 2009,         Note
+                   pediatrica    pediatrica         che si vuole       bisogno terapeutico               SI / NO                          Guida all'Uso dei
+                   autorizzata   autorizzata        autorizzare                                          (referenza)                      Farmaci nei Bambini
+                                                                                                                                          2003
+
+PROPRANOLOLO       Nessuna       Riportata nel      Ipertensione       ° Eiland LS, et al. Pediatric     Ipertensione: SI                 ° BNF: Non licenziato nei      °Nella profilassi dell'emicrania
+                                 BNF e Guida        arteriosa;         Migraine: Pharmacologic           ° Gidding SS, Therapeutic        bambini per il trattamento     l'efficacia del propanololo è
+                                 uso farmaci        cardiomiopatia     Agents for Prophylaxis.Ann        effect of propranolol on         dell'ipertensione in           dimostrata in RCT di piccole
+                                 bambini per un     ipertrofica        Pharmacother                      paradoxical hypertension after   bambini < 12 anni.             dimensioni con breve follow-up. Il
+                                 uso orale/e.v.,    ostruttiva;        2007;41(7):1181-90                repair of coarctation of the     Indicazioni riportate:         suo utilizzo rimane controverso e
+                                 nel neonato, tra   tetralogia di      °Barnes N, Migraine headache      aorta.N Engl J Med.              quelle per cui si chiede       deve tenere conto del bilancio tra i
+                                 1 mese-12 anni,    Fallot; aritmie;   in children. Clin Evid            1985;312(19):1224-8.             l'autorizzazione, fatta        rischi e i benefici, in considerazioni
+                                 12-18 aa           ipertiroidismo,    2006;(15):469-75.                                                  eccezione per                  anche delle alternative
+                                                    compresa la        °Robinson RF, et al.              Emicrania: SI                    l'ipertensione portale.        terapeutiche (farmacologiche e
+                                                    tireotossicosi     Pharmacologic treatment of        ° Victor S,. Drugs for           ° Guida all'uso dei farmaci:   non). Riportato come unico
+                                                    neonatale;         chronic pediatric hypertension.   preventing migraine              autorizzato l'uso nei          farmaco della profilassi
+                                                    profilassi         Paediatr Drugs. 2005;7(1):27-     headaches in children.           bambini                        dell'emicrania dalla lista dei farmaci
+                                                    dell'emicrania;    40.Blood Pressure Education       Cochrane Database Syst Rev                                      essenziali per i bambini 2007
+                                                    ipertensione       Program Working Group. The        2003;(4):CD002761 (dati                                         dell'OMS
+                                                    portale con        fourth report on the diagnosis,   limitati e controversi)                                         °L'efficacia dei beta bloccanti nella
+                                                    rischio di         evaluation and treatment of                                                                       profilassi primaria e secondaria nel
+                                                    sanguinamento      high blood pressure in children                                                                   sanguinamento da varici
+                                                    da varici          and adolescents. Pediatrics                                                                       gastroesofagee nei casi di
+                                                    gastroesofagee;    2004; 114(suppl): 555                                                                             ipertenione portale è dimostrata nei
+                                                                       °Ling SC. Should children with                                                                    pazienti adulti. In età pediatrica
+                                                                       esophageal varices receive                                                                        mancano RCT che ne abbiano
+                                                                       beta-blockers for the primary                                                                     dimostrato chiaramente il profilo
+                                                                       prevention of variceal                                                                            favorevole. Nella pratica clinica è
+                                                                       hemorrhage? Can J                                                                                 largamente utilizzata
+                                                                       Gastroenterol                                                                                     °Riportato nel National High Blood
+                                                                       2005;19(11):661-6                                                                                 Pressure Education Program
+                                                                                                                                                                         Working Group. (The fourth report
+                                                                                                                                                                         on the diagnosis, evaluation and
+                                                                                                                                                                         treatment of high blood pressure in
+                                                                                                                                                                         children and adolescents.
+                                                                                                                                                                         Pediatrics 2004; 114(suppl): 555-
+                                                                                                                                                                         576) come farmaco di possibile
+                                                                                                                                                                         impiego nel controllo dell'
+                                                                                                                                                                         ipertensione arteriosa.
+Principio attivo   Indicazione   Posologia         Uso off-label       Evidenze a sostegno del            Presenza di almeno 1 RCT            BNF for Children 2009,          Note
+                   pediatrica    pediatrica        che si vuole        bisogno terapeutico                SI / NO                             Guida all'Uso dei
+                   autorizzata   autorizzata       autorizzare                                            (referenza)                         Farmaci nei Bambini
+                                                                                                                                              2003
+
+SILDENAFIL         Nessuna       Riportata nel     Ipertensione        ° Haworth SG. The                  Divezzamento da Ossido              Non licenziato nei bambini;     Il trattamento della ipertensione
+                                 BNF per il        polmonare (PAH)     management of pulmonary            Nitrico in PAH: SI                  Indicazioni riportate: quelle   arteriosa polmonare del bambino
+                                 neonato e da 1    dopo intervento     hypertension in children. Arch     ° Namachivayam P, Sildenafil        per cui si richiede             non ha farmaci formalmente
+                                 mese-18 anni      cardiaco; PAH       Dis Child. 2008;93(7):620-5.       prevents rebound pulmonary          l'autorizzazione                approvati e studi clinici
+                                                   idiopatica; PAH     ° Haworth SG Treatment and         hypertension after withdrawal                                       randomizzati a supporto. Tuttavia
+                                                   persistente nel     survival in children with          of nitric oxide in children. Am J                                   in assenza di terapie
+                                                   neonato;            pulmonary arterial                 Respir Crit Care Med.                                               farmacologiche alternative i
+                                                   Divezzamento da     hypertension: the UK               2006;174(9):1042-7                                                  farmaci utilizzati correntemente
+                                                   Ossido nitrico in   Pulmonary Hypertension                                                                                 nella pratica (ossido nitrico,
+                                                   PAH                 Service for Children 2001-                                                                             sildenafil, bosentan, esoprostenol)
+                                                                       2006. Heart. 2009;95(4):312-7.                                                                         hanno un loro razionale che
+                                                                       ° Krishnan U, Treatment of                                                                             dipende: a) dalla severità della
+                                                                       pulmonary hypertension in                                                                              patologia, spesso mortale; b) da
+                                                                       children with chronic lung                                                                             esperienze sempre più numerose
+                                                                       disease with newer oral                                                                                osservazionali in lattanti e bambini.
+                                                                       therapies. Pediatr Cardiol.                                                                            L'EMA ha approvato il Sildenafil nel
+                                                                       2008;29(6):1082-6° Humpl T.                                                                            trattamento dell'ipertensione
+                                                                       Beneficial effect of oral                                                                              polmonare arteriosa come orphan
+                                                                       sildenafil therapy on childhood                                                                        drug
+                                                                       pulmonary arterial                                                                                     http://www.emea.europa.eu/pdfs/h
+                                                                       hypertension: twelve-month                                                                             uman/comp/opinion/157203en.pdf
+                                                                       clinical trial of a single-drug,
+                                                                       open-label, pilot
+                                                                       study.Circulation.
+                                                                       2005;111(24):3274-80
+                                                                       ° De Wolf D. Clinical practice:
+                                                                       pulmonary hypertension in
+                                                                       children. Eur J Pediatr. 2009
+                                                                       May;168(5):515-22.
+
+SIMVASTATINA       Nessuna       Riportata nel     Ipercolesterolemi °Quelli riportati per la             SI                                  Non Licenziato nei              Le statine approvate dalla FDA per
+                                 BNF per uso       e familiari nei    pravastatina.                       ° De Jongh S, et al. Efficacy       bambini. Indicazione            il trattamento delle
+                                 orale tra 5-10    pazienti che non                                       and safety of statin therapy in     riportata: iperlipidemia        ipercolestrolemie familiari sono la
+                                 aa e 10-18 aa;    rispondono alla                                        children with familial              compresa                        pravastatina, la sinvastatina, la
+                                 riportata in      dieta e altri                                          hypercholesterolemia: a             l'ipercolesterolemia            lovastatina e l'atorvastatina. In età
+                                 Guida uso         presidi e che                                          randomized, double-blind,           familiare                       pediatrica l'utilizzo delle statine
+                                 farmaci bambini   hanno un valore                                        placebo-controlled trial with                                       nelle dislipidemie secondarie
+                                 tra 2-18 aa       di colesterolemia                                      simvastatin. Circulation                                            (sindrome nefrosica, post-
+                                                   >300 mg/dl;                                            2002;106(17):2231-7.                                                trapianto) è controverso e và
+                                                   ipercolesterolemi                                      ° García-de-la-Puente S,.                                           ragionevolmente preso in
+                                                   e severe nel post-                                     Efficacy of simvastatin in                                          considerazione caso per caso.
+                                                   trapianto,                                             children with hyperlipidemia
+                                                   sindrome                                               secondary to kidney disorders.
+                                                   nefrosica                                              Pediatr Nephrol.
+                                                                                                          2009;24(6):1205-10.
+Principio attivo   Indicazione   Posologia     Uso off-label       Evidenze a sostegno del       Presenza di almeno 1 RCT   BNF for Children 2009,      Note
+                   pediatrica    pediatrica    che si vuole        bisogno terapeutico           SI / NO                    Guida all'Uso dei
+                   autorizzata   autorizzata   autorizzare                                       (referenza)                Farmaci nei Bambini
+                                                                                                                            2003
+
+SPIRONOLATTONE Registrata la Riportata nel     Iperaldosteronism   °van der Vorst MM. Diuretics in NO                       Guida all'uso dei farmaci   Al pari del paziente adulto, il
+               posologia     BNF e Guida       o primario, stati   pediatrics: current knowledge                            BB: l'uso nei bambini è     trattamento di alcune condizioni
+                             uso farmaci       edematosi da        and future prospects. Paediatr                           autorizzato ma le           gravi di edema da
+                             bambini per un    iperaldosteronism   Drugs. 2006;8(4):245-64.                                 sospensioni sono            iperaldostenonismo secondario
+                             uso orale., nel   o secondario        °Buck ML. Clinical experience                            galeniche; BNF: non         (i.e. ascite) non ha alternative
+                             neonato, tra 1    (ascite ed edema,   with spironolactone in                                   licensiato per ridurre      terapeutiche all'itilizzo di farmaci
+                             mese-12 aa; 12-   scompenso           pediatrics. Ann Pharmacother                             l'ipokaliemia indotta da    come lo spironolattone, spesso in
+                             18 aa             cardiaco)           2005;39(5):823-8.                                        diuretici e amfotericina    associazione con i diuretici
+                             Nei bambini si
+                             consiglia di
+                             ridurre
+                             opportunamente
+                             la dose,
+                             rapportandola
+                             mediamente a 3
+                             mg/kg di peso
+                             corporeo.
+

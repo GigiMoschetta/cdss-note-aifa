@@ -1,0 +1,171 @@
+                                                                                                                                 ALLEGATO P9 – FEBBRAIO 2024
+
+                                      FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                         PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+
+ATC = R (apparato respiratorio)
+Principio attivo     Indicazioni       Indicazione   Posologia     Uso off-label Evidenze a        sostegno    del        bisogno Presenza     di BNF             Note
+                     terapeutiche      pediatrica    pediatrica    che si vuole terapeutico                                         almeno 1 RCT Children
+                     autorizzate       autorizzata   autorizzata   autorizzare                                                      SI/NO         2009
+                                                                                                                                                  Guida
+                                                                                                                                                  Farmaci
+                                                                                                                                                  2003
+AMINOFILLINA         Asma              nessuna       Riportata     Forma orale: 1) Seddon P et al. Oral xanthines as SI                           Broncoostruzi   Indicazione a
+                     bronchiale -                    posologia     prevenzione   maintenance treatment for asthma in                              one             supporto
+                     affezioni                       pediatrica    dell'asma     children. Cochrane Database Syst Rev. 2006                       reversibile,    della    forma
+                     polmonari con                   per la        Forma i.v.:   Jan          25         (2734            bambini)                asma acuta      orale      nella
+                     componente                      specialità    asma severa 2) Mitra A et al. Intravenous aminophylline for                    severa          prevenzione
+                     spastica                        TEFAMIN                     acute severe asthma in children over two                                         dell'asma e
+                     bronchiale.                     nei BAMBINI                 years receiving inhaled bronchodilators.                                         della    forma
+                                                     per le forme:               Cochrane Database Syst Rev. 2005 Apr 18                                          i.v. nell'asma
+                                                     sciroppo,                   (380        bambini       >        2        anni).                               severa.      Gli
+                                                     somministraz                3) Roberts G et al.m (North West Thames                                          studi     sono
+                                                     ione orale,                 Asthma       Study     Group).       Intravenous                                 ritenuti
+                                                     rettale,                    salbutamol bolus compared with an                                                ancora non
+                                                     intramuscolo,               aminophylline infusion in children with severe                                   conclusivi.
+                                                     i.v.                        asthma: a randomised controlled trial.                                           FARMACO
+                                                                                 Thorax. 2003;58(4):306-10 (44 bambini e                                          PEDIATRICO
+                                                                                 adolescenti 1-16 anni).
+BECLOMETASONE        Asma, riniti,     asma          Riportata     broncospamo 1)       Castro-Rodriguez     JA     &      Rodrigo SI             Profilassi      Evidenze
+                     rinosinusiti e                  posologia     recidivante e GJ.Efficacy of inhaled corticosteroids in                        dell'asma       contrastanti
+                     rinofaringiti                   pediatrica    broncodisplas infants and preschoolers with recurrent                                          nel wheezing
+                                                     per BAMBINI ia              wheezing and asthma: a systematic review                                         (in    bambini
+                                                     e per                       with     meta-analysis.     Pediatrics.      2009                                piccoli).
+                                                     l'indicazione               Mar;123(3)           (3592              bambini).                                Efficacia
+                                                     rinite                      2) Papi A et al. (BEclomethasone and                                             dimostrata in
+                                                     BAMBINI > 6                 Salbutamol Treatment (BEST) for Children                                         associazione
+                                                     anni                        Study Group). Regular vs prn nebulized                                           con           il
+                                                                                 treatment in wheeze preschool children.                                          broncodilatat
+                                                                                 Allergy. 2009;64(10):1463-71 (276 bambini 1-                                     ore.
+                                                                                 4                                           anni).                               Necessari
+                                                                                 3) Ermers MJ et al. (RSV Corticosteroid                                          studi     che
+                                                                                 Study Group).The effect of high dose inhaled                                     documentino
+                                                                                 corticosteroids on wheeze in infants after                                       efficacia nel
+                                                                                 respiratory     syncytial    virus      infection:                               viral
+                                                                                 randomised double blind placebo controlled                                       wheezing.
+                                                                                 trial. BMJ. 2009;338:b897 (243 bambini <13                                       Non        c'è
+
+                                                                                                                                                                         1
+                                                                                                                              ALLEGATO P9 – FEBBRAIO 2024
+
+Principio attivo   Indicazioni       Indicazione   Posologia     Uso off-label Evidenze a         sostegno    del   bisogno Presenza   di BNF           Note
+                   terapeutiche      pediatrica    pediatrica    che si vuole terapeutico                                   almeno 1 RCT Children
+                   autorizzate       autorizzata   autorizzata   autorizzare                                                SI/NO         2009
+                                                                                                                                          Guida
+                                                                                                                                          Farmaci
+                                                                                                                                          2003
+                                                                                  mesi).                                                                razionale per
+                                                                                                                                                        inserire
+                                                                                                                                                        beclometaso
+                                                                                                                                                        ne e non altri
+                                                                                                                                                        steroidi
+                                                                                                                                                        inalatori (ad
+                                                                                                                                                        es.
+                                                                                                                                                        salbutamolo,
+                                                                                                                                                        budesonide,
+                                                                                                                                                        fluticasone,
+                                                                                                                                                        salmeterolo).
+MAGNESIO           Prevenzione e     nessuna       no            asma acuta       1) Mahajan P et al. Comparison of nebulized SI         Riportata      Appartenente
+SOLFATO            controllo degli                                                magnesium sulfate plus albuterol to                    come           ad        altre
+                   attacchi                                                       nebulized albuterol plus saline in children            indicazione    categorie
+                   convulsivi                                                     with acute exacerbations of mild to moderate           unlicensed;    ATC (A, B e
+                                                                                  asthma. J Emerg Med. 2004 Jul;27(1):21-5                              N)
+                                                                                  2) Ciarallo L, Brousseau D, Reinert S.
+                                                                                  Higher-dose intravenous magnesium therapy
+                                                                                  for children with moderate to severe acute
+                                                                                  asthma. Arch Pediatr Adolesc Med. 2000
+                                                                                  Oct;154(10):979-83. (30 bambini 6-18 anni).
+                                                                                  3) Gürkan F et al. Intravenous magnesium
+                                                                                  sulphate in the management of moderate to
+                                                                                  severe      acute       asthmatic     children
+                                                                                  nonresponding to conventional therapy. Eur J
+                                                                                  Emerg Med. 1999 Sep;6(3):201-5.            (20
+                                                                                  bambini).
+                                                                                  4) Ciarallo L, et al. Intravenous magnesium
+                                                                                  therapy for moderate to severe pediatric
+                                                                                  asthma: results of a randomized, placebo-
+                                                                                  controlled     trial.   J    Pediatr.    1996
+                                                                                  Dec;129(6):809-14. (31 bambini 6-18 anni)
+
+SALBUTAMOLO        Asma              Nessuna       Riportata     broncospasm      Bronchiolite                               SI          Asma e altre   Gli studi più
+                   bronchiale,                     posologia     o recidivante,   1) Karadag B et al. Efficacy of salbutamol             condizioni     recenti     non
+                   broncopatia                     pediatrica    bronchiolite,    and ipratropium bromide in the management              associate al   supportano
+                   ostruttiva con                  per BAMBINI   broncodisplas    of acute bronchiolitis--a clinical trial.              broncospasm    l'efficacia
+                   componente                                    ia               Respiration. 2008;76(3):283-7 (69 bambini)             o.             nella
+                   asmatica.                                                      Broncodisplasia                                                       bronchiolite,
+                                                                                                                                                               2
+                                                                                                                                       ALLEGATO P9 – FEBBRAIO 2024
+
+Principio attivo          Indicazioni      Indicazione   Posologia       Uso off-label Evidenze a        sostegno    del       bisogno Presenza     di BNF               Note
+                          terapeutiche     pediatrica    pediatrica      che si vuole terapeutico                                        almeno 1 RCT Children
+                          autorizzate      autorizzata   autorizzata     autorizzare                                                     SI/NO         2009
+                                                                                                                                                       Guida
+                                                                                                                                                       Farmaci
+                                                                                                                                                       2003
+                                                                                        Nessun RCT a sostegno dell'efficacia                                             efficacia
+                                                                                        Broncospasmo                         recidivante                                 dimostrata
+                                                                                        1) Rubilar L et al. Randomized trial of                                          solo         in
+                                                                                        salbutamol via metered-dose inhaler with                                         associazione
+                                                                                        spacer versus nebulizer for acute wheezing                                       con steroidi
+                                                                                        in children less than 2 years of age. Pediatr
+                                                                                        Pulmonol. 2000;29(4):264-9. (123 bambini 1 -
+                                                                                        24                                        mesi).
+                                                                                        2) Papi A et al. (BEclomethasone and
+                                                                                        Salbutamol Treatment (BEST) for Children
+                                                                                        Study Group). Regular vs prn nebulized
+                                                                                        treatment in wheeze preschool children.
+                                                                                        Allergy. 2009;64(10):1463-71 (276 bambini 1-
+                                                                                        4 anni).
+SURFATTANTE               Trattamento e                  Fino a 15 Kg:   Trattamento    1) Wilson F. et al. Effect of exogenous SI                     Trattamento       Via        di
+(frazione fosfolipidica   profilassi dei                 50 mg/kg.       della          surfactant (calfactant) in pediatric acute lung                e    profilassi   somministrazi
+da polmone suino)         neonati                        Sopra i 15      Sindrome di    injury: a randomized controlled trial.                         RDS          in   one
+                          pretermine con                 Kg: 25 mg/kg    Distress       JAMA. 2005;293(4):470-6. (153 bambini 1                        neonati       e   endotracheal
+                          Sindrome di                                    Respiratorio   sett - 21 aa)                                                  prematuri         e (ETT o
+                          Distress                                       (ARDS) del     2) Möller JC et al. Treatment with bovine                                        Broncoscopi)
+                          Respiratorio                                   bambino        surfactant in severe acute respiratory distress
+                          (RDS) a                                                       syndrome in children: a randomized
+                          Distress                                                      multicenter      study.     Intensive       Care
+                          Respiratorio                                                  Med. 2003;29(3):437-46. (38 bambini 0-13
+                          (RDS).                                                        anni)
+                                                                                        3) Hermon MM et al. Surfactant therapy in
+                                                                                        infants and children: three years experience
+                                                                                        in a pediatric intensive care unit.
+                                                                                        2002;17(4):247-51. (19 bambini 1 m - 3 aa)
+                                                                                        4) Marraro GA et al. Selective medicated
+                                                                                        (normal saline and exogenous surfactant)
+                                                                                        bronchoalveolar lavage in severe aspiration
+                                                                                        syndrome in children. Pediatr Crit Care
+                                                                                        Med. 2007;8(5):476-81. (20 bambini 1 m - 16
+                                                                                        aa).
+TERBUTALINA               Asma             nessuna       Riportata   asma               1) Bogie AL et al. Comparison of intravenous SI                Asma e altre      Via sistemica:
+SOLFATO                   bronchiale,                    posologia   bronchiale         terbutaline versus normal saline in pediatric                  condizioni        non         è
+                          broncopatia                    pediatrica                     patients on continuous high-dose nebulized                     associate al      provato      il
+                          ostruttiva con                 per BAMBINI                    albuterol for status asthmaticus. Pediatr                      broncospasm       vantaggio vs
+                                                                                                                                                                                3
+                                                                                                                           ALLEGATO P9 – FEBBRAIO 2024
+
+Principio attivo   Indicazioni    Indicazione   Posologia       Uso off-label Evidenze a     sostegno     del          bisogno Presenza     di BNF       Note
+                   terapeutiche   pediatrica    pediatrica      che si vuole terapeutico                                         almeno 1 RCT Children
+                   autorizzate    autorizzata   autorizzata     autorizzare                                                      SI/NO         2009
+                                                                                                                                               Guida
+                                                                                                                                               Farmaci
+                                                                                                                                               2003
+                   componente                   di età                      Emerg Care. 2007 Jun;23(6):355-61 (49                              o.        l’areosol
+                   asmatica.                    superiore a 6               bambini                 2-17                  anni).                         FARMACO
+                                                anni                        2) Wheeler DS et al. Theophylline versus                                     PEDIATRICO
+                                                                            terbutaline in treating critically ill children with
+                                                                            status     asthmaticus:        a       prospective,
+                                                                            randomized, controlled trial. Pediatr Crit Care
+                                                                            Med. 2005;6(2):142-7 (40 bambini 3-15 anni).
+                                                                            3) Lee MY et al. Comparison of the effects of
+                                                                            nebulized terbutaline with or without
+                                                                            intravenous betamethasone on exhaled nitric
+                                                                            oxide in children with acute asthma attack. J
+                                                                            Microbiol Immunol Infect. 2006 Feb;39(1):33-
+                                                                            8 (22 bambini).
+
+
+
+
+                                                                                                                                                                4
+

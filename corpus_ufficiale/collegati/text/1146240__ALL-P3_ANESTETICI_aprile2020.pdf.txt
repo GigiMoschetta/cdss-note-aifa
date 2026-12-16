@@ -1,0 +1,267 @@
+                                                                                                                                              ALLEGATO P3 – APRILE 2020
+
+                                     FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                        PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+LISTA ANESTETICI
+
+  Principi   Indicazione   Posologia pediatrica        Richiesta di           Evidenze a sostegno              Indicazione           Indicazione             Note
+  attivi     pediatrica    autorizzata                 utilizzo off-label     dell'indicazione                 pediatrica            pediatrica
+             autorizzata                               che si vuole           terapeutica richiesta            Guida Uso             BNF for Children
+                                                       autorizzare                                             Farmaci nei           2010-2011
+                                                                                                               Bambini 2003
+Anestetici endovenosi
+  Tiopentone Nessuna       Nessuna                     Utilizzo per           BNF                              Indicato per          Indicato per
+  sodico                                               induzione di AG a      Baiocchi et al. Quality          induzione di AG a     induzione di AG a
+                                                       partire dall'età       control of sedation for          partire dall'età      partire dall'età
+                                                       neonatale.             diagnostic procedures in         neonatale, anche      neonatale. Indicato
+                                                                              paediatric patients (waiting     in infusione          per il trattamento
+                                                                              for guidelines). Minerva         continua.             dello stato di male
+                                                                              Anestesiol 2002; 68:911-7                              epilettico a partire
+                                                                              Bhutada et al. Randomized                              dall'età neonatale.
+                                                                              controlled trial of thiopental
+                                                                              for intubation in neonates.
+                                                                              Arch Dis Child Fetal
+                                                                              Neonatal 2000;82:F34-7
+  Ketamina   Nessuna       Nessuna                     Utilizzo per           BNF                               Indicata in          Indicata per            PA è elencato nella
+                                                       somministrazione       Efficacy and safety of           premedicazione        somministrazione        Therapeutic List
+                                                       ev, im, er e infusione intravenous midazolam            per os a partire da   ev, im e infusione      Anesthesiology.
+                                                       continua. Utilizzo     and ketamine as sedation         1 mese di vita.       continua. Indicata      Una survey ne
+                                                       per induzione e        for therapeutic and              Indicata per          per induzione e         suggerisce la
+                                                       mantenimento di AG diagnostic procedures in             induzione e           mantenimento di         superiorità in
+                                                       dall'età neonatale e children. Parker RI et al.         mantenimento di       AG a partire dall'età   associazione con
+                                                       in premedicazione      Pediatrics 1997;99:427-          AG per via ev a       neonatale e in          midazolam rispetto
+                                                       sopra 1 mese.          431                              partire dall'età      premedicazione a        all’associazione con
+                                                                              Zanette G et al.                 neonatale.            partire da 1 mese.      fentanyl/midazolam
+                                                                              Comparison between               Indicata per                                  (Migita RT, Klein EJ,
+                                                                              ketamine and fentanyl-           induzione di AG                               Garrison MM.
+                                                                              droperidol for rectal            per via im da 1                               Sedation and
+                                                                              premedication in children:       mese.                                         analgesia for pediatric
+                                                                              a randomized placebo                                                           fracture reduction in
+                                                                              controlled trial. J.Anesth                                                     the emergency
+                                                                              2010; 24(2):197-203.                                                           department: A
+                                                                              Lee-Jayaram JJ e at.                                                           systematic review.
+                                                                              Ketamine/midazolam                                                             Arch Pediatr Adolesc
+                                                                              versus etomidate/fentanyl                                                      Med. 2006;160:46–
+                                                                              procedural sedation for                                                        51.)
+                                                                              paediatric orthopedic
+                                                                              reductions. Pediatr Emerg
+                                                                                                                                                                                   1
+                                                                                                                                                             ALLEGATO P3 – APRILE 2020
+
+   Principi      Indicazione          Posologia pediatrica              Richiesta di           Evidenze a sostegno           Indicazione            Indicazione            Note
+   attivi        pediatrica           autorizzata                       utilizzo off-label     dell'indicazione              pediatrica             pediatrica
+                 autorizzata                                            che si vuole           terapeutica richiesta         Guida Uso              BNF for Children
+                                                                        autorizzare                                          Farmaci nei            2010-2011
+                                                                                                                             Bambini 2003
+                                                                                               Care 2010; 26(6):408-12.
+                                                                                               Migita RT, Klein EJ,
+                                                                                               Garrison MM. Sedation
+                                                                                               and analgesia for pediatric
+                                                                                               fracture reduction in the
+                                                                                               emergency department: A
+                                                                                               systematic review. Arch
+                                                                                               Pediatr Adolesc Med.
+                                                                                               2006;160:46–51.
+Anestetici inalatori
+  Sevoflurane ● induzione e             Autorizzato per induzione e     Utilizzo per           BNF                           Non trattato           Indicato per
+                 mantenimento di AG   mantenimento di AG a partire da   induzione e            Prospective comparison of                            induzione e
+                                                 1 mese.                mantenimento di AG     sevoflurane and desflurane                           mantenimento di
+                                                                        a partire dall'età     in formerly premature                                AG dall'età di 1
+                                                                        neonatale.             infants undergoing inguinal                          mese
+                                                                                               herniotomy. Sale SM et al.
+                                                                                               British Journal of
+                                                                                               Anaesthesia
+                                                                                               2006;96(6):774–8
+                                                                                               Hassid S et al.Randomized
+                                                                                               controlled trial of
+                                                                                               sevoflurane for intubation
+                                                                                               in neonates. Paediatr
+                                                                                               Anesth 2007;17(11):1053-
+                                                                                               8.
+   Protossido    Nessuna              nessuna                           Utilizzo dall'età      BNF                           Indicato dall'età      Indicato dall'età
+   di azoto                                                             neonatale come         Self-administered nitrous     neonatale come         neonatale come
+                                                                        blando anestetico e    oxide (Entonox) for the       blando anestetico      blando anestetico e
+                                                                        analgesico; indicato   management of procedural      e analgesico;          analgesico; indicato
+                                                                        in associazione con    pain. Bruce E, Franck L.      indicato in            in associazione con
+                                                                        altri anestetici per   Paediatric Nursing            associazione con       altri anestetici per
+                                                                        AG.                    2000;12:15-19                 altri anestetici per   AG.
+                                                                                               Reinoso Barbero et al.        AG.
+                                                                                               Equimolar nitrous
+                                                                                               oxide/oxigen versus
+                                                                                               placebo for procedural pain
+                                                                                               in children: a randomized
+                                                                                               trial. Pediatrics
+                                                                                               2011;127(6):e1464-70.
+Sedativi e ansiolitici
+                                                                                                                                                                                    2
+                                                                                                                                                                  ALLEGATO P3 – APRILE 2020
+
+  Principi     Indicazione            Posologia pediatrica                  Richiesta di             Evidenze a sostegno           Indicazione           Indicazione             Note
+  attivi       pediatrica             autorizzata                           utilizzo off-label       dell'indicazione              pediatrica            pediatrica
+               autorizzata                                                  che si vuole             terapeutica richiesta         Guida Uso             BNF for Children
+                                                                            autorizzare                                            Farmaci nei           2010-2011
+                                                                                                                                   Bambini 2003
+  Diazepam     MICROPAM: Come         MICROPAM: Uso rettale:                Utilizzo in              BNF                           Indicato in           Indicato in
+               antiepilettico:        - bambini fino a tre anni: 5 mg       premedicazione per       Ramesh VJ et al.              premedicazione        premedicazione per
+               convulsioni incluso    - bambini oltre i 3 anni: 10 mg       via ev e per os a        Comparative study of oral     per os a partire da   via ev e per os a
+               convulsioni febbrili   Nei bambini di età inferiore ad un    partire da 1 mese di     clonidine and diazepam as     1 mese; indicato in   partire da 1 mese;
+               nei bambini. Come      anno, diazepam potrebbe essere        vita.                    premedicants in children.     sedazione durante     indicato in
+               sedativo: prima di     usato come profilassi                                          Int J Clin Pharmacol Ther     procedure per via     premedicazione per
+               esami e trattamenti    intermittente di convulsioni                                   1997;35(5):218-21             ev da 1 mese, per     via rettale a partire
+               esplorativi.           febbrili. La dose usuale è 0,5-1                                                             via rettale da 1      da 1 anno.
+                                      mg/Kg.                                                                                       anno.
+               NOAN: Ansia,
+               tensione ed altre      NOAN Gocce: Da 6 mesi fino a 3
+               manifestazioni         anni, 5-30 gocce (pari a 1-6 mg di
+               somatiche o            diazepam) al giorno; dai 4 ai 14
+               psichiatriche          anni, 20-60 gocce (pari a 4-12 mg
+               associate con          di diazepam) al giorno
+               sindrome ansiosa.
+               Insonnia.
+               Le benzodiazepine
+               sono indicate
+               soltanto quando il
+               disturbo è grave,
+               disabilitante o
+               sottopone il
+               soggetto a grave
+               disagio.
+Curari
+  Dantrolene   ● trattamento          DANTRIUM: Infondere subito            Utilizzo per             BNF                           Indicato per il       Indicato per il         Non ci sono studi a
+               dell'ipertermia        DANTRIUM per via endovenosa           trattamento              By rapid intravenous          trattamento           trattamento             supporto dell'età
+               maligna                rapida continua alla dose iniziale    dell'ipertermia          injection                     dell'ipertermia       dell'ipertermia         considerata dalla la
+                                      di 1 mg/kg sia nell'adulto, sia nel   maligna per via ev al    Child 1 month–18 years        maligna per via ev    maligna per via ev      rarità della condizione.
+                                      bambino non appena l'ipertermia       di sopra di 1 mese.      initially 2–3 mg/kg, then 1   al di sopra di 1      al di sopra di 1        Case report sono
+                                      maligna viene diagnosticata.                                   mg/kg repeated as             mese.                 mese.                   riportati in letteratura
+                                                                                                     required (total max. dose                                                   ma per bambini e
+                                                                                                     10 mg/kg)                                                                   adolescenti.
+Analgesici
+  Morfina      ● premedicazione        Autorizzata in premedicazione              Utilizzo nel       BNF                            Indicata in          Indicata nel            L'utilizzo della morfina
+               ● trattamento del      per via im nel bambino.                  trattamento del       Association of Paediatric     premedicazione        trattamento del         in tutte le età è
+               dolore acuto           Autorizzata nel trattamento del          dolore per os e       Anesthesists (APA): good      per via im e ev       dolore per via sc, ev   richiesto anche nella
+               ● trattamento del      dolore acuto per via sc, im e ev a    rettale a partire da 1   practice in postoperative     sopra 1 mese di       dall'età neonatale,     therapeutic need list.
+               dolore cronico         partire dall'età neonatale.              mese. Utilizzo        and procedural pain           vita. Indicata nel    per os e rettale a
+                                                                                                                                                                                                        3
+                                                                                                                                                     ALLEGATO P3 – APRILE 2020
+
+Principi     Indicazione         Posologia pediatrica                   Richiesta di          Evidenze a sostegno     Indicazione           Indicazione          Note
+attivi       pediatrica          autorizzata                            utilizzo off-label    dell'indicazione        pediatrica            pediatrica
+             autorizzata                                                che si vuole          terapeutica richiesta   Guida Uso             BNF for Children
+                                                                        autorizzare                                   Farmaci nei           2010-2011
+                                                                                                                      Bambini 2003
+             ● sedazione ICU     Autorizzata nel trattamento del       come analgesico   (2008).                      trattamento del       partire da 1 mese.
+                                 dolore cronico per os a partire da    adiuvante per via http://www.apagbi.org.uk/    dolore acuto per
+                                 1 anno di vita.                         epidurale nel   Kart T et al. Recommended via ev dall'età
+                                                                           bambino.      use of morphine in           neonatale. Indicata
+                                                                                         neonates, infants and        per dolore cronico
+                                 ORAMORPH:                                               children based on literature e cure palliative
+                                 Contenitore monodose: Bambini                           review: part 1 -             per os, per via
+                                 tra i 6 e i 12 anni: la dose                            Pharmacokinetics. Paediatr rettale, sc e im al
+                                 massima è di 5-10 mg (1/2-1                             Anaesth 1997a;7(1):5-11      di sopra di 1 mese.
+                                 contenitore monodose da 10 mg)                          Kart T et al. Recommended
+                                 ogni 4 ore                          Trattamento della   use of morphine in
+                                 Soluzione orale:Bambini tra i 6 e i sindrome da         neonates, infants and
+                                 12 anni: la dose massima è di 5- astinenza neonatale children based on literature
+                                 10 mg ogni 4 ore (pari a 0,25–0,5 (NAS)                 review: part 2 - Clinical
+                                 ml oppure a 4-8 gocce)                                  use. Paediatr Anaesth
+                                 Bambini tra 1 e i 5 anni: la dose                       1997b;7(2):93-101
+                                 massima è di 5 mg ogni 4 ore                            Stuth EA et al. Paediatr
+                                 (pari a 0,25 ml oppure a 4 gocce)                       Anaesth. 2011;21:441-53
+                                 Si sconsiglia l'impiego nei                             The effect of caudal vs
+                                 bambini di età inferiore a 1 anno.                      intravenous morphine on
+                                 Sciroppo:Bambini tra i 6 e i 12                         early extubation and
+                                 anni: La dose massima è di 5-10                         postoperative analgesic
+                                 mg (2,5-5 ml) ogni 4 ore                                requirements for stage 2
+                                 Bambini tra 1 e i 5 anni: La dose                       and 3 single-ventricle
+                                 massima è di 5 mg (2,5 ml) ogni 4                       palliation: a double blind
+                                 ore                                                     randomized trial.
+                                 Si sconsiglia l'impiego nei
+                                 bambini di età inferiore a 1 anno.
+
+Ibuprofene   ● trattamento       Autorizzato per iperpiressia e         Utilizzo per il dolore, BNF                     Indicato per il     Indicato per il      Numerosi studi sono
+             dell'iperpiressia   dolore per os sopra 5 kg o sopra       l'infiammazione e       Guida Uso Farmaci nei   dolore,             dolore,              disponibili per la
+             ● trattamento del   3 mesi.                                l'iperpiressia a        Bambini 2003            l'infiammazione e   l'infiammazione e    richiesta di uso off-
+             dolore acuto                                               partire da 1 mese                               l'iperpiressia a    l'iperpiressia a     label nella fascia di età
+                                 ANTALFEBAL Bambini,                    per os.                                         partire da 1 mese   partire da 1 mese    considerata. Bisogno
+                                 sospensione orale dai 6 mesi. Per                                                      per os.             per os.              terapeutico
+                                 dolore da lieve a moderato e                                                                                                    evidenziato anche
+                                 febbre.                                                                                                                         nelle liste TN.
+
+                                 FEVRALT sospensione orale. Per
+                                 la febbre e per il dolore di diversa
+                                                                                                                                                                                        4
+                                                                                                                                                             ALLEGATO P3 – APRILE 2020
+
+  Principi    Indicazione         Posologia pediatrica                 Richiesta di            Evidenze a sostegno            Indicazione           Indicazione             Note
+  attivi      pediatrica          autorizzata                          utilizzo off-label      dell'indicazione               pediatrica            pediatrica
+              autorizzata                                              che si vuole            terapeutica richiesta          Guida Uso             BNF for Children
+                                                                       autorizzare                                            Farmaci nei           2010-2011
+                                                                                                                              Bambini 2003
+                                  natura Fevralt può essere
+                                  somministrato ai lattanti dai 3
+                                  mesi di età o dal peso superiore a
+                                  5 kg
+
+  Ketorolac   ● trattamento del   Non autorizzato come analgesico      Utilizzo per il         BNF                        Non trattato              Indicato per il         Non sono disponibili
+              dolore acuto        al di sotto di 16 anni.              trattamento del         Cohen MN et al.                                      trattamento del         lavori scientifici
+              postoperatorio                                           dolore acuto per via    Pharmacokinetics of single                           dolore acuto            pubblicati
+                                                                       os e im a partire da    dose intravenous ketorolac                           postoperatorio per      nell’indicazione
+                                                                       16 anni di vita, ev a   in infants aged 2-11                                 via os e im a partire   proposta
+                                                                       partire da 6 mesi.      months. Anaesth Analg                                da 16 anni di vita,
+                                                                                               2011;112(3):655-60.                                  ev a partire da 6
+                                                                                               Lynn Am et al.                                       mesi.
+                                                                                               Postoperative ketorolac
+                                                                                               tromethamine use in
+                                                                                               infants aged 6-18 months:
+                                                                                               the effects on morphine
+                                                                                               usage, safety assessment
+                                                                                               and stereo-specific
+                                                                                               pharmacokinetics. Anest
+                                                                                               Analg 2007;104(5):1040-51
+Anestetici locali
+  Prilocaina + Nessuna            Nessuna                            Indicata a partire        BNF                            Indicata a partire    Indicata a partire
+  Lidocaina                                                          dell'età neonatale,       EMLA and amethocaine for       da 1 mese per         dell'età neonatale,
+                                  EMLA crema: Interventi minori ad ad esclusione del           reduction of children's pain   applicazione          ad esclusione del
+                                  es.: venipuntura e interventi di   neonato pretermine,       associated with needle         topica.               neonato pretermine,
+                                  chirurgia minore (es.              per applicazione          inserction. Cochrane                                 per applicazione
+                                  circoncisione) a partire da 1 mese topica.                   Database Syst Rev 2006                               topica.
+                                                                                               Jul 19;3:CD004236.
+                                                                                               Lander JA et al.
+Varie
+  Codeina     ● analgesia         Autorizzata per il trattamento delUtilizzo per il            BNF                            Indicata per il      Indicata per il
+                                  dolore per os nel bambino a       trattamento del            APA:www.apagbi.org.uk/         trattamento del      trattamento del
+                                  partire da 1 anno.                dolore per os, per                                        dolore per os, per   dolore per os, per
+                                                                    via rettale, sc, im a                                     via rettale e im     via rettale, sc, im a
+                                                                    partire dall'età                                          dall'età neonatale.  partire dall'età
+                                                                    neonatale.                                                                     neonatale.
+  Atropina    ● premedicazione    Autorizzata in premedicazione via Indicata in                BNF                            Indicata per via sc, Indicata in              Non sono stati reperiti
+                                  ev, sc, im nel bambino. Non       premedicazione per         Preparing for pediatric        im, ev e per os in   premedicazione per       lavori in età neonatale.
+                                  autorizzato come antimuscarinico os, per via sc, im          emergencies: drugs to          premedicazione e os, per via sc, im           Esistono lavori in età
+                                                                                                                                                                                                   5
+                                                                                                                               ALLEGATO P3 – APRILE 2020
+
+Principi   Indicazione   Posologia pediatrica   Richiesta di          Evidenze a sostegno        Indicazione          Indicazione           Note
+attivi     pediatrica    autorizzata            utilizzo off-label    dell'indicazione           pediatrica           pediatrica
+           autorizzata                          che si vuole          terapeutica richiesta      Guida Uso            BNF for Children
+                                                autorizzare                                      Farmaci nei          2010-2011
+                                                                                                 Bambini 2003
+                         e per la bradicardia   dall'età neonatale.   consider. Hegenbarth MA    per la bradicardia   dall'età neonatale.   pediatrica. Il bisogno
+                         intraoperatoria.       Indicata per la       and the committee on       (solo via ev) a      Indicata per la       terapeutico inserito
+                                                bradicardia           drugs. Pediatrics          partire dall'età     bradicardia           nelle TN si riferisce
+                                                intraoperatoria e     2008;121;433-443.          neonatale.           intraoperatoria e     alla necessità di
+                         No reperite schede     come                  Pediatric advanced life                         come                  ottenere una "age
+                                                antimuscarinico       support 2010, American                          antimuscarinico       appropriate
+                                                dall'età neonatale.   Heart Association                               dall'età neonatale.   formulation"
+                                                                      Guidelines for
+                                                                      Cardiopulmonary
+                                                                      Resuscitation and
+                                                                      Emergency Cardiovascular
+                                                                      Care. Circulation. 2010
+                                                                      Nov 2;122(18 Suppl
+                                                                      3):S876-908.
+
+
+
+
+                                                                                                                                                                     6
+

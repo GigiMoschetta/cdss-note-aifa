@@ -1,0 +1,290 @@
+Gestionale Fondo 5%
+Utenti: ruoli, profili e modalità di accesso
+
+
+Roma 15 giugno 2022
+Fondo 5% - Utenti: ruoli, profili e modalità di accesso
+
+                                          Tipologie utenti
+
+  ▪ Approvatore AIFA (utente Area Amministrativa)
+  ▪ Approvatore utenti Regione/Provincia autonoma
+  ▪ Approvatore utenti struttura sanitaria (AUA)
+  ▪ Direttore sanitario/Direttore amministrativo
+  ▪ Medico
+  ▪ Farmacista
+  ▪ Utente AIFA (Area Pre-autorizzazione, Ufficio Contabilità e
+    Bilancio)
+
+
+                                                                  2
+Fondo 5% - Utenti: ruoli, profili e modalità di accesso
+
+        Nuovi utenti: processo di abilitazione https://servizionline.aifa.gov.it
+
+
+
+
+                                                                                   3
+Fondo 5% - STEP 1: Registrazione utenti (1/3)
+
+
+   L’utilizzo del gestionale Fondo 5% è consentito
+   esclusivamente agli utenti registrati ai servizi
+   online dell’AIFA.
+
+   La registrazione ai servizi online dell’AIFA deve
+   essere effettuata accedendo direttamente al
+   portale https://servizionline.aifa.gov.it
+   Accedendo con la propria identità digitale
+   SPID, CNS/TS, CIE e Login eIDAS
+
+
+
+   Solo nei casi in cui l’utente non può dotarsi di
+   identità digitale, la registrazione potrà essere
+   effettuata selezionando il pulsante
+   «Registrati»
+
+                                                       4
+Fondo 5% - STEP 1: Registrazione utenti (2/3)
+ Registrazione utenza con SPID, CNS, CIE e Login eIDAS
+
+ L’utente deve 1) effettuare il primo accesso ai servizi online dell’AIFA con la propria
+ identità digitale SPID, CNS, CIE o Login eIDAS,
+ 2) completare le eventuali informazioni di
+ contatto mancanti e 3) terminare la
+ procedura       cliccando     sul     pulsante
+ «Aggiorna».
+
+
+
+
+ Si precisa che il nome utente assegnato di default
+ coincide con il codice fiscale dell’utente.
+
+
+
+
+                                                                                           5
+Fondo 5% - STEP 1: Registrazione utenti (3/3)
+
+Registrazione con username e password
+
+Dopo aver selezionato il pulsante «Registrati», l’utente dovrà compilare il form con i propri
+dati identificativi e di contatto. Al termine della registrazione, l’utente riceverà all’indirizzo
+email inserito in fase di registrazione un messaggio da no-reply.helpdesk@aifa.gov.it
+contenente il nome utente assegnato e il link al quale accedere per terminare il processo di
+registrazione.
+Nei casi in cui il messaggio non fosse presente nella «Posta in arrivo» verificare se lo stesso è
+presente nello Spam o nella Posta indesiderata.
+
+Dopo aver selezionato il link per l’attivazione del nome utente, il sistema invierà un’ulteriore
+email contenente la password provvisoria che dovrà essere utilizzata per il primo accesso ai
+servizi online.
+
+
+
+
+                                                                                                     6
+Fondo 5% - STEP 2: Richiesta abilitazione (1/4)
+
+
+
+  L’utente, dopo aver completato
+  la registrazione ai Servizi Online
+  di AIFA, dovrà richiedere
+  l’accesso al Fondo 5% tramite il
+  servizio
+  «Gestione profili per utenti già
+  censiti».
+
+  N.B. Se si accede con utenza (username e
+  password) il sistema richiederà il cambio
+  password al primo accesso.
+
+
+
+
+                                                  7
+Fondo 5% - STEP 2: Richiesta abilitazione (2/4)
+Dopo l’autenticazione, l’applicazione «Gestione profili per utenti già censiti» restituirà la schermata
+sottostante con due pulsanti:
+
+Richiedi Abilitazioni: selezionando tale funzione l’utente potrà richiedere di essere abilitato ad
+accedere all’applicazione Fondo 5%.
+
+Visualizza Abilitazioni: l’utente potrà visualizzare lo storico delle richieste di abilitazioni inserite ed
+il relativo stato.
+
+
+
+
+                                                                                                              8
+ Fondo 5% - STEP 2: Richiesta abilitazione (2/4)
+
+                               Richiesta Abilitazione Fondo 5%
+
+Per chiedere
+l’abilitazione al Fondo
+5% l’utente deve:
+
+1. Selezionare Fondo 5%
+dal menù a tendina
+«Applicazioni»
+
+2. Selezionare il tasto
+«Richiedi Abilitazioni»
+
+
+
+
+                                                                 9
+ Fondo 5% - STEP 2: Richiesta abilitazione (3/4)
+                          Nuovo utente - Richiesta Abilitazione Fondo 5%
+                           Gestione Profili Utenti – Richiedi Abilitazioni
+
+
+3. Inserire tutte le informazioni richieste
+nei vari campi: profilo, regione, struttura
+sanitaria (vedi esempio in figura)
+
+4. Selezionare il tasto «Aggiungi»
+
+
+
+
+                                                                             10
+Fondo 5% - STEP 2: Richiesta abilitazione (4/4)
+
+                           Nuovo utente - Richiesta Abilitazione Fondo 5%
+                            Gestione Profili Utenti – Richiedi Abilitazioni
+
+
+     5. L’utente visualizzerà il riepilogo delle richieste
+     da sottomettere all’approvazione.
+
+     N.B. Si possono inserire una o più richieste di
+     abilitazione per più profili di una stessa
+     applicazione
+
+     6. Premendo il tasto «Invia Richiesta di
+     Abilitazione», la stessa sarà inoltrata
+     all’Approvatore/AUA di riferimento.
+
+
+
+
+                                                                              11
+Fondo 5% - STEP 3: Approvazione utenti (1/5)
+
+                                     Approvazione degli utenti:
+
+ L’utilizzo del Gestionale Fondo 5% da parte di utenti registrati che ne hanno fatto richiesta
+      è subordinato alla approvazione da parte del proprio «Approvatore». Nella tabella
+seguente viene riportato, per ciascuna tipologia di utente, l’»Approvatore di riferimento» :
+
+         Profilo utente                          Approvato da:
+         Direttore Amministrativo
+         Direttore Sanitario                     Approvatore Regionale/Provincia autonoma
+         Approvatore medici e farmacisti (AUA)
+         Medici e farmacisti                     Approvatore Utenze Aziendali (AUA)
+         Approvatore Regionale
+                                                 Approvatore AIFA
+         Altre figure
+
+                                                                                            12
+Fondo 5% - STEP 3: Approvazione utenti (2/5)
+
+«Approvatore utenti Regione/Provincia autonoma»
+Ciascuna Regione e Provincia autonoma individua un Approvatore Utenze
+Regionali Fondo 5% che ha il compito di abilitare/disabilitare i Direttori
+amministrativi e i Direttori sanitari delle strutture sanitarie.
+
+«Approvatore utenze aziendali»
+Per ciascuna struttura sanitaria è previsto il ruolo di Approvatore Utenze Aziendali
+(AUA) (può coincidere con il Direttore sanitario o con il Direttore amministrativo)
+che può abilitare/disabilitare i Medici e Farmacisti della propria struttura.
+
+
+
+
+                                                                                       13
+Fondo 5% - STEP 3: Approvazione utenti (3/5)
+
+                             Approvatore Regionale e AUA
+      Gli Approvatori Regionali/Provincie autonome e gli Approvatori Utenze Aziendali possono abilitare e
+      disabilitare gli utenti utilizzando lo specifico servizio «Autorizzazione utenze aziendali – AUA e
+      Approvatori Regionali» disponibile nella home page dei Servizi Online di AIFA.
+
+
+
+
+                                                                                                            14
+Fondo 5% - STEP 3: Approvazione utenti (4/5)
+
+
+                                     Autorizzazione utenze – Home page
+
+    1. Accedendo all’applicativo «Autorizzazione utenze aziendali – AUA e Approvatori Regionali» si accede alla pagina
+       principale che mostrerà la lista delle applicazioni per le quali l’utente è «approvatore»
+
+    2. Selezionando il tasto «Accedi» si visualizzerà la pagina di gestione delle richieste di abilitazione ricevute o anche già
+       gestite.
+
+
+
+
+                                                                                                                                   15
+Fondo 5% - STEP 3: Approvazione utenti (5/5)
+
+                        Autorizzazione utenze – Gestione Abilitazioni Applicazioni
+Id ticket: identificativo univoco della richiesta di
+abilitazione effettuata dall’utente richiedente
+l’abilitazione
+Utente: user name (nome.cognome) dell’utente
+richiedente l’abilitazione
+Applicazione/Profilo: nome dell’applicazione per
+quale l’utente ha presentato la richiesta di abilitazione
+Organizzazione: struttura di appartenenza dell’utente
+richiedente l’abilitazione
+Data richiesta: data in cui l’utente ha effettuato la
+richiesta di abilitazione
+Stato: rappresenta lo stato della richiesta (DA
+APPROVARE – APPROVATA – DISABILITATO)
+Autore: identifica l’utente che ha effettuato l’ultima
+modifica sulla richiesta di abilitazione
+Data ultima modifica: è la data in cui è stata effettuata
+l’ultima modifica sulla richiesta di abilitazione
+Operazione: sono quelle applicabili sulla richiesta: A =
+Abilita, D = Disabilita, U = Visualizza Dati utente, S =
+Visualizza Storico abilitazioni.
+
+A seguito dell’approvazione o disabilitazione da parte dell’Approvatore, l’utente richiedente riceverà una notifica via email all’indirizzo utilizzato per
+la registrazione                                                                                                                                     16
+Fondo 5% - STEP 4: Accesso
+
+                                               Fondo 5% – Utente Abilitato
+    L’utente abilitato potrà accedere al Fondo 5% direttamente dalla propria dashboard dopo essersi autenticato ai
+    servizi online dell’AIFA tramite SPID, CNS, CIE o Login eIDAS
+
+
+
+
+   Si raccomanda a tutti gli utenti di prestare attenzione all’aggiornamento dei dati di contatto associati alla propria utenza; si
+             possono modificare tramite l’apposita funzione «Modifica dati personali» presente nella dashboard.
+                                                                                                                                      17
+Fondo 5%
+
+
+
+
+             Tutta la documentazione (manuali di registrazione, d’uso
+           dell’applicazione, ecc..) è pubblicata sul Portale istituzionale
+           dell’AIFA e sul portale dei Servizi Online nella sezione manuali
+
+
+
+
+                                                                              18
+

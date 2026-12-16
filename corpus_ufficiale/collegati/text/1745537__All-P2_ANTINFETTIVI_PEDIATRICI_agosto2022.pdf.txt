@@ -1,0 +1,288 @@
+                                                                                                                                                                          ALLEGATO P2 - Agosto 2022
+
+
+                                                                  FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                                                     PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+ATC = J (Antiinfettivi)
+   Principio attivo                   Indicazione terapeutica off-label                                                      Referenze di letteratura
+
+
+
+
+MINOCICLINA               Trattamento dell'acne                              - Ozolins M, et al. Randomised controlled multiple treatment comparison to provide a cost-effectiveness
+                          Brucellosi                                         rationale for the selection of antimicrobial therapy in acne. Health Technol Assess. 2005 Jan;9(1):iii-212.
+                          Profilassi antibiotica in pazienti con CVC a lunga - Fleischer AB Jr, et al. Safety and efficacy of a new extended-release formulation of minocycline. Cutis.
+                          permanenza                                         2006 Oct;78(4 Suppl):21-31.
+                          Rickettsiosi                                       - Stewart DM, et al. Dose-ranging efficacy of new once-daily extended-release minocycline for acne
+                                                                             vulgaris. Cutis. 2006 Oct;78(4 Suppl):11-20.
+                                                                             - Ozolins M, et al. Comparison of five antimicrobial regimens for treatment of mild to moderate
+                                                                             inflammatory facial acne vulgaris in the community: randomised controlled trial. Lancet. 2004 Dec 18-
+                                                                             31;364(9452):2188-95.
+                                                                              Cascio A, Di Liberto C, D'Angelo M. No findings of dental defects in children treated with minocycline.
+                                                                             Antimicrob Agents Chemother. 2004 Jul;48(7):2739-41.
+LEVOFLOXACINA             Infezioni gravi da Gram + e Gram - in pazienti - Hwang DG, Schanzlin DJ, Rotberg MH, Foulks G, Raizman MB; Levofloxacin Bacterial Conjunctivitis Place-
+                          immunocompromessi a gestione ospedaliera e TBC     controlled Study Group. A phase III, placebo controlled clinical trial of 0.5% levofloxacin ophthalmic
+                                                                                    solution for the treatment of bacterial conjunctivitis. Br J Ophthalmol. 2003 Aug;87(8).
+
+
+
+                                                                                   - Noel GJ, Blumer JL, Pichichero ME. A randomized comparative study of levofloxacin versus
+                                                                                   amoxicillin/clavulanate for treatment of infants and young children with recurrent or persistent acute
+                                                                                   otitis media. Pediatr Infect Dis J. 2008 Jun;27(6):483-9. RCT
+                                                                                   - Bradley JS, Arguedas A, Blumer JL. Comparative study of levofloxacin in the treatment of children with
+                                                                                   community-acquired pneumonia. Pediatr Infect Dis J. 2007 Oct;26(10):868-78.
+                                                                                   - Lichtenstein SJ, Rinehart M. Efficacy and safety of 0.5% levofloxacin ophthalmic solution for the
+                                                                                   treatment of bacterial conjunctivitis in pediatric patients. J AAPOS 2003; 7(5): 317-324.
+                                                                                   Chien SC, Welss TG, Blumer JL. Levofloxacin pharmacokinetics in children. J Clin Pharmacol 2005; 45:153-
+                                                                                   160.
+ITRACONAZOLO              Trattamento delle infezioni fungine cutanee (tinea Mondal RK,et al. Randomized comparison between fluconazole and itraconazole for the treatment of
+                          capitis (micosi cutanee)), trattamento delle infezioni candidemia in a pediatric intensive care unit: a preliminary study. Pediatr Crit Care Med 2004;5:561-65;
+                          mitcotiche sistemiche inefficaci ad altri antimicotici, Singhi SC, et al. Oral itraconazole in treatment of canidemia in a pediatric intensive care unit. Indian J
+                          candidosi orale e/o esofagea dei pazienti HIV-positivi o Pediatr 2004;71:973-77;
+                          di altri pazienti immunocompromessi non rispondenti ad Groll AH, et al. Safety, pharmacokinetics and pharmacodynamics of cyclodextrin itraconazole in pediatric
+
+                                                                                                                                                                                                 1
+                                                                                                                                                                 ALLEGATO P2 - Agosto 2022
+
+  Principio attivo               Indicazione terapeutica off-label                                                     Referenze di letteratura
+
+
+
+
+                     altre terapie, profilassi infezioni fungine profonde in patients with orofaringeal candidiasis. Antimicrob Agents Chemother 2002;46:2554-63;
+                     pazienti con neoplasie ematologiche o sottoposti a BMT  Schmitt C, et al. Pharmacokinetics of itraconazole oral solution in neutropenic children during long-term
+                     a rischio di neutropenia, profilassi aspergillosi in    prophylaxis. Antimicrob Agents Chemother 2001;45:1561-64;
+                     malattia granulomatosa cronica                          Abdel-Rahman SM, et al. Single-dose pharmacokinetics of intravenous itraconazole and hydroxypropyl-β-
+                                                                             ciclodextrin in infants, children, adolescents. Antimicrob Agents Chemother 2007;51:2668-73;
+                                                                             De Repentigny L, et al. Repeated-dose pharmacokinetics of an oral solution of itraconazole in infants and
+                                                                             children. Antimicrob Agents Chemother 1998;42:404-08;
+                                                                             Foot AB, et al. Itraconazole oral solution as antifungal prophylaxis in children undergoing stem cell
+                                                                             transplantation or intensive chemotherapy for haematological disorders. Bone Marrow Transplant
+                                                                             1999;24:1089-93.
+PIRAZINAMIDE         Trattamento della tubercolosi in associazione con altri - Swaminathan S. et al. Short-course chemotherapy for paediatric respiratory tuberculosis: 5-year report.
+                     farmaci (uso ospedaliero)                               Int J Tuberc Lung Dis. 2005 Jun;9(6):693-6. RCT
+                                                                             - Te Water Naude JM, et al. Twice weekly vs. daily chemotherapy for childhood tuberculosis. Pediatr
+                                                                             Infect Dis J. 2000 May;19(5):405-10. RCT
+                                                                             - Magdorf K, et al. Compliance and tolerance of new antitubercular short-term chemopreventive regimens
+                                                                             in childhood--a pilot project Pneumologie. 1994 Oct;48(10):761-4.
+                                                                             - Peter R. Donald and H. Simon Schaaf. MINI-SYMPOSIUM: CHILDHOOD TUBERCULOSIS Old and new drugs
+                                                                             for the treatment of tuberculosis in children. PAEDIATRIC RESPIRATORY REVIEWS (2007) 8, 134–141.
+                                                                             National Collaborating Centre for Chronic Conditions. Tuberculosis: clinical diagnosis and management of
+                                                                             tuberculosis, and measures for its prevention and control. London (UK): Royal College of Physicians; 2006.
+                                                                              215 p.
+                                                                             Gupta P, Roy V, Rai Sethi G. Pyrazinamide blood concentrations in children suffering from tuberculosisi: a
+                                                                             comparative study at two doses. RCT
+ETAMBUTOLO           trattamento della tubercolosi in associazione con altri - Chemotherapy and management of tuberculosis in the United Kingdom: recommendations 1998. Joint
+                     farmaci (uso ospedaliero)                               Tuberculosis Committee of the British Thoracic Society. Thorax. 1998 Jul;53(7):536-48.
+                                                                             - Treatment of tuberculosis and tuberculosis infection in adults and children. American Thoracic Society.
+                                                                             Monaldi Arch Chest Dis. 1994 Sep;49(4):327-45.
+                                                                             - Initial therapy for tuberculosis in the era of multidrug resistance. Recommendations of the Advisory
+                                                                             Council for the Elimination of Tuberculosis. MMWR Recomm Rep. 1993 May 21;42(RR-7):1-8.
+                                                                             - Peter R. Donald and H. Simon Schaaf MINI-SYMPOSIUM: CHILDHOOD TUBERCULOSIS Old and new drugs
+                                                                             for the treatment of tuberculosis in children. PAEDIATRIC RESPIRATORY REVIEWS (2007) 8, 134–141.
+                                                                              National Collaborating Centre for Chronic Conditions. Tuberculosis: clinical diagnosis and management of
+                                                                             tuberculosis, and measures for its prevention and control. London (UK): Royal College of Physicians; 2006.
+                                                                              215 p.
+                                                                                                                                                                                          2
+                                                                                                                                                                  ALLEGATO P2 - Agosto 2022
+
+  Principio attivo              Indicazione terapeutica off-label                                                     Referenze di letteratura
+
+
+
+
+                                                                             - Trebucq. Sholud etambutol be recommendede for routine treatment of tuberculosis in children? A
+                                                                             review of literature. Int J Tuberc Lung Dis 1997; 1(1):12-15.
+                                                                             Thee S, Detjen A, Quarcoo D. Ethambutol in paediatric tuberculosis: aspect of ethambutol serum
+                                                                             concentration, efficacy and toxicity in children. Int J Tuberc Lung Dis 2007;11(9):965-971.
+GANCICLOVIR          Profilassi  e     trattamento    delle infezioni   da   Tezer H et al. Cytomegalovirus hepatitis and ganciclovir treatment in immunocompetent children. Turk J
+                     citomegalovirus nei pazienti immunocompromessi.         Pediatr 2008; 50 (3): 228-234
+                     Trattamento delle infezioni congenite e prenatali con   Spivey JF et al. Safety and efficacy of prolonged cytomegalovirus prophylaxis with intravenous ganciclovir
+                     dimostrata localizzazione d'organo.                     in pediatric and young adult lung transplant recipients. Pediatr Transplant 2007; 11 (3): 312-318
+                                                                             Shereck EB et al. A pilot phase II study of alternate day ganciclovir and foscarnet in preventing
+                                                                             cytomegalovirus (CMV) infections in at-risk pediatiatric and adolescent allogenic stem cell transplant
+                                                                             recipients. Pediatr Blood Cancer 2007; 49 (3): 306-312
+                                                                             Melgosa Hijosa M et al. Preemptive treatment with oral ganciclovir for pediatric renal transplantation.
+                                                                             Clin Nephrol 2004; 61 (4): 246-252
+                                                                             Hadaya K et al. Ganciclovir for severe cytomegalovirus primary infection in an immunocompetent child.
+                                                                             Eur J Clin Microbiol Infect Dis 2004; 23 (3): 218-220
+                                                                             Zhang D et al. Pharmacokinetics of ganciclovir in pediatric renal transplant recipients. Pediatr Nephrol
+                                                                             2003; 18 (9): 943-948
+                                                                              Avila-Aguero ML, et al. Ganciclovir therapy in cytomegalovirus (CMV) infection in immunocompetent
+                                                                             pediatric patients. Int J Infect Dis. 2003 Dec;7(4):278-81.
+                                                                             Burns LJ,et al. Randomized clinical trial of ganciclovir vs acyclovir for prevention of cytomegalovirus
+                                                                             antigenemia after allogeneic transplantation.
+                                                                             Bone Marrow Transplant. 2002 Dec;30(12):945-51.
+                                                                             Frenkel LM, et al. Oral ganciclovir in children: pharmacokinetics, safety, tolerance, and antiviral effects.
+                                                                             The Pediatric AIDS Clinical Trials Group.
+VALGANCICLOVIR       Trattamento delle infezioni da citomegalovirus in       Kimberlin DW et al. Pharmacokinetic and Pharmacodynamic Assessment of Oral Valganciclovir in the
+                     pazienti    pediatrici    con   sintomatologia    grave treatment of symptomatic congenital cytomegalovirus disease. J Infect Dis. 2008;197(6):836-45.
+                     riconducibile all’infezione (prevalentemente ipoacusia  Amir et al. Treatment of symptomatic congenital CMV infection with intravenous ganciclovir followed by
+                     neurosensoriale), sia come opzione terapeutica ex novo, long-term oral valganciclovir. Eur J Ped 2010; 169: 1061-67.
+                     sia come mantenimento dopo la terapia iniziale
+                     endovenosa con il medicinale ganciclovir.               Kimberlin DW et al. Valganciclovir for symptomatic congenital cytomegalovirus disease. N Engl J
+                                                                             Med. 2015; 372(10):933-43.
+
+                                                                             Bilavsky E. et al. Hearing outcome of infants with congenital cytomegalovirus and hearing impairment.
+                                                                             Arch Dis Child 2016;101(5):433-8.
+
+                                                                                                                                                                                            3
+                                                                                                                                                                          ALLEGATO P2 - Agosto 2022
+
+  Principio attivo               Indicazione terapeutica off-label                                                            Referenze di letteratura
+
+
+
+
+FOSCARNET                                                                 Pediatrici: solo case report
+                     OPBG: Trattamento delle infezioni/riattivazioni da CMV
+                                                                          Shereck EB et al. A pilot phase II study of alternate day ganciclovir and foscarnet in preventing
+                     in pazienti immunocompromessi resistenti al ganciclovir
+                                                                          cytomegalovirus (CMV) infections in at-risk pediatric and adolescent allogenic stem cell transplant
+                     o nei quali l'utilizzo del ganciclovier sia controindicato.
+                                                                          recipients. Pediatr Blood Cancer 2007; 49 (3): 306-312
+                     Trattamento dell'infezione da HSV 1/2 e VZV resistente
+                                                                          Khurana RN et al. Intravenous foscarnet in the management of acyclovir-resistent herpes simplex virus
+                     all'acyclovir in pazienti immunocompromessi.         type 2 in acute retinal necrosis in children. Med Sci Monit 2005; 11 (12): CS75-78
+                                                                          Ahmed AM et al. Managing herpes zoster in immunocompromised patients. Herpes 2007; 14 (2): 32-36
+                                                                          Ohta H, et al. Foscarnet therapy for ganciclovir-resistant cytomegalovirus retinitis after stem cell
+                                                                          transplantation: effective monitoring of CMV infection by quantitative analysis of CMV mRNA. Bone
+                                                                          Marrow Transplant. 2001 Jun;27(11):1141-5.
+                                                                          Sastry SM, et al. Combined ganciclovir and foscarnet in pediatric cytomegalovirus retinitis. J Natl Med
+                                                                          Assoc. 1996 Oct;88(10):661-2.
+                                                                          Gnann JW Jr, Salvaggio MR. Drugs for herpesvirus infections. In: Cohen J, Powderly WG, Eds: Infectious
+                                                                          Diseases. Mosby: London 2004; pp 1895-1909 (spec 1905)
+                                                                          Walton RC, et al. Combined intravenous ganciclovir and foscarnet for children with recurrent
+                                                                          cytomegalovirus retinitis.Ophthalmology. 1995 Dec;102(12):1865-70.
+FLUCITOSINA          infezioni sistemiche da funghi e lieviti (candidosi, Chotmongkol V,et al. Comparison of amphotericin B, flucytosine and itraconazole with amphotericin B
+                     meningite criptococcica) non in monoterapia          and flucytosine in the treatment of cryptococcal meningitis in AIDS. J Med Assoc Thai. 1997 Jul;80(7):416-
+                                                                          25.
+
+                                                                                    - Frattarelli DA, et al. Antifungals in systemic neonatal candidiasis. Drugs. 2004;64(9):949-68.
+                                                                                    - Bliss JM,et al. Antifungal pharmacotherapy for neonatal candidiasis. Semin Perinatol. 2003
+                                                                                    Oct;27(5):365-74.
+RIBAVIRINA           Trattamento delle infezioni da VRS nei neonati e nei           Ventre K, Randolph AG. Ribavirin for respiratory syncytial virus infection of the lower respiratory tract in
+                     bambini con fattori di rischio (prematurità,                   infants and young children.
+                     broncodisplasia,  cardiopatie   congenite,  pazienti           Cochrane Database Syst Rev. 2007 Jan 24;Gluud LL, Krogsgaard K, Gluud C. ribavirin with or without alpha
+                     immonodepressi).                                               interferon for chronic hepatitis C
+                                                                                    Cochrane Database Syst Rev. 2007 Jul 18; Palumbo E. treatement for chronic hepatitis C in children a
+                                                                                    review. Am j.ther 2009 feb 28
+TENOFOVIR            HIV in età pediatrica nei pazienti plurifalliti (dopo stadio   - Viganò A, et al. Improvement in dyslipidaemia after switching stavudine to tenofovir and replacing
+                     Turner III)                                                    protease inhibitors with efavirenz in HIV-infected children. Antivir Ther. 2005;10(8):917-24.
+                                                                                    - Rosso R, Nasi M, Di Biagio A. Effects of the change from Stavudine to tenofovir in human
+                                                                                    immunodeficiency virus-infected children treated with highly active antiretroviral therapy: studies on
+                                                                                    mitochondrial toxicity and thymic function. Pediatr Infect Dis J. 2008 Jan;27(1):17-21. RCT
+                                                                                                                                                                                                   4
+                                                                                                                                                                        ALLEGATO P2 - Agosto 2022
+
+  Principio attivo               Indicazione terapeutica off-label                                                          Referenze di letteratura
+
+
+
+
+                                                                                   - Viganò A, Brambilla P, Cafarelli L. Normalization of fat accrual in lipoatrophic, HIV-infected children
+                                                                                   switched from stavudine to tenofovir and from protease inhibitor to efavirenz. Antivir Ther.
+                                                                                   2007;12(3):297-302.
+                                                                                   - Riordan A, Judd A, Boyd K. Collaborative HIV Paediatric Study. Tenofovir use in human
+                                                                                   immunodeficiency virus-1-infected children in the United kingdom and Ireland. Pediatr Infect Dis J. 2009
+                                                                                   Mar;28(3):204-9.
+                                                                                   - Viganò A, Zuccotti GV, Martelli L. Renal safety of tenofovir in HIV-infected children: a prospective, 96-
+                                                                                   week longitudinal study. Clin Drug Investig. 2007;27(8):573-81.
+                                                                                   - Giacomet V, Mora S, Martelli L. A 12-month treatment with tenofovir does not impair bone mineral
+                                                                                   accrual in HIV-infected children. J Acquir Immune Defic Syndr. 2005 Dec 1;40(4):448-50.
+CASPOFUNGINA         Aspergillosi invasiva in pazienti refrattari o intolleranti   Walsh TJ, Adamson PC, Seibel NL, Flynn PM, Neely MN, Schwartz C, Shad A, Kaplan SL, Roden MM, Stone
+                     all'amfotericina o all'itraconazolo e fluconazolo,            JA, Miller A, Bradshaw SK, Li SX, Sable CA, Kartsonis NA. Pharmacokinetics, safety, and tolerability of
+                     candidosi invasiva in pazienti refrattari o intolleranti      caspofungin in children and adolescents. Antimicrob Agents Chemother. 2005 Nov;49(11):4536-45
+                     all'amfotericina o all'itraconazolo e fluconazolo,            Smith PB, Steinbach WJ, Cotten CM, et al. Caspofungin for the treatment of azole resistant candidemia in
+                     candidosi orofaringea (anche come prima scelta),              a premature infant. J Perinatol 2007; 27:127-9.
+                     trattamento empirico delle infezioni sistemiche               Castagnola E, Franceschi A, Natalizia AR, Mantero E, Tuo P. Combined antifungal therapy in persistent
+                     micotiche in pazienti neutropenici . Candidosi invasiva       central venous catheter-related candidemia in extremely low birth weight neonates. J Chemother in
+                     nel neonato qualora gli antimicotici approvati per            press.
+                     questa età risultino inefficaci o non tollerati               Steinbach WJ, Benjamin DK. New antifungal agents under development in children and neonates. Curr
+                                                                                   Opin Infect Dis 2005;18:484-89.
+                                                                                   Lehrnbecher T, Groll AH. Experiences with the use of caspofungin in paediatric patients. Mycoses
+                                                                                   2008;51(suppl 1):58-64;
+                                                                                   Merlin E, et al. Efficacy and safety of caspofungin therapy in children with invasive fungal infections.
+                                                                                   Pediatr Infect Dis J 2006;25:1186-88.
+                                                                                   Groll AH, et al. Treatment with caspofungin in immunocompromised paediatric patients: a multicenter
+                                                                                   study.
+                                                                                   Zautis TE, et al. A prospective, multicenter study of caspofungin for the treatment of documented Candida
+                                                                                   or Aspergillus infections in paediatric patients. Pediatrics 2009;123:877-84.
+                                                                                   Odio CM, et al. Caspofungin therapy of neonates with invasive candidiasis. Pediatr Infect Dis J
+                                                                                   2004;23:1093-97;
+                                                                                   Natarajan G, et al. Experience with caspofungin in the treatment of persistent fungemia in neonates. J
+                                                                                   Perinatol 2005;25:7707-77.
+FAMCICLOVIR          Trattamento della infezioni da Herpes Zoster;                 Saez-Llorens X et al. Pharmacokinetics and safety of famciclovir in children with herpes simplex or
+                     trattamento delle infezioni da Herpes genitalis primario      varicella zoster virus infection. Antimicrob Agents Chemother 2009; mar 2009 (epub)
+                                                                                                                                                                                                 5
+                                                                                                                                                                        ALLEGATO P2 - Agosto 2022
+
+  Principio attivo                Indicazione terapeutica off-label                                                       Referenze di letteratura
+
+
+
+
+                     e ricorrente e per la soppressione delle recidive da      Ahmed AM et al. Managing herpes zoster in immunocompromised patients. Herpes 2007; 14 (2): 32-36
+                     Herpes        genitalis;    trattamento        di    pz   Dekker C et al. Pediatric use of valacyclovir, penciclovir and famciclovir. Pediatr Infect Dis J 2001; 20 (11):
+                     immnuocompromessi affetti da infezioni da Herpes          1079-1081
+                     zozter o Herpes simplex. Autorizzare sopra i 12 anni
+VALACICLOVIR         Nei pz immunocompetenti: trattamento delle infezioni      Boomgaars L et al. Valacyclovir and acyclovir pharmacokinetics in immunocompromised children. Pediatr
+                     da virus Varicella-Zoster, trattamento delle infezioni    Blood Cancer 2008; 51 (4): 504-508
+                     muco-cutanee acute e recidivanti da Herpes simplex,       Bueno J et al. Current management strategies for the prevention and the treatment of cytomegalovirus
+                     compreso l'Herpes genitale primario o recidivante;        infection in pediatric transplant recipients. Pediatr Drugs 2002: 4 (5): 279-290
+                     soppressione delle recidive da Herpes simplex. Nei        Dekker C et al. Pediatric use of valacyclovir, penciclovir and famciclovir. Pediatr Infect Dis J 2001; 20 (11):
+                     pazienti immnnodepressi: trattamento delle infezioni da   1079-1081
+                     Hepres simplex e Varicella-Zoster; profilassi delle
+                     infezioni da Herpes simplex. Indicato per la profilassi
+                     delle infezioni da CMV a seguito di trapianto d'organo
+                     Indicazione sopra i 2 anni
+LAMIVUDINE           Epatite B cronica                                         Kurbegov Ac, Sokol RS. Hepatitis B therapy in children. Expert Rev. Gastroenterol 2009 Feb; 3 81): 39-49;
+                                                                               Jonas M.M., Little N.R., Ggardner S.D. and members of the international pediatric lamivudine investigator
+                                                                               group. Long term lamivudine tratement of children with chronic hapatitis B: durability of therapeutic
+                                                                               responses and safety. Journal of viral hepatitis. 2008,15, 20-27;
+                                                                               Sokal EM, Kelly DA, Mizerski J et al . Long term lamivudine therapy for children with HbeAg-positive
+                                                                               chronic Hepatitis B. Hepatology 2006; 43:225-232.
+AMANTADINE           Fatica nella sclerosi multipla                            Pucci E, Braras P, D'Amico R et al. Amantidine for fatigue in multiple sclerosis. Cochrane Dtabase Syst Rev
+                                                                               2007 Jan 24(1).
+                                                                                La gestione della sindrome influenzale. ISS maggio 2008; (adulti e bambini)
+                                                                               Scott A. Harper,1 John S. Bradley,2,3 Janet A. et al.Seasonal Influenza in Adults and Children—Diagnosis,
+                                                                               Treatment, Chemoprophylaxis, and Institutional Outbreak Management: Clinical Practice Guidelines of
+                                                                               the Infectious Diseases Society of America.Clinical Infectious Diseases 2009; 48:1003–32
+                     Leucemia mieloide cronica                                 Choe BH, Lee JH, Jang YC.long- term therapeutic efficacy of lamivudine compared with interferon alpha in
+INTERFERONE ALFA     Epatite B cronica                                         children with chronic Epatitis B: the younger the better. J Pediatr Gastroenterol Nutr 2007 Jan 44 (1)): 92-
+2A                                                                             98.
+
+PEGINTERFERONE
+ALFA 2 A
+PEGINTERFERONE       terapia epatite cronica C nei bambini                      Murray KF, rodrigue J, Gonzalez Peralta R e al. Design of the PEDS-C trial: pegylated interferon +/-
+ALFA 2a                                                                        ribavirin for children with chronic hepatitis C viral infection. Clinical Trials 2007; 4:661-673.;
+
+                                                                                                                                                                                                 6
+                                                                                                                                                                      ALLEGATO P2 - Agosto 2022
+
+  Principio attivo               Indicazione terapeutica off-label                                                       Referenze di letteratura
+
+
+
+
+                                                                               Schwartz KB, Mohan P, Narkewiczt MR. Safety , efficacy and pharmacokinetics of peginterferon alfa 2a in
+                                                                               children with chronic hepatitis C. J of gastroent and nutrition , vol 43, no4. october 2006
+                     trattamento epatite cronica B                             Boxall EH, Sira J, Ballard AL. Long term follow up of hapatitis B carrier children trated with interferon and
+INTERFERON ALFA 2                                                              prednisolone. J Med Virol 2006 Jul; (78)7; 888-95.
+B                                                                              Hsu HY, Tsai HY, WU TC. Interferon-alpha in children and young adults with chronic hepatitis B: along
+                                                                               term follow-up study in twain. Liver Int 2008 nov; 28 (9).
+PEGINTERFERONE
+ALFA 2 A
+PEGINTERFERON        Trattamento epatite C nei bambini. Trattamento epatite Murray KF, rodrigue J, Gonzalez Peralta R e al. Design of the PEDS-C trial: pegylated interferon +/-ribavirin
+ALFA 2B              B.                                                     for children with chronic hepatitis C viral infection. Clinical Trials 2007; 4:661-673;
+                                                                            Wirth S, Pieper-Boustani H, Lang Thomas. Peginterferon alfa 2 b plus ribavirina treatment in children and
+PEGINTERFERONE                                                              adolescents with Chronic Hepatitis C.Hepatology may 2005.
+ALFA 2 A                                                                    Hong Zhao, Fuat Kurbanov, Mo Bin Wan. Genotype B and Younger Patient Age Associated with Better
+                                                                            Response to Low Dose Therapy: A Trial with Pegylated/Nonpegylated Interferon α-2b for Hepatitis B e
+                                                                            Antigen–Positive Patients with Chronic Hepatitis B in China.Clinical Infectious Diseases 2007;44:541–548.
+
+
+
+
+                                                                                                                                                                                               7
+

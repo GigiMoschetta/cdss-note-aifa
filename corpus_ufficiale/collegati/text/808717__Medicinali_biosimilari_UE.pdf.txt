@@ -1,0 +1,1824 @@
+Medicinali biosimilari
+nell’UE
+Guida informativa per gli operatori sanitari
+
+
+
+Elaborata congiuntamente dall’Agenzia europea per i medicinali
+e dalla Commissione europea
+Indice
+
+Prefazione                                                                                            2
+
+Sommario                                                                                              3
+
+Medicinali biologici: introduzione                                                                    5
+
+   Caratteristiche principali dei medicinali biologici                                                5
+
+Medicinali biosimilari: definizione e caratteristiche                                                 8
+
+Perché i medicinali biosimilari non sono considerati medicinali generici                             10
+
+Sviluppo e autorizzazione dei medicinali biosimilari nell’UE                                         12
+
+   Un solido quadro regolatorio per i medicinali biosimilari                                         12
+
+   Procedura di autorizzazione dei medicinali biosimilari nell’UE                                    12
+
+   Dati richiesti per l’autorizzazione: un insieme definito da principi scientifici                  12
+
+   Immunogenicità                                                                                    20
+
+   Estrapolazione                                                                                    22
+
+Sicurezza dei medicinali biosimilari                                                                 24
+
+   Considerazioni generali sulla sicurezza dei medicinali biosimilari                                24
+
+   Monitoraggio della sicurezza di tutti i medicinali biologici, compresi i medicinali biosimilari   24
+
+   Tracciabilità: l’importanza di identificare i medicinali biologici in base alla denominazione
+   commerciale e al numero di lotto                                                                  25
+
+   In che modo gli operatori sanitari possono contribuire a migliorare la farmacovigilanza
+   dei medicinali biologici                                                                          26
+
+Dati compresi nelle informazioni prescrittive e nelle relazioni di valutazione dell’EMA
+per i medicinali biosimilari                                                                         27
+
+   Informazioni prescrittive: riassunto delle caratteristiche del prodotto (RCP)                     27
+
+   Informazioni concernenti la biosimilarità: pubblicati nella relazione di valutazione              27
+
+Implicazioni della disponibilità dei medicinali biosimilari                                          28
+
+Intercambiabilità, switch e sostituzione: responsabilità dell’EMA e degli Stati Membri               29
+
+   Definizioni                                                                                       29
+
+   Responsabilità dell’EMA e degli Stati Membri                                                      29
+
+Comunicare con i pazienti in merito ai medicinali biosimilari                                        30
+
+Contributo dell’UE alla regolamentazione dei medicinali biosimilari a livello internazionale         31
+
+Riferimenti bibliografici                                                                            32
+
+Abbreviazioni                                                                                        33
+
+Glossario                                                                                            34
+    Prefazione
+    Prof. Guido Rasi,
+    direttore esecutivo dell’EMA
+
+
+    I medicinali biologici, spesso ottenuti tramite
+    biotecnologie innovative, hanno trasformato le
+    prospettive dei pazienti affetti da numerose condizioni
+    croniche e spesso disabilitanti. Un numero crescente
+    di medicinali biologici è costituito da medicinali
+    “biosimilari”, ossia medicinali altamente simili in
+    tutti gli aspetti essenziali a un medicinale biologico
+    già autorizzato.
+
+    L’UE ha introdotto per prima una regolamentazione dei
+    medicinali biosimilari, stabilendo un solido quadro che
+    ne disciplina l’autorizzazione e ne influenza lo sviluppo
+    a livello globale. Da quando l’UE ha autorizzato il primo
+    medicinale biosimilare nel 2006, gli operatori sanitari
+    hanno acquisito un’esperienza sempre maggiore nel
+    loro impiego. Oggi i medicinali biosimilari sono parte
+    integrante delle terapie biologiche efficaci disponibili
+    nell’UE, supportati da idonee garanzie a tutela della
+    sicurezza dei pazienti.
+
+    Poiché gli operatori sanitari sono impegnati in prima
+    linea nella cura dei pazienti, è fondamentale che
+    abbiano accesso a informazioni affidabili concernenti
+    questi medicinali: cosa sono e quali principi scientifici
+    ne guidano lo sviluppo clinico, l’autorizzazione e il
+    monitoraggio della sicurezza. La presente guida è stata
+    quindi redatta con l’importante obiettivo di fornire
+    agli operatori sanitari informazioni di riferimento
+    sugli aspetti scientifici e regolatori che sono alla base
+    dell’uso dei medicinali biosimilari.
+
+
+
+    Contributi
+
+    La presente guida è stata redatta dall’Agenzia europea
+    per i medicinali in collaborazione con la Commissione
+    europea e gli esperti scientifici degli Stati Membri
+    dell’UE.
+
+    Varie organizzazioni di operatori sanitari dell’UE sono
+    state consultate durante l’elaborazione di questo
+    documento per raccoglierne i pareri, le esigenze
+    informative e i suggerimenti.
+
+
+
+
+2
+Sommario
+
+
+
+ Da quando ha autorizzato il primo medicinale biosimilare nel 2006, l’UE è all’avanguardia nella
+   regolamentazione dei medicinali biosimilari. Negli ultimi 10 anni l’UE ha autorizzato il più elevato
+   numero di medicinali biosimilari al mondo, acquisendo una notevole esperienza nel loro uso e sicurezza.
+
+ L’evidenza acquisita nel corso di 10 anni di esperienza clinica mostra che i medicinali biosimilari
+   autorizzati tramite l’EMA possono essere utilizzati per tutte le indicazioni autorizzate con la stessa
+   sicurezza ed efficacia di altri medicinali biologici.
+
+ Un medicinale biosimilare è un medicinale biologico altamente simile a un altro medicinale biologico già
+   autorizzato nell’UE (il cosiddetto “medicinale di riferimento”).
+
+ Poiché i medicinali biosimilari sono ricavati da organismi viventi, possono presentare lievi differenze
+   rispetto al medicinale di riferimento. Queste lievi differenze non sono clinicamente significative, nel senso
+   che si prevede che non abbiano un impatto sulla sicurezza e sull’efficacia. Tutti i medicinali
+   biologici possiedono una naturale variabilità e sono sempre previsti controlli rigorosi per garantire che
+   quest’ultima non comprometta il meccanismo d’azione del medicinale o la sua sicurezza.
+
+ I medicinali biosimilari vengono autorizzati sulla base degli stessi standard di qualità farmaceutica,
+   sicurezza ed efficacia che si applicano a tutti i medicinali biologici autorizzati nell’UE.
+
+ Lo scopo dello sviluppo dei medicinali biosimilari è dimostrarne la biosimilarità, ossia l’elevata similarità
+   in termini di struttura, attività biologica e profilo di efficacia, sicurezza e immunogenicità.
+
+ Una volta dimostrata la biosimilarità del medicinale, è possibile fare affidamento sui dati di sicurezza
+   ed efficacia del medicinale di riferimento. Ciò fa si che si possa evitare di ripetere gli studi clinici già
+   condotti con il medicinale di riferimento.
+
+ La dimostrazione della biosimilarità si basa su studi di comparabilità esaustivi con il medicinale di
+   riferimento.
+
+ Se un medicinale biosimilare è altamente simile a un medicinale di riferimento, e se possiede
+   un analogo profilo di sicurezza ed efficacia per un’indicazione terapeutica, i dati sulla sicurezza
+   e sull’efficacia possono essere estrapolati ad altre indicazioni terapeutiche già autorizzate per il
+   medicinale di riferimento. L’estrapolazione ad altre indicazioni terapeutiche deve essere supportata
+   da tutti i dati scientifici generati negli studi di comparabilità (sulla qualità, non clinici e clinici).
+
+ L’estrapolazione non è un concetto nuovo, ma un principio scientifico consolidato utilizzato
+   regolarmente quando medicinali biologici autorizzati per diverse indicazioni subiscono importanti
+   modifiche del processo produttivo (per esempio, per introdurre una nuova formulazione).
+   Nella maggior parte di questi casi gli studi clinici non sono ripetuti per tutte le indicazioni e le
+   modifiche sono approvate alla luce di studi sulla qualità e studi di comparabilità in vitro.
+
+ Tutte le indicazioni terapeutiche dei medicinali biologici (compresi i medicinali biosimilari) sono state
+   autorizzate sulla base di solidi dati scientifici.
+
+
+
+
+3
+ La sicurezza dei medicinali biosimilari è monitorata tramite attività di farmacovigilanza, analogamente
+    a quanto avviene per ogni altro tipo di medicinale. Non esistono requisiti di sicurezza specifici che si
+    applichino esclusivamente ai medicinali biosimilari per via del loro specifico percorso di sviluppo.
+
+ Nel corso degli ultimi 10 anni il sistema di monitoraggio per la sicurezza dei farmaci dell’UE non ha
+    individuato alcuna differenza rilevante in termini di natura, gravità o frequenza degli effetti
+    indesiderati tra i medicinali biosimilari e i rispettivi medicinali di riferimento.
+
+ La concorrenza tra medicinali biosimilari può offrire dei vantaggi ai sistemi sanitari dell’UE, in quanto si
+    prevede possa migliorare l’accesso a medicinali biologici sicuri, efficaci e di comprovata qualità da parte
+    dei pazienti.
+
+ L’EMA non regola l’intercambiabilità, lo switch e la sostituzione di un medicinale di riferimento
+    con il relativo medicinale biosimilare, che rientrano invece nella sfera di competenza degli Stati
+    Membri dell’UE.
+
+
+
+
+4
+Medicinali biologici: introduzione
+I medicinali biologici contengono principi attivi         le biotecnologie, spesso utilizzando sofisticati
+ricavati da una fonte biologica, come cellule             sistemi cellulari e tecnologie del DNA ricombinante.
+o organismi viventi. L’uso dei medicinali biologici       La legislazione dell’UE impone rigorosi requisiti per
+è consolidato nella pratica clinica; in molti casi essi   la produzione di tutti i medicinali:
+sono indispensabili per il trattamento di condizioni
+croniche e gravi come il diabete, le malattie              i produttori dell’UE devono essere in possesso
+autoimmuni e i tumori.                                       di un’apposita licenza e sono tenuti per legge
+                                                             a conformarsi alle norme di buona fabbricazione
+                                                             (NBF o GMP), le norme concordate per ottenere
+Caratteristiche principali dei                               un medicinale di comprovata qualità;
+medicinali biologici
+                                                           le autorità regolatorie nazionali nell’UE
+La maggior parte dei medicinali biologici                    ispezionano periodicamente i siti di produzione
+attualmente impiegati nella pratica clinica                  per accertare la conformità alle prescrizioni in
+contengono sostanze attive costituite da proteine.           materia di NBF;
+Queste ultime possono variare per dimensioni
+e complessità strutturale, dalle proteine semplici         se alcune fasi della produzione hanno luogo
+come l’insulina o l’ormone della crescita a quelle           al di fuori dell’UE, i produttori, gli importatori
+più complesse come i fattori di coagulazione o gli           e i distributori all’ingrosso dei paesi terzi
+anticorpi monoclonali (figura 1).                            sono obbligati a rispettare gli stessi rigorosi
+                                                             requisiti e sono anch’essi sottoposti ad
+                                                             ispezioni periodiche.
+Rigorosa regolamentazione della
+bioproduzione                                             Nel caso dei medicinali biologici, alcuni requisiti in
+                                                          materia di NBF sono stati adattati in modo da tener
+La produzione di medicinali biologici tende               conto della loro natura specifica (per esempio, uso
+a essere più complessa rispetto alla produzione           di appropriate tecniche asettiche, condizioni di
+di molecole di derivazione chimica. La maggior            refrigerazione e altre condizioni di conservazione,
+parte dei medicinali biologici si ottiene attraverso      stabilità, trasporto ecc.).
+
+
+
+   Figura 1. Esempi di tipologie di proteine nei medicinali biologici autorizzati nell'UE
+
+
+
+
+                Insulina                     Ormone della crescita             Anticorpo monoclonale
+              5.808 dalton                      22.000 dalton                      150.000 dalton
+
+
+
+
+5
+Struttura molecolare di grandi dimensioni                 (“microeterogeneità”). Perché siano garantite
+                                                          sicurezza ed efficacia omogenee, tale variabilità
+Rispetto alle sostanze chimiche di piccole                minima deve rientrare all’interno di un intervallo
+dimensioni, i medicinali biologici sono costituiti da     accettabile. A tal fine si interviene adattando il
+strutture molecolari di grandi dimensioni, spesso         processo produttivo così da avere la certezza
+complesse. Per studiarne le proprietà fisico-             che il principio attivo rientri all’interno delle
+chimiche e funzionali, come la struttura molecolare,      specifiche desiderate.
+le modificazioni proteiche e l’attività biologica, sono
+utilizzati sofisticati metodi analitici (per esempio      Questo grado di variabilità minima può essere
+mappatura dei peptidi, spettrometria di massa             presente all’interno di un lotto o tra lotti dello stesso
+e saggi cellulari).                                       medicinale biologico (figura 2), soprattutto se
+                                                          i processi produttivi subiscono modifiche nel corso
+                                                          della vita commerciale del medicinale (per esempio,
+Grado intrinseco di variabilità                           aumento della scala di produzione). Sono sempre
+                                                          applicati controlli rigorosi per garantire che,
+I medicinali biologici sono prodotti da organismi         nonostante questa variabilità, vi sia omogeneità tra
+viventi che sono caratterizzati da una naturale           i lotti e che le differenze non influenzino la sicurezza
+variabilità. Pertanto, il principio attivo presente       o l’efficacia. Nella pratica, la variabilità (all’interno
+nel medicinale biologico finale può avere un grado        di un lotto o tra lotti) è estremamente bassa se si
+intrinseco di variabilità minima                          utilizza lo stesso processo di fabbricazione.
+
+
+
+    Figura 2. Esempio di variabilità tra lotti diversi di un medicinale biologico
+
+    Lotti consecutivi del medesimo medicinale biologico possono mostrare un leggero grado di variabilità
+    (ombreggiatura gialla) all’interno di un intervallo accettabile, per esempio nella glicosilazione
+    (molecole di zucchero legate alla proteina, che sono rappresentate da piccoli triangoli blu).
+    La sequenza di aminoacidi (rappresentati da cerchi) e l'attività biologica della proteina rimangono
+    le stesse in tutti i lotti, anche quando nelle catene di zuccheri sono presenti queste minime differenze.
+
+
+
+
+                Lotto 1                              Lotto 2                             Lotto 3
+
+
+
+
+6
+Controllo rigoroso della qualità dei
+medicinali biologici                                      Tutti i medicinali biologici
+                                                          possiedono una naturale variabilità
+La qualità di tutti i medicinali (biologici e non)        e durante la produzione sono
+autorizzati nell’UE è rigorosamente dimostrata.           sempre previsti controlli rigorosi
+Per i medicinali biologici ciò significa anche            per garantire che questa non
+analizzarne le specifiche proprietà fisico-chimiche,
+                                                          comprometta il meccanismo
+l’attività biologica, la purezza, la sterilità e la
+                                                          d’azione del medicinale o la sua
+stabilità per garantire la conformità a tutti gli
+                                                          sicurezza.
+standard prescritti prima del rilascio dei lotti per
+l’immissione in commercio.
+
+
+
+Immunogenicità potenziale
+
+Il sistema immunitario ha la capacità di riconoscere
+le proteine estranee e di reagire contro di esse.
+I medicinali biologici solitamente non provocano
+una risposta immunitaria, o provocano soltanto una
+risposta limitata (per esempio, comparsa transitoria
+di anticorpi). Le reazioni avverse di tipo immunitario
+(per esempio, reazioni secondarie da infusione
+o reazioni in corrispondenza del sito di iniezione)
+di solito non sono gravi. Raramente, tuttavia, una
+reazione immunitaria contro un medicinale biologico
+può essere grave e potenzialmente letale.
+
+Inoltre, gli anticorpi cosiddetti “anti-farmaco”
+(anti-drug antibody, ADA), ossia diretti contro
+il medicinale biologico, potrebbero neutralizzare
+l’attività del medicinale e ridurne l’efficacia. Perciò
+è sempre necessario determinare la potenziale
+immunogenicità di tutti i medicinali biologici.
+
+
+
+
+7
+Medicinali biosimilari: definizione e caratteristiche
+Un medicinale biosimilare è un medicinale                   A causa della variabilità naturale della fonte
+altamente simile a un altro medicinale biologico            biologica e dell’unicità del processo produttivo
+già commercializzato nell’UE (il cosiddetto                 utilizzato da ciascun produttore è possibile che vi
+“medicinale di riferimento”)1,2. Le aziende possono         siano lievi differenze tra il medicinale biosimilare
+commercializzare medicinali biosimilari autorizzati una     e il medicinale di riferimento (tabella 1 e figura 3).
+volta concluso il periodo di protezione commerciale         Durante la produzione sono sempre applicati
+del medicinale di riferimento (dopo 10 anni).               controlli rigorosi per garantire che queste minime
+                                                            differenze non compromettano in meccanismo
+Poiché i medicinali biosimilari sono un tipo di             d’azione del medicinale o la sua sicurezza.
+medicinale biologico, essi possiedono tutte le              Pertanto, queste differenze non sono clinicamente
+caratteristiche pertinenti ai medicinali biologici.         significative in termini di sicurezza o efficacia.
+
+     Tabella 1. Caratteristiche specifiche dei medicinali biosimilari
+
+    Altamente simile               Il medicinale biosimilare possiede caratteristiche fisiche, chimiche
+    al medicinale di               e biologiche altamente simili a quelle del medicinale di riferimento.
+    riferimento                    Possono esserci differenze minime rispetto al medicinale di riferimento
+                                   prive di significato clinico in termini di sicurezza o efficacia.
+
+
+    Assenza di differenze          Non sono previste differenze sugli effetti clinici. Gli studi clinici che
+    ­clinicamente significative    supportano la domanda di autorizzazione di un medicinale biosimilare
+     rispetto al medicinale di     confermano che ogni differenza rilevata non avrà ripercussioni sulla
+     riferimento                   sicurezza e sull'efficacia.
+
+
+    Variabilità del                Una variabilità minima è consentita soltanto quando l’evidenza scientifica
+    medicinale biosimilare         disponibile dimostra che non vi è impatto sulla sicurezza e sull'efficacia
+    mantenuta entro                del medicinale biosimilare. L’intervallo di variabilità consentito per un
+    limiti rigorosi                medicinale biosimilare è uguale a quello concesso tra i lotti del medicinale
+                                   di riferimento. Questo viene ottenuto tramite un rigoroso processo
+                                   di produzione, che permette di garantire che tutti i lotti dello stesso
+                                   medicinale siano di comprovata qualità.
+
+
+    Stessi standard di             I medicinali biosimilari sono autorizzati sulla base di rigorosi standard
+    qualità, sicurezza             di qualità, sicurezza ed efficacia che sono gli stessi per qualsiasi altro
+    ed efficacia                   medicinale.
+
+
+Quando il principio attivo è una proteina, sia il           Alcune differenze possono essere consentite se non
+medicinale biosimilare che il medicinale di riferimento     producono effetti sulla sicurezza e sull’efficacia, per
+devono contenere la stessa proteina (ossia                  esempio differenze nella formulazione del medicinale
+sequenza di amminoacidi) e la medesima struttura            (per esempio, eccipienti), presentazione (per esempio,
+“tridimensionale” (ripiegamento della proteina).            polvere da ricostituire rispetto a soluzione iniettabile
+La sequenza di amminoacidi e il ripiegamento                pronta per l’uso) e dispositivo di somministrazione
+sono i principali fattori che determinano l’attività        (per esempio, tipo di penna pre-riempita).
+biologica, che deve essere la stessa per il medicinale
+biosimilare e per quello di riferimento.                    Ad oggi, la grande maggioranza dei medicinali
+                                                            biosimilari autorizzati nell’UE contiene proteine
+Per quanto riguarda il prodotto finito, sia il medicinale   come principi attivi. La tabella 2 elenca le classi di
+biosimilare che quello di riferimento devono avere          medicinali biologici per i quali sono stati autorizzati
+la stessa posologia e via di somministrazione.              medicinali biosimilari nell’UE.
+
+
+8
+     Figura 3. Esempio di variabilità tra un medicinale biosimilare e il medicinale di riferimento
+
+     La variabilità (ombreggiatura gialla) tra un medicinale biosimilare e il medicinale di riferimento
+     è paragonabile alla variabilità che si può osservare tra lotti diversi del medesimo medicinale biologico
+     (figura 2). Può essere consentita una variabilità minima, per esempio nella glicosilazione (triangoli
+     blu), mentre la sequenza di amminoacidi della proteina (cerchi) e l'attività biologica sono le stesse.
+
+
+
+
+                     Medicinale di riferimento                   Medicinale biosimilare
+
+
+
+     Tabella 2. C
+                 lassi di medicinali biologici per i quali è attualmente autorizzato un medicinale
+                    biosimilare nell'UE
+
+
+    Classi di medicinali biologici                        Medicinali biosimilari autorizzati nell'UE
+                                                          (09/2019)
+
+
+    Polisaccaridi
+
+
+     Eparine a basso peso molecolare                        Enoxaparina sodica
+
+    Proteine
+
+
+     Fattori di crescita                                    Epoetina
+                                                            Filgrastim
+                                                            Pegfilgrastim
+
+     Ormoni                                                 Follitropina alfa
+                                                            Insulina glargine
+                                                            Somatropina (ormone della crescita)
+                                                            Teriparatide
+                                                            Insulina lispro
+
+     Proteine di fusione                                    Etanercept
+
+
+
+
+                                                                                                               9
+ Classi di medicinali biologici                           Medicinali biosimilari autorizzati nell'UE
+                                                          (09/2019)
+
+
+ Proteine
+
+
+     Anticorpi monoclonali                                  Adalimumab
+                                                            Infliximab
+                                                            Rituximab
+                                                            Bevacizumab
+                                                            Trastuzumab
+
+
+
+
+Perché i medicinali biosimilari non sono
+considerati medicinali generici
+Un medicinale biosimilare non è considerato il            Di conseguenza, per l’approvazione regolatoria
+medicinale generico di un medicinale biologico,           dei medicinali biosimilari è necessario un maggior
+principalmente perché la variabilità naturale e il più    numero di studi rispetto ai medicinali generici,
+complesso processo di produzione dei medicinali           al fine di garantire che differenze minime
+biologici non consentono di replicare in maniera          non compromettano la sicurezza o l’efficacia.
+esatta la microeterogeneità molecolare.                   La tabella 3 paragona lo sviluppo e le caratteristiche
+                                                          dei medicinali generici con i biosimilari.
+
+     Tabella 3. Sviluppo e caratteristiche dei medicinali generici e biosimilari
+
+ Medicinale generico                                      Medicinale biosimilare
+
+
+ Solitamente prodotto mediante sintesi chimica            Ottenuto da una fonte biologica
+
+
+ È solitamente possibile ottenere esattamente la          Metodi di bioproduzione specifici e la variabilità
+ stessa molecola                                          biologica naturale rendono possibile riprodurre la
+                                                          molecola con un elevato grado di similarità
+
+
+ In genere molecole più piccole, più facili da            Solitamente molecole di più grandi dimensioni,
+ caratterizzare                                           strutturalmente più complesse, che richiedono
+                                                          tecnologie multiple per la loro caratterizzazione
+
+
+ Raccolta completa di dati sulla qualità                  Raccolta completa di dati sulla qualità
+ farmaceutica                                             farmaceutica, e inoltre ulteriori studi sulla qualità
+                                                          che mettono a confronto la struttura e l'attività
+                                                          biologica del medicinale biosimilare con il
+                                                          medicinale di riferimento
+
+
+ Sviluppo basato sulla dimostrazione della                Sviluppo basato sulla dimostrazione della
+ bioequivalenza (ossia che il medicinale generico         biosimilarità utilizzando studi di comparabilità
+ e il medicinale di riferimento rilasciano il principio   (accurata comparazione diretta tra il medicinale
+ attivo nell'organismo alla stessa velocità e nella       biosimilare e quello di riferimento per dimostrare
+ stessa misura in condizioni simili)                      un'elevata similarità a livello di struttura
+                                                          chimica, funzione biologica, efficacia, sicurezza
+                                                          e immunogenicità)
+
+
+
+
+10
+Medicinale generico                                  Medicinale biosimilare
+
+
+I requisiti in termini di dati clinici sono          Oltre a studi farmacocinetici e farmacodinamici
+principalmente studi farmacocinetici di              comparativi, possono essere richiesti dati sulla
+bioequivalenza                                       sicurezza e l'efficacia, soprattutto per i medicinali
+                                                     biologici più complessi
+
+
+Tutte le indicazioni autorizzate per il medicinale   Efficacia e sicurezza devono essere giustificate
+di riferimento possono essere approvate sulla        per ogni indicazione. Tuttavia, non sono
+base della dimostrazione di bioequivalenza, senza    solitamente necessari studi clinici di conferma
+bisogno di ulteriori dati clinici                    con il medicinale biosimilare per ogni indicazione
+                                                     autorizzata per il medicinale di riferimento. Una
+                                                     volta dimostrata la biosimilarità è possibile
+                                                     estrapolare i dati ad altre indicazioni se l’evidenza
+                                                     scientifica disponibile copre tutti gli aspetti
+                                                     specifici di tali indicazioni
+
+
+
+
+11
+Sviluppo e autorizzazione dei medicinali
+biosimilari nell’UE
+
+Un solido quadro regolatorio per                          biosimilari approvati per l’uso nell’UE è stata
+i medicinali biosimilari                                  autorizzata in modo centralizzato, poiché vengono
+                                                          ottenuti attraverso biotecnologie. Alcuni medicinali
+L’approvazione dei medicinali nell’UE si fonda su una     biosimilari possono essere autorizzati a livello
+solida base giuridica, che nel 2004 ha introdotto         nazionale, come alcune eparine a basso peso
+un iter dedicato per l’autorizzazione dei medicinali      molecolare derivate dalla mucosa intestinale dei suini.
+biosimilari. Da quando ha autorizzato il primo
+medicinale biosimilare (l’ormone della crescita           Quando una ditta invia all’EMA una richiesta di
+somatropina) nel 2006, l’UE è all’avanguardia             autorizzazione all’immissione in commercio, i dati
+nella regolamentazione dei medicinali biosimilari.        sono valutati dai comitati scientifici per i medicinali
+Da allora l’UE ha autorizzato il più elevato numero       per uso umano e per la sicurezza (il CHMP,
+di medicinali biosimilari al mondo, rispetto ai quali     Committee for Medicinal Products for Human use,
+vanta attualmente la più vasta esperienza di uso          e il PRAC, Pharmacovigilance Risk Assessment
+e di sicurezza.                                           Committee) dell’EMA, oltre che da esperti sui
+                                                          medicinali biologici (Biologics Working Party,
+Nel corso degli anni, l’EMA ha pubblicato linee guida     Gruppo di lavoro sui medicinali biologici) e specialisti
+scientifiche per aiutare coloro che sviluppano farmaci    in medicinali biosimilari (Biosimilar Working Party,
+a conformarsi ai rigorosi requisiti regolatori previsti   Gruppo di lavoro sui medicinali biosimilari) dell’UE.
+per l’autorizzazione dei medicinali biosimilari. Le
+linee guida sono state aggiornate per tener conto dei     La valutazione dei dati si conclude con
+rapidi sviluppi nel settore delle biotecnologie e delle   l’elaborazione di un parere scientifico da parte
+scienze analitiche, e tengono conto dell’esperienza       dell’EMA. Questo viene successivamente inviato alla
+crescente acquisita nell’uso clinico.                     Commissione europea, che concede l’autorizzazione
+                                                          all’immissione in commercio valida nella UE.
+
+     L’esperienza acquisita negli
+     ultimi 10 anni ha permesso alle                      Dati richiesti per l’autorizzazione:
+     autorità regolatorie dell’UE di                      un insieme definito da principi
+     integrare le conoscenze raccolte                     scientifici
+     grazie all’esperienza con le
+                                                          I medicinali vengono autorizzati quando gli studi
+     teorie scientifiche iniziali. Tutto
+                                                          sulla loro qualità farmaceutica, sicurezza ed efficacia
+     ciò ha contribuito a definire gli
+                                                          dimostrano in maniera convincente che i loro
+     attuali requisiti necessari per                      benefici sono superiori ai rischi (“rapporto beneficio/
+     l’autorizzazione.                                    rischio favorevole”). Per qualsiasi medicinale
+                                                          biologico contenente un nuovo principio attivo, un
+                                                          rapporto beneficio/rischio favorevole è determinato
+Procedura di autorizzazione dei                           principalmente dai dati concernenti la sicurezza
+medicinali biosimilari nell’UE                            e l’efficacia raccolti nell’ambito di studi clinici
+                                                          registrativi condotti sull’uomo (figura 4), corroborati da
+Tutti i medicinali prodotti utilizzando biotecnologie     solidi dati sulla qualità farmaceutica e dati non clinici.
+e quelli per alcune indicazioni specifiche (per
+esempio i tumori, le malattie neurodegenerative           Per i medicinali biosimilari, un rapporto beneficio/
+e autoimmuni) devono essere autorizzati nell’UE           rischio favorevole è basato sulla dimostrazione della
+attraverso l’EMA (tramite la cosiddetta “procedura        biosimilarità, ossia del fatto che il principio attivo
+centralizzata”). La quasi totalità dei medicinali         è altamente simile al medicinale di riferimento
+
+
+
+12
+(figura 4). Ciò avviene grazie a studi approfonditi       sulle evidenze disponibili in termini di sicurezza ed
+di comparabilità con il medicinale di riferimento         efficacia per il medicinale di riferimento.
+(figura 5) e sulla base di dati solidi di qualità
+farmaceutica. Una volta dimostrata la similarità          La tabella 4 riassume lo sviluppo dei medicinali
+con il medicinale di riferimento, l’utilizzo del          biosimilari rispetto a quello dei medicinali di
+medicinale biosimilare può basarsi in larga misura        riferimento.
+
+
+
+   Figura 4. Confronto tra i dati richiesti per l'autorizzazione di un medicinale biosimilare rispetto
+                al medicinale di riferimento
+
+
+
+ Piano di gestione del rischio                                               Piano di gestione del rischio
+
+
+
+                                                                             Studi clinici comparativi
+ Studi clinici
+                                                                                Sicurezza ed efficacia
+    Sicurezza ed efficacia                                                     Farmacocinetica
+    Farmacocinetica                                                             e Farmacodinamica (PK/PD)
+     e Farmacodinamica (PK/PD)
+                                                                                Immunogenicità
+    Immunogenicità
+                                                                             Studi non clinici comparativi
+
+ Studi non clinici                                                           Studi comparativi
+                                                                             sulla qualità
+
+
+ Studi sulla                                                                 Studi sulla
+ qualità farmaceutica                                                        qualità farmaceutica
+
+                        Medicinale di riferimento     Medicinale biosimilare
+
+
+
+
+   I dati non clinici e clinici
+   necessari per autorizzare un
+   medicinale biosimilare sono
+   diversi da quelli necessari per un
+   medicinale biologico con un nuovo
+   principio attivo.
+
+
+   Questo perché, una volta dimostrata
+   la biosimilarità, l’utilizzo del
+   medicinale biosimilare può basarsi
+   sulle evidenze disponibili in termini
+   di sicurezza ed efficacia per il
+   medicinale di riferimento.
+
+
+
+
+13
+     Tabella 4. Sviluppo di un medicinale biosimilare rispetto a quello di un medicinale di riferimento
+
+ Medicinale biologico con un nuovo principio             Medicinale biosimilare
+ attivo (medicinale di riferimento)
+
+
+ Nessuna conoscenza preesistente a livello di            Sfrutta le conoscenze in termini di sicurezza ed
+ sicurezza ed efficacia                                  efficacia raccolte negli anni di pratica clinica con il
+                                                         medicinale di riferimento
+
+
+ Lo sviluppo mira a dimostrare sicurezza ed              Lo sviluppo mira a dimostrare una sicurezza ed
+ efficacia direttamente nei pazienti                     efficacia comparabili stabilendo la biosimilarità
+
+
+ Studi di comparabilità soltanto in caso di              Studi di comparabilità approfonditi con il
+ modifiche del processo di produzione durante            medicinale di riferimento
+ lo sviluppo (per esempio, produzione di lotti più
+ grandi per gli studi clinici)
+
+
+ Dati non clinici completi (farmacologia                 Quantitativo di dati non clinici determinato
+ e tossicologia)                                         dall'esito degli studi sulla qualità
+
+
+ Studi clinici convenzionali per dimostrare              Studi clinici comparativi per escludere differenze
+ l'efficacia e la sicurezza in tutte le indicazioni      clinicamente significative
+ terapeutiche richieste
+
+
+ Studi clinici disegnati principalmente per              Studi clinici disegnati principalmente per
+ un confronto con placebo o con lo standard              dimostrare l'equivalenza clinica con il medicinale
+ terapeutico utilizzando endpoint primari (per           di riferimento utilizzando endpoint sensibili in una
+ esempio, esito nel lungo termine, mortalità,            popolazione in cui sia possibile rilevare differenze
+ danno strutturale) e una popolazione di pazienti        di effetti clinici correlate al medicinale
+ rilevante per dimostrare il beneficio
+
+
+ Rapporto beneficio/rischio favorevole stabilito         Rapporto beneficio/rischio favorevole basato sulla
+ perlopiù sulla base di studi di sicurezza ed            dimostrazione della biosimilarità (utilizzando studi
+ efficacia nella popolazione interessata                 di comparabilità)
+
+
+
+
+14
+Medesimi standard di qualità farmaceutica per            Studi di comparabilità: il caposaldo dello
+tutti i medicinali                                       sviluppo dei medicinali biosimilari
+
+Le ditte che sviluppano i medicinali nell’UE,            Lo sviluppo dei medicinali biosimilari si basa in larga
+compresi i medicinali biosimilari, devono                misura su “studi di comparabilità” per stabilire la
+dimostrare, con un grande volume di dati, che il         similarità con il medicinale di riferimento. Ciò implica
+medicinale è prodotto in conformità con gli standard     un accurato confronto diretto del medicinale
+concordati e che è adatto per l’uso clinico proposto     biosimilare con il medicinale di riferimento (figura 5).
+(la cosiddetta “qualità farmaceutica”).
+                                                         La comparabilità è concepita come un processo
+Gli studi effettuati per dimostrare la qualità           graduale definito in modo specifico per ciascun
+farmaceutica devono fornire indicazioni dettagliate      prodotto (figura 5); le conoscenze tratte dagli studi
+relative a:                                              iniziali di comparabilità della qualità1 (stadio 1)
+                                                         sono usate per determinare l’entità e il tipo di studi
+ caratterizzazione strutturale e altre proprietà       non clinici (stadio 2) e clinici2 (stadio 3) richiesti
+   fisico-chimiche;                                      nella successiva fase di sviluppo, sempre allo scopo
+                                                         di escludere differenze a livello di effetti clinici tra il
+ purezza (le tracce di residui derivanti dal           medicinale biosimilare e il medicinale di riferimento.
+   processo di produzione devono essere
+   monitorate e non devono superare i livelli di
+   accettabilità);                                          La comparabilità è un principio
+                                                            scientifico consolidato nell’ambito
+ attività biologica;                                      delle scienze regolatorie:
+                                                            approfonditi studi comparativi sugli
+ eccipienti e materie prime;                              aspetti di qualità dimostrano che le
+                                                            proprietà fisico-chimiche e l’attività
+ dosaggio e formulazione;
+                                                            biologica sono molto simili.
+ controllo del processo di produzione (per
+   garantire che il principio attivo e il prodotto
+   finito siano conformi agli intervalli di                 Gli studi comparativi clinici e non
+   accettabilità definiti per le specifiche tecniche);      clinici presentati a sostegno della
+                                                            domanda di autorizzazione di
+ stabilità del principio attivo e del prodotto            un medicinale biosimilare sono
+   finito per la durata del periodo di validità             finalizzati ad escludere l’esistenza di
+   del medicinale in determinate condizioni di
+                                                            differenze che possano alterare la
+   conservazione.
+                                                            sicurezza e l’efficacia del medicinale.
+
+
+
+
+15
+Stadio 1 - Studi comparativi sulla qualità                                (o l'inibizione) di, bersagli fisiologici e gli effetti
+                                                                          fisiologici immediati nelle cellule. Gli studi
+Gli studi in vitro mettono a confronto la struttura                       farmacodinamici in vivo (in modelli animali) sono
+proteica e la funzione biologica utilizzando tecniche                     condotti soltanto quando non esistono modelli
+sensibili capaci di individuare differenze minime di                      in vitro appropriati. Gli studi tossicologici in vivo sono
+rilevanza clinica tra il medicinale biosimilare e quello                  richiesti solo in casi specifici, per esempio quando il
+di riferimento. Questi studi sono nettamente più                          medicinale biosimilare è prodotto in un nuovo tipo
+sensibili nell’individuare eventuali differenze rispetto                  di cellula od organismo, o quando la formulazione
+agli studi clinici, poiché non condizionati dalla                         comprende nuovi eccipienti non usati in precedenza.
+variabilità dei soggetti che partecipano a questi
+ultimi. Ogni differenza che possa alterare la sicurezza
+clinica, l’efficacia o l’immunogenicità deve essere                       Stadio 3 - Studi clinici comparativi
+esaminata ulteriormente (per esempio, nell’ambito di
+studi comparativi non clinici o clinici, stadio 2 e 3).                   Lo scopo degli studi nell’uomo non è dimostrare la
+                                                                          sicurezza e l’efficacia nei pazienti, poiché queste
+                                                                          sono già state dimostrate per il medicinale di
+Stadio 2 - Studi non clinici comparativi                                  riferimento. Gli studi clinici sono progettati per
+                                                                          confermare la biosimilarità e per risolvere eventuali
+Questi studi comprendono studi farmacodinamici                            problematiche residue dai precedenti studi analitici
+in vitro che analizzano il legame ai, e l'attivazione                     o funzionali.
+
+
+
+
+     Figura 5. Lo sviluppo dei medicinali biosimilari è comparativo e procede in maniera graduale
+                                                Stadio 3
+
+
+
+
+                                                           Studi clinici comparativi
+                                                            Studi farmacocinetici/farmacodinamici
+                                                            Efficacia + sicurezza + immunogenicità
+                                     Stadio 2
+
+
+
+
+                                                  Studi non clinici comparativi
+                                                   Farmacodinamici
+                                                   Tossicologici
+                          Stadio 1
+
+
+
+
+                                     Studi comparativi sulla qualità
+                                      Analitici: proprietà fisiche + chimiche
+                                      Funzionali: attività biologica/farmacologica
+
+
+
+
+Medicinale di riferimento                                                                                Medicinale biosimilare
+
+
+
+
+16
+   L’autorizzazione dei medicinali                      ottenuti attraverso biotecnologie3,4,5. Succede
+   biosimilari si basa sulle conoscenze                 spesso che le ditte produttrici di medicinali biologici
+   scientifiche di sicurezza ed efficacia               adeguino o migliorino il processo di produzione
+   del medicinale di riferimento                        più volte nell’arco della vita commerciale di un
+   acquisite nel corso della pratica                    medicinale (per esempio, incrementando la scala
+                                                        di produzione). Il confronto tra lotti prima e dopo
+   clinica, quindi sono necessari meno
+                                                        una modifica di produzione serve a garantire
+   dati clinici.
+                                                        omogeneità, affinché non vi siano ripercussioni sulla
+                                                        sicurezza o sull’efficacia.
+
+   Da un punto di vista scientifico                     Ogni modifica al processo di produzione deve
+   e regolatorio, non è necessario                      sempre essere approvata dalle autorità regolatorie.
+   ripetere l’intero programma di                       L’entità degli studi di comparabilità richiesti
+   sviluppo clinico del medicinale                      dopo una modifica del processo di produzione di
+   di riferimento. Ciò significa che                    un medicinale biologico dipenderà dall’impatto
+                                                        previsto sulla qualità, la sicurezza e l’efficacia
+   i pazienti e i volontari sani non
+                                                        del medicinale. Molto spesso sono sufficienti dati
+   saranno sottoposti a studi clinici di
+                                                        analitici e funzionali e non è necessario effettuare
+   cui non vi sia la necessità.                         studi clinici per dimostrare la sicurezza e l’efficacia
+                                                        (tabella 5, scenario 1 e 2). Studi clinici sono
+                                                        richiesti soltanto se si prevede un impatto sulla
+Comparabilità: un principio scientifico                 sicurezza e sull’efficacia (scenario 3).
+regolarmente utilizzato quando vengono
+introdotte modifiche nella produzione dei
+medicinali in commercio
+
+La comparabilità non è un nuovo concetto
+regolatorio, ma un principio scientifico consolidato
+utilizzato da decenni nella produzione dei medicinali
+
+
+   Tabella 5. S
+               tudi di comparabilità necessari in seguito a modifiche del processo di produzione di un
+                medicinale ottenuto tramite biotecnologie
+
+
+ Tipo di modifica introdotta          Effetto atteso                       Studi di comparabilità
+ nel processo di produzione                                                necessari
+
+
+ 1. V
+     ariazione minima                Non compromette la qualità           Un numero limitato di studi
+    (per esempio, aggiunta            farmaceutica del medicinale          fisico-chimici per il confronto dei
+    di un test più sensibile          (nessun effetto sulle specifiche     lotti prima e dopo la variazione
+    per caratterizzare il             del medicinale)
+    principio attivo)
+
+
+ 2. V
+     ariazione significativa         Può incidere sulle caratteristiche   Studi fisico-chimici e funzionali
+    (per esempio, modifiche del       o sulle specifiche del medicinale,   approfonditi in vitro
+    sistema cellulare usato per       ma non si prevedono effetti
+    produrre il principio attivo)     sulla sicurezza o l'efficacia
+
+
+ 3. V
+     ariazione considerevole         Può compromettere la sicurezza       Studi fisico-chimici e funzionali
+    (per esempio, alcune              o l'efficacia                        approfonditi in vitro
+    modifiche nella                                                        accompagnati, se necessario,
+    formulazione del medicinale)                                           da studi non clinici e clinici
+
+
+
+17
+     La maggioranza dei medicinali                       lo scopo è escludere potenziali differenze
+     biologici in commercio più                            relative al medicinale che potrebbero
+     diffusamente utilizzati ha subito                     comprometterne la farmacocinetica
+     modifiche al processo di produzione,                  (PK), l’efficacia o la sicurezza, compresa
+     e queste spesso risultano in                          l’immunogenicità.
+
+     differenze minime rispetto alla
+                                                         Gli studi farmacocinetici devono essere
+     versione autorizzata originariamente
+                                                           condotti in una popolazione omogenea
+     o alla versione usata negli studi                     e sensibile (volontari sani o pazienti) allo
+     clinici presentati per richiedere                     scopo di individuare possibili differenze tra il
+     l’autorizzazione.                                     medicinale biosimilare e il suo medicinale di
+                                                           riferimento. È possibile selezionare volontari
+                                                           sani se rappresentano la popolazione più adatta
+     Grazie alla vasta esperienza                          per rilevare tali differenze e se la tossicità del
+     acquisita, le autorità regolatorie                    medicinale non è motivo di preoccupazione.
+     sono in grado di concludere che
+     tali differenze non influenzano la                  Per confrontare gli effetti farmacologici è necessa-
+     qualità, la sicurezza e l’efficacia del               rio selezionare un endpoint sensibile che consenta
+                                                           di individuare differenze specifiche per il prodotto.
+     medicinale.
+                                                         Endpoint che misurano l’attività
+Gli studi comparativi vengono progettati per               farmacodinamica (“endpoint PD”) possono
+confermare la biosimilarità e gli effetti clinici          essere utilizzati se disponibili e se rilevanti
+                                                           per l’effetto clinico. In molti contesti questi
+Il confronto tra il medicinale biosimilare e il            endpoint sono più sensibili degli esiti clinici per
+medicinale di riferimento richiede studi di                rilevare potenziali differenze tra un medicinale
+comparabilità approfonditi per valutare il possibile       biosimilare e il medicinale di riferimento.
+impatto sulla sicurezza e sull’efficacia. Questo           Solitamente gli endpoint PD sono basati su test
+approccio è equivalente a quello utilizzato quando         di laboratorio. Ecco alcuni esempi:
+si introducono modifiche importanti al processo
+di produzione di un medicinale ottenuto tramite                velocità di infusione di glucosio in uno
+biotecnologie (scenario 3 nella tabella 5).                       studio effettuato con glucose clamp per le
+                                                                  insuline biosimilari (anziché misurazioni
+                                                                  dell’HbA1c o delle conseguenze a lungo
+     Non è necessario che gli studi clinici                       termine del diabete)
+     per i medicinali biosimilari includano
+     tutti quelli registrativi condotti con                    conta assoluta dei neutrofili per medicinali
+     il medicinale di riferimento per                             biosimilari del fattore stimolante le
+     dimostrarne la sicurezza e l’efficacia                       colonie dei granulociti (anziché numero di
+                                                                  infezioni gravi)
+     nell’uomo.
+                                                               numero di oociti ottenuti durante
+                                                                  fertilizzazione in vitro per medicinali
+     Gli studi clinici comparativi vengono                        biosimilari dell’ormone follicolo-stimolante
+     pianificati con lo scopo specifico di                        (anziché gravidanze o bambini nati vivi)
+     escludere differenze clinicamente
+     rilevanti in termini di sicurezza o di              In assenza di endpoint PD adeguati,
+     efficacia tra il medicinale biosimilare               generalmente è richiesto uno studio dell’efficacia
+                                                           clinica che metta a confronto il medicinale
+     e il medicinale di riferimento, oltre
+                                                           biosimilare con il rispettivo medicinale di
+     che per confermare la biosimilarità.
+                                                           riferimento. Questo studio dovrebbe avere
+Esistono alcuni aspetti chiave che devono essere           una adeguata potenza statistica, essere
+considerati nel disegno di studi clinici comparativi:      randomizzato, a gruppi paralleli, preferibilmente
+
+
+18
+       in doppio cieco, e dovrebbe utilizzare endpoint             hanno rilevanza clinica. I principi utilizzati per
+       di efficacia. Tali endpoint dovrebbero idealmente           selezionare i margini di equivalenza non sono
+       misurare l’attività farmacologica del medicinale            limitati ai soli studi condotti con medicinali
+       ed essere meno influenzati da fattori dipendenti            biosimilari, ma sono solitamente utilizzati negli
+       dai pazienti o dalla malattia.                              studi clinici condotti per confrontare alternative
+                                                                   terapeutiche o per paragonare il medesimo
+     Per l’endpoint primario di efficacia devono essere          medicinale prima e dopo l’introduzione di
+       utilizzati margini di equivalenza adeguati. Tali            modifiche del processo di produzione che
+       margini sono stabiliti sulla base di conoscenze             potrebbero avere un effetto clinico3.
+       relative all’efficacia del medicinale di riferimento,
+       e sulla base di una valutazione clinica. I margini       Come per ogni altro studio clinico, devono
+       di equivalenza sono definiti specificamente per             inoltre essere soddisfatti i requisiti di legge (per
+       l’indicazione studiata e dipendono dall’endpoint            esempio, buona pratica clinica).
+       selezionato. Devono rappresentare la differenza
+       massima di efficacia che non abbia effetti              Il numero di studi clinici necessari per
+       rilevanti nella pratica clinica; eventuali differenze   l’autorizzazione dipende da vari fattori, tra cui quelli
+       di trattamento comprese in questo intervallo            elencati nella tabella 6.
+       sarebbero pertanto accettabili perché non
+
+
+       Tabella 6. F
+                   attori che influenzano il numero e il tipo di studi clinici da condurre per
+                     ottenere l'autorizzazione
+
+     Fattore determinante                                      Motivo della diversa quantità/tipo di dati
+
+     Complessità della molecola e dati di comparabilità        Per le molecole più semplici con meccanismo
+     disponibili                                               d'azione consolidato (per esempio, filgrastim) e per
+                                                               le quali sono disponibili dati solidi derivanti da studi
+                                                               comparativi sulla qualità, può essere sufficiente
+                                                               confrontare l'effetto del medicinale biosimilare
+                                                               e di riferimento attraverso studi farmacocinetici
+                                                               e farmacodinamici condotti su volontari sani.
+
+                                                               Per le molecole più complesse (per esempio, an-
+                                                               ticorpi monoclonali), anche quando sono forniti
+                                                               dati solidi ottenuti da studi di qualità e in vitro,
+                                                               solitamente è richiesto uno studio comparativo su
+                                                               pazienti utilizzando un endpoint di efficacia clinica
+                                                               convenzionale.
+
+     Disponibilità di un endpoint PD correlato                 In genere non sono necessari endpoint di efficacia
+     all'efficacia                                             clinica convenzionali se l'endpoint PD è correlato
+                                                               al beneficio clinico.
+
+     Problemi di sicurezza con il medicinale di                Dati sulla sicurezza del medicinale vengono raccolti
+     riferimento o con la classe farmacologica                 per tutta la durata dello sviluppo clinico, inclusi gli
+                                                               studi farmacocinetici e farmacodinamici. Il quanti-
+                                                               tativo di dati dipende normalmente dal tipo e dalla
+                                                               severità del profilo di sicurezza individuato per il
+                                                               medicinale di riferimento. In linea di massima, se
+                                                               i dati di comparabilità funzionale, analitica, far-
+                                                               macocinetica, farmacodinamica e di efficacia sono
+                                                               solidi, si prevede che le reazioni avverse dovute
+                                                               all'azione farmacologica si manifestino con una fre-
+                                                               quenza analoga con il medicinale biosimilare e con
+                                                               il medicinale di riferimento.
+
+                                                                                                                        19
+ Fattore determinante                                     Motivo della diversa quantità/tipo di dati
+
+ Potenziale di immunogenicità                            Gli studi analitici rappresentano il primo passo
+                                                         nella valutazione del potenziale di immunogenicità,
+                                                         a integrazione dei quali solitamente sono richiesti
+                                                         dati clinici sull'immunogenicità. Gli studi animali
+                                                         hanno validità limitata nel prevedere la risposta
+                                                         immunitaria nell'uomo.
+
+ Possibilità di estrapolazione ad altre indicazioni       Le indicazioni del medicinale di riferimento
+                                                          possono essere autorizzate per il medicinale
+                                                          biosimilare in assenza di dati clinici specifici
+                                                          generati con il medicinale biosimilare
+                                                          ("estrapolazione delle indicazioni"). Ciò è possibile
+                                                          se i dati scientifici disponibili ottenuti attraverso
+                                                          gli studi di comparabilità stabiliscono la
+                                                          biosimilarità e sono in grado di fornire indicazioni
+                                                          relative agli aspetti specifici dell'indicazione
+                                                         "estrapolata" (per esempio, modalità d'azione,
+                                                          aspetti potenzialmente unici concernenti la
+                                                          sicurezza o l'immunogenicità).
+
+                                                         L'estrapolazione dei dati ad altre indicazioni
+                                                         è sempre corroborata da solidi studi fisico-
+                                                         chimici e in vitro che consentano di valutare tutti
+                                                         i possibili meccanismi d'azione.
+
+
+
+
+Immunogenicità                                           L’immunogenicità non rappresenta, di per
+                                                         sé, un aspetto critico dal punto di vista della
+Nel caso dei medicinali biologici l’immunogenicità       sicurezza
+viene sempre studiata6,7, vista la capacità intrinseca
+delle proteine e di altri medicinali biologici di        Reazioni gravi dovute a un’aumentata risposta
+provocare una risposta immunitaria indesiderata.         immunitaria sono estremamente rare e molto
+In rari casi, quest’ultima potrebbe causare una          spesso una risposta immunitaria contro un
+reazione avversa grave (per esempio, anafilassi          medicinale biologico non ha conseguenze cliniche
+o reazioni di ipersensibilità ritardata) o ridurre       (per esempio, la formazione di anticorpi antifarmaco
+l’efficacia del medicinale.                              potrebbe essere un fenomeno transitorio).
+
+
+
+Considerazioni fondamentali sulla potenziale             La natura delle reazioni immunitarie dipende
+immunogenicità dei medicinali biologici                  da molti fattori
+
+Benché l’immunogenicità possa essere un fattore          L’immunogenicità potrebbe essere influenzata
+di potenziale preoccupazione per tutti i medicinali      dalle caratteristiche del medicinale (per esempio,
+biologici, occorre fare una serie di considerazioni      in caso di conservazione o trasporto non corretti
+importanti:                                              del medicinale potrebbero verificarsi alterazioni
+                                                         della struttura della proteina, oppure le proteine
+                                                         potrebbero formare aggregati), ma anche da
+                                                         fattori correlati al tipo di trattamento (per esempio,
+                                                         il rischio potrebbe variare a seconda che il
+                                                         medicinale sia somministrato per via sottocutanea
+
+
+
+20
+o endovenosa, o nell'ambito di un regime                 Questi studi esaminano sia le risposte immunitarie
+terapeutico continuo o intermittente) e al paziente      a breve termine (per esempio, reazioni correlate con
+o alla malattia (per esempio, età, profilo genetico      l’infusione) sia quelle a lungo termine (per esempio,
+e immunitario o terapie concomitanti).                   risposte ritardate dovute a una reazione immunitaria
+                                                         che si sviluppa nel tempo).
+
+Lo sviluppo di danni da immunogenicità in                I dati relativi all’immunogenicità richiesti per
+seguito a modifiche del processo di produzione           l’autorizzazione comprendono incidenza, titolo
+o al passaggio ad un altro medicinale                    e persistenza degli anticorpi contro il medicinale
+è improbabile                                            biologico, saggi di neutralizzazione (perché gli
+                                                         anticorpi neutralizzanti possono ridurre l’effetto
+Molti medicinali biologici sono usati per la gestione    del medicinale), valutazione dell’impatto clinico
+a lungo termine di condizioni croniche e, pertanto,      e misure per la gestione del potenziale rischio di
+nel corso del tempo il paziente potrebbe assumere        immunogenicità (per esempio, monitoraggio speciale
+medicinali biologici che presentano lievi differenze.    delle reazioni avverse immuno-mediate o trattamento
+                                                         concomitante per mitigare le reazioni di infusione).
+L’esperienza dimostra che l’insorgenza di reazioni
+immunitarie dannose in seguito a una modifica            In generale, la quantità e il tipo di dati dipendono
+del processo di produzione di un medicinale              da vari fattori, tra cui:
+biologico è improbabile, poiché gli studi di
+comparabilità dimostrano che il lotto ottenuto con        il tipo di medicinale biologico e l’uso proposto;
+il nuovo processo ha la stessa qualità ed è privo
+di impurezze o aggregati capaci di indurre una            le caratteristiche del medicinale: la grande
+risposta immunitaria8.                                      maggioranza degli studi di immunogenicità
+                                                            esamina in che modo la risposta immunitaria
+Inoltre, non vi è ragione di pensare che si sviluppi        può essere influenzata da differenze dovute al
+una immunogenicità nociva in seguito al passaggio           medicinale. Questi includono studi sulle variazioni
+tra medicinali biologici altamente simili8.                 della struttura o variabilità minima nella
+                                                            proteina (microeterogeneità), o sulle modalità
+                                                            di aggregazione proteica che si potrebbero
+L’immunogenicità è sempre monitorata dopo                   verificare a causa di componenti derivati dalla
+l’immissione in commercio                                   formulazione o dal confezionamento;
+
+L’immunogenicità dei medicinali biologici è sempre        conoscenze precedenti sulla immunogenicità:
+monitorata dalle autorità regolatorie una volta             per i medicinali biologici con un basso profilo
+che il medicinale è immesso in commercio. Ciò               di immunogenicità (per esempio, filgrastim),
+è particolarmente importante per venire a conoscenza        solitamente i pazienti vengono testati
+di rare reazioni immunitarie che possono essere             frequentemente per la presenza di anticorpi
+scoperte soltanto dopo un lungo periodo di                  all’inizio e alla fine dello studio clinico, con
+monitoraggio in un numero elevato di pazienti.              un periodo di follow-up più breve e misure di
+                                                            farmacovigilanza di routine per la gestione
+                                                            di potenziali rischi. Nei casi in cui siano state
+Dati di immunogenicità necessari per                        osservate risposte immunitarie clinicamente
+l’autorizzazione di un medicinale biosimilare               significative (per esempio, epoetine), i test
+                                                            di immunogenicità saranno più frequenti,
+Per i medicinali biologici sono solitamente necessari       il periodo di follow-up dei pazienti più
+studi clinici di immunogenicità. Nel caso degli             lungo e associato a un intenso monitoraggio
+anticorpi monoclonali tali studi sono sempre richiesti      clinico, e potranno essere richiesti specifici
+in quanto è più difficile prevedere l’incidenza             studi post-autorizzazione.
+dell’immunogenicità indesiderata, le caratteristiche
+della risposta immunitaria o le conseguenze cliniche.
+
+
+
+
+21
+Estrapolazione                                            Criteri per l’estrapolazione
+
+Se un medicinale biosimilare è altamente simile           È necessario fare alcune importanti considerazioni
+a un medicinale di riferimento e possiede un              prima di autorizzare un’indicazione per un
+analogo profilo di sicurezza ed efficacia in una          medicinale biosimilare sulla base di dati di sicurezza
+indicazione terapeutica, i dati di sicurezza              ed efficacia estrapolati, tra cui:
+ed efficacia possono essere estrapolati ad
+altre indicazioni autorizzate per il medicinale
+di riferimento. Ciò significa che, per certe              Meccanismo d’azione
+indicazioni, è sufficiente effettuare un numero
+più limitato di studi clinici, o non e' necessario        Il meccanismo d’azione del principio attivo dovrebbe
+alcuno studio clinico con il medicinale biosimilare.      essere mediato dallo stesso recettore (o recettori)
+L’estrapolazione dei dati ad altre indicazioni            sia nell’indicazione iniziale che in quella estrapolata.
+è sempre supportata da evidenza scientifica
+generata nell’ambito di robusti studi di                  Se il meccanismo d’azione del principio attivo
+comparabilità (di qualità, non clinici e clinici).        è complesso e include vari recettori o siti di legame
+                                                          (come spesso accade con gli anticorpi monoclonali),
+L’estrapolazione è un principio scientifico               può essere difficile stabilire il contributo di ciascun
+consolidato utilizzato da molti anni9, per esempio        recettore o sito di legame ad ogni indicazione.
+ogni volta che vengono introdotte modifiche               In questo caso, per dimostrare che il medicinale
+significative del processo di produzione di un            biosimilare e quello di riferimento si comporteranno
+medicinale biologico con varie indicazioni (per           in maniera simile nell’indicazione estrapolata saranno
+esempio, nuovo sito di produzione o sviluppo              necessari studi aggiuntivi (non clinici o clinici).
+di nuove formulazioni). L’effetto potenziale di
+queste modifiche sugli effetti clinici del medicinale
+biologico è valutato attentamente mediante studi di       Studio in una popolazione rilevante
+comparabilità (principalmente di qualità e in vitro).
+Se sono necessari studi clinici, questi vengono           Studi di comparabilità approfonditi devono
+condotti in una indicazione terapeutica pertinente        dimostrare che il medicinale biosimilare
+e sulla base di tutti questi dati di solito è possibile   è altamente simile al medicinale di riferimento
+l’estrapolazione ad altre indicazioni.                    (tramite dati riguardanti la sicurezza, l’efficacia
+                                                          e l’immunogenicità) per un’indicazione chiave in una
+                                                          popolazione che permetta di individuare potenziali
+     L’estrapolazione non è un nuovo                      differenze negli effetti clinici.
+     concetto ma un principio scientifico
+     consolidato, usato abitualmente
+     quando sono introdotte importanti                    Estrapolazione in contesti clinici diversi
+     modifiche nel processo di
+                                                          I dati provenienti da una determinata indicazione
+     produzione dei medicinali biologici
+                                                          (per esempio, artrite reumatoide) possono non
+     con varie indicazioni.
+                                                          essere direttamente applicabili, in termini di
+                                                          sicurezza o efficacia, a un’indicazione che rientra
+                                                          in un altro ambito terapeutico, in cui le modalità
+     Nella maggior parte dei casi, le                     d’azione, la posologia o la farmacocinetica possono
+     autorità regolatorie approvano                       essere diverse (per esempio, oncologia). In questo
+     le modifiche del processo di                         caso possono essere necessari ulteriori studi.
+     produzione sulla base di studi di
+     comparabilità, e gli studi clinici
+     non vengono ripetuti per tutte le
+     indicazioni.
+
+
+
+
+22
+Estrapolazione di dati sulla sicurezza
+                                                        I medici possono prescrivere
+I dati sulla sicurezza possono essere estrapolati       i medicinali biologici (compresi
+soltanto dopo che è stato stabilito un profilo          i medicinali biosimilari) con fiducia
+di sicurezza comparabile tra il medicinale              per tutte le indicazioni autorizzate,
+di riferimento e il medicinale biosimilare in           perché tutte le indicazioni di un
+un’indicazione terapeutica. Se la comparabilità
+                                                        medicinale sono autorizzate sulla
+è dimostrata a livello strutturale, funzionale,
+                                                        base di prove scientifiche.
+farmacocinetico e farmacodinamico, e l’efficacia
+è comparabile, si può prevedere che le reazioni
+avverse dovute all’azione farmacologica del
+medicinale biosimilare siano le stesse e avvengano
+con frequenze simili.
+
+
+
+Estrapolazione di dati relativi
+all’immunogenicità
+
+L’estrapolazione dei dati relativi all’immunogenicità
+non è automatica, ma deve sempre essere
+giustificata perché l’immunogenicità non
+è determinata soltanto dalle caratteristiche del
+medicinale. Devono essere considerati anche fattori
+concernenti i pazienti (età, condizioni immunitarie),
+la patologia (comorbilità, trattamenti concomitanti)
+o correlati al trattamento (via di somministrazione,
+durata dell’esposizione).
+
+
+
+   I criteri scientifici per
+   l’estrapolazione dei dati di efficacia
+   e di sicurezza si basano su oltre
+   10 anni di esperienza nell’uso
+   sicuro ed efficace dei medicinali
+   biosimilari nell’UE.
+
+
+   L’estrapolazione si basa anche sulla
+   vasta esperienza delle autorità
+   regolatorie nella valutazione delle
+   modifiche apportate al processo di
+   produzione dei medicinali biologici,
+   molto spesso senza necessità
+   di ripetere gli studi clinici in
+   tutte le indicazioni.
+
+
+
+
+23
+Sicurezza dei medicinali biosimilari
+
+Considerazioni generali sulla                              Medesimo monitoraggio della sicurezza per
+sicurezza dei medicinali biosimilari                       tutti i medicinali biologici
+
+Dall’introduzione del primo medicinale biosimilare         Il monitoraggio della sicurezza dei medicinali
+nella pratica clinica nel 2006, un numero crescente        biosimilari segue le stesse norme che si applicano
+di medicinali biosimilari è stato autorizzato              a tutti i medicinali biologici10. Non esistono norme
+e utilizzato in piena sicurezza nell’UE.                   specifiche riservate ai medicinali biosimilari.
+
+Se si escludono le reazioni di natura immunitaria,
+la maggior parte delle reazioni avverse (Adverse           Un piano per la gestione dei rischi sempre
+Drug Reaction, ADR) possono essere previste                in vigore
+in base all’azione farmacologica e si verificano
+sia con il medicinale di riferimento che con il            Le ditte che richiedono l’autorizzazione all’immissione
+medicinale biosimilare (per esempio, elevati livelli di    in commercio nell’UE devono presentare un piano di
+emoglobina con epoetine). Degli oltre 50 medicinali        gestione del rischio (Risk Management Plan, RMP)
+biosimilari autorizzati finora nell’UE, nessuno è stato    per ogni nuovo medicinale, compresi i medicinali
+ritirato o sospeso per ragioni di sicurezza o efficacia.   biologici. Questo piano, che è specifico per ciascun
+                                                           medicinale, comprende un piano di farmacovigilanza
+                                                           e misure di riduzione del rischio atte a individuare,
+     Negli ultimi 10 anni, il sistema UE                   caratterizzare e ridurre al minimo i principali rischi di
+     di monitoraggio della sicurezza                       un medicinale. Il RMP di un medicinale biosimilare si
+     non ha individuato differenze                         basa sulle conoscenze e sull’esperienza acquisite con
+     rilevanti in termini di natura, gravità               il medicinale di riferimento.
+     o frequenza degli effetti avversi tra
+                                                           Per tutti i medicinali autorizzati nell’UE, oltre alle
+     i medicinali biosimilari e i rispettivi
+                                                           condizioni d’uso specificate nelle informazioni sul
+     medicinali di riferimento.
+                                                           prodotto, per gestire un rischio specifico possono
+                                                           essere necessarie misure aggiuntive (per esempio,
+                                                           opuscoli informativi, schede di allerta per il paziente
+Monitoraggio della sicurezza                               o l’inclusione di pazienti nei registri). Quando
+di tutti i medicinali biologici,                           si applicano misure aggiuntive al medicinale di
+compresi i medicinali biosimilari                          riferimento (per esempio, materiale informativo),
+                                                           queste devono essere prese in considerazione
+                                                           anche per il medicinale biosimilare.
+Un solido quadro regolatorio a garanzia della
+sicurezza dei pazienti
+                                                           Studi sulla sicurezza dopo l’immissione in
+L’UE si è dotata di un sistema consolidato per             commercio
+il monitoraggio, la segnalazione, la valutazione
+e la prevenzione delle reazioni avverse per tutti          Gli studi post-autorizzativi permettono di monitorare
+i medicinali, compresi quelli biologici. Le autorità       i rischi noti e consentono inoltre di rilevare reazioni
+preposte valutano continuamente il rapporto                avverse rare che si verificano soltanto quando
+beneficio/rischio di tutti i medicinali e intraprendono    un elevato numero di pazienti viene trattato con
+le necessarie azioni regolatorie (per esempio,             il medicinale per un lungo periodo. Per questo
+introduzione di nuove avvertenze nelle informazioni        motivo, al momento dell’autorizzazione, le autorità
+sul prodotto o limitazioni d’uso) per tutelare la          regolatorie possono imporre alla ditta l’obbligo
+salute pubblica.                                           di effettuare uno studio sulla sicurezza post-
+                                                           autorizzativo (Post-Authorization Safety Study,
+                                                           PASS), che obbliga la ditta anche a registrare lo
+
+
+24
+studio nel registro EU PAS, direttamente accessibile         Il triangolo nero è usato per contraddistinguere
+al pubblico: http://www.encepp.eu/encepp_studies/            i medicinali sottoposti a monitoraggio addizionale.
+indexRegister.shtml.                                         Questo simbolo è riportato nell’RCP e sul foglio
+                                                             illustrativo insieme alla dicitura:
+I criteri utilizzati per stabilire se è necessario effet-
+tuare uno studio sulla sicurezza post-autorizzativo          “Medicinale sottoposto a monitoraggio addizionale”
+sono gli stessi per tutti i medicinali, compresi i me-
+dicinali biosimilari e i rispettivi medicinali di riferi-    Il monitoraggio addizionale incoraggia operatori
+mento. Se è richiesto un PASS per un medicinale di           sanitari e pazienti a riferire eventuali reazioni
+riferimento, solitamente lo studio è richiesto anche         avverse sospette ai nuovi medicinali. Ciò permette
+per il medicinale biosimilare.                               di individuare e di analizzare prontamente nuove
+                                                             informazioni sui medicinali che si aggiungono
+                                                             ai dati raccolti nell’ambito degli studi clinici.
+Raccolta di segnalazioni spontanee di reazioni               Se un medicinale biologico (o biosimilare)
+avverse e presentazione di PSUR                              è contrassegnato da un triangolo nero, ciò non
+                                                             significa necessariamente che siano emersi nuovi
+Come per tutti i medicinali, le ditte che commercia-         problemi in merito alla sua sicurezza.
+lizzano medicinali biosimilari devono raccogliere tutte
+le segnalazioni di sospette reazioni avverse e pre-
+sentare rapporti periodici di aggiornamento sulla            Monitoraggio degli eventi avversi a lungo
+sicurezza (Periodic Safety Update Report, PSUR) alle         termine o a lunga latenza
+autorità regolatorie. Le autorità regolatorie esamina-
+no tali rapporti al fine di identificare eventuali segnali   Il monitoraggio di sicurezza degli eventi a lungo
+che possano suggerire un possibile effetto indeside-         termine o a lunga latenza che viene condotto
+rato. In presenza di segnali sospetti, questi ultimi         per i medicinali biologici avviene nel rispetto
+sono valutati dai comitati scientifici dell’EMA, che         dei medesimi principi previsti per i medicinali
+stabiliranno l’eventuale necessità di un intervento.         contenenti piccole molecole.
+
+                                                             Tuttavia, può essere difficile individuare
+Monitoraggio addizionale e triangolo nero                    e caratterizzare le reazioni avverse a lungo
+                                                             termine dei medicinali biologici solo sulla base
+Tutti i nuovi medicinali sono sottoposti a rigorosi          di segnalazioni spontanee. Per questo motivo, in
+controlli dopo la loro immissione in commercio.              alcuni casi, potrebbero essere richiesti interventi
+I medicinali biologici approvati dopo il 1° gennaio          aggiuntivi di farmacovigilanza (come l’inclusione
+2011 sono soggetti a un cosiddetto “monitoraggio             dei pazienti nei registri).
+addizionale” e sono inclusi in un elenco di medicinali
+sotto “monitoraggio addizionale”. L’elenco comprende
+i medicinali autorizzati nell’UE che sono sottoposti         Tracciabilità: l’importanza di
+a controlli particolarmente rigorosi da parte delle          identificare i medicinali biologici
+autorità regolatorie, per esempio perché il principio        in base alla denominazione
+attivo viene messo in commercio per la prima volta           commerciale e al numero di lotto
+o perché i dati sul suo impiego a lungo termine sono
+ancora esigui. Questi medicinali sono strettamente           Un requisito importante per il monitoraggio
+monitorati nei primi anni successivi all’autorizzazione.     della sicurezza di tutti i medicinali biologici
+                                                             è rappresentato dall’obbligo di tracciabilità dei
+Cosa significa                                               medicinali e dei lotti durante l’uso clinico e a
+                                                             tutti i livelli della catena di distribuzione10. Ciò
+il triangolo nero?                                           comprende il periodo tra il rilascio del medicinale
+                                                             da parte del produttore, l’intero percorso lungo la
+                                                             catena di distribuzione, fino al momento in cui il
+                                                             medicinale è somministrato al paziente.
+
+
+
+
+25
+In conformità con la legislazione dell’UE, ogni       clinica. I medicinali biologici sono autorizzati
+medicinale deve avere una denominazione               sulla base di un profilo di sicurezza soddisfacente
+commerciale o marchio oltre al nome del               e devono essere utilizzati in conformità alle
+principio attivo (ossia la denominazione comune       raccomandazioni contenute nel riassunto delle
+internazionale, o DCI, che è assegnata dall’OMS).     caratteristiche del prodotto (RCP) e nel foglio
+                                                      illustrativo. Quando viene individuata una reazione
+Ai fini della loro identificazione e tracciabilità,   avversa sospetta per un medicinale biologico, gli
+i medicinali biologici nell’UE devono essere          operatori sanitari sono tenuti a segnalarla, avendo
+contrassegnati dalla denominazione commerciale        cura di specificare la denominazione commerciale
+e dal numero di lotto, il che è particolarmente       e il numero di lotto del medicinale. È importante
+importante quando sul mercato sono presenti           che gli operatori sanitari segnalino le reazioni
+più medicinali con la medesima DCI. Ciò               avverse sospette di un medicinale biosimilare
+consente, in linea con le prescrizioni dell’UE in     anche se la reazione è già menzionata nell’RCP del
+materia di segnalazione delle reazioni avverse,       medicinale di riferimento.
+di identificare correttamente il medicinale nel
+caso in cui emergano problemi di sicurezza (o di      Per i medicinali biologici, il nome commerciale,
+immunogenicità) correlati al medicinale stesso.       la DCI e il numero di lotto sono riportati sulla
+                                                      confezione. Nell’RCP è stata introdotta una nota che
+Gli operatori sanitari svolgono un ruolo              ricorda agli operatori sanitari l’obbligo di registrare
+fondamentale nel contribuire a definire il profilo    chiaramente il nome commerciale e il numero di
+di sicurezza di un medicinale durante la pratica      lotto nel fascicolo sanitario del paziente.
+
+
+
+In che modo gli operatori sanitari                       Nell’eventualità in cui
+possono contribuire a migliorare                            il medicinale biologico
+la farmacovigilanza dei medicinali                          sia distribuito tramite
+biologici:                                                  una farmacia territoriale,
+                                                            è necessario fornire al paziente
+                                                            il nome commerciale e il
+      È importante che gli operatori                      numero di lotto.
+       sanitari prendano nota della
+       denominazione commerciale
+       e del numero di lotto del                         Se è prescritto lo switch da
+       medicinale in tutte le                               un medicinale biologico a un
+       fasi, incluse dispensazione                          altro con il medesimo principio
+       e somministrazione ai pazienti.                      attivo, occorre registrare la
+                                                            denominazione commerciale
+                                                            e il numero di lotto di entrambi
+      I medici che prescrivono il                         i medicinali.
+        medicinale devono specificarne
+        la denominazione commerciale
+        nella ricetta medica.                            Per informazioni relative alle
+                                                            modalità di segnalazione delle
+                                                            reazioni avverse, gli operatori
+      Gli operatori sanitari devono                       sanitari devono rivolgersi alle
+       sincerarsi che, in caso di                           autorità regolatorie nazionali.
+       segnalazioni di reazioni
+       avverse sospette, siano
+       specificati il nome commerciale
+       e il numero di lotto del
+       medicinale, in conformità alla
+       prassi locale e alle disposizioni
+       di legge nazionali.
+
+26
+Dati compresi nelle informazioni prescrittive
+e nelle relazioni di valutazione dell’EMA per
+i medicinali biosimilari
+
+Informazioni prescrittive:                                 Informazioni concernenti la
+riassunto delle caratteristiche del                        biosimilarità: pubblicati nella
+prodotto (RCP)                                             relazione di valutazione
+
+Il riassunto delle caratteristiche del prodotto (RCP)      Per ciascun medicinale autorizzato tramite l’EMA,
+UE contiene informazioni e raccomandazioni per             compresi i medicinali biosimilari, l’Agenzia pubblica
+consentire agli operatori sanitari di prescrivere il       un insieme di documenti noti come relazione
+medicinale e dare indicazioni ai pazienti in merito al     pubblica europea di valutazione (European Public
+suo impiego.                                               Assessment Report, “EPAR”). Oltre alle informazioni
+                                                           sul prodotto dell’UE (RCP, etichettatura e foglio
+Nel caso dei medicinali biosimilari, il paragrafo 5.1      illustrativo), la documentazione EPAR contiene le
+(Proprietà farmacodinamiche) dell’RCP conterrà la          relazioni di valutazione scientifica del medicinale
+seguente dicitura:                                         elaborate all’epoca dell’autorizzazione e quelle
+                                                           stilate ogniqualvolta siano apportate importanti
+[Denominazione commerciale] è un medicinale                modifiche (per esempio, quando viene aggiunta una
+biosimilare.                                               nuova indicazione).
+Informazioni più dettagliate sono disponibili sul
+sito web dell’Agenzia europea per i medicinali:            Le relazioni di valutazione contengono informazioni
+http://www.ema.europa.eu/ema.                              dettagliate sulle modalità di sviluppo di ciascun
+                                                           medicinale biosimilare e sugli studi di comparabilità
+Nell’UE l’RCP di un medicinale biosimilare                 condotti per dimostrarne la biosimilarità, tra
+è conforme all’RCP del medicinale di riferimento.          cui informazioni sulla comparabilità analitica
+L’RCP del medicinale biosimilare riporta la                e funzionale, sulla farmacocinetica, sulla
+denominazione del principio attivo (la DCI) e non          comparabilità clinica e sull’immunogenicità.
+la denominazione commerciale del medicinale                Se pertinente, la relazione di valutazione
+di riferimento. Informazioni dettagliate sugli             comprende anche la giustificazione scientifica per
+studi effettuati con il medicinale biosimilare e la        l’estrapolazione dei dati.
+denominazione commerciale del medicinale di
+riferimento si trovano nella relazione di valutazione      Nell’aprile 2017 risultavano approvati per l’uso
+dell’EMA, disponibile sul sito web dell’Agenzia.           nell’UE oltre 50 medicinali biosimilari. Le rispettive
+                                                           relazioni di valutazione sono disponibili sul sito
+Un medicinale biosimilare può essere approvato             web dell’EMA, nella pagina web relativa a ciascun
+per alcune o per tutte le indicazioni autorizzate del      medicinale, alla voce “Assessment history”.
+medicinale di riferimento. Una ditta può decidere di
+non richiedere l’autorizzazione per tutte le indicazioni
+del medicinale di riferimento. Spetta agli operatori
+sanitari verificare che il medicinale biosimilare sia
+autorizzato per l’indicazione desiderata.
+
+Se una ditta non richiede l’autorizzazione per tutte
+le indicazioni del medicinale di riferimento, i dati di
+efficacia relativi alle indicazioni aggiuntive non sono
+inclusi nell’RCP del medicinale biosimilare, mentre
+sono menzionati i dati concernenti la sicurezza.
+
+
+
+
+27
+     Implicazioni della
+     disponibilità dei
+     medicinali biosimilari
+     Le ditte possono immettere sul mercato i medicinali
+     biosimilari autorizzati solo al termine del periodo di
+     protezione commerciale del medicinale di riferimento
+     (solitamente dopo 10 anni). In generale, si prevede
+     che i medicinali biosimilari siano immessi in commercio
+     ad un prezzo inferiore rispetto al medicinale di
+     riferimento. Essi dovrebbero quindi essere meno
+     costosi per i sistemi sanitari dell’UE, in parte grazie
+     ad un programma di sviluppo specifico che si basa
+     sulle conoscenze scientifiche acquisite con il medicinale
+     di riferimento e che consente di evitare di ripetere
+     studi non clinici e clinici. Un prezzo inferiore dei
+     medicinali biosimilari può anche essere dovuto alla
+     maggiore concorrenza sul mercato.
+
+     L’esperienza negli ultimi 10 anni11 suggerisce che
+     l’esistenza di medicinali biosimilari può offrire vantaggi
+     ai sistemi sanitari dell’UE, poiché si ritiene che avere
+     più alternative terapeutiche a disposizione possa
+     migliorare l’accesso dei pazienti a medicinali biologici
+     di dimostrata qualità farmaceutica.
+
+
+
+
+28
+    Intercambiabilità, switch e sostituzione:
+    responsabilità dell’EMA e degli Stati Membri
+
+    Definizioni                                                Nell’UE le decisioni riguardanti la prescrizione e le
+                                                               raccomandazioni ai medici prescrittori rientrano tra
+    Nel contesto dei medicinali biosimilari e di               le responsabilità degli Stati Membri, che dispongono
+    riferimento, è importante che gli operatori sanitari       del necessario quadro giuridico ed emanano
+    conoscano la terminologia usata per fare riferimento       regolamenti, linee guida e raccomandazioni nei
+    alle prassi di intercambiabilità e sostituzione nell’UE.   rispettivi ambiti di competenza. Come per qualsiasi
+                                                               altro medicinale, al momento della prescrizione gli
+    Il termine intercambiabilità riguarda la possibilità       operatori sanitari devono scegliere con attenzione,
+    di cambiare un medicinale con un altro che si              tenendo conto della storia medica del paziente.
+    prevede abbia il medesimo effetto clinico. Ciò può
+    significare sostituire un medicinale di riferimento
+    con un medicinale biosimilare (o viceversa)                   In questioni riguardanti la
+    o sostituire il medicinale biosimilare con un altro           prescrizione o l’intercambiabilità
+    medicinale biosimilare. Questo può essere fatto               è possibile richiedere informazioni
+    tramite:                                                      all’autorità nazionale competente
+                                                                  nello Stato Membro in questione
+     switch, quando il medico prescrittore decide               (l’elenco è disponibile sul sito web
+        di passare da un medicinale ad un altro con il
+                                                                  dell’EMA).
+        medesimo scopo terapeutico;
+
+     sostituzione (automatica), ossia la prassi
+        di dispensare un medicinale piuttosto che un              Qualsiasi decisione concernente lo
+        altro medicinale equivalente e intercambiabile            switch di un medicinale biosimilare
+        a livello della farmacia, senza consultare il             deve essere presa dal medico
+        medico prescrittore.                                      prescrittore insieme al paziente
+                                                                  e deve tener conto delle norme
+                                                                  adottate dal paese in questione con
+    Responsabilità dell’EMA e degli                               riferimento alla prescrizione e all’uso
+    Stati Membri                                                  dei medicinali biologici.
+    Quando l’EMA effettua una revisione scientifica
+    di un medicinale biosimilare, le valutazioni non
+    contengono raccomandazioni sull’intercambiabilità
+    del medicinale biosimilare con il medicinale di
+    riferimento, quindi sulla possibilità di switch
+    o sostituzione del medicinale di riferimento con il
+    medicinale biosimilare.
+
+    La decisione di consentire l’uso intercambiabile e la
+    sostituzione del medicinale biologico di riferimento
+    e del medicinale biosimilare è adottata a livello
+    nazionale. Informazioni sulla valutazione scientifica
+    effettuata dai comitati scientifici dell’EMA sono
+    disponibili sul sito web dell’EMA e possono essere
+    usate a supporto di tali decisioni.
+
+
+
+
+                                                                                                                29
+     Comunicare con
+     i pazienti in merito ai
+     medicinali biosimilari
+     Se i pazienti desiderano sapere se un determinato
+     medicinale biologico è un medicinale biosimilare, gli
+     operatori sanitari possono trovare queste informazioni
+     nel paragrafo 5.1 dell’RCP. Il foglio illustrativo, che
+     contiene raccomandazioni chiave per i pazienti per
+     un uso corretto del medicinale, non fa riferimento
+     alla biosimilarità, poiché questo aspetto riguarda
+     esclusivamente il processo di sviluppo del medicinale
+     e non il suo impiego.
+
+     Se i pazienti trattati con medicinali biosimilari in un
+     contesto clinico (per esempio, in ospedale) desiderano
+     informazioni su questi prodotti, possono richiedere il
+     foglio illustrativo agli operatori sanitari. In alternativa,
+     il foglio illustrativo può essere scaricato dal sito web
+     dell’EMA.
+
+     Per informazioni su cosa sia un medicinale biosimilare
+     e sulle misure adottate per garantirne la sicurezza
+     e l’efficacia, i pazienti possono consultare il documento
+     “domande e risposte”12 redatto in un linguaggio non-
+     tecnico per i pazienti e disponibile sul sito web della
+     Commissione Europea.
+
+     Quando un nuovo medicinale viene approvato dall'EMA,
+     l’Agenzia pubblica anche un sommario destinato al
+     pubblico, in cui spiega le ragioni che hanno portato
+     all’autorizzazione del medicinale nell’UE. Questi
+     sommari (denominati “riassunto dell’EPAR”) sono
+     disponibili nella pagina di ciascun medicinale sul sito
+     web dell’EMA sotto forma di documenti “domande
+     e risposte” in tutte le lingue ufficiali dell’UE. È possibile
+     accedere ai riassunti dell’EPAR dei medicinali
+     biosimilari facendo una ricerca dalla homepage
+     dell’EMA utilizzando la denominazione del medicinale.
+     In alternativa, un elenco aggiornato dei riassunti
+     dell’EPAR per tutti i medicinali biosimilari è presente
+     sul sito web dell’EMA.
+
+     Varie autorità regolatorie nazionali forniscono inoltre
+     informazioni sui medicinali biosimilari nella lingua
+     locale.
+
+
+
+
+30
+ Contributo dell’UE alla
+ regolamentazione dei
+ medicinali biosimilari
+ a livello internazionale
+ La regolamentazione dei medicinali biosimilari dell’UE
+ ha guidato lo sviluppo di tali medicinali a livello
+ globale, stabilendo i principi cardine su cui si basa lo
+ sviluppo dei medicinali biosimilari in altre regioni del
+ mondo altamente regolamentate.
+
+ I requisiti per l’autorizzazione dei medicinali biosimilari
+ da parte della Food and Drug Administration (FDA)
+ negli Stati Uniti si basano sugli stessi principi
+ scientifici adottati nell’UE, sebbene alcuni requisiti
+ specifici possano differire nelle due regioni a causa
+ di differenze legislative esistenti tra le regioni stesse.
+ Altre autorità regolatorie internazionali, come la TGA in
+ Australia, applicano direttamente i principi definiti nella
+ legislazione dell’UE per lo sviluppo e l’autorizzazione
+ dei medicinali biosimilari.
+
+ L’Organizzazione mondiale della sanità (OMS) ha
+ elaborato le proprie linee guida per i medicinali
+ biosimilari (denominati “prodotti bioterapeutici
+ similari” o SBP, similar biotherapeutic products) e per
+ gli anticorpi monoclonali biosimilari, allo scopo di
+ fornire orientamenti alle agenzie regolatorie di tutto il
+ mondo. Le linee guida dell’OMS contengono molti dei
+ principi scientifici impiegati dall’EMA e dai suoi comitati
+ scientifici nelle linee guida dell’UE, dal momento
+ che esperti dell’UE sono stati direttamente coinvolti
+ nell’elaborazione delle linee guida dell’OMS.
+
+ L’EMA continua a condividere la vasta esperienza
+ maturata nell’uso dei medicinali biosimilari nell’UE
+ con altre autorità regolatorie di tutto il mondo
+ e partecipa a diversi forum internazionali, tra cui il
+ Programma Internazionale dei Regolatori Farmaceutici
+ (International Pharmaceutical Regulators Programma).
+
+
+
+
+31
+Riferimenti bibliografici
+
+1. Agenzia europea per i medicinali: Similar             7. Agenzia europea per i medicinali: Immunogenicity
+biological medicinal products (overarching guideline).   assessment of monoclonal antibodies intended for
+CHMP/437/04 Rev. 1. http://www.ema.europa.               in-vivo clinical use. EMA/CHMP/BMWP/86289/2010.
+eu/docs/en_GB/document_library/Scientific_               http://www.ema.europa.eu/docs/en_GB/document_
+guideline/2014/10/WC500176768.pdf. Ultimo                library/Scientific_guideline/2012/06/WC500128688.
+accesso: 6 marzo 2017.                                   pdf. Ultimo accesso: 6 marzo 2017.
+
+2. Agenzia europea per i medicinali: Similar             8. Kurki P, van Aerts L, Wolff-Holz E, et al.
+biological medicinal products containing                 Interchangeability of biosimilars: a European
+biotechnology-derived proteins as active substance:      perspective. BioDrugs 2017;31:83-91.
+non-clinical and clinical issues. EMEA/CHMP/
+BMWP/42832/2005 Rev. 1. http://www.ema.                  9. Weise M, Bielsky MC, De Smet K, et al.
+europa.eu/docs/en_GB/document_library/Scientific_        Biosimilars: the science of extrapolation.
+guideline/2015/01/WC500180219.pdf. Ultimo                Blood 2014;124(22):3191-6.
+accesso: 6 marzo 2017.
+                                                         10. Agenzia europea per i medicinali: Guideline on
+3. Weise M, Bielsky MC, De Smet K, et al.                good pharmacovigilance practices (GVP), Product-
+Biosimilars: what clinicians should know.                or Population-Specific Considerations II: Biological
+Blood 2012;120(26):5111-7.                               medicinal products. EMA/168402/2014. http://www.
+                                                         ema.europa.eu/docs/en_GB/document_library/
+4. Agenzia europea per i medicinali: ICH Q5E             Scientific_guideline/2016/08/WC500211728.pdf.
+Biotechnological/biological products subject             Ultimo accesso: 14 marzo 2017.
+to changes in their manufacturing process:
+comparability of biotechnological/biological             11. IMS Health, The impact of biosimilar competition,
+products. CPMP/ICH/5721/03. http://www.                  June 2016. http://ec.europa.eu/growth/tools-
+ema.europa.eu/docs/en_GB/document_library/               databases/newsroom/cf/itemdetail.cfm?item_
+Scientific_guideline/2009/09/WC500002805.pdf.            id=8854. Ultimo accesso: 10 aprile 2017.
+Ultimo accesso: 6 marzo 2017.
+                                                         12. Commissione europea: Cosa c’è da sapere
+5. Agenzia europea per i medicinali: Comparability       riguardo ai medicinali biosimilari. Informazioni
+of biotechnology-derived medicinal products              per i pazienti. 2016. http://ec.europa.eu/growth/
+after a change in the manufacturing process              tools-databases/newsroom/cf/itemdetail.cfm?item_
+- non-clinical and clinical issues. EMEA/                id=9072&lang=en. Ultimo accesso: 6 marzo 2017.
+CHMP/ BMWP/101695/2006. http://www.ema.
+europa.eu/docs/en_GB/document_library/
+Scientific_guideline/2009/09/WC500003935.pdf.
+Ultimo accesso: 6 marzo 2017.
+
+6. Agenzia europea per i medicinali:
+Immunogenicity assessment of biotechnology-
+derived therapeutic proteins. EMEA/CHMP/
+BMWP/14327/2006. http://www.ema.europa.
+eu/docs/en_GB/document_library/Scientific_
+guideline/2009/09/WC500003946.pdf. Ultimo
+accesso: 6 marzo 2017.
+
+
+
+
+32
+Abbreviazioni
+
+ADA        Anti-drug antibody, Anticorpo anti-farmaco
+
+ADR        Adverse drug reaction, Reazione avversa
+
+BMWP       Biosimilar Working Party, Gruppo di lavoro sui medicinali biosimilari (gruppo di lavoro
+           dell'EMA costituito da esperti dell'UE in materia di medicinali biosimilari)
+
+CHMP       Committee for Medicinal Products for Human Use, Comitato per i medicinali per uso umano
+           (comitato scientifico dell'EMA formato da esperti dell'UE che esaminano e raccomandano
+           l'autorizzazione all'immissione in commercio)
+
+DCI        Denominazione comune internazionale
+
+DNA        Deoxyribonucleic acid, Acido deossiribonucleico
+
+EMA        European Medicines Agency, Agenzia europea per i medicinali
+
+EPAR       European public assessment report, Relazione pubblica di valutazione europea
+
+FDA        Food and Drug Administration, Agenzia per gli alimenti e i medicinali (l'autorità regolatoria
+           dei medicinali degli Stati Uniti)
+
+NBF        Norme di buona fabbricazione
+
+OMS        Organizzazione mondiale della sanità
+
+PASS       Post-authorisation safety study, Studio post-autorizzativo di sicurezza
+
+PD         Pharmacodynamic(s), Farmacodinamica
+
+PK         Pharmacokinetic(s), Farmacocinetica
+
+PRAC       Pharmacovigilance and Risk Assessment Committee, Comitato di valutazione dei rischi
+           per la farmacovigilanza (comitato scientifico EMA formato da esperti dell'UE in materia di
+           sicurezza dei medicinali)
+
+PSUR       Periodic safety update report, Rapporto periodico di aggiornamento sulla sicurezza
+
+RCP        Riassunto delle caratteristiche del prodotto (le informazioni dell'UE per la prescrizione)
+
+Registro   EU post-authorisation study register, Registro dell'UE degli studi post-autorizzativi
+EU PAS
+
+RMP        Risk management plan, Piano di gestione del rischio
+
+SBP        Similar biotherapeutic products, Medicinali bioterapeutici simili (termine usato dall'OMS per
+           i medicinali biosimilari)
+
+TGA        Therapeutic Goods Administration (l'autorità regolatoria dei medicinali australiana)
+
+
+
+
+33
+Glossario*
+
+  Anticorpo anti-farmaco Anticorpi prodotti dal sistema immunitario contro un principio attivo (in
+                         particolare una molecola complessa come una proteina). La formazione
+                         di anticorpi anti-farmaco (ADA) contro un medicinale può comportare una
+                         perdita di efficacia o reazioni immunologiche.
+
+  Bioequivalenza              Il rilascio da parte di due medicinali del medesimo principio attivo
+                              nell'organismo con la stessa velocità e nella stessa misura in condizioni simili.
+
+  Biosimilarità               Dimostrazione di un'alta similarità con un medicinale biologico di riferimento
+                              in termini di struttura chimica, attività biologica e profilo di efficacia, sicurezza
+                              e immunogenicità, principalmente sulla base di studi di comparabilità
+                              approfonditi.
+
+  Biotecnologia               Tecnologia che si basa su sistemi biologici, organismi viventi o componenti di
+                              organismi viventi (come geni o enzimi) per realizzare un prodotto specifico.
+                              Un medicinale ottenuto tramite biotecnologie è spesso prodotto inserendo un
+                              gene nelle cellule affinché producano la proteina desiderata.
+
+  Comparabilità               Il confronto diretto di un medicinale biosimilare con il relativo medicinale
+                              di riferimento per escludere l'esistenza di differenze significative a livello di
+                              struttura e funzione. Questo principio scientifico è abitualmente utilizzato
+                              quando viene introdotta una modifica nel processo di produzione dei
+                              medicinali ottenuti attraverso biotecnologie, come garanzia del fatto che la
+                              modifica non ne alteri la sicurezza e l'efficacia.
+
+  DCI                         Denominazione comune internazionale, un nominativo unico che identifica
+                              i principi attivi. L'elenco dei DCI, che è riconosciuto a livello mondiale ed è di
+                              pubblica proprietà, è gestito dall'OMS.
+
+  Estrapolazione              Estensione dei dati di efficacia e di sicurezza da una indicazione terapeutica
+                              per cui un medicinale biosimilare è stato clinicamente testato a un'altra
+                              indicazione terapeutica autorizzata per il medicinale di riferimento.
+
+  Farmacovigilanza            Attività condotte per individuare e valutare le reazioni avverse e altri effetti
+                              dei medicinali in commercio.
+
+  Glicosilazione              Modifica di una proteina dopo la sua produzione, che implica l'aggiunta di
+                              gruppi di carboidrati (zuccheri). L'attività biologica può cambiare a seconda
+                              del quantitativo e del tipo di gruppi di zuccheri aggiunti.
+
+  Intercambiabilità           La possibilità di cambiare un medicinale con un altro medicinale che si
+                              prevede abbia il medesimo effetto clinico.
+
+  Medicinale di               Medicinale biologico autorizzato nell’UE scelto da una ditta che intende
+  riferimento                 sviluppare un medicinale biosimilare come riferimento per il confronto diretto
+                              di qualità, sicurezza ed efficacia.
+
+
+
+
+* Le definizioni utilizzate nel presente documento e nel glossario sono descrizioni, non definizioni normative.
+
+
+34
+Microeterogeneità       Una variabilità molecolare minima tra sostanze biologiche dovuta alla
+                        variabilità biologica naturale e a lievi modifiche apportate ai metodi di
+                        produzione.
+
+Modifiche post-         Modifiche di una proteina dopo la sua produzione, che implicano l’aggiunta di
+traduzionali            molecole o gruppi quali fosfati o carboidrati (zuccheri).
+
+Procedura               Procedura di autorizzazione dei medicinali che implica la presentazione di una
+centralizzata           sola domanda, una sola valutazione e, per i medicinali approvati, un'unica
+                        autorizzazione valida in tutta l'Unione europea. È obbligatoria per certi tipi
+                        di medicinali, compresi tutti i medicinali ottenuti tramite biotecnologie e i
+                        medicinali impiegati per il trattamento di condizioni specifiche come tumori,
+                        malattie neurodegenerative e patologie autoimmuni.
+
+Rapporto periodico di   Relazione che una ditta che commercializza medicinali nell'UE deve
+aggiornamento sulla     periodicamente (per esempio, ogni sei mesi) presentare alle autorità
+sicurezza (PSUR)        regolatorie; la relazione contiene nuove segnalazioni di sospette reazioni
+                        avverse ai farmaci.
+
+Reazione avversa        Un evento medico indesiderato conseguente all'uso di un medicinale. Le
+                        reazioni avverse sospette sono quelle segnalate alle autorità, che tuttavia non
+                        sono necessariamente provocate dal medicinale.
+
+Sostituzione            La prassi di distribuire un medicinale piuttosto che un altro medicinale
+(automatica)            equivalente e intercambiabile a livello della farmacia senza consultare il
+                        medico prescrittore.
+
+Specifiche              Limiti di accettabilità per importanti standard di qualità ai quali un principio
+                        attivo o un medicinale finito devono essere conformi.
+
+
+
+Studi farmacocinetici   Studi del modo in cui un medicinale è processato dall'organismo, che include
+                        assorbimento, distribuzione, biotrasformazione ed eliminazione.
+
+Studi farmacodinamici   Studi degli effetti biochimici e fisiologici di un medicinale nell'organismo,
+                        compreso il meccanismo d'azione.
+
+Switch                  Quando il medico prescrittore decide di passare da un medicinale ad un altro
+                        con il medesimo scopo terapeutico.
+
+Tecnologia del DNA      Tecnologia che implica una combinazione di sequenze di DNA non presente in
+ricombinante            natura, per esempio ottenuta introducendo un gene per la produzione di una
+                        proteina terapeutica.
+
+
+
+
+35
+Ultimo aggiornamento di questa guida: 02/10/2019
+
+
+36
+Agenzia europea per i medicinali
+
+Domenico Scarlattilaan 6
+1083 HS Amsterdam
+The Netherlands
+
+Address for visits and deliveries:
+Refer to www.ema.europa.eu/how-to-find-us
+
+Telefono +31 (0)88 781 6000
+Inviare una domanda www.ema.europa.eu/contact
+
+www.ema.europa.eu
+
+
+
+
+© Agenzia europea per i medicinali, 2019.
+La riproduzione è autorizzata con citazione della fonte.
+

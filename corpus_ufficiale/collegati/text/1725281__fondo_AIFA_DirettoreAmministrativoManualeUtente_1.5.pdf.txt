@@ -1,0 +1,1527 @@
+  MANUALE
+   UTENTE    Manuale Utente per il Gestionale del Fondo
+             Cinque per Cento AIFA
+
+
+
+GESTIONALE
+             IBM
+
+             Documento Manuale Utente
+
+
+
+    FONDO
+CINQUE PER
+    CENTO
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+     Utente Direttore Amministrativo
+
+
+
+
+Manuale Utente – Gestionale 5%                      Versione: 1.5                 Pagina 2
+                                                           Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                                                             Errore. Nome della proprietà del documento sconosciuto.
+
+
+                                                                                  Sommario
+................................................................................................................................................................................... 1
+1      INTRODUZIONE – UTENTE DIRETTORE AMMINISTRATIVO ................................................................................. 5
+     1.1        SCOPO DEL DOCUMENTO ......................................................................................................................................... 5
+     1.2        COPYRIGHT (SPECIFICHE PROPRIETÀ E LIMITE DI UTILIZZO)............................................................................................... 5
+2.     ACCESSO AL SISTEMA ......................................................................................................................................... 6
+3.     MENU................................................................................................................................................................. 8
+4.     PROFILO E PREFERENZE .....................................................................................................................................10
+5.     PAGINA DI GESTIONE DELLA PRATICA D’ACCESSO AL FONDO ...........................................................................11
+6.     VISTE PRATICHE D’ACCESSO AL FONDO .............................................................................................................12
+     6.1        ATTIVITÀ ............................................................................................................................................................ 12
+     6.2        PRATICHE CORRENTI ............................................................................................................................................. 13
+     6.3        ARCHIVIO PRATICHE ............................................................................................................................................. 13
+     6.4        ARCHIVIO PAZIENTI............................................................................................................................................... 13
+7.     RICHIESTA DI ACCESSO AL FONDO .....................................................................................................................15
+8.     INSERIMENTO DEL PREVENTIVO........................................................................................................................16
+     8.1        RESPONSABILE FARMACIA ...................................................................................................................................... 16
+     8.2        MEDICINALE........................................................................................................................................................ 17
+     8.3        SOTTOMISSIONE................................................................................................................................................... 19
+9.     ISTRUTTORIA AIFA.............................................................................................................................................21
+     9.1        RICHIESTA INTEGRAZIONI ....................................................................................................................................... 21
+     9.2        RICHIESTA NON ACCOLTA - RIFIUTATA ..................................................................................................................... 21
+10.         DETERMINA ..................................................................................................................................................22
+11.         LETTERA DI DINIEGO .....................................................................................................................................23
+12.         INSERIMENTO FATTURE ................................................................................................................................24
+13.         ARCHIVIO FATTURE .......................................................................................................................................27
+14.         RICHIESTA DI RIMBORSO ..............................................................................................................................28
+     14.1       DATI GENERALI .................................................................................................................................................... 28
+     14.2       DETTAGLI RIMBORSO ............................................................................................................................................ 28
+     14.3       SOTTOMISSIONE................................................................................................................................................... 30
+15.         TRACCIAMENTO DEI RIMBORSI .....................................................................................................................32
+16.         PREVENTIVO RICHIESTA DI RINNOVO ...........................................................................................................33
+17.         DICHIARAZIONE DI FINE TRATTAMENTO CONTABILE ....................................................................................34
+18.         RETTIFICA PREVENTIVO .................................................................................................................................37
+19.         TRASFERIMENTO AD ALTRA STRUTTURA ......................................................................................................40
+20.         RICERCA ........................................................................................................................................................42
+21.         VIDEO TUTORIAL ...........................................................................................................................................46
+
+
+                  Manuale Utente – Gestionale 5%                                                           Versione: 1.5                                      Pagina 1
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+Manuale Utente – Gestionale 5%                      Versione: 1.5                 Pagina 2
+                                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                                                  Errore. Nome della proprietà del documento sconosciuto.
+
+
+                                                             Indice delle figure
+Figura 1 - Accesso al sistema ............................................................................................................................. 6
+Figura 2- Profili selezionabili .............................................................................................................................. 7
+Figura 3 - Menu Direttore Amministrativo ........................................................................................................ 9
+Figura 4 - Dati Utente ...................................................................................................................................... 10
+Figura 5 - Gestione della pratica ...................................................................................................................... 11
+Figura 6 - Sezione "Attività"............................................................................................................................. 12
+Figura 7 - Pratiche Correnti ............................................................................................................................. 13
+Figura 8 - Archivio Pratiche.............................................................................................................................. 13
+Figura 9 - Archivio Pazienti .............................................................................................................................. 14
+Figura 10 - Pratiche Pazienti ............................................................................................................................ 14
+Figura 11 - Richiesta d'accesso ........................................................................................................................ 15
+Figura 12 - Dettaglio Nuova Richiesta ............................................................................................................. 15
+Figura 13 - Inserisci Preventivo........................................................................................................................ 16
+Figura 14 - Responsabile Farmacia .................................................................................................................. 16
+Figura 15 - Dati Medicinale.............................................................................................................................. 18
+Figura 16 - Seleziona Confezionamento .......................................................................................................... 18
+Figura 17 - Sottomissione Preventivo .............................................................................................................. 19
+Figura 18 - Preventivo Inserito ........................................................................................................................ 20
+Figura 19 - Richiesta Integrazioni .................................................................................................................... 21
+Figura 20 - Richiesta rifiutata........................................................................................................................... 21
+Figura 21 - Determina ...................................................................................................................................... 22
+Figura 22 – Rifiutata ........................................................................................................................................ 23
+Figura 23 - Informazioni generali fattura ........................................................................................................ 24
+Figura 24 - Dettaglio Fattura ........................................................................................................................... 25
+Figura 25 - Inserimento farmaci dai preventivi ............................................................................................... 25
+Figura 26 - Dettagli fattura inseriti .................................................................................................................. 26
+Figura 27 - Archivio Fatture ............................................................................................................................. 27
+Figura 28 - Inserisci Richiesta di rimborso ....................................................................................................... 28
+Figura 29 – Dati Generali Rimborso................................................................................................................. 28
+Figura 30 – Dettagli Rimborso ......................................................................................................................... 29
+Figura 31 - Presenza sconto in fattura ............................................................................................................. 29
+Figura 32 - Sottomissione Rimborso................................................................................................................ 30
+Figura 33 - Tracciamento dei rimborsi............................................................................................................. 32
+Figura 34 - Inserisci Preventivo Richiesta rinnovata........................................................................................ 33
+Figura 35 - Fine trattamento contabile ........................................................................................................... 34
+Figura 36 - Dati di Fine Trattamento ............................................................................................................... 34
+
+
+
+                Manuale Utente – Gestionale 5%                                                Versione: 1.5                               Pagina 3
+                                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                                                Errore. Nome della proprietà del documento sconosciuto.
+
+
+Figura 37 - Sottomissione di Fine Trattamento ............................................................................................... 35
+Figura 38 - Rettifica Preventivo ....................................................................................................................... 37
+Figura 39 - Dettaglio Rettifica Preventivo ....................................................................................................... 37
+Figura 40 - Sottomissione Richiesta Rettifica Preventivo ................................................................................ 38
+Figura 41 – Modifica Trasferimento Contabile ................................................................................................ 40
+Figura 42 - Dettaglio Medicinale per Trasferimento ....................................................................................... 41
+Figura 43 - Sottomissione Trasferimento Contabile ........................................................................................ 41
+Figura 41 - Filtro Dati della richiesta................................................................................................................ 42
+Figura 42 - Filtro Dati Paziente ........................................................................................................................ 42
+Figura 43 - Filtro Dati Medico e Struttura ....................................................................................................... 43
+Figura 44 - Filtro Dati Medicinale .................................................................................................................... 43
+Figura 45 - Filtro Dati Indicazione Terapeutica................................................................................................ 44
+Figura 46 - Risultati Ricerca ............................................................................................................................. 44
+Figura 47 – Filtro Richieste di accesso per protocollo Determina ................................................................... 45
+Figura 48 – Pagina Video Tutorial .................................................................................................................... 46
+Figura 49 – Descrizione video tutorial ............................................................................................................. 46
+Figura 50 – Dettaglio video tutorial ................................................................................................................. 47
+
+
+
+
+                Manuale Utente – Gestionale 5%                                              Versione: 1.5                               Pagina 4
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                       Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+1 Introduzione – Utente Direttore Amministrativo
+Il Direttore Amministrativo della struttura sanitaria vede ed opera su tutte le richieste di accesso della sua
+struttura di appartenenza ed è il soggetto incaricato all’inserimento del preventivo di spesa, delle fatture e
+delle richieste di rimborso.
+
+
+          1.1 Scopo del documento
+Il presente documento fornisce informazioni dettagliate e descrive le funzioni relativamente al come il
+Gestionale Fondo Cinque per Cento debba funzionare e quale sia il comportamento desiderato.
+
+
+          1.2 Copyright (specifiche proprietà e limite di utilizzo)
+Il seguente materiale è di proprietà dell’Agenzia italiana del Farmaco.
+Può essere utilizzato solo a scopi didattici nell’ambito del progetto Gestionale Fondo Cinque per Cento.
+La presente documentazione non può essere in alcun modo copiata e/o modificata previa esplicita
+autorizzazione.
+
+
+
+
+           Manuale Utente – Gestionale 5%                       Versione: 1.5                 Pagina 5
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                        Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        2. Accesso al sistema
+Il sistema sarà accessibile solo ad utenti registrati ed abilitati all’uso della applicazione (autenticazioni,
+autorizzazioni e profilazioni gestite tramite il portale dei servizi AIFA), che potranno effettuare l’accesso
+mediante CNS, SPID o utenza registrata al portale dei servizi AIFA.
+
+
+
+
+                                         Figura 1 - Accesso al sistema
+
+
+
+
+           Manuale Utente – Gestionale 5%                        Versione: 1.5                Pagina 6
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+Subito dopo aver effettuato l’accesso, l’utente verrà indirizzato alla pagina iniziale dell’applicazione. In alto a
+destra, comparirà una finestra con la quale è possibile cambiare “Ruolo” ed “Struttura Sanitaria” a cui l’utente
+è stato precedentemente abilitato: l’utente vedrà una serie di profili indicati con “RUOLO_CODICE” che
+rappresentano rispettivamente la competenza dell’utente nell’applicativo e il codice della struttura sanitaria
+a cui è stato abilitato.
+Il cambio di profilo potrà essere effettuato il qualunque momento e punto dell’applicazione ma l’utente sarà
+reindirizzato alla pagina iniziale.
+La visibilità dell’utente sarà limitata esclusivamente alla struttura sanitaria del profilo selezionato
+
+
+
+
+                                           Figura 2- Profili selezionabili
+
+
+
+
+           Manuale Utente – Gestionale 5%                            Versione: 1.5                 Pagina 7
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                       Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+       3. Menu
+L’utente Direttore Amministrativo, tramite la funzionalità Menu presente in alto a sinistra, potrà accedere
+alle varie sezioni di sua competenza: Richiesta Farmaci, Fatture, Ricerca, Profilo e preferenze e Help.
+Tramite queste sezioni potrà accedere alle seguenti funzionalità:
+
+    a) Richiesta Farmaci:
+       • Attività
+       • Pratiche Correnti
+       • Archivio Pratiche
+       • Archivio Pazienti
+
+    b) Fatture:
+       • Inserisci nuova fattura
+       • Archivio Fatture
+
+    c) Ricerca:
+       • Richieste di Accesso al Fondo
+       • Ricerca Determine
+
+    d) Profilo e preferenze:
+       • Dati Utente
+
+    e) Help:
+       • Video Tutorial
+
+
+
+
+           Manuale Utente – Gestionale 5%                      Versione: 1.5                 Pagina 8
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                       Figura 3 - Menu Direttore Amministrativo
+
+
+
+
+Manuale Utente – Gestionale 5%                      Versione: 1.5                 Pagina 9
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                        Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        4. Profilo e Preferenze
+L’utente Direttore Amministrativo, una volta selezionato nel menu di sinistra la voce “Dati Utente”, sotto la
+sezione “Profilo e preferenze”, avrà la possibilità di visualizzare i propri dati personali.
+
+
+
+
+                                            Figura 4 - Dati Utente
+
+
+
+
+           Manuale Utente – Gestionale 5%                       Versione: 1.5                Pagina 10
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        5. Pagina di Gestione della Pratica d’accesso al fondo
+La pagina di Gestione della Pratica di accesso al fondo presenta tutti i dati, le informazioni e i documenti
+riferiti ad una richiesta di accesso purché nella visibilità dell’utente, sia essa una nuova richiesta o un rinnovo.
+Tale pagina è raggiungibile tramite le sezioni Attività, Pratiche Correnti e Archivio Pratiche presenti a menu.
+La pagina è organizzata in sei sezioni:
+    -   Richiesta di accesso al fondo: che raccoglie tutte le informazioni relative alle richieste di accesso, e
+        alle successive variazioni (quali rettifiche);
+    -   Preventivo: che raccoglie tutte le informazioni relative al preventivo di spesa, e le successive
+        variazioni;
+    -   Determina: che contiene tutte le determine emesse in relazione alla richiesta di accesso selezionata;
+    -   Richiesta di rimborso: che contiene tutte le richieste di rimborso inserite relativamente alla richiesta
+        di accesso selezionata;
+    -   Trattamento: che raccoglie tutte le informazioni relative alle dichiarazioni di inizio e fine
+        trattamento;
+    -   Trasferimento: che raccoglie tutte le informazioni relative al trasferimento di un paziente presso
+        un’altra struttura.
+    -   Storico Rinnovi: che raccoglie tutte le informazioni relative ai processi di rinnovo subiti dalla pratica
+
+
+All’interno di ciascuna sezione sarà possibile avviare e seguire i procedimenti attinenti alla sezione
+selezionata.
+
+
+
+
+                                          Figura 5 - Gestione della pratica
+
+
+
+
+            Manuale Utente – Gestionale 5%                          Versione: 1.5                  Pagina 11
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+       6. Viste Pratiche d’accesso al fondo
+Sono presenti quattro sezioni/viste raggiungibili da menu, che danno visibilità all’utente Direttore
+Amministrativo delle pratiche d’accesso al fondo presenti a sistema appartenenti alla sua struttura:
+    • Attività
+    • Pratiche Correnti
+    • Archivio Pratiche
+    • Archivio Pazienti
+Nelle prime tre sezioni sarà possibile raggiungere la pagina di gestione della pratica, tramite l’apposito
+pulsante (dettaglio pratica).
+
+
+          6.1 Attività
+Nella sezione “Attività”, l’utente Direttore Amministrativo avrà la possibilità di visualizzare una tabella
+contenente un sottoinsieme di pratiche d’accesso al fondo che in quel momento (in base al loro stato)
+richiedono intervento da parte dell’utente collegato a sistema.
+Le pratiche presenti nella sezione “Attività” saranno ovviamente presenti anche nella sezione “Pratiche
+Correnti”, mentre non è detto il viceversa.
+
+
+
+
+                                            Figura 6 - Sezione "Attività"
+
+
+
+
+           Manuale Utente – Gestionale 5%                           Versione: 1.5               Pagina 12
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+          6.2 Pratiche Correnti
+Nella sezione “Pratiche Correnti”, l’utente avrà la possibilità di visualizzare una tabella contenente tutte le
+pratiche di accesso attive, anche se non richiedono intervento da parte dell’utente.
+
+
+
+
+                                            Figura 7 - Pratiche Correnti
+
+
+
+          6.3 Archivio Pratiche
+Nella sezione “Archivio Pratiche”, l’utente Direttore Amministrativo avrà la possibilità di visualizzare una
+tabella contenente le richieste d’accesso al fondo in stato “Chiusa” associate a preventivi in stato “Esaurito”.
+
+
+
+
+                                            Figura 8 - Archivio Pratiche
+
+
+
+          6.4 Archivio Pazienti
+Nella sezione “Archivio Pazienti”, l’utente Direttore Amministrativo avrà la possibilità di visualizzare una vista
+di tutti i pazienti con richieste di accesso al fondo appartenenti alla sua struttura.
+
+
+
+
+           Manuale Utente – Gestionale 5%                           Versione: 1.5                Pagina 13
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                                             Figura 9 - Archivio Pazienti
+
+
+Questa vista mostra l’elenco di tutti i pazienti, e di tutte le indicazioni terapeutiche per cui esiste una richiesta
+di accesso, in qualunque stato essa si trovi.
+Una volta selezionato il paziente di interesse, tramite il pulsante , si avrà una vista di dettaglio di tutte le
+richieste organizzate per indicazione terapeutica e specialità medicinali associate, con relative date di inizio
+e fine trattamento.
+Tutti i dati e informazioni mostrati nella vista paziente sono in sola visualizzazione e l’utente non potrà
+modificare alcunché.
+
+
+
+
+                                             Figura 10 - Pratiche Pazienti
+
+
+
+
+            Manuale Utente – Gestionale 5%                           Versione: 1.5                  Pagina 14
+                                      Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        7. Richiesta di Accesso al Fondo
+Una volta che la Richiesta di accesso al fondo è stata inserita a sistema, l’utente Direttore Amministrativo
+avrà la possibilità di visualizzarla nella sezione Richiesta di accesso al fondo presente nella pagina di Gestione
+della Pratica.
+
+
+
+
+                                           Figura 11 - Richiesta d'accesso
+
+
+In particolare, cliccando sull’Id Richiesta (vedi figura 10) si avrà accesso, in sola lettura, a tutte le informazioni
+relative alla richiesta di accesso selezionata. Diversamente, cliccando sul File Richiesta di accesso firmata si
+effettua il download del documento della richiesta di accesso firmata.
+
+
+
+
+                                        Figura 12 - Dettaglio Nuova Richiesta
+
+
+
+
+            Manuale Utente – Gestionale 5%                          Versione: 1.5                   Pagina 15
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        8. Inserimento del Preventivo
+L’utente Direttore Amministrativo potrà andare sulla sezione “Attività”, individuare la pratica contenente la
+richiesta sottomessa senza preventivo (riconoscibile dalla colonna “Stato preventivo” non valorizzata) e
+aprire la corrispondente pagina di gestione della pratica.
+Dalla sezione “Preventivo” sarà possibile avviare la procedura di inserimento del preventivo di spesa.
+
+
+
+
+                                         Figura 13 - Inserisci Preventivo
+
+
+
+          8.1 Responsabile Farmacia
+In questa pagina l’utente Direttore Amministrativo potrà controllare i propri dati ed eventualmente decidere
+di aggiungere ulteriori dati di contatto:
+         • Email aggiuntive del Direttore Amministrativo
+         • Telefoni aggiuntivi del Direttore Amministrativo
+utili ad una efficace risoluzione di problematiche inerenti alle richieste di rimborso.
+In assenza di salvataggio e alla pressione del pulsante “Annulla” in questo primo step, si abortirà l’operazione
+e la richiesta continuerà a rimanere senza preventivo. In caso di salvataggio il preventivo risulterà salvato in
+stato “Bozza”.
+
+
+
+
+                                       Figura 14 - Responsabile Farmacia
+
+
+
+
+           Manuale Utente – Gestionale 5%                          Versione: 1.5               Pagina 16
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+          8.2 Medicinale
+Nel secondo step, l’utente sarà obbligato ad indicare il tipo di IVA per la struttura tra le seguenti opzioni:
+       • Struttura non soggetta o fuori campo IVA
+       • Struttura soggetta ad IVA, con IVA indetraibile al 100%
+       • Struttura soggetta ad IVA, con IVA parzialmente detraibile
+Successivamente, per ogni farmaco indicato dal medico, il Direttore Amministrativo dovrà specificare:
+    -   Descrizione confezione: a testo ibero per i farmaci non presenti in banca dati farmaco (vedi figura …),
+        altrimenti il dettaglio di AIC9 dovrà essere selezionato da banca dati farmaco (vedi figura …);
+    -   Forma farmaceutica e Via di somministrazione: cliccando sulla checkbox “Dettaglio medicinale” e
+        selezionando i valori appropriati. Ciò sarà necessario solo nel caso di farmaci non in banca dati. In
+        tutti gli altri casi queste informazioni saranno conseguenza della AIC9 selezionata;
+    -   Numero confezioni: indicato da un numero intero fino a tre cifre (da 0 a 999);
+    -   Imponibile unitario: indicato in euro, per confezione, con dettaglio fino ai centesimi di euro.
+
+    In particolare, nel campo “Imponibile Unitario” dovranno essere inseriti valori differenti in base alla
+    scelta fatta per il tipo di regime IVA applicato. In particolare, nel caso di:
+    • struttura non soggetta o fuori campo IVA: in questo caso la struttura dovrà indicare come costo
+        unitario per confezione quello escluso di IVA e nella determina sarà riportato la spesa complessiva
+        di euro… Iva esclusa;
+    • struttura soggetta ad IVA, con IVA indetraibile al 100%: in questo caso la struttura dovrà indicare
+        come costo unitario per confezione quello IVA INCLUSO e nella determina sarà riportato la spesa
+        complessiva di euro… Iva inclusa;
+    • struttura soggetta ad IVA, con IVA parzialmente detraibile: in questo caso la struttura dovrà
+        indicare come costo unitario per confezione quello escluso di IVA e nella determina sarà riportato
+        la spesa complessiva di euro… Iva esclusa, con possibilità di rimborso dell'IVA quando sarà presenta
+        la documentazione da cui si desuma la percentuale di indetraibilità, all'incirca l'anno successivo.
+
+
+Per i farmaci in banca dati, l’utente - se lo riterrà necessario - potrà selezionare più di un confezionamento.
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                  Pagina 17
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                                            Figura 15 - Dati Medicinale
+
+
+
+
+                                    Figura 16 - Seleziona Confezionamento
+
+
+Nel caso di AIC9 multiplo, il sistema duplicherà le righe in tabella per quel farmaco, in modo da averne una
+per ogni AIC9 indicato. Il Direttore Amministrativo dovrà precisare quantità e imponibile per ognuna di esse.
+Eventuali variazioni successive potranno essere gestite mediante rettifica del preventivo.
+Per comodità la pagina riporta - in modalità di sola visualizzazione - le informazioni precedentemente inserite
+dal medico: note esplicative sui medicinali, piano terapeutico e durata richiesta del trattamento.
+Se il preventivo viene inserito dopo l’emissione del parere del Segretariato verrà mostrata anche
+l’informazione di durata approvata del trattamento.
+
+
+
+           Manuale Utente – Gestionale 5%                          Versione: 1.5               Pagina 18
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+Il preventivo così inserito verrà associato alla struttura referente indicata dal Medico in fase di richiesta di
+accesso, l’unica che potrà richiederne il rimborso.
+
+
+          8.3 Sottomissione
+Il in questo step il Direttore Amministrativo dovrà generare il PDF del preventivo, firmarlo e allegarlo a
+sistema firmato, con firma autografa o digitale.
+In caso di file non firmato digitalmente il Direttore Amministrativo dovrà ricordarsi di aggiungere fra gli
+allegati anche copia del proprio documento di identità.
+Nella sezione allegati potranno essere inseriti anche altri documenti di natura amministrativa utili.
+Cliccando sul pulsante “Modifica Dati” l’utente potrà tornare indietro per modificare le informazioni
+precedentemente inserite. Il sistema chiederà conferma all’utente di voler procedere in tal senso
+informandolo che l’eventuale prospetto del preventivo firmato e allegato non sarà più ritenuto valido e verrà
+automaticamente rimosso dal sistema, costringendo in questo modo l’utente a dover ripetere gli step di
+generazione, firma e allegazione del prospetto del preventivo quando tornerà a questo step di sottomissione.
+
+
+
+
+                                      Figura 17 - Sottomissione Preventivo
+
+
+Prima di sottomettere la richiesta l’utente potrà aggiungere ulteriori note a supporto della richiesta che
+verranno riportate nel corpo della email/notifica generata dal sistema.
+Con la sottomissione, il preventivo passa dallo stato “Bozza” allo stato “Inserito” diventando non più
+modificabile.
+Un messaggio chiederà all’utente conferma sull’intenzione di voler sottomettere definitivamente il
+preventivo.
+Con la sottomissione avvengono - in modo trasparente per l’utente - le seguenti operazioni:
+
+
+
+           Manuale Utente – Gestionale 5%                        Versione: 1.5                 Pagina 19
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+    •   Il preventivo inserito dal Direttore Amministrativo passa dallo stato “Bozza” allo stato “Inserito”
+    •   Il preventivo, seppur visibile, non è più modificabile dal Direttore Amministrativo o altro utente della
+        struttura ospedaliera
+    •   viene assegnata la data del preventivo
+Dopo la conferma l’utente Direttore Amministrativo verrà riportato sulla pagina di gestione della richiesta
+dove il preventivo risulterà in stato “Inserito”. Da qui potrà visualizzarlo (sia a video, in modo analogo
+all’inserimento, che scaricandolo in PDF).
+Nella pagina verrà anche aggiornato il valore “Totale Preventivo”. Si noti come in questa fase del processo
+tutti gli altri valori non risultino ancora valorizzati.
+Non appena disponibile accanto al preventivo verrà mostrato il numero di protocollo assegnato dal sistema
+di protocollo AIFA.
+
+
+
+
+                                         Figura 18 - Preventivo Inserito
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                Pagina 20
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        9. Istruttoria AIFA
+Durante il processo di Istruttoria AIFA è possibile che per alcune pratiche di accesso al fondo si possano
+richiedere delle integrazioni o nella peggiore delle ipotesi possano essere non accolte e quindi rifiutate.
+
+
+          9.1 Richiesta Integrazioni
+Nel caso in cui AIFA, durante la fase di Istruttoria, abbia richiesto delle integrazioni, la richiesta d’accesso al
+fondo passerà allo stato “Richiesta Integrazioni” che riporterà la richiesta nella disponibilità del Medico, di
+fatto riaprendola.
+
+
+
+
+                                         Figura 19 - Richiesta Integrazioni
+
+
+
+          9.2 Richiesta Non Accolta - Rifiutata
+Nel caso in cui AIFA, durante la fase di Istruttoria, abbia rifiutato la richiesta d’accesso al fondo, la richiesta
+d’accesso al fondo passerà allo stato “Rifiutata” e verrà inviata tramite PEC una lettera di richiesta non
+valutabile. In tale stato l’utente Direttore Amministrativo non potrà fare alcuna operazione sulla pratica se
+non quella di sola lettura.
+Tale pratica sarà visibile nella sezione “Archivio Pratiche”.
+
+
+
+
+                                           Figura 20 - Richiesta rifiutata
+
+
+
+
+           Manuale Utente – Gestionale 5%                           Versione: 1.5                 Pagina 21
+                                   Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                       Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        10.     Determina
+Le pratiche d’accesso al fondo che hanno avuto un esito positivo durante l’Istruttoria AIFA, saranno
+autorizzate tramite l’emissione di una determina.
+L’utente avrà la possibilità di scaricare il documento di determina, cliccando sul Nome File, nell’apposita
+sezione Determina della pagina di gestione della pratica.
+
+
+
+
+                                            Figura 21 - Determina
+
+
+Autorizzata la determina, lo stato della Richiesta passa ad “Attiva” mentre il preventivo passa da “Inserito”
+ad “Impegnato”.
+
+
+
+
+           Manuale Utente – Gestionale 5%                      Versione: 1.5                 Pagina 22
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        11.     Lettera di diniego
+Le pratiche d’accesso al fondo che hanno avuto un esito negativo durante l’Istruttoria AIFA, non saranno
+autorizzate ed accolte.
+La richiesta d’accesso al fondo passerà allo stato “Rifiutata” e in tale stato l’utente Direttore Amministrativo
+non potrà fare alcuna operazione sulla pratica se non quella di sola lettura.
+Tale pratica sarà visibile nella sezione “Archivio Pratiche”.
+
+
+
+
+                                              Figura 22 – Rifiutata
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                Pagina 23
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        12.     Inserimento Fatture
+L’utente Direttore Amministrativo, una volta selezionato nel menu di sinistra la voce “Inserisci nuova
+Fattura”, sotto la sezione “Fatture”, avrà la possibilità di inserire a sistema una nuova fattura.
+Cliccando sul pulsante “Inserisci nuova fattura” si aprirà una pagina in cui poter inserire gli estremi della
+intestazione della fattura. I campi sono tutti obbligatori.
+
+
+
+
+                                    Figura 23 - Informazioni generali fattura
+
+
+Il sistema non permetterà l’inserimento di fatture con data fattura nel futuro.
+Cliccando la checkbox “Se selezionato, permette di reinserire una fattura con i medicinali relativi a una
+richiesta trasferita”, sarà possibile di inserire solo farmaci relativi a richieste che sono state oggetto di un
+trasferimento.
+In fase di inserimento il sistema andrà poi a verificare che non esistano fatture duplicate (i.e. con stesse
+caratteristiche: data, numero, intestatario e emittente). In tal caso un messaggio di errore informerà l’utente.
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                Pagina 24
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                                          Figura 24 - Dettaglio Fattura
+
+
+Nella sezione dei dati di dettaglio della fattura, cliccando su Aggiungi Medicinale, il sistema proporrà l’elenco
+di tutti i medicinali:
+     • presenti in preventivi con stato “Impegnato”, “Fatturabile”, “Rimborsabile” e con quantità non
+          ancora esaurite
+     • relativi a richieste di accesso con struttura referente coincidente con la struttura del richiedente
+          rimborso
+I medicinali potranno essere filtrati per specialità, casa farmaceutica/titolare e principio attivo.
+
+
+
+
+                                  Figura 25 - Inserimento farmaci dai preventivi
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                 Pagina 25
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+L’utente riconoscerà e selezionerà dall’elenco i medicinali presenti in fattura e di cui intenderà chiedere il
+rimborso, avendone diritto. Quando si inserisce un medicinale in fattura, se lo stesso medicinale è presente
+in N preventivi diversi allora dovrà essere selezionato N volte (una per preventivo).
+
+
+
+
+                                        Figura 26 - Dettagli fattura inseriti
+
+
+Per ogni farmaco inserito l’utente Direttore Amministrativo dovrà indicare le quantità totali di cui intenderà
+richiedere successivamente il rimborso ai sensi del fondo 5%.
+Potrà inoltre (facoltativo) esplicitare il mapping con la voce in fattura aggiungendone la descrizione così come
+evidente in fattura.
+
+Infine, l’utente dovrà allegare almeno una copia intellegibile in formato PDF della fattura come giustificativo
+della spesa (copia di cortesia nel caso di fatture elettroniche) per permetterne la successiva protocollazione
+e verifica.
+I dati strutturati delle fatture inserite a sistema vengono registrati in stato “Bozza”. In questo stato tali dati
+possono essere modificati sia aggiungendo sia togliendo farmaci in tabella e variandone le quantità di cui si
+chiederà il rimborso.
+Una volta confermato l’inserimento da parte dell’utente, i dati strutturati delle fatture vengono registrati in
+stato “Inserita” e non possono più essere modificati.
+In caso di successiva verifica con esito positivo di una richiesta di rimborso che ne fa uso (o di rifiuto della
+sola richiesta di rimborso ma non della fattura), la fattura passa in stato “Controllata”. Anche in questo stato
+non sarà più possibile modificare i dati strutturati della fattura inserita.
+In caso di successiva verifica con esito negativo di una richiesta di rimborso con rifiuto delle fatture, esse
+passano in stato “Rifiutata”. In questo stato i dati strutturati delle fatture inseriti a sistema possono essere
+modificati sia in aggiunta che in rimozione di medicinali che modificarne le quantità.
+
+
+
+
+           Manuale Utente – Gestionale 5%                            Versione: 1.5               Pagina 26
+                                      Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        13.      Archivio Fatture
+L’utente Direttore Amministrativo, una volta selezionato nel menu di sinistra la voce “Archivio Fatture”, sotto
+la sezione “Fatture”, avrà la possibilità di visualizzare il dettaglio di tutte le fatture relative alla sua struttura
+ospedaliera inserite a sistema.
+
+
+
+
+                                             Figura 27 - Archivio Fatture
+
+
+
+
+            Manuale Utente – Gestionale 5%                           Versione: 1.5                  Pagina 27
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        14.     Richiesta di rimborso
+L’utente Direttore Amministrativo della struttura referente potrà richiedere il rimborso per farmaci riferiti a
+richieste con preventivo in stato “Rimborsabile”.
+Potrà inserire una richiesta di rimborso dalla sezione “Richiesta di Rimborso” della pagina di gestione della
+pratica.
+Il pulsante non risulterà attivo se il Medico non avrà inserito la data di inizio trattamento per la richiesta in
+oggetto.
+
+
+
+
+                                    Figura 28 - Inserisci Richiesta di rimborso
+
+
+
+          14.1 Dati Generali
+In questo step l’utente Direttore Amministrativo dovrà inserire alcune informazioni generali relative
+all’inserimento di una richiesta di rimborso, quali il Codice Fiscale/Partita IVA ed Iban, come dati obbligatori,
+e una Descrizione come dato opzionale.
+
+
+
+
+                                       Figura 29 – Dati Generali Rimborso
+
+
+
+          14.2 Dettagli rimborso
+In tale step, il Direttore Amministrativo indicare le quantità da rimborsare e gli eventuali sconti/risparmi
+ottenuti in fattura.
+
+
+
+
+           Manuale Utente – Gestionale 5%                          Versione: 1.5                Pagina 28
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                                         Figura 30 – Dettagli Rimborso
+
+
+Il sistema costruirà automaticamente le tabelle, senza che l’utente debba aggiungere o togliere righe.
+La prima tabella è costruita come prodotto cartesiano dei medicinali (a livello di AIC9/confezionamento),
+presenti nel preventivo della richiesta con quantità non ancora esaurite, per le fatture in stato “Inserita” o
+“Controllata”, che includono quei farmaci con quantità residue maggiori di zero. Pertanto, ogni farmaco in
+preventivo risulterà mostrato tante volte in tabella quante sono le fatture inserite che lo contemplano con
+quantità non nulle.
+La seconda tabella contiene i riferimenti di tutte le fatture prese in considerazione nella tabella precedente.
+
+
+
+
+                                     Figura 31 - Presenza sconto in fattura
+
+
+L’utente potrà a questo punto decidere in che modo erodere quantità a preventivo e quantità in fattura
+attribuendole alla richiesta in oggetto.
+
+
+
+
+           Manuale Utente – Gestionale 5%                        Versione: 1.5                 Pagina 29
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+In ogni riga l’utente non potrà indicare quantità superiori alla minore fra residuo in preventivo e residuo in
+fattura. Ad ogni variazione di quantità operata dall’utente, la pagina verificherà che la somma della quantità
+riferite allo stesso farmaco pescate da più fatture non ecceda la quantità residua a preventivo.
+Per tenere conto di variazioni nei prezzi e o di tutte le casistiche di sconto riscontrabili in fattura il sistema
+permetterà di indicare a livello di singola riga della prima tabella lo sconto/risparmio complessivo ottenuto
+in fattura a livello di singolo item di spesa rispetto al preventivo di spesa inserito. Nella seconda tabella sarà
+invece possibile dichiarare lo sconto/risparmio in fattura non riferibile ad una specifica riga di dettaglio
+attribuibile complessivamente alla richiesta in oggetto. Il sistema non permetterà di inserire cifre negative
+nei campi sconto/risparmio.
+Il totale risparmiato concorrerà a ridurre l’ammontare netto richiesto a rimborso secondo il seguente calcolo:
+    •   Totale Imponibile = Somma di (Q.tà da rimborsare x Importo unitario a preventivo)
+    •   Totale sconto/risparmio = Somma di (Sconto/risparmio unitario) + Somma di (sconto/risparmio in
+        fattura)
+    •   Totale Imponibile netto = Totale imponibile - Totale sconto/risparmio
+
+
+          14.3 Sottomissione
+Il sistema non permetterà di sottomettere richieste di rimborso che vanno ad esaurire le quantità a
+preventivo se non è stata inserita la data di fine trattamento (regolare o anticipata) con relativa indicazione
+delle quantità acquistate e utilizzate.
+Analogamente a quanto già descritto per la sottomissione del preventivo, dopo la conferma dei dati l’utente
+verrà condotto all’ultimo step di sottomissione della richiesta di rimborso.
+
+
+
+
+                                       Figura 32 - Sottomissione Rimborso
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                  Pagina 30
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+In questo ultimo step l’utente dovrà generare il PDF della richiesta di rimborso, firmarlo e allegarlo a sistema
+firmato, con firma autografa o digitale.
+In caso di file non firmato digitalmente, l’utente dovrà ricordarsi di aggiungere fra gli allegati anche copia del
+proprio documento di identità.
+Nella sezione allegati potranno essere inseriti anche altri documenti di natura amministrativa utili.
+Cliccando sul pulsante “Modifica Dati” l’utente potrà tornare indietro per modificare le informazioni
+precedentemente inserite. Il sistema chiederà conferma all’utente di voler procedere in tal senso
+informandolo che l’eventuale prospetto già firmato e allegato non sarà più ritenuto valido e verrà
+automaticamente rimosso dal sistema, costringendo in questo modo l’utente a dover ripetere gli step di
+generazione, firma e allegazione del prospetto della richiesta di rimborso quando tornerà alla fase di
+sottomissione della richiesta.
+Prima di sottomettere la richiesta l’utente potrà aggiungere ulteriori note a supporto che verranno riportate
+nel corpo della email/notifica generata dal sistema.
+Un messaggio chiederà all’utente conferma sull’intenzione di voler sottomettere definitivamente la richiesta
+di rimborso.
+Con la sottomissione della richiesta avvengono le seguenti operazioni:
+    •   la richiesta inserita passa dallo stato “Bozza” allo stato “Sottomessa”
+    •   la richiesta di rimborso, seppur visibile, non è più modificabile dal Direttore Amministrativo o altro
+        utente della struttura ospedaliera
+Al raggiungimento delle quantità previste a preventivo verrà inibita la possibilità di inserire ulteriori richieste
+di rimborso su quel preventivo, indipendentemente dallo stato in cui esse si trovino.
+
+
+
+
+           Manuale Utente – Gestionale 5%                          Versione: 1.5                  Pagina 31
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        15.     Tracciamento dei rimborsi
+In merito alla richiesta di rimborso AIFA può scegliere fra le seguenti opzioni:
+    •   Accettare la richiesta
+    •   Rifiutare la richiesta e le fatture, rimandando il tutto indietro alla struttura ospedaliera per le
+        opportune modifiche e correzioni (descritte nelle apposite note esplicative)
+    •   Rifiutare la richiesta (ma non la fattura), rimandando quindi la richiesta di rimborso alla struttura
+        ospedaliera per opportune modifiche (descritte nelle apposite note esplicative), ma implicitamente
+        approvando le fatture in essa riferite
+Nel caso di rifiuto le richieste di rimborso torneranno in carico al richiedente dando visibilità delle note
+esplicative inserite.
+In caso di accettazione il sistema esegue le seguenti operazioni:
+    •   In caso di consumo di tutte le quantità previste a preventivo, esso verrà automaticamente messo in
+        stato “Esaurito” e la richiesta di accesso in stato “Chiusa”
+    •   Cambia in “Controllata” lo stato delle fatture utilizzate dalla richiesta
+    •   Viene aggiornato l’ammontare “Tot. Rimborsi Autorizzati” mostrato nella parte superiore della
+        pagina di gestione della pratica, incrementandolo della stessa quantità. Come effetto si aggiorna
+        anche il “Tot. Residuo disponibile” per effetto del calcolo (Tot. Preventivo Autorizzato - Tot. Rimborsi
+        Autorizzati)
+Al consumo di tutte le quantità previste, la fattura passerà in stato “Esaurita”, stato in cui la fattura non può
+più essere modificata in alcun modo e non viene presa più in considerazione per le richieste di rimborso.
+
+
+
+
+                                      Figura 33 - Tracciamento dei rimborsi
+
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                 Pagina 32
+                                  Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                        Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+       16.     Preventivo Richiesta di rinnovo
+Per le Richieste di Rinnovo appena generate, il Direttore Amministrativo dovrà inserire i dettagli del
+preventivo di spesa con modalità analoghe a quanto fatto per le nuove richieste di accesso.
+
+
+
+
+                             Figura 34 - Inserisci Preventivo Richiesta rinnovata
+
+
+
+
+          Manuale Utente – Gestionale 5%                         Versione: 1.5               Pagina 33
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        17.      Dichiarazione di fine trattamento contabile
+Nel momento in cui viene sottomessa la dichiarazione di fine trattamento amministrativa, il Direttore
+Amministrativo, potrà dichiarare a sistema la conclusione del trattamento contabile.
+Nel caso in cui si tratti di richiesta generata in automatico dal sistema in seguito ad un trasferimento, avranno
+la possibilità di dichiarare la fine del trattamento contabile tutti i farmacisti appartenenti alla struttura presso
+cui è stata trasferita la pratica.
+La dichiarazione di fine trattamento contabile può essere effettuata direttamente dalla pagina di gestione
+delle richieste nella sezione Trattamento.
+
+
+
+
+                                      Figura 35 - Fine trattamento contabile
+
+
+In tutti i casi (sia di fine trattamento anticipato che regolare) l’utente dovrà confermare per ogni farmaco (a
+livello di confezionamento) le quantità già acquistate (e di cui si chiederà il rimborso) e le quantità
+effettivamente utilizzate. Sulla base di queste informazioni il sistema individuerà l’importo da disimpegnare
+corrispondente alla differenza fra le quantità a preventivo e quelle acquistate.
+Il sistema controllerà che la quantità acquistata inserita dall’utente sia minore o uguale delle quantità totali
+a preventivo e maggiore o uguale delle quantità di cui si è già richiesto il rimborso.
+
+
+
+
+                                        Figura 36 - Dati di Fine Trattamento
+
+
+            Manuale Utente – Gestionale 5%                         Versione: 1.5                   Pagina 34
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                        Errore. Nome della proprietà del documento sconosciuto.
+
+
+Analogamente a quanto già descritto precedentemente, dopo la conferma dei dati (pulsante “Conferma
+Dati”) l’utente verrà condotto all’ultimo step di sottomissione della richiesta dichiarazione.
+
+
+
+
+                                 Figura 37 - Sottomissione di Fine Trattamento
+
+
+In questo ultimo step l’utente dovrà generare il PDF della dichiarazione di fine trattamento in cui saranno
+presenti anche le informazioni inserite precedentemente dal medico, firmarla ed allegarla a sistema firmata,
+con firma autografa o digitale.
+In caso di file non firmato digitalmente, l’utente dovrà assicurarsi che la dichiarazione sia stata firmata con
+firma autografa e ricordarsi di aggiungere fra gli allegati anche copia del proprio documento di identità.
+Cliccando sul pulsante “Modifica Dati” l’utente potrà tornare indietro per modificare le informazioni
+precedentemente inserite. Il sistema chiederà conferma all’utente di voler procedere in tal senso
+informandolo che l’eventuale file della dichiarazione già firmato e allegato non sarà più ritenuto valido e
+verrà automaticamente rimosso dal sistema, costringendo in questo modo l’utente a dover ripetere gli step
+di generazione, firma e allegazione della dichiarazione quando tornerà alla fase di sottomissione.
+Prima di sottomettere la dichiarazione di fine trattamento l’utente potrà aggiungere ulteriori note a supporto
+che verranno riportate nel corpo della email/notifica generata dal sistema.
+Un messaggio chiederà all’utente conferma sull’intenzione di voler sottomettere definitivamente la
+dichiarazione.
+Dopo la conferma del Direttore Amministrativo avverranno le seguenti operazioni:
+    •   La richiesta viene portata nello stato di “Fine trattamento sottomessa”
+    •   la dichiarazione di fine trattamento allegata dal farmacista (contenente anche le informazioni inserite
+        dal medico per la dichiarazione di fine trattamento amministrativo) verrà protocollata con tutti gli
+        allegati e inserita nel fascicolo della richiesta
+    •   una comunicazione (notifica/email) informerà gli utenti della fine trattamento
+
+
+
+           Manuale Utente – Gestionale 5%                        Versione: 1.5                 Pagina 35
+                                  Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                      Errore. Nome della proprietà del documento sconosciuto.
+
+
+Alla presa d’atto da parte di AIFA la richiesta passerà in stato “Chiusa” inibendo la possibilità di poter
+richiedere ulteriori rinnovi successivi.
+
+
+
+
+          Manuale Utente – Gestionale 5%                      Versione: 1.5                Pagina 36
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        18.      Rettifica Preventivo
+Dall’interno della pagina di gestione della pratica, nella sezione Preventivo, sarà possibile richiedere una
+rettifica del Preventivo, ciò tipicamente per calcoli errati, o modifiche del piano terapeutico (ad esempio
+come effetto di una richiesta di rettifica). Tale funzionalità è disponibile per il Direttore Amministratore della
+sola struttura referente.
+Il pulsante corrispondente sarà visibile solo nel caso di richiesta in stato Attiva, Preventivo in stato Impegnato
+e in assenza di altre richieste in corso che li riguardano. Il pulsante non sarà visibile qualora il preventivo è in
+stato Fatturabile.
+
+
+
+
+                                          Figura 38 - Rettifica Preventivo
+
+
+Una volta premuto, lo stato del preventivo passerà a “In rettifica” e l’utente Direttore Amministrativo si vedrà
+proposta la tabella del preventivo con la possibilità di variare quantità e importo imponibile per ciascuno dei
+farmaci inseriti. Non sarà possibile modificare altre informazioni (es. non sarà possibile modificare
+confezionamento, forma farmaceutica e vie di somministrazione).
+Il sistema calcolerà automaticamente lo scostamento tra il preventivo iniziale e il preventivo modificato.
+
+
+
+
+                                     Figura 39 - Dettaglio Rettifica Preventivo
+
+
+            Manuale Utente – Gestionale 5%                          Versione: 1.5                  Pagina 37
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+Analogamente a quanto già descritto per la sottomissione del preventivo, dopo la conferma dei dati e
+l’inserimento della motivazione della rettifica l’utente verrà condotto all’ultimo step di sottomissione della
+richiesta di rettifica di preventivo.
+
+
+
+
+                             Figura 40 - Sottomissione Richiesta Rettifica Preventivo
+
+
+In questo ultimo step l’utente dovrà generare il PDF della richiesta di rettifica del preventivo, firmarlo e
+allegarlo a sistema firmato, con firma autografa o digitale.
+In caso di file non firmato digitalmente l’utente dovrà ricordarsi di aggiungere fra gli allegati anche copia del
+proprio documento di identità.
+Nella sezione allegati potranno essere inseriti anche altri documenti di natura amministrativa utili.
+Cliccando sul pulsante “Modifica Dati” l’utente potrà tornare indietro per modificare le informazioni
+precedentemente inserite. Il sistema chiederà conferma all’utente di voler procedere in tal senso
+informandolo che l’eventuale prospetto già firmato e allegato non sarà più ritenuto valido e verrà
+automaticamente rimosso dal sistema, costringendo in questo modo l’utente a dover ripetere gli step di
+generazione, firma e allegazione del prospetto della richiesta di rettifica preventivo quando tornerà alla fase
+di sottomissione.
+Prima di sottomettere la richiesta l’utente potrà aggiungere ulteriori note a supporto che verranno riportate
+nel corpo della email/notifica generata dal sistema.
+Un messaggio chiederà all’utente conferma sull’intenzione di voler sottomettere definitivamente la richiesta
+di rettifica del preventivo.
+Una volta confermata la sottomissione verrà effettuato il cambio di stato del preventivo in “Rettifica
+sottomessa”.
+Se Rifiutata, la rettifica di preventivo abortisce ed esso ritorna nel contenuto e nello stato “Impegnato”
+antecedente all’avvio del procedimento di rettifica.
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                 Pagina 38
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+Se Accolta, la rettifica di preventivo comporterà il cambio dello stato del preventivo da “Rettifica sottomessa”
+a “Rettifica accolta”. In tale stato AIFA effettua l’emissione di una nuova determina, portando nuovamente
+il preventivo allo stato “Impegnato”.
+
+
+
+
+           Manuale Utente – Gestionale 5%                        Versione: 1.5                 Pagina 39
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                          Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        19.      Trasferimento ad altra struttura
+Dall’interno della pagina di gestione della pratica, precisamente nella sezione Trasferimento, sarà possibile
+per il Direttore Amministrativo della struttura richiedente modificare una dichiarazione di trasferimento
+contabile del paziente presso altra struttura. Ciò sarà possibile solo nel caso in cui il processo di trasferimento
+sarà stato iniziato dal Medico della struttura richiedente e solamente dall’utente direttore amministrativo
+che ha precedentemente inserito il preventivo di spesa.
+
+
+
+
+                                   Figura 41 – Modifica Trasferimento Contabile
+
+
+Il Direttore Amministrativo richiedente dovrà indicare (vedi figura 42) le quantità di farmaco acquistate e
+utilizzate dalla sua struttura (richiedente). Queste potranno continuare ad essere chieste a rimborso.
+Il farmacista della struttura referente avrà diritto a chiedere il rimborso della sola quantità trasferita.
+Una volta applicate le modifiche l’utente passerà allo step successivo in cui - come già visto per altre richieste
+- l’utente scaricherà dal sistema il PDF della dichiarazione di trasferimento che firmerà e allegherà con
+l’eventuale copia del documento d’identità (nel caso di firma autografa) unitamente ad altri allegati utili.
+Come per i casi già descritti, in caso di Modifica Dati il sistema avvertirà l’utente che il file allegato di
+dichiarazione firmata verrà eliminato automaticamente e dovrà essere rigenerato e riallegato.
+Dopo l’autorizzazione di AIFA, si sdoppierà la pratica di accesso al fondo, una relativa al Medico richiedente
+con stato “Trasferita presso altra struttura” ed una al Medico referente con stato “Trasferita”. Una conterrà
+il preventivo della struttura richiedente (con il totale delle confezioni dichiarate come acquistate in fase di
+trasferimento) con stato “Trasferito presso altra struttura”, mentre l’altra conterrà il preventivo residuo della
+struttura referente con stato “Trasferito”.
+
+
+
+
+           Manuale Utente – Gestionale 5%                          Versione: 1.5                  Pagina 40
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                             Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                   Figura 42 - Dettaglio Medicinale per Trasferimento
+
+
+
+
+                   Figura 43 - Sottomissione Trasferimento Contabile
+
+
+
+
+Manuale Utente – Gestionale 5%                       Versione: 1.5                Pagina 41
+                                     Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        20.      Ricerca
+Il nuovo sistema gestionale offrirà anche una funzionalità di ricerca delle richieste appartenenti alla propria
+struttura ospedaliera.
+Il Direttore Amministratore, una volta selezionato nel menu di sinistra la voce “Ricerca”, sotto la sezione
+“Richieste di Accesso al Fondo”, il sistema gestionale offrirà una funzionalità di ricerca tramite opportuni filtri.
+I filtri che si possono impostare per la esecuzione dei report sono rappresentati nelle figure seguenti.
+
+
+
+
+                                        Figura 44 - Filtro Dati della richiesta
+
+
+
+
+                                          Figura 45 - Filtro Dati Paziente
+
+
+
+
+            Manuale Utente – Gestionale 5%                            Versione: 1.5                Pagina 42
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                              Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                        Figura 46 - Filtro Dati Medico e Struttura
+
+
+
+
+                            Figura 47 - Filtro Dati Medicinale
+
+
+
+
+Manuale Utente – Gestionale 5%                         Versione: 1.5               Pagina 43
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                           Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+                                  Figura 48 - Filtro Dati Indicazione Terapeutica
+
+
+Il risultato della ricerca sarà una tabella paginata, esportabile in formato CSV e PDF.
+
+
+
+
+                                            Figura 49 - Risultati Ricerca
+
+
+Il Direttore Amministrativo potrà anche eseguire una ricerca per le richieste di accesso tramite i dati della
+determina, sotto la sezione “Ricerca Determine”, il sistema gestionale offrirà quindi un’apposita funzionalità
+di ricerca tramite opportuni filtri.
+
+
+
+
+           Manuale Utente – Gestionale 5%                           Versione: 1.5               Pagina 44
+                        Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                              Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+             Figura 50 – Filtro Richieste di accesso per protocollo Determina
+
+
+
+
+Manuale Utente – Gestionale 5%                        Versione: 1.5                Pagina 45
+                                    Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                         Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+        21.     Video Tutorial
+Il nuovo sistema gestionale metterà a disposizione una serie di video tutorial delle diverse funzionalità
+specifiche per utente. Tali video saranno accessibili nella sezione “Video Tutorial” nel menu di sinistra sotto
+la voce “Help”.
+I video saranno divisi per categoria e per ciascun video sarà presente un titolo ed una descrizione.
+
+
+
+
+                                       Figura 51 – Pagina Video Tutorial
+L’utente potrà visualizzare la descrizione del video posizionando il puntatore del mouse sull’icona “Info”.
+
+
+
+
+                                     Figura 52 – Descrizione video tutorial
+
+
+
+           Manuale Utente – Gestionale 5%                         Versione: 1.5                Pagina 46
+                                      Manuale Utente – Gestionale Fondo Cinque per Cento
+
+
+
+
+                                                            Errore. Nome della proprietà del documento sconosciuto.
+
+
+
+
+Per ogni video verrà mostrata all’utente la durata, e potrà essere avviato direttamente sulla pagina stessa
+dei video tutorial, oppure cliccando sull’icona “Ingrandisci” potrà essere visualizzato a schermo intero.
+
+
+
+
+                                         Figura 53 – Dettaglio video tutorial
+
+
+Grazie alla funzionalità di ricerca, verrà data all’utente la possibilità di filtrare i video in base alla categoria e
+al titolo dei video.
+
+In particolare, inserendo delle parole chiave nella area di input “Ricerca video” e selezionando l’icona “Cerca”
+(vedi figura 48), verranno mostrati i soli video e le categorie che riportano almeno una delle parole inserite.
+
+I risultati della ricerca verranno, inoltre, ordinati in modo da visualizzare per primi le categorie o i video che
+riportano nel titolo più occorrenze tra le parole inserite dall’utente.
+
+
+
+
+            Manuale Utente – Gestionale 5%                           Versione: 1.5                   Pagina 47
+

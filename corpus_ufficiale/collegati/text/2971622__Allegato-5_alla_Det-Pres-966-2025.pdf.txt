@@ -1,0 +1,389 @@
+ Farmaco       Principio attivo           Titolare AIC                      Indicazione Innovativa                     Data inizio innovatività   Data fine innovatività
+
+                                                            ABECMA è indicato per il trattamento di pazienti
+                                                            adulti con mieloma multiplo recidivante e refrattario
+                                                            che hanno ricevuto almeno tre precedenti terapie,
+                                     Bristol-Myers Squibb   inclusi un agente immunomodulatore, un inibitore del
+ ABECMA     idecabtagene vicleucel                          proteasoma e un anticorpo anti-CD38, e che hanno                09/02/2024                08/02/2027
+                                     Pharma EEIG
+                                                            dimostrato progressione della malattia all’ultima
+                                                            terapia.
+
+
+                                                        Alecensa in monoterapia è indicato come
+                                                        trattamento adiuvante dopo completa resezione del
+                                     ROCHE REGISTRATION
+ALECENSA          alectinib                             tumore in pazienti adulti affetti da NSCLC ALK-                     16/05/2025                15/11/2026
+                                           GMBH
+                                                        positivo, ad alto rischio di recidiva (vedere paragrafo
+                                                        5.1 per i criteri di selezione).
+
+                                                            BAVENCIO è indicato in monoterapia per il
+                                                            trattamento di mantenimento di prima linea di
+                                                            pazienti adulti affetti da carcinoma uroteliale
+BAVENCIO          avelumab             Merck Europe B.V.                                                                    19/03/2022                 18/03/2025
+                                                            (urothelial carcinoma, UC) localmente avanzato o
+                                                            metastatico senza progressione dopo chemioterapia
+                                                            a base di platino
+                                                            BLINCYTO è indicato in monoterapia per il
+                                                            trattamento di pazienti pediatrici di età pari o
+                                                            superiorea 1 anno con LLA da precursori delle
+BLINCYTO       blinatumomab            Amgen Europe B.V                                                                     22/09/2022                 21/09/2025
+                                                            cellule B in prima recidiva ad alto rischio, positiva
+                                                            per CD19,negativa per il cromosoma Philadelphia,
+                                                            come parte della terapia di consolidamento.
+                                                            BYLVAY è indicato per il trattamento della colestasi
+ BYLVAY          odevixibat                Albireo AB       intraepatica familiare progressiva (PFIC) in pazienti di        28/08/2022                27/08/2025
+                                                            età pari o superiore a 6 mesi
+                                                            CABOMETYX è indicato come monoterapia per il
+                                                            trattamento di pazienti adulti affetti da carcinoma
+                                                            differenziato della tiroide (DTC) localmente avanzato
+CABOMETYX       cabozantinib         Ipsen Pharma                                                                           07/02/2024                06/02/2027
+                                                            o metastatico, refrattario o non eleggibile allo iodio
+                                                            radioattivo (RAI) che sono progrediti durante o dopo
+                                                            una precedente terapia sistemica.
+                                                            DARZALEZ e' indicato in associazione con
+                                          Janssen-Cilag     ciclofosfamide, bortezomib e desametasone per il
+DARZALEX        daratumumab                                                                                        28/01/2023   27/01/2026
+                                        International NV    trattamento di pazienti adulti affetti da amiloidosi
+                                                            sistemica da catene leggere (AL) di nuova diagnosi
+
+                                                           Prurigo nodulare (PN) grave eleggibili per la terapia
+                                                           sistemica che presentano le
+                                                           seguenti caratteristiche:
+DUPIXENT           dupilumab        SANOFI-AVENTIS GROUPE                                                          09/11/2024   08/11/2027
+                                                           valutazione del prurito con scala NRS≥7
+                                                           presenza di numero di noduli≥20
+                                                           IGA=4
+                                                           ENERTHU in monoterapia è indicato per il
+                                                           trattamento di pazienti adulti con cancro della
+                                     Daiichi Sankyo Europe
+ENERTHU    trastuzumab deruxtecan                          mammella HER2-positivo non resecabile o                 04/07/2023   03/07/2026
+                                              Gmbh
+                                                           metastatico, che hanno ricevuto uno o più precedenti
+                                                           regimi a base di anti-HER2
+                                                           ENERTHU in monoterapia è indicato per il
+                                                           trattamento di pazienti adulti con cancro della
+                                                           mammella HER2-low non resecabile o metastatico,
+                                     Daiichi Sankyo Europe che hanno ricevuto precedente chemioterapia per
+ENERTHU    trastuzumab deruxtecan                                                                                  21/12/2023   20/12/2026
+                                              Gmbh         malattia
+                                                           metastatica o che hanno sviluppato recidiva della
+                                                           malattia durante o entro sei mesi dal completamento
+                                                           della chemioterapia adiuvante
+                                                           Equingam è indicato per l’uso negli adulti e nei
+                                                           bambini di età pari o superiore a 2 anni per il
+                                                           trattamento dell’anemia aplastica acquisita da
+           immunoglobuline equine                          moderata a grave ad eziologia immunologica nota o
+EQUINGAM     anti-linfociti T umani        Pfizer S.r.l.   sospetta, come parte della terapia                      19/09/2023   18/09/2026
+                     (eATG)                                immunosoppressiva standard in pazienti che non
+                                                           sono idonei al trapianto di cellule staminali
+                                                           ematopoietiche (HSCT) o per i quali non è disponibile
+                                                           un donatore di HSC idoneo.
+                                                                EVKEEZA è rimborsato in aggiunta alla dieta e ad altre
+                                                                terapie volte a ridurre il colesterolo lipoproteico a
+                                                                bassa densità (LDL-C) per il trattamento di pazienti
+                                                                adulti e adolescenti di età pari o superiore a 12 anni
+                                      Ultragenyx Germany        con diagnosi di ipercolesterolemia familiare
+EVKEEZA           evinacumab                                                                                               28/10/2023   26/10/2026
+                                      GmbH                      omozigote (HoFH) con mutazione null/null e/o che
+                                                                non risultino a target di LDL-C dopo il trattamento
+                                                                con evolocumab oppure non risultino a target di LDL-
+                                                                C o non abbiano tollerato il trattamento con
+                                                                lomitapide.
+                                                                IMCIVREE è indicato per il trattamento dell’obesità e
+                                                                controllo della fame associati a deficit di pro-
+                                              Rhythm            opiomelanocortina (POMC), compreso PCSK1, con
+IMCIVREE         setmelanotide            Pharmaceuticals       perdita di funzione bi-allelica geneticamente              28/08/2022   27/08/2025
+                                          Netherlands B.V       confermata, o a deficit bi-allelico del recettore della
+                                                                leptina (LEPR) negli adulti e nei bambini di età pari o
+                                                                superiore ai 6 anni
+                                                                Imcivree è indicato per il trattamento dell'obesità e il
+                                              Rhythm
+                                                                controllo della fame associati a sindrome di Bardet-
+IMCIVREE         setmelanotide            Pharmaceuticals                                                                  06/02/2024   05/02/2027
+                                                                Biedl (BBS), geneticamente confermata negli adulti e
+                                          Netherlands B.V
+                                                                nei bambini di età pari o superiore ai sei anni.
+
+                                                                JEMPERLI® è indicato in associazione a carboplatino e
+                                                                paclitaxel per il trattamento di pazienti adulte affette
+                                         GLAXOSMITHKLINE        da cancro endometriale primario avanzato o
+JEMPERLI          dostarlimab                                                                                              19/04/2025   18/04/2028
+                                              S.p.A             ricorrente con deficit del sistema di mismatch repair
+                                                                (dMMR)/elevata instabilità dei microsatelliti (MSI-H)
+                                                                e che sono candidate per la terapia sistemica
+
+                                                             KAFTRIO® è indicato in un regime di associazione con
+                                                             ivacaftor per il trattamento della fibrosi cistica (FC) in
+                                                             pazienti di età compresa tra 6 e < 12 anni che sono
+           ivacaftor/tezacaftor/elexa Vertex Pharmaceuticals
+KAFTRIO                                                      omozigoti per la mutazione F508del nel gene per il            29/09/2022   28/09/2025
+                     caftor              (Ireland) Limited
+                                                             regolatore della conduttanza transmembrana della
+                                                             fibrosi cistica (CFTR) (genotipo F/F) o eterozigoti con
+                                                             una mutazione a funzione minima (genotipo F/MF).
+                                                             KALYDECO compresse in un regime di associazione
+                                                             con ivacaftor /tezacaftor/elexacaftor compresse per
+                                                             il trattamento di adulti, adolescenti e bambini di eta'
+           ivacaftor/tezacaftor/elexa Vertex Pharmaceuticals pari e superiore a sei e minore di dodici affetti da
+KALYDECO                                                                                                               29/09/2022   28/09/2025
+                     caftor              (Ireland) Limited   fibrosi cistica (FC) che hanno almeno una
+                                                             mutazione F508del nel gene CFTR (genotipo F/F)
+                                                             o eterozigoti con una mutazione a funzione minima
+                                                             (genotipo F/MF)
+
+
+                                                          KEYTRUDA in monoterapia è indicato nel trattamento
+                                                          di prima linea del carcinoma metastatico del colon-
+                                      Merck Sharp & Dohme retto con elevata instabilità dei microsatelliti (MSI-H,
+KEYTRUDA        pembrolizumab                                                                                          19/02/2022   18/02/2025
+                                               B.V        microsatellite instability-high) o con deficit di
+                                                          riparazione del mismatch (dMMR, mismatch repair
+                                                          deficient) negli adulti.
+                                                          KEYTRUDA in associazione a chemioterapia con o
+                                                          senza bevacizumab, è indicato nel trattamento del
+                                      Merck Sharp & Dohme
+KEYTRUDA        pembrolizumab                             carcinoma della cervice persistente, ricorrente o            19/07/2023   18/07/2026
+                                               B.V
+                                                          metastatico negli adulti il cui tumore esprime PD-L1
+                                                          con un CPS maggiore o uguale a 1
+                                                          KEYTRUDA, in associazione a trastuzumab,
+                                                          chemioterapia contenente fluoropirimidina e platino,
+                                                          è indicato nel trattamento di prima linea
+                                      Merck Sharp & Dohme
+KEYTRUDA        pembrolizumab                             dell’adenocarcinoma dello stomaco o della giunzione          04/03/2025   03/03/2028
+                                               B.V
+                                                          gastroesofagea HER2 positivo localmente avanzato
+                                                          non resecabile o metastatico negli adulti il cui tumore
+                                                          esprime PD-L1 con un CPS ≥ 1
+                                                          KEYTRUDA in associazione a lenvatinib, è indicato nel
+                                                          trattamento del carcinoma dell'endometrio avanzato
+                                                          o ricorrente negli adulti con progressione della
+                                      Merck Sharp & Dohme
+KEYTRUDA        pembrolizumab                             malattia durante o dopo un precedente trattamento            19/07/2023   18/07/2026
+                                      B.V
+                                                          con una terapia contenente platino in qualsiasi
+                                                          setting e che non sono candidati a chirurgia curativa o
+                                                          radioterapia;
+                                                         KEYTRUDA in associazione a chemioterapia
+                                                         contenente platino e fluoropirimidina, è indicato nel
+                                                         trattamento di prima linea di pazienti con carcinoma
+                                     Merck Sharp & Dohme
+KEYTRUDA       pembrolizumab                             dell'esofago localmente avanzato non resecabile o            19/07/2023   18/07/2026
+                                     B.V
+                                                         metastatico o adenocarcinoma della giunzione
+                                                         gastroesofagea HER-2 negativo negli adulti il cui
+                                                         tumore esprime PD-L1 con un CPS ≥10.
+                                                         KEYTRUDA in monoterapia è indicato nel trattamento
+                                     Merck Sharp & Dohme adiuvante di adulti con melanoma in stadio IIB, IIC e
+KEYTRUDA       pembrolizumab                                                                                          19/07/2023   18/07/2026
+                                     B.V                 che sono stati sottoposti a resezione completa.
+
+                                                            LENVIMA in associazione a pembrolizumab è indicato
+                                                            in pazienti adulti per il trattamento del carcinoma
+                                                            dell'endometrio (Endometrial carcinoma, EC)
+                                                            avanzato o ricorrente, che abbiano mostrato
+LENVIMA          lenvatinib          Eisai Europe Ltd.      progressione della malattia durante o dopo il             19/07/2023   18/07/2026
+                                                            trattamento precedente con una terapia contenente
+                                                            platino in qualsiasi contesto e che non siano candidati
+                                                            all'intervento chirurgico o alla radioterapia curativi
+
+
+                                                           Libmeldy è indicato per il trattamento della
+                                                           leucodistrofia metacromatica (MLD) caratterizzata da
+                                                           mutazioni bialleliche del gene arilsulfatasi A (ARSA)
+                                                           che comportano una riduzione dell’attività enzimatica
+                                                           di ARSA:
+                                                           - nei bambini con forme infantili tardive o giovanili
+                                      Orchard Therapeutics
+LIBMELDY   atidarsagene autotemcel                         precoci, senza manifestazioni cliniche della malattia,     08/04/2022   07/04/2025
+                                       (Netherlands) B.V
+                                                           - nei bambini con la forma giovanile precoce, con
+                                                           manifestazioni cliniche precoci della malattia, che
+                                                           conservano la capacità di camminare
+                                                           autonomamente e prima dell’inizio del declino
+                                                           cognitivo (vedere paragrafo 5.1).
+
+
+                                                        Loargys è indicato per il trattamento del deficit di
+                                                        arginasi 1 (ARG1-D), noto anche come
+LOARGYS         pegzilarginasi       IMMEDICA PHARMA AB                                                               08/02/2025   07/02/2028
+                                                        iperargininemia, in adulti, adolescenti e bambini a
+                                                        partire dai 2 anni di età.
+                                                          LYNPARZA in monoterapia o in associazione con la
+                                                          terapia endocrina è indicato per il trattamento
+                                                          adiuvante di pazienti adulti con cancro della
+                                                          mammella allo stadio iniziale ad alto rischio, HER2-
+LYNPARZA         olaparib          AstraZeneca AB         negativo, e con mutazioni nella linea germinale          27/10/2023   26/10/2026
+                                                          BRCA1/2, precedentemente trattati con
+                                                          chemioterapia neoadiuvante o adiuvante.
+
+
+
+
+                                                         OPDIVO in associazione ad ipilimumab per il
+                                    Bristol-Myers Squibb trattamento in prima linea di pazienti adulti con
+ OPDIVO         nivolumab                                                                                          17/09/2022   16/09/2025
+                                        Pharma EEIG      mesotelioma maligno della pleura non resecabile con
+                                                         istologia non epiteliode.
+
+                                                          OPDIVO in associazione a chemioterapia di
+                                                          combinazione a base di fluoropirimidina e platino è
+                                                          indicato per il trattamento in prima linea di pazienti
+                                   Bristol-Myers Squibb
+ OPDIVO         nivolumab                                 adulti con carcinoma a cellule squamose dell’esofago,    11/08/2023   10/08/2026
+                                   Pharma EEIG
+                                                          avanzato non resecabile, ricorrente o metastatico,
+                                                          con espressione tumorale del PD-L1≥1%.
+
+                                  Alnylam Netherlands trattamento dell’iperossaluria primitiva di tipo 1
+OXLUMO          lumasiran                                                                                          05/04/2022   04/04/2025
+                                           B.V         (PH1) in tutte le fasce d’età
+                                                       Padcev come monoterapia, è indicato per il
+                                                       trattamento di pazienti adulti con cancro uroteliale
+                                                       (UC) localmente avanzato o metastatico che hanno
+                                Astellas Pharma Europe
+ PADCEV     enfortumab vedotin                         precedentemente ricevuto una chemioterapia                  13/07/2023   12/07/2026
+                                B.V.
+                                                       contenente platino e un inibitore del recettore di
+                                                       morte programmata 1 o un inibitore del ligando di
+                                                       morte programmata 1
+                                                       QINLOCK (ripretinib) è indicato per il trattamento di
+                                       Deciphera       pazienti adulti con tumore stromale gastrointestinale
+ QINLOCK        ripretinib          Pharmaceuticals    (GIST) avanzato che hanno ricevuto un trattamento           16/09/2023   15/09/2026
+                                   (Netherlands) B.V. precedente con tre o più inibitori della chinasi, incluso
+                                                       imatinib
+                                                       ROCTAVIAN è indicato per il trattamento dell’emofilia
+                                                       A grave (deficit congenito di fattore VIII) in pazienti
+                                BioMarin International
+ROCTAVIAN   Valoctocogene roxaparvovec                 adulti senza anamnesi di inibitori del fattore VIII e       23/01/2024   22/01/2027
+                                Ltd.
+                                                       senza anticorpi rilevabili anti-virus adeno-associato
+                                                       del sierotipo 5 (AAV5).
+                                                                SOLIRIS è indicato nel trattamento di seconda linea,
+                                                                dopo rituximab, del disturbo dello spettro della
+                                                                neuromielite ottica (NMOSD) in pazienti adulti positivi
+     SOLIRIS             eculizumab          Alexion Europe Sas agli anticorpi anti-acquaporina 4 (AQP4) con storia          09/09/2022   08/09/2025
+                                                                clinica di almeno una recidiva negli ultimi 12 mesi e
+                                                                un punteggio alla scala EDSS (Expanded Disability
+                                                                Status Scale) ≤ 7.
+                                                                SPEVIGO® è indicato in monoterapia per il
+                                                                trattamento delle riacutizzazioni in pazienti adulti con
+    SPEVIGO              Spesolimab        BOEHRINGER INGELHEIM IT.S                                                         21/12/2024   20/12/2027
+                                                                psoriasi pustolosa generalizzata (generalised pustular
+                                                                psoriasis, GPP).
+                                                                Glioma ad alto grado (HGG): trametinib in
+                                                                associazione con dabrafenib è indicato per il
+                                                                trattamento di pazienti pediatrici di età uguale o
+SPEXOTRANS+FINLEE   trametinib+ dabrafenib NOVARTIS FARMA SpA superiore ad 1 anno affetti da glioma ad alto grado            16/10/2024   15/10/2027
+                                                                (HGG) con una mutazione BRAF V600E che hanno
+                                                                ricevuto almeno un precedente trattamento
+                                                                radioterapico e/o chemioterapico.
+                                                                Glioma a basso grado (LGG): trametinib in
+                                                                associazione con dabrafenib è indicato per il
+                                                                trattamento di pazienti pediatrici di età uguale o
+SPEXOTRANS+FINLEE   trametinib+ dabrafenib NOVARTIS FARMA SpA                                                                16/10/2024   15/10/2027
+                                                                superiore ad 1 anno affetti da glioma a basso grado
+                                                                (LGG) con una mutazione BRAF V600E che
+                                                                necessitano di una terapia sistemica.
+
+
+                                                                    TAGRISSO in monoterapia e' indicato per il
+                                                                    trattamento adiuvante dopo resezione completa del
+                                                                    tumore in pazienti adulti con carcinoma polmonare
+    TAGRISSO             osimertinib            AstraZeneca AB      non a piccole cellule (NSCLC) in stadio IB-IIIA il cui   10/09/2022   09/09/2025
+                                                                    tumore presenta delezioni dell'esone 19 o mutazione
+                                                                    sostitutiva dell'esone 21 (L858R) del recettore per il
+                                                                    fattore di crescita epidermico (EGFR)
+
+
+                                                                    TECARTUS è indicato per il trattamento di pazienti
+                                                                    adulti con linfoma mantellare (mantle cell lymphoma,
+                    Cellule CD3 + autologhe                         MCL) recidivante o refrattario dopo due o più linee di
+    TECARTUS                                  Kite Pharma EU B.V                                                             12/03/2022   11/03/2025
+                      trasdotte anti-CD19                           terapia sistemica che includano un inibitore della
+                                                                    tirosin chinasi di Bruton (Bruton’s tyrosine kinase,
+                                                                    BTK).
+                                                              TECARTUS è indicato per il trattamento di pazienti
+                                                              adulti di età pari o superiore a 26 anni con leucemia
+            Cellule CD3 + autologhe
+TECARTUS                            Kite Pharma EU B.V        linfoblastica acuta (acute lymphoblastic leukaemia,        05/12/2023   04/12/2026
+              trasdotte anti-CD19
+                                                              ALL) a precursori di cellule B recidivante o refrattaria
+
+                                                          TECENTRIQ, in combinazione con bevacizumab, è
+                                                          indicato per il trattamento di pazienti adulti con
+                                       ROCHE REGISTRATION
+TECENTRIQ        atezolizumab                             carcinoma epatocellulare (HCC) avanzato o non                  01/06/2022   31/05/2025
+                                             GMBH
+                                                          resecabile non sottoposti a precedente terapia
+                                                          sistemica.
+                                                           TECENTRIQ in monoterapia è indicato come
+                                                          trattamento adiuvante dopo resezione chirurgica
+                                                          completa del tumore e chemioterapia contenente
+                                      ROCHE REGISTRATION platino in pazienti adulti con NSCLC ad alto rischio di
+TECENTRIQ        atezolizumab                                                                                            20/07/2023   19/07/2026
+                                      GMBH                recidiva, i cui tumori presentano un'espressione di PD-
+                                                          L1 ≥ 50% sulle cellule tumorali (TC) e sono negativi
+                                                          per mutazioni di EGFR o riarrangiamenti di ALK
+
+                                                              TRODELVY in monoterapia è indicato per il
+                                                              trattamento di pazienti adulti con cancro della
+                                                              mammella triplo negativo metastatico o non
+                                      Gilead Sciences Ireland
+TRODELVY     sacituzumab govitecan                            resecabile (metastatic triple-negative breast cancer,      10/08/2022   09/08/2025
+                                                UC
+                                                              mTNBC) che abbiano ricevuto in precedenza almeno
+                                                              due terapie sistemiche, almeno una delle quali per la
+                                                              malattia avanzata.
+                                                              Trodelvy® in monoterapia è indicato per il
+                                                              trattamento di pazienti adulti con cancro della
+                                                              mammella positivo per i recettori ormonali (HR) e
+TRODELVY     sacituzumab govitecan       GILEAD SCIENCES      negativo per il recettore HER2, metastatico o non          04/03/2025   03/03/2028
+                                                              resecabile che abbiano ricevuto in precedenza terapia
+                                                              endocrina e almeno altre due terapie sistemiche nel
+                                                              contesto avanzato.
+                                                            UPSTAZA è indicato per il trattamento di pazienti di
+                                                            età pari o superiore a 18 mesi con una diagnosi
+ UPSTAZA    eladocagene exuparvovec                         dideficit di decarbossilasi degli L-aminoacidi aromatici
+                            PTC Therapeutics International Limited                                                       05/12/2023   04/12/2026
+                                                            (AADC) confermata dal punto di vista clinico,
+                                                            molecolare e genetico e con fenotipo severo.
+                                                              VENCLYXTOS in combinazione con azaciTdina per il
+                                        AbbVie Deutschland    trattamento di pazienti adulti con leucemia mieloide
+VENCLYXTO          venetoclax                                                                                            02/04/2023   01/04/2026
+                                          GmbH & Co. KG       acuta di nuova diagnosi non idonei alla chemioterapia
+                                                              intensiva
+                                                              VOXZOGO è indicato nel trattamento
+                                                              dell'acondroplasia in pazienti di eta' compresa tra i
+                                                              due e i quattordici anni al momento dell'inizio della
+VOXZOGO           vosoritide      Biomarin International Limited                                                       13/09/2022   12/09/2025
+                                                              terapia e le cui epifisi non siano chiuse. La diagnosi
+                                                              di acondroplasia deve essere confermata mediante
+                                                              opportuna analisi genetica
+                                                              Vyvgart è indicato in aggiunta alla terapia standard
+                                                              per il trattamento dei pazienti adulti con miastenia
+ VYVGART         efgartigimod        argenx BV                                                                         12/07/2023   11/07/2026
+                                                              gravis generalizzata (gMG) che sono positivi
+                                                              all'anticorpo anti recettore dell'acetilcolina (AChR).
+                                                          XENPOZYME è indicato, in pazienti pediatrici e adulti,
+                                                          come terapia enzimatica sostitutiva per il trattamento
+                                                          delle manifestazioni non neurologiche, non centrali
+XENPOZYME       olipudase alfa        Genzyme Europe B.V.                                                              25/11/2023   24/11/2026
+                                                          (non-Central Nervous System) del deficit di
+                                                          sfingomielinasi acida (Acid Sphingomyelinase
+                                                          Deficiency o ASMD) di tipo A/B o B.
+                                                           YERVOY in associazione a nivolumab per il
+                                      Bristol-Myers Squibb trattamento in prima linea di pazienti adulti con
+ YERVOY          ipilimumab                                                                                            17/09/2022   16/09/2025
+                                          Pharma EEIG      mesotelioma maligno della pleura non resecabile con
+                                                           istologia non epiteliode.
+                                                           YESCARTA è indicato per il trattamento di pazienti
+                                                           adulti con Linfoma Diffuso a Grandi Cellule B e
+                                                           Linfoma a Cellule B ad Alto Grado (high-grade B cell
+YESCARTA    axicabtagene ciloleucel   Kite Pharma EU B.V lymphoma, HGBL) refrattario alla                              12/11/2023   11/11/2026
+                                                           chemioimmunoterapia di prima linea o recidivante
+                                                           entro 12 mesi dal completamento della
+                                                           chemioimmunoterapia di prima linea.
+

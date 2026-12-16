@@ -1,0 +1,1828 @@
+{
+ "pages": {
+  "note-aifa": {
+   "url": "https://www.aifa.gov.it/note-aifa",
+   "titolo": "Note AIFA: pagina introduttiva",
+   "file": "pages/note-aifa.html",
+   "sha256": "d4ad1039fcb588a10a3eb360296e50c77fe6346d0b0e578ad825176cd604d4df",
+   "scaricata_il": "2026-12-16T13:02:57Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/3104101/PT_eritropoietine_ex_nota_12.pdf",
+    "https://www.aifa.gov.it/documents/20142/3104101/PT_fattori_di_crescita_granulocitari_ex_note_30_30bis.pdf",
+    "https://www.aifa.gov.it/documents/20142/648668/piano_terapeutico_interferoni_ex_nota_32.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/PT_Lamivudina_-_clean.pdf"
+   ]
+  },
+  "registri-farmaci-sottoposti-a-monitoraggio": {
+   "url": "https://www.aifa.gov.it/registri-farmaci-sottoposti-a-monitoraggio",
+   "titolo": "Registri di monitoraggio",
+   "file": "pages/registri-farmaci-sottoposti-a-monitoraggio.html",
+   "sha256": "33a0c267a0da8472c21606d318ccf4abf70e19a9aadf7d3ac9cae16be95a5a0e",
+   "scaricata_il": "2026-12-16T13:03:00Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/1157680/Linea_guida_istituzione_registri_monitoraggio_AIFA.pdf"
+   ]
+  },
+  "registri-e-piani-terapeutici1": {
+   "url": "https://www.aifa.gov.it/registri-e-piani-terapeutici1",
+   "titolo": "Elenco dei registri e dei piani terapeutici",
+   "file": "pages/registri-e-piani-terapeutici1.html",
+   "sha256": "e3687a6afca27f565178bfdc832fa9d34e60326d2657eccbc8a8132cf0e1724d",
+   "scaricata_il": "2026-12-16T13:03:02Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.csv",
+    "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.csv",
+    "https://www.aifa.gov.it/documents/20142/847502/Legenda_definizioni_15.06.2023.pdf"
+   ]
+  },
+  "archivio-registri": {
+   "url": "https://www.aifa.gov.it/archivio-registri",
+   "titolo": "Archivio dei registri",
+   "file": "pages/archivio-registri.html",
+   "sha256": "5693af8fe26d2ee343e5e5b014b6fadb8355ad60cbc43f36c65f53c73fc4ec8a",
+   "scaricata_il": "2026-12-16T13:03:04Z",
+   "documenti": []
+  },
+  "liste-farmaci-a-h": {
+   "url": "https://www.aifa.gov.it/liste-farmaci-a-h",
+   "titolo": "Elenchi dei farmaci di classe A e H",
+   "file": "pages/liste-farmaci-a-h.html",
+   "sha256": "480a4002e1b33c56e16aa1f8ed37eb87815cf3b080e70efd0b0b5a90ae506933",
+   "scaricata_il": "2026-12-16T13:03:07Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.csv",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.csv",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.csv",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.csv",
+    "https://www.aifa.gov.it/documents/20142/241044/Documento_linee_guida_prescrizione_principio_25.10.2013.pdf"
+   ]
+  },
+  "liste-di-trasparenza": {
+   "url": "https://www.aifa.gov.it/liste-di-trasparenza",
+   "titolo": "Liste di trasparenza",
+   "file": "pages/liste-di-trasparenza.html",
+   "sha256": "18f95d6801da966a9eea6361e5fafb6d6013c1f4d58bf6f88b54a7c2b6fc4a9e",
+   "scaricata_il": "2026-12-16T13:03:09Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Principio_Attivo_15.12.2026.pdf",
+    "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Nome_Commerciale_15.12.2026.pdf",
+    "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_15.12.2026.xls",
+    "https://www.aifa.gov.it/documents/20142/825643/Lista_farmaci_equivalenti.csv",
+    "https://www.aifa.gov.it/documents/20142/4371002/2026.12.15_Nuovi_raggruppamenti_inseriti_in_lista_di_trasparenza.pdf",
+    "https://www.aifa.gov.it/documents/20142/2023817/AGG_MODALITA_RIMBORSO_CALCIPOTRIOLO-BETAMETASONE_15.09.2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG295-2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/1301885/FAQ_criteri-lista-trasparenza.pdf",
+    "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-88-2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-166-2021.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/2020.11.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+    "https://www.aifa.gov.it/documents/20142/1235037/2020.10.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+    "https://www.aifa.gov.it/documents/20142/516919/Comunicato_Pregabalin_13.07.2017.pdf",
+    "https://www.aifa.gov.it/documents/20142/648668/Comunicato_farmaci_a_base_di_irbesartan_16.11.2016.pdf",
+    "https://www.aifa.gov.it/documents/20142/516919/Determinazione_AIFA_n._5-2016.pdf",
+    "https://www.aifa.gov.it/documents/20142/516919/Precisazioni_AIFA_ciclosporina.pdf",
+    "https://www.aifa.gov.it/documents/20142/516919/comunicazione_aifa_su_levetiracetam_e_topiramato_0.pdf",
+    "https://www.aifa.gov.it/documents/20142/241044/precisazioni_aifa_su_tacrolimus.pdf"
+   ]
+  },
+  "farmaci-equivalenti1": {
+   "url": "https://www.aifa.gov.it/farmaci-equivalenti1",
+   "titolo": "Farmaci equivalenti",
+   "file": "pages/farmaci-equivalenti1.html",
+   "sha256": "09424872f3aff01d04d7b3d9f9a6dae48903ad52c16de6225d27e81824b96757",
+   "scaricata_il": "2026-12-16T13:03:11Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/867174/Medicinali_Equivalenti_05-2021.pdf"
+   ]
+  },
+  "farmaci-biosimilari": {
+   "url": "https://www.aifa.gov.it/farmaci-biosimilari",
+   "titolo": "Farmaci biosimilari",
+   "file": "pages/farmaci-biosimilari.html",
+   "sha256": "6728f2335f3fde38134834300781521ad88dcac289283e0d3ace59d919abec45",
+   "scaricata_il": "2026-12-16T13:03:13Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/0/190712_MedBio19.pdf",
+    "https://www.aifa.gov.it/documents/20142/808717/Decalogo-sui-farmaci-biosimilari.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/consumi_spesa_biosimilari_OsMed_2018.pdf",
+    "https://www.aifa.gov.it/documents/20142/808717/2_Position-Paper-AIFA-Farmaci-Biosimilari.pdf",
+    "https://www.aifa.gov.it/documents/20142/1761124/2022-09-21_Com_EMA_intercambiabilit%C3%A0_biosimilari_IT.pdf",
+    "https://www.aifa.gov.it/documents/20142/1761124/Dichiarazione_EMA-HMA_su_intercambiabilit%C3%A0_biosimilari_UE_IT.pdf",
+    "https://www.aifa.gov.it/documents/20142/808717/Medicinali_biosimilari_UE.pdf",
+    "https://www.aifa.gov.it/documents/20142/808717/IT-Patient_QA_on_Biosimilars_July_2016_v3.pdf"
+   ]
+  },
+  "prezzi-e-rimborso": {
+   "url": "https://www.aifa.gov.it/prezzi-e-rimborso",
+   "titolo": "Prezzi e rimborso",
+   "file": "pages/prezzi-e-rimborso.html",
+   "sha256": "bf12a5774fe4ae84cc7504cbc1baa92da8543e902f4b83fb783a41a85b5ef502",
+   "scaricata_il": "2026-12-16T13:03:16Z",
+   "documenti": []
+  },
+  "negoziazione-e-rimborsabilità": {
+   "url": "https://www.aifa.gov.it/negoziazione-e-rimborsabilit%C3%A0",
+   "titolo": "Negoziazione e rimborsabilità",
+   "file": "pages/negoziazione-e-rimborsabilit_.html",
+   "sha256": "31a707de599e3b8aebd947637301149722fd4a2cf388fa6a4bfab747b602e901",
+   "scaricata_il": "2026-12-16T13:03:18Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/1307543/D.M._4-aprile-2013.pdf",
+    "https://www.aifa.gov.it/documents/20142/2711530/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/1807239/2023.04.27_Rapporto_procedure_prezzi_rimborso_farmaci_2018-2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/2205533/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/1807239/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2021.pdf"
+   ]
+  },
+  "accesso-precoce-uso-off-label": {
+   "url": "https://www.aifa.gov.it/accesso-precoce-uso-off-label",
+   "titolo": "Accesso precoce e uso off-label",
+   "file": "pages/accesso-precoce-uso-off-label.html",
+   "sha256": "a3dd0ac86903bd492d54f75fe8d5885fb3a8bed79fb7c8f38e0844a14299205b",
+   "scaricata_il": "2026-12-16T13:03:21Z",
+   "documenti": []
+  },
+  "legge-648-96": {
+   "url": "https://www.aifa.gov.it/legge-648-96",
+   "titolo": "Legge 648/96",
+   "file": "pages/legge-648-96.html",
+   "sha256": "f223ef70f01c3b2ef1346e43682499a11287b6db6e90f99c718d7fd9f71775e6",
+   "scaricata_il": "2026-12-16T13:03:23Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/0/tipo_file861e.pdf",
+    "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.docx",
+    "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.odt",
+    "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.csv",
+    "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.csv",
+    "https://www.aifa.gov.it/documents/20142/1700437/All-1_ONCOLOGIA_ADULTI_09.05.2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/2138301/ALL-3_ONCOEMATOLOGIA_28.11.2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/2705204/All-4_Neurologia_22.01.2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2007601/Lista_farmaci_Trapiantologia_05.09.2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/3945140/Allegato6_radiofarmaci_diagnostici_07.08.2026.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/All._7-Farmaci_antivirali_dicembre_2014%20%281%29.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/ALL-8_patologie_cardiache_19.01.2019%20%281%29.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/All9_cure_palliative_adulto_nov2018.pdf",
+    "https://www.aifa.gov.it/documents/20142/2138301/ALL-2_ONCOLOGIA_PEDIATRICA_28.11.2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/906072/All_cardiologia_pediatrica_feb2017.pdf",
+    "https://www.aifa.gov.it/documents/20142/1745537/All-P2_ANTINFETTIVI_PEDIATRICI_agosto2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/1146240/ALL-P3_ANESTETICI_aprile2020.pdf",
+    "https://www.aifa.gov.it/documents/20142/1745537/ALL-P4_GASTROINTESTINALI_agosto2022.pdf",
+    "https://www.aifa.gov.it/documents/20142/906072/ALL-P5_SANGUE_E_ORGANI_ERITROPOIETICI_16.01.2019.pdf",
+    "https://www.aifa.gov.it/documents/20142/906072/all_p-6_dermatologici_lug2012.pdf",
+    "https://www.aifa.gov.it/documents/20142/3122407/Allegato-7_apparato-genito-urinario_e_ormoni-sessuali_ottobre-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2105075/Lista_farmaci_pediatrici_SN_e_apparato_muscolo-scheletrico_07.11.2023.pdf",
+    "https://www.aifa.gov.it/documents/20142/906072/ALLP-9_APPARATO_RESPIRATORIO_14.02.2024.pdf",
+    "https://www.aifa.gov.it/documents/20142/906072/AllP10_cure_palliative_pediatria_nov2018.pdf"
+   ]
+  },
+  "fondo-nazionale-aifa": {
+   "url": "https://www.aifa.gov.it/fondo-nazionale-aifa",
+   "titolo": "Fondo nazionale AIFA (5%)",
+   "file": "pages/fondo-nazionale-aifa.html",
+   "sha256": "ef08184a9c2176456a85f95821c4cf8d8ecac5eb03c12fbcf2979f017b556b84",
+   "scaricata_il": "2026-12-16T13:03:25Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_DirettoreAmministrativoManualeUtente_1.5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_Dir.SanitarioManualeUtente_1.5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_MedicoManualeUtente_1.5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_FarmacistaManualeUtente_1.5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/Guida_manuale_Fondo_5_percento.pdf",
+    "https://www.aifa.gov.it/documents/20142/1134592/Determina_DA-160-2024_richieste_rimborso_Fondo-5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/determina_DG442-2022_fondo_2021.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/estratto_allegati_det_DG442-2022_agg_01.03.2023.ods",
+    "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-131-2022_Revoca_decadenza_autorizzazione_rimborso_Fondo-5.pdf",
+    "https://www.aifa.gov.it/documents/20142/1725281/criteri_accesso_fondo_AIFA_20.06.203.pdf",
+    "https://www.aifa.gov.it/documents/20142/0/richiesta_rimborso_spese_sostenute5x100.docx",
+    "https://www.aifa.gov.it/documents/20142/0/domanda_rimborso_5x100.doc",
+    "https://www.aifa.gov.it/documents/20142/808717/Modello_autocertificazione_IVA_Fondo5x100.odt"
+   ]
+  },
+  "farmaci-innovativi": {
+   "url": "https://www.aifa.gov.it/farmaci-innovativi",
+   "titolo": "Farmaci innovativi",
+   "file": "pages/farmaci-innovativi.html",
+   "sha256": "fc1f7f99c325bf098fd7a1c4273049ffa4337a3d2db214e43068ad89a63a7063",
+   "scaricata_il": "2026-12-16T13:03:27Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/3329101/Agenti_antinfettivi_31.07.2026.ods",
+    "https://www.aifa.gov.it/documents/20142/847382/Determina_Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-1_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.docx",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.docx",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4a_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4b_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4c_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-5_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/2971622/Allegato-6_alla_Det-Pres-966-2025.pdf",
+    "https://www.aifa.gov.it/documents/20142/1702311/Farmaci_innovativi_per_singola_indicazione_anno_2025.ods"
+   ]
+  },
+  "farmaci-carenti": {
+   "url": "https://www.aifa.gov.it/farmaci-carenti",
+   "titolo": "Farmaci carenti",
+   "file": "pages/farmaci-carenti.html",
+   "sha256": "15f17f437d32816611094f90de4eac6fb61149c66d057bc2109d8baa761d8430",
+   "scaricata_il": "2026-12-16T13:03:30Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/2171819/1_Elenco_farmaci_carenti_con_equivalenti.ods",
+    "https://www.aifa.gov.it/documents/20142/2171819/2_Elenco_farmaci_carenti_con_trattamento_alternativo.ods",
+    "https://www.aifa.gov.it/documents/20142/2171819/3_Elenco_farmaci_carenti_importabili.ods",
+    "https://www.aifa.gov.it/documents/20142/2171819/4_Elenco_farmaci_blocco_export.pdf",
+    "https://www.aifa.gov.it/documents/20142/2171819/5_Elenco_farmaci_carenti_autorizzati_importazione.ods",
+    "https://www.aifa.gov.it/documents/20142/2171819/6_Elenco_farmaci_carenti.ods",
+    "https://www.aifa.gov.it/documents/20142/847339/elenco_medicinali_carenti.csv",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2025.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2024.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2023.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2022.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2021.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2020.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2019.zip",
+    "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2018.zip"
+   ]
+  },
+  "open-data": {
+   "url": "https://www.aifa.gov.it/open-data",
+   "titolo": "Open data",
+   "file": "pages/open-data.html",
+   "sha256": "8bc6c1b9f6e0713d86ee4f3e9c3a9fb4f4c13ab673768e5c1cf8d859909d53d7",
+   "scaricata_il": "2026-12-16T13:03:32Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/1102225/200520_Guida%20CSV.pdf"
+   ]
+  },
+  "dati-aifa": {
+   "url": "https://www.aifa.gov.it/dati-aifa",
+   "titolo": "Dati AIFA",
+   "file": "pages/dati-aifa.html",
+   "sha256": "01af58c0ba97a4a62629201ca893c63b50326372eaec1c5fe9e541b8ae849ef1",
+   "scaricata_il": "2026-12-16T13:03:34Z",
+   "documenti": []
+  },
+  "trova-farmaco": {
+   "url": "https://www.aifa.gov.it/trova-farmaco",
+   "titolo": "Trova farmaco",
+   "file": "pages/trova-farmaco.html",
+   "sha256": "b26ed330f154e305da4d3b69e59459d54dc74a36c60754f9698b810c8baafb19",
+   "scaricata_il": "2026-12-16T13:03:36Z",
+   "documenti": []
+  },
+  "copyright": {
+   "url": "https://www.aifa.gov.it/copyright",
+   "titolo": "Note legali e condizioni di riuso",
+   "file": "pages/copyright.html",
+   "sha256": "91a521c62dc7f005a0850b53376dc9cb23b83487d3e1a2e5cbb8d1005d914dc2",
+   "scaricata_il": "2026-12-16T13:03:41Z",
+   "documenti": []
+  },
+  "privacy": {
+   "url": "https://www.aifa.gov.it/privacy",
+   "titolo": "Privacy",
+   "file": "pages/privacy.html",
+   "sha256": "0bc9dba69c0cd6fe5fdfba67a20d9a30e32e661e728f1c2689410dd46fb03577",
+   "scaricata_il": "2026-12-16T13:03:43Z",
+   "documenti": []
+  },
+  "-/esiti-cda-30-novembre-2026": {
+   "url": "https://www.aifa.gov.it/-/esiti-cda-30-novembre-2026",
+   "titolo": "Esiti CdA 30.11.2026: revisione del Prontuario",
+   "file": "pages/esiti-cda-30-novembre-2026.html",
+   "sha256": "1733d1ad2511191e2b709c78d4dc65a26a10dabe95cca3fa30667e9c3bd5d213",
+   "scaricata_il": "2026-12-16T13:03:45Z",
+   "documenti": [
+    "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf"
+   ]
+  },
+  "-/aifa-convoca-tavolo-tecnico-revisione-note-pt": {
+   "url": "https://www.aifa.gov.it/-/aifa-convoca-tavolo-tecnico-revisione-note-pt",
+   "titolo": "Tavolo tecnico per la revisione di Note e piani terapeutici",
+   "file": "pages/aifa-convoca-tavolo-tecnico-revisione-note-pt.html",
+   "sha256": "285f84a36b5669be9dc00735021d9f554beacd0bea31efc0ca3d5591deba106c",
+   "scaricata_il": "2026-12-16T13:03:47Z",
+   "documenti": []
+  }
+ },
+ "docs": {
+  "https://www.aifa.gov.it/documents/20142/3104101/PT_eritropoietine_ex_nota_12.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/3104101/PT_eritropoietine_ex_nota_12.pdf",
+   "etichetta": "Piano terapeutico per la prescrizione di eritropoietine (ex Nota 12) [0.51 Mb] [PDF] >",
+   "collegato_da": [
+    "note-aifa"
+   ],
+   "bytes_dichiarati": 538081,
+   "file": "docs/3104101__PT_eritropoietine_ex_nota_12.pdf",
+   "bytes": 538081,
+   "sha256": "982dc7465554799b73a818e1aea83b3c5b2ef9e099cd860c390c489c30a44970",
+   "scaricato_il": "2026-12-16T13:04:34Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/3104101/PT_fattori_di_crescita_granulocitari_ex_note_30_30bis.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/3104101/PT_fattori_di_crescita_granulocitari_ex_note_30_30bis.pdf",
+   "etichetta": "Piano terapeutico per prescrizione di Fattori di Crescita Granulocitari (ex Nota 30 e 30 bis) [0.17 Mb] [PDF] >",
+   "collegato_da": [
+    "note-aifa"
+   ],
+   "bytes_dichiarati": 176403,
+   "file": "docs/3104101__PT_fattori_di_crescita_granulocitari_ex_note_30_30bis.pdf",
+   "bytes": 176403,
+   "sha256": "1f8ed03de71df55df1026ceb2a7320eefce099ea132403427a493359454199b8",
+   "scaricato_il": "2026-12-16T13:04:37Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/648668/piano_terapeutico_interferoni_ex_nota_32.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/648668/piano_terapeutico_interferoni_ex_nota_32.pdf",
+   "etichetta": "Piano terapeutico per prescrizione SSN di Interferoni (ex Nota 32) [0.05 Mb] [PDF] >",
+   "collegato_da": [
+    "note-aifa"
+   ],
+   "bytes_dichiarati": 47686,
+   "file": "docs/648668__piano_terapeutico_interferoni_ex_nota_32.pdf",
+   "bytes": 47686,
+   "sha256": "28d331d17bdeb76155f8a357f2c8fc315a3b513de3d6b4fde3161479a1f04229",
+   "scaricato_il": "2026-12-16T13:04:41Z",
+   "pagine": 5
+  },
+  "https://www.aifa.gov.it/documents/20142/0/PT_Lamivudina_-_clean.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/PT_Lamivudina_-_clean.pdf",
+   "etichetta": "Piano terapeutico per prescrizione SSN di Lamivudina (ex Nota 32 bis) [0.04 Mb] [PDF] >",
+   "collegato_da": [
+    "note-aifa"
+   ],
+   "bytes_dichiarati": 43112,
+   "file": "docs/0__PT_Lamivudina_-_clean.pdf",
+   "bytes": 43112,
+   "sha256": "a3d490d03db290131b2f78c8e291aff06878d886111aed0d25010019a5e0f6a8",
+   "scaricato_il": "2026-12-16T13:04:44Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/1157680/Linea_guida_istituzione_registri_monitoraggio_AIFA.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1157680/Linea_guida_istituzione_registri_monitoraggio_AIFA.pdf",
+   "etichetta": "Criteri di istituzione del monitoraggio tramite registri AIFA [1.09 Mb] [PDF] >",
+   "collegato_da": [
+    "registri-farmaci-sottoposti-a-monitoraggio"
+   ],
+   "bytes_dichiarati": 1139469,
+   "file": "docs/1157680__Linea_guida_istituzione_registri_monitoraggio_AIFA.pdf",
+   "bytes": 1139469,
+   "sha256": "0c037a7a0e084e6b56cd107683b6569172b065d000f5729994ccd5882c0905f6",
+   "scaricato_il": "2026-12-16T13:04:47Z",
+   "pagine": 11
+  },
+  "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.ods",
+   "etichetta": "Registri attivi (File ODS) - Aggiornamento del 16/12/2026 [0.1 Mb] [ODS] >",
+   "collegato_da": [
+    "registri-e-piani-terapeutici1"
+   ],
+   "bytes_dichiarati": 103059,
+   "file": "docs/3258518__Elenco_Registri_PT_attivi_16.12.2026.ods",
+   "bytes": 103059,
+   "sha256": "34ee40adfbbf3112695fe79385f4974d9ff693ae022f0e144bbd6e16c56dc985",
+   "scaricato_il": "2026-12-16T13:04:51Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_attivi_16.12.2026.csv",
+   "etichetta": "Registri attivi (File CSV) - Aggiornamento del 16/12/2026 [0.28 Mb] [CSV] >",
+   "collegato_da": [
+    "registri-e-piani-terapeutici1"
+   ],
+   "bytes_dichiarati": 290045,
+   "file": "docs/3258518__Elenco_Registri_PT_attivi_16.12.2026.csv",
+   "bytes": 290045,
+   "sha256": "b06019345d357b7e13f317804bf501e02250651a1ea90cb0433fad14b121cf1d",
+   "scaricato_il": "2026-12-16T13:04:54Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.ods",
+   "etichetta": "Registri chiusi ( File ODS) - Aggiornamento del 16/12/2026 [0.09 Mb] [ODS] >",
+   "collegato_da": [
+    "registri-e-piani-terapeutici1"
+   ],
+   "bytes_dichiarati": 96069,
+   "file": "docs/3258518__Elenco_Registri_PT_chiusi_16.12.2026.ods",
+   "bytes": 96069,
+   "sha256": "0e573089135a692354533d0e5697e64bcfa78fe193145c8692a256d6bcbfbd21",
+   "scaricato_il": "2026-12-16T13:04:57Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3258518/Elenco_Registri_PT_chiusi_16.12.2026.csv",
+   "etichetta": "Registri chiusi ( File CSV) - Aggiornamento del 16/12/2026 [0.27 Mb] [CSV] >",
+   "collegato_da": [
+    "registri-e-piani-terapeutici1"
+   ],
+   "bytes_dichiarati": 285539,
+   "file": "docs/3258518__Elenco_Registri_PT_chiusi_16.12.2026.csv",
+   "bytes": 285539,
+   "sha256": "a39d15ba5ddcea003a4209c9a8cd3fc9d1bb343f9774a1f67d5e5f94650766b9",
+   "scaricato_il": "2026-12-16T13:05:01Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/847502/Legenda_definizioni_15.06.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/847502/Legenda_definizioni_15.06.2023.pdf",
+   "etichetta": "Legenda definizioni (Giugno 2023) [0.17 Mb] [PDF] >",
+   "collegato_da": [
+    "registri-e-piani-terapeutici1"
+   ],
+   "bytes_dichiarati": 181254,
+   "file": "docs/847502__Legenda_definizioni_15.06.2023.pdf",
+   "bytes": 181254,
+   "sha256": "a1ef610deef7beaaf492b4580bbe7e72d022e5d8370a1c96566ae8953092d8e5",
+   "scaricato_il": "2026-12-16T13:05:04Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.ods",
+   "etichetta": "Elenco dei farmaci di fascia A per principio attivo [0.57 Mb] [ODS] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 601339,
+   "file": "docs/3815901__Classe-A_per_principio-attivo_31-07-2026.ods",
+   "bytes": 601339,
+   "sha256": "8cab1c6019c37d9c81a9bb07c2e5f5e12df307dd66a19db2c3858951df81dc2a",
+   "scaricato_il": "2026-12-16T13:05:07Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_principio-attivo_31-07-2026.csv",
+   "etichetta": "Elenco dei farmaci di fascia A per principio attivo [1.45 Mb] [CSV] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 1523904,
+   "file": "docs/3815901__Classe-A_per_principio-attivo_31-07-2026.csv",
+   "bytes": 1523904,
+   "sha256": "943f2357d077c79be1b638efd4b28b7a9c8f8f5dff5b66ac6a12088f973496b1",
+   "scaricato_il": "2026-12-16T13:05:11Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.ods",
+   "etichetta": "Elenco dei farmaci di fascia A per nome commerciale [0.62 Mb] [ODS] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 654163,
+   "file": "docs/3815901__Classe-A_per_nome-commerciale_31-07-2026.ods",
+   "bytes": 654163,
+   "sha256": "8e9bfad875d57341c9b9ea806b4a7055b346cefc03eccf336ae51674d06f443b",
+   "scaricato_il": "2026-12-16T13:05:14Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-A_per_nome-commerciale_31-07-2026.csv",
+   "etichetta": "Elenco dei farmaci di fascia A per nome commerciale [1.45 Mb] [CSV] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 1523904,
+   "file": "docs/3815901__Classe-A_per_nome-commerciale_31-07-2026.csv",
+   "bytes": 1523904,
+   "sha256": "9c6cede237dd213718595db9cdaa70660b5fc202a2a5390b065ec2e6923c5e50",
+   "scaricato_il": "2026-12-16T13:05:18Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.ods",
+   "etichetta": "Elenco dei farmaci di fascia H per principio attivo [0.21 Mb] [ODS] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 224827,
+   "file": "docs/3815901__Classe-H_per_principio-attivo_31-07-2026.ods",
+   "bytes": 224827,
+   "sha256": "5f1c614a64df0b130a486bf3904d55deb300a0160fb2c6bd42915d0a637a1387",
+   "scaricato_il": "2026-12-16T13:05:21Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_principio-attivo_31-07-2026.csv",
+   "etichetta": "Elenco dei farmaci di fascia H per principio attivo [0.38 Mb] [CSV] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 399241,
+   "file": "docs/3815901__Classe-H_per_principio-attivo_31-07-2026.csv",
+   "bytes": 399241,
+   "sha256": "a54a787045ab9792fda1f45964fd4261d31446368c9acfa234afa60c6e165713",
+   "scaricato_il": "2026-12-16T13:05:25Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.ods",
+   "etichetta": "Elenco dei farmaci di fascia H per nome commerciale [0.21 Mb] [ODS] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 221512,
+   "file": "docs/3815901__Classe-H_per_nome-commerciale_31-07-2026.ods",
+   "bytes": 221512,
+   "sha256": "856dd7dc376eb5118f581cfeddc826c1a63461566a9e8b7c538bf6c11c02cebc",
+   "scaricato_il": "2026-12-16T13:05:28Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/3815901/Classe-H_per_nome-commerciale_31-07-2026.csv",
+   "etichetta": "Elenco dei farmaci di fascia H per nome commerciale [0.38 Mb] [CSV] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 399241,
+   "file": "docs/3815901__Classe-H_per_nome-commerciale_31-07-2026.csv",
+   "bytes": 399241,
+   "sha256": "cac76337feb6b5b6cf0c8555795c92c07660068b8b4819da0d49b2ddebe3e6c5",
+   "scaricato_il": "2026-12-16T13:05:31Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/241044/Documento_linee_guida_prescrizione_principio_25.10.2013.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/241044/Documento_linee_guida_prescrizione_principio_25.10.2013.pdf",
+   "etichetta": "Linea guida Progetto Tessera Sanitaria, ricetta farmaceutica [0.5 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-farmaci-a-h"
+   ],
+   "bytes_dichiarati": 528510,
+   "file": "docs/241044__Documento_linee_guida_prescrizione_principio_25.10.2013.pdf",
+   "bytes": 528510,
+   "sha256": "85256e85409ed6d91d0e0eb4ad21bffc7faff1e1e6ba120540d8d9ff61124483",
+   "scaricato_il": "2026-12-16T13:05:35Z",
+   "pagine": 18
+  },
+  "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Principio_Attivo_15.12.2026.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Principio_Attivo_15.12.2026.pdf",
+   "etichetta": "Elenco per principio attivo del 15/12/2026 [3.29 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 3453928,
+   "bytes": 3453928,
+   "sha256": "bc95ad33a614463bf86724f4645696c256ac84ab95ee2e9cf7f3aed7d5807925",
+   "scaricato_il": "2026-12-16T13:05:39Z",
+   "pagine": 889,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Nome_Commerciale_15.12.2026.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_Nome_Commerciale_15.12.2026.pdf",
+   "etichetta": "Elenco per nome commerciale del 15/12/2026 [3.01 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 3157860,
+   "bytes": 3157860,
+   "sha256": "7cd1930006bcb31d491a19137a9e6affb0d652fc396cd0558916ebb94c08e1fc",
+   "scaricato_il": "2026-12-16T13:05:45Z",
+   "pagine": 789,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_15.12.2026.xls": {
+   "url": "https://www.aifa.gov.it/documents/20142/4371002/Lista_farmaci_equivalenti_15.12.2026.xls",
+   "etichetta": "Elenco in formato tabellare del 15/12/2026 [1.98 Mb] [XLS] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 2076160,
+   "file": "docs/4371002__Lista_farmaci_equivalenti_15.12.2026.xls",
+   "bytes": 2076160,
+   "sha256": "2d0bb79ac5bbab08c5f5ffbcc1efd22767d472094b49b6e5db67119eeb3be5d8",
+   "scaricato_il": "2026-12-16T13:05:52Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/825643/Lista_farmaci_equivalenti.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/825643/Lista_farmaci_equivalenti.csv",
+   "etichetta": "Elenco in formato .csv del 15/12/2026 [1.7 Mb] [CSV] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 1783580,
+   "file": "docs/825643__Lista_farmaci_equivalenti.csv",
+   "bytes": 1783580,
+   "sha256": "de0af68d904d1efca13cb67096512b2365c9db870a9d84f695dde6ef3e9f6302",
+   "scaricato_il": "2026-12-16T13:05:55Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/4371002/2026.12.15_Nuovi_raggruppamenti_inseriti_in_lista_di_trasparenza.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/4371002/2026.12.15_Nuovi_raggruppamenti_inseriti_in_lista_di_trasparenza.pdf",
+   "etichetta": "Nuovi raggruppamenti inseriti in lista di trasparenza del 15/12/2026 [0.11 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 119922,
+   "file": "docs/4371002__2026.12.15_Nuovi_raggruppamenti_inseriti_in_lista_di_trasparenza.pdf",
+   "bytes": 119922,
+   "sha256": "adb3d987fff82f5f207d925cf33051504d4770a50e408d8fec7913c4181470a0",
+   "scaricato_il": "2026-12-16T13:05:58Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/2023817/AGG_MODALITA_RIMBORSO_CALCIPOTRIOLO-BETAMETASONE_15.09.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2023817/AGG_MODALITA_RIMBORSO_CALCIPOTRIOLO-BETAMETASONE_15.09.2023.pdf",
+   "etichetta": "Disposizioni AIFA su modalità di rimborso e prescrizione per le specialità a base di calcipotriolo e betametasone (15/09/2023) [0.1 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 104288,
+   "file": "docs/2023817__AGG_MODALITA_RIMBORSO_CALCIPOTRIOLO-BETAMETASONE_15.09.2023.pdf",
+   "bytes": 104288,
+   "sha256": "df8d5419c4fb2af866552730646b26026750f48febcaf9c8934212e89a88c987",
+   "scaricato_il": "2026-12-16T13:06:02Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG295-2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG295-2022.pdf",
+   "etichetta": "Determinazione DG/295/2022 - Modifica alla Determinazione DG/166/2021 [0.21 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 218427,
+   "file": "docs/1134592__Determina_DG295-2022.pdf",
+   "bytes": 218427,
+   "sha256": "30d920f072eb4a2b0e7227f8979f832f2d9270ff34da619861e286041fdc55d3",
+   "scaricato_il": "2026-12-16T13:06:05Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/1301885/FAQ_criteri-lista-trasparenza.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1301885/FAQ_criteri-lista-trasparenza.pdf",
+   "etichetta": "FAQ - Definizione dei criteri per l'inserimento in lista di trasparenza dei medicinali (aggiornamento del 15/02/2022) [0.16 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 169944,
+   "file": "docs/1301885__FAQ_criteri-lista-trasparenza.pdf",
+   "bytes": 169944,
+   "sha256": "d09840a7960b9710c9d22dd9ac53491d2183bb99a66197b5de5928a8c0c12efa",
+   "scaricato_il": "2026-12-16T13:06:08Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-88-2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-88-2022.pdf",
+   "etichetta": "Determinazione DG/88/2022 - Definizione dei criteri per l'inserimento in lista di trasparenza [0.23 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 236125,
+   "file": "docs/1134592__Determina_DG-88-2022.pdf",
+   "bytes": 236125,
+   "sha256": "24027ff93deb13331e7d021f0ecf5428ace2e4365515a71f221b344408a77ff4",
+   "scaricato_il": "2026-12-16T13:06:12Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-166-2021.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-166-2021.pdf",
+   "etichetta": "Determinazione DG/166/2021 - Definizione dei criteri per l'inserimento in lista di trasparenza [5.29 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 5542711,
+   "bytes": 5542711,
+   "sha256": "dbc9168118a266a94b9280ebca1d683e7faa87e4fa6bfa91ec5b14c471071600",
+   "scaricato_il": "2026-12-16T13:06:16Z",
+   "pagine": 11,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/0/2020.11.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/2020.11.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+   "etichetta": "Disposizioni AIFA su modalità di rimborso e prescrizione per le specialità a base di Calcipotriolo e Betametasone (15/11/2020) [0.4 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 419123,
+   "file": "docs/0__2020.11.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+   "bytes": 419123,
+   "sha256": "42ab0e1a7f460956b384e624b120eb49afe8f16c6674dba371e12b2d01d72f46",
+   "scaricato_il": "2026-12-16T13:06:19Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/1235037/2020.10.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1235037/2020.10.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+   "etichetta": "Disposizioni AIFA su modalità di rimborso e prescrizione per le specialità a base di calcipotriolo e betametasone (15/10/2020) [0.08 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 87545,
+   "file": "docs/1235037__2020.10.15_Com_modalita_rimborso_DOVOBET-ZORIPOT.pdf",
+   "bytes": 87545,
+   "sha256": "ea17dda212eb8c530cb4c1c87f4d805c9b33bf21208f57046ada9d66fb08c6b5",
+   "scaricato_il": "2026-12-16T13:06:23Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/516919/Comunicato_Pregabalin_13.07.2017.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/516919/Comunicato_Pregabalin_13.07.2017.pdf",
+   "etichetta": "Modalità prescrittive e di dispensazione dei medicinali equivalenti a base di pregabalin per il trattamento del dolore neuropatico (13/07/2017) [0.09 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 93390,
+   "file": "docs/516919__Comunicato_Pregabalin_13.07.2017.pdf",
+   "bytes": 93390,
+   "sha256": "364c48894bd2700aa3348fd301fbd40e91ebbaeb91c66c7c8428109e2246d7f2",
+   "scaricato_il": "2026-12-16T13:06:26Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/648668/Comunicato_farmaci_a_base_di_irbesartan_16.11.2016.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/648668/Comunicato_farmaci_a_base_di_irbesartan_16.11.2016.pdf",
+   "etichetta": "Comunicato per farmaci a base di irbesartan e irbesartan/idroclorotiazide (16/11/2016) [0.13 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 133922,
+   "file": "docs/648668__Comunicato_farmaci_a_base_di_irbesartan_16.11.2016.pdf",
+   "bytes": 133922,
+   "sha256": "716835d15dbb9125ef50c4dec8866a08385a84254d51a6db847e0e3d001ffe4d",
+   "scaricato_il": "2026-12-16T13:06:29Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/516919/Determinazione_AIFA_n._5-2016.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/516919/Determinazione_AIFA_n._5-2016.pdf",
+   "etichetta": "Modalità di rimborso e prescrizione per le specialità medicinali a base di ciclosporina (19/01/2016) [0.08 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 80977,
+   "file": "docs/516919__Determinazione_AIFA_n._5-2016.pdf",
+   "bytes": 80977,
+   "sha256": "152b0f2ddf3b525b059bc2ee6e8ada14e87404e6fdcc88bc4aa5ef67a0533333",
+   "scaricato_il": "2026-12-16T13:06:32Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/516919/Precisazioni_AIFA_ciclosporina.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/516919/Precisazioni_AIFA_ciclosporina.pdf",
+   "etichetta": "Precisazioni AIFA su specialità medicinali contenenti ciclosporina (15/04/2015) [0.16 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 171858,
+   "file": "docs/516919__Precisazioni_AIFA_ciclosporina.pdf",
+   "bytes": 171858,
+   "sha256": "ce37cdef05df9e9ecff19f17a492b0b0c9479ba8769a2d9475f5a8af69d96a0c",
+   "scaricato_il": "2026-12-16T13:06:36Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/516919/comunicazione_aifa_su_levetiracetam_e_topiramato_0.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/516919/comunicazione_aifa_su_levetiracetam_e_topiramato_0.pdf",
+   "etichetta": "Comunicazione AIFA su specialità medicinali contenenti Levetiracetam e Topiramato (17/09/2012) [0.12 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 126487,
+   "file": "docs/516919__comunicazione_aifa_su_levetiracetam_e_topiramato_0.pdf",
+   "bytes": 126487,
+   "sha256": "980ce982036f0e208ce330a802511597fa464228b63291b72b415721588d71d3",
+   "scaricato_il": "2026-12-16T13:06:39Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/241044/precisazioni_aifa_su_tacrolimus.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/241044/precisazioni_aifa_su_tacrolimus.pdf",
+   "etichetta": "Precisazioni AIFA su specialità medicinali contenenti tacrolimus (22/07/2011) [0.03 Mb] [PDF] >",
+   "collegato_da": [
+    "liste-di-trasparenza"
+   ],
+   "bytes_dichiarati": 30872,
+   "file": "docs/241044__precisazioni_aifa_su_tacrolimus.pdf",
+   "bytes": 30872,
+   "sha256": "ef8aac95e03192faae1ed70c704450147982e06d91e27969b3fb62f439875e93",
+   "scaricato_il": "2026-12-16T13:06:42Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/867174/Medicinali_Equivalenti_05-2021.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/867174/Medicinali_Equivalenti_05-2021.pdf",
+   "etichetta": "Medicinali equivalenti: qualità, sicurezza ed efficacia (aggiornamento maggio 2021) [1.57 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-equivalenti1"
+   ],
+   "bytes_dichiarati": 1650756,
+   "file": "docs/867174__Medicinali_Equivalenti_05-2021.pdf",
+   "bytes": 1650756,
+   "sha256": "6eabcac1bf4a9f01f9c98ed52542b0cfcd9492f154330735a46f5c1ef09de573",
+   "scaricato_il": "2026-12-16T13:06:46Z",
+   "pagine": 14
+  },
+  "https://www.aifa.gov.it/documents/20142/0/190712_MedBio19.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/190712_MedBio19.pdf",
+   "etichetta": "Medicinali biosimilari - Analisi di sicurezza [3.95 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 4139044,
+   "bytes": 4139044,
+   "sha256": "ccfd4f7736b50e1fe467fe742a3f4dbe40e91e805759ba827a8d72ea6ccf8554",
+   "scaricato_il": "2026-12-16T13:06:50Z",
+   "pagine": 78,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/808717/Decalogo-sui-farmaci-biosimilari.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/808717/Decalogo-sui-farmaci-biosimilari.pdf",
+   "etichetta": "Decalogo sui farmaci biosimilari [0.14 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 142843,
+   "file": "docs/808717__Decalogo-sui-farmaci-biosimilari.pdf",
+   "bytes": 142843,
+   "sha256": "f0d8dd85cfb1010a994258dd271d4311595c46f671f9bc39336c79f1c8f0f90c",
+   "scaricato_il": "2026-12-16T13:06:54Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/0/consumi_spesa_biosimilari_OsMed_2018.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/consumi_spesa_biosimilari_OsMed_2018.pdf",
+   "etichetta": "Consumi e spesa dei biosimilari - dati OsMed 2018 [0.68 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 711892,
+   "file": "docs/0__consumi_spesa_biosimilari_OsMed_2018.pdf",
+   "bytes": 711892,
+   "sha256": "d5e9bb11286d1fa31e2f3d6753318a69c2be7849bfa6a41ffd64db539f3652c8",
+   "scaricato_il": "2026-12-16T13:06:57Z",
+   "pagine": 8
+  },
+  "https://www.aifa.gov.it/documents/20142/808717/2_Position-Paper-AIFA-Farmaci-Biosimilari.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/808717/2_Position-Paper-AIFA-Farmaci-Biosimilari.pdf",
+   "etichetta": "Secondo Position Paper Farmaci Biosimilari [0.77 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 804684,
+   "file": "docs/808717__2_Position-Paper-AIFA-Farmaci-Biosimilari.pdf",
+   "bytes": 804684,
+   "sha256": "ca57c2c722dfa002f4903e0e30a9708d786d7bdff2f6cecefec264e27ffe3e4a",
+   "scaricato_il": "2026-12-16T13:07:01Z",
+   "pagine": 28
+  },
+  "https://www.aifa.gov.it/documents/20142/1761124/2022-09-21_Com_EMA_intercambiabilit%C3%A0_biosimilari_IT.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1761124/2022-09-21_Com_EMA_intercambiabilit%C3%A0_biosimilari_IT.pdf",
+   "etichetta": "Intercambiabilità dei medicinali biosimilari - Comunicazione EMA sulla dichiarazione congiunta EMA-HMA - 21/09/2022 [0.1 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 103752,
+   "file": "docs/1761124__2022-09-21_Com_EMA_intercambiabilit__biosimilari_IT.pdf",
+   "bytes": 103752,
+   "sha256": "f164f23ebb4ec6ac2a4c96df2cc2e64b56faa00d22c44c77dc6b70b15875302a",
+   "scaricato_il": "2026-12-16T13:07:04Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/1761124/Dichiarazione_EMA-HMA_su_intercambiabilit%C3%A0_biosimilari_UE_IT.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1761124/Dichiarazione_EMA-HMA_su_intercambiabilit%C3%A0_biosimilari_UE_IT.pdf",
+   "etichetta": "Dichiarazione EMA-HMA sull'intercambiabilità dei medicinali biosimilari nell'UE - 21/09/2022 [0.1 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 109497,
+   "file": "docs/1761124__Dichiarazione_EMA-HMA_su_intercambiabilit__biosimilari_UE_IT.pdf",
+   "bytes": 109497,
+   "sha256": "99b38cff636fb0af2eafb1d4f02d2d681dd7dd25921e9ff53667f682d18b624e",
+   "scaricato_il": "2026-12-16T13:07:07Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/808717/Medicinali_biosimilari_UE.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/808717/Medicinali_biosimilari_UE.pdf",
+   "etichetta": "Medicinali biosimilari nell’UE: Guida informativa per gli operatori sanitari (2019) [1.85 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 1940907,
+   "file": "docs/808717__Medicinali_biosimilari_UE.pdf",
+   "bytes": 1940907,
+   "sha256": "fe195bfe714b2c9c1790bf5dde6fbe60502a3a5264c08f5386b695ea9c367ffc",
+   "scaricato_il": "2026-12-16T13:07:11Z",
+   "pagine": 40
+  },
+  "https://www.aifa.gov.it/documents/20142/808717/IT-Patient_QA_on_Biosimilars_July_2016_v3.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/808717/IT-Patient_QA_on_Biosimilars_July_2016_v3.pdf",
+   "etichetta": "Cosa c’è da sapere riguardo ai Medicinali Biosimilari - Informazioni per i pazienti (2016) [6.7 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-biosimilari"
+   ],
+   "bytes_dichiarati": 7024602,
+   "bytes": 7024602,
+   "sha256": "e140098e5a3b301451c0f561c7d0545fb39f86c9ffc51dc34b3b0751753d5561",
+   "scaricato_il": "2026-12-16T13:07:15Z",
+   "pagine": 9,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/1307543/D.M._4-aprile-2013.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1307543/D.M._4-aprile-2013.pdf",
+   "etichetta": "D.M. del 4 aprile 2013 - Criteri di individuazione degli scaglioni per la negoziazione automatica dei generici e dei biosimilari",
+   "collegato_da": [
+    "negoziazione-e-rimborsabilità"
+   ],
+   "bytes_dichiarati": 193870,
+   "file": "docs/1307543__D.M._4-aprile-2013.pdf",
+   "bytes": 193870,
+   "sha256": "a6b5e5a57ba20bfc395c138a5462967502dcf1585cc5fd619bf22f2fa9d25e8d",
+   "scaricato_il": "2026-12-16T13:07:19Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/2711530/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2711530/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2023.pdf",
+   "etichetta": "Monitoraggio delle estensioni di indicazione e posologia approvate da EMA - Anno 2023 [0.94 Mb] [PDF] >",
+   "collegato_da": [
+    "negoziazione-e-rimborsabilità"
+   ],
+   "bytes_dichiarati": 982753,
+   "file": "docs/2711530__Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2023.pdf",
+   "bytes": 982753,
+   "sha256": "873940794be2a436610bae1916014c577fc1e28b1ab50ef9a30067cd063c5998",
+   "scaricato_il": "2026-12-16T13:07:22Z",
+   "pagine": 15
+  },
+  "https://www.aifa.gov.it/documents/20142/1807239/2023.04.27_Rapporto_procedure_prezzi_rimborso_farmaci_2018-2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1807239/2023.04.27_Rapporto_procedure_prezzi_rimborso_farmaci_2018-2022.pdf",
+   "etichetta": "Rapporto sulle tempistiche delle procedure di Prezzo e Rimborso dei farmaci nel quinquennio 2018-2022 [4.33 Mb] [PDF] >",
+   "collegato_da": [
+    "negoziazione-e-rimborsabilità"
+   ],
+   "bytes_dichiarati": 4542285,
+   "bytes": 4542285,
+   "sha256": "a6ec0f99f4379c870079794859104f71811452e95be44c0c635605460bc96e78",
+   "scaricato_il": "2026-12-16T13:07:26Z",
+   "pagine": 64,
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/2205533/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2205533/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2022.pdf",
+   "etichetta": "Monitoraggio delle estensioni di indicazione e posologia approvate da EMA - Anno 2022 [0.98 Mb] [PDF] >",
+   "collegato_da": [
+    "negoziazione-e-rimborsabilità"
+   ],
+   "bytes_dichiarati": 1032570,
+   "file": "docs/2205533__Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2022.pdf",
+   "bytes": 1032570,
+   "sha256": "1905a671b2300bf16f2dcf3e042d9f7ecc392712f13d834c58f71b6665b4abfc",
+   "scaricato_il": "2026-12-16T13:07:30Z",
+   "pagine": 15
+  },
+  "https://www.aifa.gov.it/documents/20142/1807239/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2021.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1807239/Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2021.pdf",
+   "etichetta": "Monitoraggio delle estensioni di indicazione e posologia approvate da EMA - Anno 2021 [0.48 Mb] [PDF] >",
+   "collegato_da": [
+    "negoziazione-e-rimborsabilità"
+   ],
+   "bytes_dichiarati": 507206,
+   "file": "docs/1807239__Monitoraggio_estensioni_indicazione-posologia_approvate_da_EMA_2021.pdf",
+   "bytes": 507206,
+   "sha256": "91c3bc727201c02c521c567bfb9c4b2ca5e4e6d10ee452cfdf79c22b839b13fb",
+   "scaricato_il": "2026-12-16T13:07:34Z",
+   "pagine": 18
+  },
+  "https://www.aifa.gov.it/documents/20142/0/tipo_file861e.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/tipo_file861e.pdf",
+   "etichetta": "Provvedimento CUF – 20/07/2000 [0.05 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 52724,
+   "file": "docs/0__tipo_file861e.pdf",
+   "bytes": 52724,
+   "sha256": "094084956d2bbd77f4c51b48336bb8e7ea0f912f1bc494a94626d9bc53ab0e27",
+   "scaricato_il": "2026-12-16T13:07:37Z",
+   "pagine": 6
+  },
+  "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.docx": {
+   "url": "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.docx",
+   "etichetta": "Modulo di richiesta [0.02 Mb] [DOCX] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 19973,
+   "file": "docs/1448453__modulo_inserimento_medicinale_648-96.docx",
+   "bytes": 19973,
+   "sha256": "a2ad535e35e46536c8f46de30537ab59a24dc1af7a1abf2e0b4c8f621866fedb",
+   "scaricato_il": "2026-12-16T13:07:40Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.odt": {
+   "url": "https://www.aifa.gov.it/documents/20142/1448453/modulo_inserimento_medicinale_648-96.odt",
+   "etichetta": "Modulo di richiesta [0.02 Mb] [ODT] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 16354,
+   "file": "docs/1448453__modulo_inserimento_medicinale_648-96.odt",
+   "bytes": 16354,
+   "sha256": "f6d64ce8a434cecf974191fa0094e02a3a1eac45bee3869a14de45b3fe1b84dc",
+   "scaricato_il": "2026-12-16T13:07:43Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.ods",
+   "etichetta": "Aggiornato al 04/12/2026 [0.03 Mb] [ODS] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 34231,
+   "file": "docs/4344401__elenco-farmaci-MR-l648_04.12.2026.ods",
+   "bytes": 34231,
+   "sha256": "d7640d73935be590166580363c40075deae4bdf38fcedb24c7bd37b43cf54ffb",
+   "scaricato_il": "2026-12-16T13:07:46Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/4344401/elenco-farmaci-MR-l648_04.12.2026.csv",
+   "etichetta": "Aggiornato al 04/12/2026 [0.06 Mb] [CSV] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 60896,
+   "file": "docs/4344401__elenco-farmaci-MR-l648_04.12.2026.csv",
+   "bytes": 60896,
+   "sha256": "f009c3c0b339ce3995840d8cfb19f2414d30d2fa662677325d574d4b5a40496d",
+   "scaricato_il": "2026-12-16T13:07:49Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.ods",
+   "etichetta": "Aggiornato al 04/12/2026 [0.02 Mb] [ODS] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 18454,
+   "file": "docs/4344401__lista-farmaci-malattie-rare_04.12.2026.ods",
+   "bytes": 18454,
+   "sha256": "a6f2933f71a812e5f7da427d2cab7d81d9bef8a138c159d8cf89154e5b3c8e49",
+   "scaricato_il": "2026-12-16T13:07:52Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/4344401/lista-farmaci-malattie-rare_04.12.2026.csv",
+   "etichetta": "Aggiornato al 04/12/2026 [0.03 Mb] [CSV] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 28722,
+   "file": "docs/4344401__lista-farmaci-malattie-rare_04.12.2026.csv",
+   "bytes": 28722,
+   "sha256": "31d25de06d10178d7becaa33ec761a0d9cea482ddb558a3fb501200858d60c3d",
+   "scaricato_il": "2026-12-16T13:07:55Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/1700437/All-1_ONCOLOGIA_ADULTI_09.05.2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1700437/All-1_ONCOLOGIA_ADULTI_09.05.2022.pdf",
+   "etichetta": "Lista farmaci Oncologia adulti [0.96 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 1011006,
+   "file": "docs/1700437__All-1_ONCOLOGIA_ADULTI_09.05.2022.pdf",
+   "bytes": 1011006,
+   "sha256": "3d31d62a32d1a8f4c702249a738466d6973a8671694052fe1b2c610feae84fb2",
+   "scaricato_il": "2026-12-16T13:07:59Z",
+   "pagine": 43
+  },
+  "https://www.aifa.gov.it/documents/20142/2138301/ALL-3_ONCOEMATOLOGIA_28.11.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2138301/ALL-3_ONCOEMATOLOGIA_28.11.2023.pdf",
+   "etichetta": "Lista farmaci Ematologia [0.43 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 447227,
+   "file": "docs/2138301__ALL-3_ONCOEMATOLOGIA_28.11.2023.pdf",
+   "bytes": 447227,
+   "sha256": "bf944ac8cda90fa7b9e509cdf3943afad87bf3ea93a054a217b09ad730d19214",
+   "scaricato_il": "2026-12-16T13:08:02Z",
+   "pagine": 23
+  },
+  "https://www.aifa.gov.it/documents/20142/2705204/All-4_Neurologia_22.01.2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2705204/All-4_Neurologia_22.01.2025.pdf",
+   "etichetta": "Lista farmaci Neurologia [0.48 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 508012,
+   "file": "docs/2705204__All-4_Neurologia_22.01.2025.pdf",
+   "bytes": 508012,
+   "sha256": "49c65ba1af090dd8652fc011941d1060cc916f196bfbf1730eaabbced3f5a5ec",
+   "scaricato_il": "2026-12-16T13:08:06Z",
+   "pagine": 7
+  },
+  "https://www.aifa.gov.it/documents/20142/2007601/Lista_farmaci_Trapiantologia_05.09.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2007601/Lista_farmaci_Trapiantologia_05.09.2023.pdf",
+   "etichetta": "Lista farmaci Trapiantologia [0.88 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 918446,
+   "file": "docs/2007601__Lista_farmaci_Trapiantologia_05.09.2023.pdf",
+   "bytes": 918446,
+   "sha256": "f4f0531f906cd1356f0836c0f2db445f18e5dbfbda0780f9846c84d73c61a46a",
+   "scaricato_il": "2026-12-16T13:08:09Z",
+   "pagine": 30
+  },
+  "https://www.aifa.gov.it/documents/20142/3945140/Allegato6_radiofarmaci_diagnostici_07.08.2026.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/3945140/Allegato6_radiofarmaci_diagnostici_07.08.2026.pdf",
+   "etichetta": "Lista radiofarmaci e diagnostici [0.12 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 127756,
+   "file": "docs/3945140__Allegato6_radiofarmaci_diagnostici_07.08.2026.pdf",
+   "bytes": 127756,
+   "sha256": "7fc4649f714600c9e0ff365c392d65ee3f7461ef080423ef48236c4313e7b7cd",
+   "scaricato_il": "2026-12-16T13:08:13Z",
+   "pagine": 3
+  },
+  "https://www.aifa.gov.it/documents/20142/0/All._7-Farmaci_antivirali_dicembre_2014%20%281%29.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/All._7-Farmaci_antivirali_dicembre_2014%20%281%29.pdf",
+   "etichetta": "Lista farmaci antivirali [0.13 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 133503,
+   "file": "docs/0__All._7-Farmaci_antivirali_dicembre_2014_1_.pdf",
+   "bytes": 133503,
+   "sha256": "42c5fe1ba8871511763ceec9f3f94cd431f1edb14055194ecb82ea4e4aa621e0",
+   "scaricato_il": "2026-12-16T13:08:16Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/0/ALL-8_patologie_cardiache_19.01.2019%20%281%29.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/ALL-8_patologie_cardiache_19.01.2019%20%281%29.pdf",
+   "etichetta": "Lista farmaci patologie cardiache [0.12 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 127913,
+   "file": "docs/0__ALL-8_patologie_cardiache_19.01.2019_1_.pdf",
+   "bytes": 127913,
+   "sha256": "3d8ee528d779a268a13dda959588987d4a29e7079404d83a7e582f8a993a7af9",
+   "scaricato_il": "2026-12-16T13:08:19Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/0/All9_cure_palliative_adulto_nov2018.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/All9_cure_palliative_adulto_nov2018.pdf",
+   "etichetta": "Lista farmaci cure palliative [0.21 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 221681,
+   "file": "docs/0__All9_cure_palliative_adulto_nov2018.pdf",
+   "bytes": 221681,
+   "sha256": "629433332361d3d62d81b87927d13587581c4f9190b3553b84db783f41b8663a",
+   "scaricato_il": "2026-12-16T13:08:23Z",
+   "pagine": 14
+  },
+  "https://www.aifa.gov.it/documents/20142/2138301/ALL-2_ONCOLOGIA_PEDIATRICA_28.11.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2138301/ALL-2_ONCOLOGIA_PEDIATRICA_28.11.2023.pdf",
+   "etichetta": "Lista farmaci Oncologia pediatrica [0.13 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 139836,
+   "file": "docs/2138301__ALL-2_ONCOLOGIA_PEDIATRICA_28.11.2023.pdf",
+   "bytes": 139836,
+   "sha256": "44d96336af5df8e63cc331ef0c341fce082d144457be5225142d1062696c7335",
+   "scaricato_il": "2026-12-16T13:08:26Z",
+   "pagine": 12
+  },
+  "https://www.aifa.gov.it/documents/20142/906072/All_cardiologia_pediatrica_feb2017.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/906072/All_cardiologia_pediatrica_feb2017.pdf",
+   "etichetta": "Lista farmaci pediatrici cardiovascolari [0.12 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 127816,
+   "file": "docs/906072__All_cardiologia_pediatrica_feb2017.pdf",
+   "bytes": 127816,
+   "sha256": "61dd7c8958bb8cdd4dc2d4cfef8b4cebc31f69b0dba9eca49d94ed0e7bdbcbce",
+   "scaricato_il": "2026-12-16T13:08:29Z",
+   "pagine": 17
+  },
+  "https://www.aifa.gov.it/documents/20142/1745537/All-P2_ANTINFETTIVI_PEDIATRICI_agosto2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1745537/All-P2_ANTINFETTIVI_PEDIATRICI_agosto2022.pdf",
+   "etichetta": "Lista farmaci pediatrici antinfettivi [0.47 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 490157,
+   "file": "docs/1745537__All-P2_ANTINFETTIVI_PEDIATRICI_agosto2022.pdf",
+   "bytes": 490157,
+   "sha256": "cb5783d8b0b4e1de4450ce51f7e4284fb745fa98422e6977da5882705c73599d",
+   "scaricato_il": "2026-12-16T13:08:33Z",
+   "pagine": 7
+  },
+  "https://www.aifa.gov.it/documents/20142/1146240/ALL-P3_ANESTETICI_aprile2020.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1146240/ALL-P3_ANESTETICI_aprile2020.pdf",
+   "etichetta": "Lista farmaci pediatrici anestetici [0.16 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 168598,
+   "file": "docs/1146240__ALL-P3_ANESTETICI_aprile2020.pdf",
+   "bytes": 168598,
+   "sha256": "887c5518faab2a265749dfc5ed93eb0cb4a7d14d397049adc5e49bba500bfef8",
+   "scaricato_il": "2026-12-16T13:08:36Z",
+   "pagine": 6
+  },
+  "https://www.aifa.gov.it/documents/20142/1745537/ALL-P4_GASTROINTESTINALI_agosto2022.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1745537/ALL-P4_GASTROINTESTINALI_agosto2022.pdf",
+   "etichetta": "Lista farmaci pediatrici gastrointestinali [0.24 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 253194,
+   "file": "docs/1745537__ALL-P4_GASTROINTESTINALI_agosto2022.pdf",
+   "bytes": 253194,
+   "sha256": "8ce14013a0fa9711fd6e7f1ec344c0cca0bbd341753fef63663214919f8e287b",
+   "scaricato_il": "2026-12-16T13:08:39Z",
+   "pagine": 7
+  },
+  "https://www.aifa.gov.it/documents/20142/906072/ALL-P5_SANGUE_E_ORGANI_ERITROPOIETICI_16.01.2019.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/906072/ALL-P5_SANGUE_E_ORGANI_ERITROPOIETICI_16.01.2019.pdf",
+   "etichetta": "Lista farmaci pediatrici sangue e organi eritropoietici [0.1 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 101371,
+   "file": "docs/906072__ALL-P5_SANGUE_E_ORGANI_ERITROPOIETICI_16.01.2019.pdf",
+   "bytes": 101371,
+   "sha256": "8ee6441266c1e0b154b8b8ce90321f4330198e338afc92d1b892ee869b7096a3",
+   "scaricato_il": "2026-12-16T13:08:42Z",
+   "pagine": 12
+  },
+  "https://www.aifa.gov.it/documents/20142/906072/all_p-6_dermatologici_lug2012.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/906072/all_p-6_dermatologici_lug2012.pdf",
+   "etichetta": "Lista farmaci pediatrici dermatologici [0.02 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 22316,
+   "file": "docs/906072__all_p-6_dermatologici_lug2012.pdf",
+   "bytes": 22316,
+   "sha256": "4fa28e8a27fcd9706dbeb3c3858ee7e90768f04b8ae1036aa34950013248c887",
+   "scaricato_il": "2026-12-16T13:08:45Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/3122407/Allegato-7_apparato-genito-urinario_e_ormoni-sessuali_ottobre-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/3122407/Allegato-7_apparato-genito-urinario_e_ormoni-sessuali_ottobre-2025.pdf",
+   "etichetta": "Lista farmaci pediatrici apparato genito-urinario e ormoni sessuali [0.62 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 648402,
+   "file": "docs/3122407__Allegato-7_apparato-genito-urinario_e_ormoni-sessuali_ottobre-2025.pdf",
+   "bytes": 648402,
+   "sha256": "9ab31f4353dbf5b875ee586be4fb82ae2d8e3e62829217854acaf91cac9e83c1",
+   "scaricato_il": "2026-12-16T13:08:49Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/2105075/Lista_farmaci_pediatrici_SN_e_apparato_muscolo-scheletrico_07.11.2023.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2105075/Lista_farmaci_pediatrici_SN_e_apparato_muscolo-scheletrico_07.11.2023.pdf",
+   "etichetta": "Lista farmaci pediatrici sistema nervoso e apparato muscolo-scheletrico [0.24 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 256622,
+   "file": "docs/2105075__Lista_farmaci_pediatrici_SN_e_apparato_muscolo-scheletrico_07.11.2023.pdf",
+   "bytes": 256622,
+   "sha256": "fe2139078b85b9dc7f85e86a7947d43733fc5d6b84bd23eae344ae8df05a88e9",
+   "scaricato_il": "2026-12-16T13:08:52Z",
+   "pagine": 8
+  },
+  "https://www.aifa.gov.it/documents/20142/906072/ALLP-9_APPARATO_RESPIRATORIO_14.02.2024.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/906072/ALLP-9_APPARATO_RESPIRATORIO_14.02.2024.pdf",
+   "etichetta": "Lista farmaci pediatrici apparato respiratorio [0.04 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 46275,
+   "file": "docs/906072__ALLP-9_APPARATO_RESPIRATORIO_14.02.2024.pdf",
+   "bytes": 46275,
+   "sha256": "59520c9fa607976ebc0c90d8d6e90c3e1be5a556b5d89c37cb55dc68160db34b",
+   "scaricato_il": "2026-12-16T13:08:56Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/906072/AllP10_cure_palliative_pediatria_nov2018.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/906072/AllP10_cure_palliative_pediatria_nov2018.pdf",
+   "etichetta": "Lista farmaci pediatrici cure palliative [0.16 Mb] [PDF] >",
+   "collegato_da": [
+    "legge-648-96"
+   ],
+   "bytes_dichiarati": 171455,
+   "file": "docs/906072__AllP10_cure_palliative_pediatria_nov2018.pdf",
+   "bytes": 171455,
+   "sha256": "976c10f49e2b9e2768271b68ba74dc0b286747fa7c4bcfa27bb89a79421252ee",
+   "scaricato_il": "2026-12-16T13:08:59Z",
+   "pagine": 9
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_DirettoreAmministrativoManualeUtente_1.5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_DirettoreAmministrativoManualeUtente_1.5.pdf",
+   "etichetta": "Manuale utente - Direttore Amministrativo [2.33 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 2443527,
+   "file": "docs/1725281__fondo_AIFA_DirettoreAmministrativoManualeUtente_1.5.pdf",
+   "bytes": 2443527,
+   "sha256": "7fbac40e1612c17c672a6eefc42da291d631d84a12b908fa68182a58a90ed648",
+   "scaricato_il": "2026-12-16T13:09:03Z",
+   "pagine": 49
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_Dir.SanitarioManualeUtente_1.5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_Dir.SanitarioManualeUtente_1.5.pdf",
+   "etichetta": "Manuale utente - Direttore Sanitario [2.74 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 2874659,
+   "file": "docs/1725281__fondo_AIFA_Dir.SanitarioManualeUtente_1.5.pdf",
+   "bytes": 2874659,
+   "sha256": "1d34fdd890f81cfb0f78ad2a6d1e400562b60b126930eb9612fd41fe5528e13e",
+   "scaricato_il": "2026-12-16T13:09:07Z",
+   "pagine": 59
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_MedicoManualeUtente_1.5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_MedicoManualeUtente_1.5.pdf",
+   "etichetta": "Manuale utente - Medico [2.77 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 2907370,
+   "file": "docs/1725281__fondo_AIFA_MedicoManualeUtente_1.5.pdf",
+   "bytes": 2907370,
+   "sha256": "d39da13737f3aee722dcbd37fad04d3044a45436b33e8d136544ce96551656f8",
+   "scaricato_il": "2026-12-16T13:09:12Z",
+   "pagine": 58
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_FarmacistaManualeUtente_1.5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/fondo_AIFA_FarmacistaManualeUtente_1.5.pdf",
+   "etichetta": "Manuale utente - Farmacista [2.33 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 2444728,
+   "file": "docs/1725281__fondo_AIFA_FarmacistaManualeUtente_1.5.pdf",
+   "bytes": 2444728,
+   "sha256": "e5c841d9f1573db4c3bcee7c566911425d482a673afa3e7dbb99d1d7e49ca80f",
+   "scaricato_il": "2026-12-16T13:09:17Z",
+   "pagine": 49
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/Guida_manuale_Fondo_5_percento.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/Guida_manuale_Fondo_5_percento.pdf",
+   "etichetta": "Guida al Gestionale AIFA 5% [1.07 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 1117276,
+   "file": "docs/1725281__Guida_manuale_Fondo_5_percento.pdf",
+   "bytes": 1117276,
+   "sha256": "c93d2d14a3e8dd169f912a2ee12f1bbea1e95c91b615dda7d11a8ab26f160435",
+   "scaricato_il": "2026-12-16T13:09:22Z",
+   "pagine": 18
+  },
+  "https://www.aifa.gov.it/documents/20142/1134592/Determina_DA-160-2024_richieste_rimborso_Fondo-5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1134592/Determina_DA-160-2024_richieste_rimborso_Fondo-5.pdf",
+   "etichetta": "Determina DA/160-2024 (27/05/2024) [0.28 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 288398,
+   "file": "docs/1134592__Determina_DA-160-2024_richieste_rimborso_Fondo-5.pdf",
+   "bytes": 288398,
+   "sha256": "3b0d91abe886d42cb3833b77a80e78603debc5253aaaa832a7270e0dc80243d9",
+   "scaricato_il": "2026-12-16T13:09:25Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/determina_DG442-2022_fondo_2021.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/determina_DG442-2022_fondo_2021.pdf",
+   "etichetta": "Determina DG/442-2022 (18/10/2022) [0.19 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 203834,
+   "file": "docs/1725281__determina_DG442-2022_fondo_2021.pdf",
+   "bytes": 203834,
+   "sha256": "f49b553482e375d4da6b4f6da8acb8b443cbc75a0ea057b84ab4fc82600f3366",
+   "scaricato_il": "2026-12-16T13:09:28Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/estratto_allegati_det_DG442-2022_agg_01.03.2023.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/estratto_allegati_det_DG442-2022_agg_01.03.2023.ods",
+   "etichetta": "Estratto degli allegati alla Determina DG/442-2022 (aggiornato al 01/03/2023) [0.02 Mb] [ODS] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 22966,
+   "file": "docs/1725281__estratto_allegati_det_DG442-2022_agg_01.03.2023.ods",
+   "bytes": 22966,
+   "sha256": "9ded99215ae60d024389c6ac8c0b2cc914a25141f37743e9a34019a4f333512c",
+   "scaricato_il": "2026-12-16T13:09:31Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-131-2022_Revoca_decadenza_autorizzazione_rimborso_Fondo-5.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1134592/Determina_DG-131-2022_Revoca_decadenza_autorizzazione_rimborso_Fondo-5.pdf",
+   "etichetta": "Determina DG/131/2022 sul Fondo Nazionale AIFA 5% (30/03/2022) [0.2 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 206138,
+   "file": "docs/1134592__Determina_DG-131-2022_Revoca_decadenza_autorizzazione_rimborso_Fondo-5.pdf",
+   "bytes": 206138,
+   "sha256": "4dc3687b47b7ce8f622eed524eb8fdbae8a67c6179340e7cbef229f1e0a76fd7",
+   "scaricato_il": "2026-12-16T13:09:35Z",
+   "pagine": 4
+  },
+  "https://www.aifa.gov.it/documents/20142/1725281/criteri_accesso_fondo_AIFA_20.06.203.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1725281/criteri_accesso_fondo_AIFA_20.06.203.pdf",
+   "etichetta": "Nuovi criteri di accesso al Fondo AIFA 5% (20/06/2023) [0.53 Mb] [PDF] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 559679,
+   "file": "docs/1725281__criteri_accesso_fondo_AIFA_20.06.203.pdf",
+   "bytes": 559679,
+   "sha256": "d0890a83793ae3cfb5755c94e134d34e84dd714cc79efede377593fa89fc346c",
+   "scaricato_il": "2026-12-16T13:09:38Z",
+   "pagine": 2
+  },
+  "https://www.aifa.gov.it/documents/20142/0/richiesta_rimborso_spese_sostenute5x100.docx": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/richiesta_rimborso_spese_sostenute5x100.docx",
+   "etichetta": "Richiesta di rimborso delle spese sostenute [0.01 Mb] [DOCX] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 11107,
+   "file": "docs/0__richiesta_rimborso_spese_sostenute5x100.docx",
+   "bytes": 11107,
+   "sha256": "27bf2e93bd21f5178e73f1d914e82e32ea6275108b55b05ce90bf549348e99c0",
+   "scaricato_il": "2026-12-16T13:09:41Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/0/domanda_rimborso_5x100.doc": {
+   "url": "https://www.aifa.gov.it/documents/20142/0/domanda_rimborso_5x100.doc",
+   "etichetta": "Domanda di rimborso [0.21 Mb] [DOC] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 221696,
+   "file": "docs/0__domanda_rimborso_5x100.doc",
+   "bytes": 221696,
+   "sha256": "7195460732688f6ce868439ca380aac7f64beafc726af027c255c947e1d27257",
+   "scaricato_il": "2026-12-16T13:09:45Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/808717/Modello_autocertificazione_IVA_Fondo5x100.odt": {
+   "url": "https://www.aifa.gov.it/documents/20142/808717/Modello_autocertificazione_IVA_Fondo5x100.odt",
+   "etichetta": "Modulo autocertificazione IVA - Fondo 5% [0.01 Mb] [ODT] >",
+   "collegato_da": [
+    "fondo-nazionale-aifa"
+   ],
+   "bytes_dichiarati": 9112,
+   "file": "docs/808717__Modello_autocertificazione_IVA_Fondo5x100.odt",
+   "bytes": 9112,
+   "sha256": "10e32afef860a1bcbd5c35ccd19003c32ebef9dcbf7c6d272a990a6bdb8f1446",
+   "scaricato_il": "2026-12-16T13:09:48Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3329101/Farmaci_innovativi_31.10.2026.ods",
+   "etichetta": "Elenco farmaci innovativi - 31/10/2026 (aggiornamento dell'allegato n.5 Determina Pres. n./966/2025) [0.09 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 89778,
+   "file": "docs/3329101__Farmaci_innovativi_31.10.2026.ods",
+   "bytes": 89778,
+   "sha256": "8e5ecf6b6f891b3075901fabca0a5dbc82504e028c5f36982b4f8290486eddeb",
+   "scaricato_il": "2026-12-16T13:09:51Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/3329101/Agenti_antinfettivi_31.07.2026.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/3329101/Agenti_antinfettivi_31.07.2026.ods",
+   "etichetta": "Elenco agenti antinfettivi - 31/07/2026 (aggiornamento dell'allegato n.6 Determina Pres. n./966/2025) [0 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 4410,
+   "file": "docs/3329101__Agenti_antinfettivi_31.07.2026.ods",
+   "bytes": 4410,
+   "sha256": "220d8fecbb94d884d8ba509fbffa6257238bb624dcd9960c07f5e1c4f93732b8",
+   "scaricato_il": "2026-12-16T13:09:54Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/847382/Determina_Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/847382/Determina_Pres-966-2025.pdf",
+   "etichetta": "Determina Pres/966/2025 [0.2 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 213214,
+   "file": "docs/847382__Determina_Pres-966-2025.pdf",
+   "bytes": 213214,
+   "sha256": "d605d629fc93955182b8c23014862742943fe5336a73cbcc252874a5a856e410",
+   "scaricato_il": "2026-12-16T13:09:57Z",
+   "pagine": 5
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-1_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-1_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 1 - Criteri di valutazione per l'attribuzione dell'innovatività terapeutica e sulla gestione degli agenti antinfettivi per infezioni da germi multiresistenti [0.42 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 439229,
+   "file": "docs/2971622__Allegato-1_alla_Det-Pres-966-2025.pdf",
+   "bytes": 439229,
+   "sha256": "1f92d543542d0999c5ced446b3202c571e99d3fa62e97c5a49714d0c0b32d419",
+   "scaricato_il": "2026-12-16T13:10:00Z",
+   "pagine": 10
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 2 - Modulo per la richiesta del riconoscimento dell’innovatività terapeutica [0.84 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 882005,
+   "file": "docs/2971622__Allegato-2_alla_Det-Pres-966-2025.pdf",
+   "bytes": 882005,
+   "sha256": "1d6bd83406c3add3763942013f210ea4d99a878bc1f8e01d58a0b8c20b3fd69f",
+   "scaricato_il": "2026-12-16T13:10:04Z",
+   "pagine": 5
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.docx": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-2_alla_Det-Pres-966-2025.docx",
+   "etichetta": "Allegato 2 - Modulo per la richiesta del riconoscimento dell’innovatività terapeutica [0.03 Mb] [DOCX] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 34372,
+   "file": "docs/2971622__Allegato-2_alla_Det-Pres-966-2025.docx",
+   "bytes": 34372,
+   "sha256": "5fe0578a4f19de53913adb58d0cea981f33b9b3944a47ec8868ab893b79cb233",
+   "scaricato_il": "2026-12-16T13:10:07Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 3 - Modulo per la richiesta di inserimento nell’elenco degli agenti antinfettivi per infezioni da germi multiresistenti [0.66 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 690270,
+   "file": "docs/2971622__Allegato-3_alla_Det-Pres-966-2025.pdf",
+   "bytes": 690270,
+   "sha256": "b87ec6fd36e67fc1ac738d78d1136c3a5ecf6a1e4595b52a47adfbf94515f3df",
+   "scaricato_il": "2026-12-16T13:10:11Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.docx": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-3_alla_Det-Pres-966-2025.docx",
+   "etichetta": "Allegato 3 - Modulo per la richiesta di inserimento nell’elenco degli agenti antinfettivi per infezioni da germi multiresistenti [0.03 Mb] [DOCX] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 28143,
+   "file": "docs/2971622__Allegato-3_alla_Det-Pres-966-2025.docx",
+   "bytes": 28143,
+   "sha256": "f223f033c34f67dbeb7894e66acd495abb615093bc65b17cc3830599376c7b74",
+   "scaricato_il": "2026-12-16T13:10:14Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4a_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4a_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 4a - Elenco medicinali con innovatività terapeutica piena alla data dell’entrata in vigore della Determina [0.06 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 60183,
+   "file": "docs/2971622__Allegato-4a_alla_Det-Pres-966-2025.pdf",
+   "bytes": 60183,
+   "sha256": "537f17e047db78848167d8f8f2bcd87fc7f245af2619e3a3e9c1c0bab25fb2ea",
+   "scaricato_il": "2026-12-16T13:10:17Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4b_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4b_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 4b - Elenco medicinali con innovatività condizionata alla data dell’entrata in vigore della Determina [0.04 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 44643,
+   "file": "docs/2971622__Allegato-4b_alla_Det-Pres-966-2025.pdf",
+   "bytes": 44643,
+   "sha256": "8f59285c1d4e8c9e2bfc56053e1a5887116b0e6055d6e976451caa550654cb1e",
+   "scaricato_il": "2026-12-16T13:10:20Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4c_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-4c_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 4c - Elenco agenti antinfettivi per infezioni da germi multiresistenti \"reserve\" e/o attivi nei confronti di almeno un patogeno considerato prioritario dall’elenco “Bacterial Priority Pathogens List” dell’OMS con l'indicazione di spesa [0.47 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 490849,
+   "file": "docs/2971622__Allegato-4c_alla_Det-Pres-966-2025.pdf",
+   "bytes": 490849,
+   "sha256": "983499e1d1e96b2386f77277e48e8f3e5099dadaeef379a5471fb1a37f8495f4",
+   "scaricato_il": "2026-12-16T13:10:24Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-5_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-5_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 5 - Elenco farmaci con innovatività terapeutica alla data di entrata in vigore della determina Pres. n./966/2025 [0.07 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 71138,
+   "file": "docs/2971622__Allegato-5_alla_Det-Pres-966-2025.pdf",
+   "bytes": 71138,
+   "sha256": "79469984802c72f37ed0985767e2800ed997e6bbf077d5aa9ab4c78958777d44",
+   "scaricato_il": "2026-12-16T13:10:27Z",
+   "pagine": 9
+  },
+  "https://www.aifa.gov.it/documents/20142/2971622/Allegato-6_alla_Det-Pres-966-2025.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2971622/Allegato-6_alla_Det-Pres-966-2025.pdf",
+   "etichetta": "Allegato 6 - Elenco agenti antinfettivi per infezioni da germi multiresistenti \"reserve\" e/o attivi nei confronti di almeno un patogeno considerato prioritario dall’elenco “Bacterial Priority Pathogens List” dell’OMS alla data di entrata in vigore della determina Pres. n./966/2025 [0.39 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 413721,
+   "file": "docs/2971622__Allegato-6_alla_Det-Pres-966-2025.pdf",
+   "bytes": 413721,
+   "sha256": "8810fb965c2c107fcb5ba67ea32bff832085d38e43468bdaa58baa278e11e849",
+   "scaricato_il": "2026-12-16T13:10:30Z",
+   "pagine": 1
+  },
+  "https://www.aifa.gov.it/documents/20142/1702311/Farmaci_innovativi_per_singola_indicazione_anno_2025.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/1702311/Farmaci_innovativi_per_singola_indicazione_anno_2025.ods",
+   "etichetta": "Elenco farmaci innovativi per singola indicazione (anno 2025) [0.05 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-innovativi"
+   ],
+   "bytes_dichiarati": 51376,
+   "file": "docs/1702311__Farmaci_innovativi_per_singola_indicazione_anno_2025.ods",
+   "bytes": 51376,
+   "sha256": "1355eed0393b2aa2cdaa9edaff8cac136885d022abc3c90b23031dd64a7cd8ad",
+   "scaricato_il": "2026-12-16T13:10:34Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/1_Elenco_farmaci_carenti_con_equivalenti.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/1_Elenco_farmaci_carenti_con_equivalenti.ods",
+   "etichetta": "Elenco dei farmaci carenti per i quali sono disponibili equivalenti - 15/12/2026 [0.14 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 147601,
+   "file": "docs/2171819__1_Elenco_farmaci_carenti_con_equivalenti.ods",
+   "bytes": 147601,
+   "sha256": "dd7a1106e386cce0613be94261266a6706ebd79ad5f837c0eb88cc7e14f88df0",
+   "scaricato_il": "2026-12-16T13:10:37Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/2_Elenco_farmaci_carenti_con_trattamento_alternativo.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/2_Elenco_farmaci_carenti_con_trattamento_alternativo.ods",
+   "etichetta": "Elenco dei farmaci carenti per i quali è disponibile trattamento alternativo - 15/12/2026 [0.04 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 40543,
+   "file": "docs/2171819__2_Elenco_farmaci_carenti_con_trattamento_alternativo.ods",
+   "bytes": 40543,
+   "sha256": "7356e784d4ddd77f454676dde6f696692a49635bc81d6b4fd268b1fdbabf6e73",
+   "scaricato_il": "2026-12-16T13:10:40Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/3_Elenco_farmaci_carenti_importabili.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/3_Elenco_farmaci_carenti_importabili.ods",
+   "etichetta": "Elenco dei farmaci carenti per i quali AIFA può autorizzare l'importazione - 15/12/2026 [0.09 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 92808,
+   "file": "docs/2171819__3_Elenco_farmaci_carenti_importabili.ods",
+   "bytes": 92808,
+   "sha256": "ec02c8e99ce7735662bb0e1977a502b5b28ea15d46528a037ceee10eacdf940d",
+   "scaricato_il": "2026-12-16T13:10:43Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/4_Elenco_farmaci_blocco_export.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/4_Elenco_farmaci_blocco_export.pdf",
+   "etichetta": "Elenco dei farmaci per i quali è previsto il blocco temporaneo dell’esportazione - 21/05/2026 [0.22 Mb] [PDF] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 235093,
+   "file": "docs/2171819__4_Elenco_farmaci_blocco_export.pdf",
+   "bytes": 235093,
+   "sha256": "0a7508df5900bfcd380139d22c6310195fa5c1ad88799958d746d461d7b3ae86",
+   "scaricato_il": "2026-12-16T13:10:47Z",
+   "pagine": 10
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/5_Elenco_farmaci_carenti_autorizzati_importazione.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/5_Elenco_farmaci_carenti_autorizzati_importazione.ods",
+   "etichetta": "Elenco dei farmaci carenti per i quali nell'ultimo semestre AIFA ha autorizzato l'importazione - 12/03/2024 [0.09 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 93923,
+   "file": "docs/2171819__5_Elenco_farmaci_carenti_autorizzati_importazione.ods",
+   "bytes": 93923,
+   "sha256": "85dc601a60cc10b926c327f755b3fc74017f2c5a9f261866b063784b2390979b",
+   "scaricato_il": "2026-12-16T13:10:50Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/2171819/6_Elenco_farmaci_carenti.ods": {
+   "url": "https://www.aifa.gov.it/documents/20142/2171819/6_Elenco_farmaci_carenti.ods",
+   "etichetta": "Elenco farmaci carenti - 15/12/2026 [0.27 Mb] [ODS] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 282573,
+   "file": "docs/2171819__6_Elenco_farmaci_carenti.ods",
+   "bytes": 282573,
+   "sha256": "11965a6f07a9cc3cbd41142e5aab8822a71996efd2319d5d8bb51dbe6de9b5c5",
+   "scaricato_il": "2026-12-16T13:10:54Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/847339/elenco_medicinali_carenti.csv": {
+   "url": "https://www.aifa.gov.it/documents/20142/847339/elenco_medicinali_carenti.csv",
+   "etichetta": "Elenco farmaci carenti - 15/12/2026 [0.87 Mb] [CSV] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 913689,
+   "file": "docs/847339__elenco_medicinali_carenti.csv",
+   "bytes": 913689,
+   "sha256": "17a800cdb15ac3c5e9cdf0ed621f51e18cde87da17de13bf03870ee5bc337f85",
+   "scaricato_il": "2026-12-16T13:10:57Z"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2025.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2025.zip",
+   "etichetta": "Anno 2025 [84 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 88083779,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2024.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2024.zip",
+   "etichetta": "Anno 2024 [80.07 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 83958972,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2023.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2023.zip",
+   "etichetta": "Anno 2023 [65.66 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 68851320,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2022.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2022.zip",
+   "etichetta": "Anno 2022 [28.61 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 29998909,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2021.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2021.zip",
+   "etichetta": "Anno 2021 [25.41 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 26643987,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2020.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2020.zip",
+   "etichetta": "Anno 2020 [24 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 25169918,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2019.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2019.zip",
+   "etichetta": "Anno 2019 [16.21 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 16998397,
+   "non_scaricato": "oltre 12 MB"
+  },
+  "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2018.zip": {
+   "url": "https://www.aifa.gov.it/documents/20142/1864033/archivio_carenze_2018.zip",
+   "etichetta": "Anno 2018 [9 Mb] [ZIP] >",
+   "collegato_da": [
+    "farmaci-carenti"
+   ],
+   "bytes_dichiarati": 9436596,
+   "bytes": 9436596,
+   "sha256": "d2c6c86aeadb666a440c8e01a657f9abbf71acdb94a8e7ace1da1a9f1e152f48",
+   "scaricato_il": "2026-12-16T13:11:10Z",
+   "non_scaricato": "oltre 3 MB: non copiato, impronta registrata"
+  },
+  "https://www.aifa.gov.it/documents/20142/1102225/200520_Guida%20CSV.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/1102225/200520_Guida%20CSV.pdf",
+   "etichetta": "Breve guida all’utilizzo CSV [1.58 Mb] [PDF] >",
+   "collegato_da": [
+    "open-data"
+   ],
+   "bytes_dichiarati": 1652747,
+   "file": "docs/1102225__200520_Guida_CSV.pdf",
+   "bytes": 1652747,
+   "sha256": "52bf7649cfb8309d640a490cc38708fe854f4ab83c242d6d8dd86d2cf3086da9",
+   "scaricato_il": "2026-12-16T13:11:14Z",
+   "pagine": 6
+  },
+  "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf": {
+   "url": "https://www.aifa.gov.it/documents/20142/3346516/Comunicato_AIFA_44-2026.pdf",
+   "etichetta": "Comunicato AIFA n. 44/2026 [0.18 Mb] [PDF] >",
+   "collegato_da": [
+    "-/esiti-cda-30-novembre-2026"
+   ],
+   "bytes_dichiarati": 189284,
+   "file": "docs/3346516__Comunicato_AIFA_44-2026.pdf",
+   "bytes": 189284,
+   "sha256": "c430ff20cfb27f59cece5bfddfb77260d06725c205f148e4f10cd08a18654fcd",
+   "scaricato_il": "2026-12-16T13:11:50Z",
+   "pagine": 2
+  }
+ },
+ "generato_il": "2026-12-16T13:11:50Z",
+ "nota": "Sono copiati i documenti fino a 3 MB; per gli altri restano indirizzo, dimensione e impronta."
+}
