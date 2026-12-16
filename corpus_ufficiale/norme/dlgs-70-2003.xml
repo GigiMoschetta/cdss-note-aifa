@@ -1,0 +1,1320 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:decreto.legislativo:2003-04-09;70"/>
+                    <FRBRalias name="eli" value="eli/id/2003/04/14/003G0090/CONSOLIDATED/20240502"/>
+                    <FRBRdate date="2003-04-09" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502" aknrelname="eli/id/2003/04/14/003G0090/CONSOLIDATED/20240502">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content=" Attuazione della direttiva 2000/31/CE relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione nel mercato interno, con particolare riferimento al commercio elettronico. " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="003G0090" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#DECRETO LEGISLATIVO"/>
+                            <nrdfa:span content="2003-04-09" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70/ita@2024-05-02/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70/ita@2024-05-02"/>
+                    <FRBRdate date="2024-05-02" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70/ita@2024-05-02/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/decreto_legislativo/stato/2003-04-09/70/ita@2024-05-02.xml"/>
+                    <FRBRdate date="2003-04-09" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2003-04-14" name="" number="87" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="2003-04-14" eId="eventRef_0" source="ro1"/>
+                <eventRef date="2024-04-17" eId="eventRef_1" source="rp1"/>
+            </lifecycle>
+            <analysis source="">
+                <passiveModifications>
+                    <textualMod eId="pmod_0" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_1"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_1" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_2"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_2" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_3"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_3" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_4"/>
+                        <new>
+                            <nakn:text>((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</nakn:text>
+                        </new>
+                    </textualMod>
+                </passiveModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2003-04-09/70/!main" showAs=""/>
+                <passiveRef eId="rp1" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2024-03-25/50/!main" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it"> Attuazione della direttiva 2000/31/CE relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione nel mercato interno, con particolare riferimento al commercio elettronico. </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>003G0090</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#DECRETO LEGISLATIVO"/>
+                        <eli:date_document rdf:datatype="xsd:date">2003-04-09</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502"/>
+                        <eli:is_embodied_by rdf:resource="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2003/04/14/003G0090/CONSOLIDATED/20240502/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>DECRETO LEGISLATIVO</docType>
+                <docDate date="2003-04-09">09 aprile 2003</docDate>
+                <docNumber>70</docNumber>
+                <docTitle> Attuazione della direttiva 2000/31/CE relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione nel mercato interno, con particolare riferimento al commercio elettronico.
+</docTitle>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <citations eId="cits_1">
+                <citation eId="cits_1__cit_1">
+                    <p>Visti gli <ref eId="ref_1" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_76">articoli 76</ref> e <ref eId="ref_2" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87">87 della Costituzione</ref>;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_2">
+                <citation eId="cits_2__cit_1">
+                    <p>Visto l'<ref eId="ref_3" href="/akn/it/act/legge/stato/1988-08-23/400/!main#art_14-com1">articolo 14, comma 1, della legge 23 agosto 1988, n. 400</ref>;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_3">
+                <citation eId="cits_3__cit_1">
+                    <p>Vista la <ref eId="ref_4" href="/akn/it/act/legge/stato/2002-03-01/39/!main">legge 1° marzo 2002, n. 39</ref>, ed in particolare l'articolo 31 e l'allegato B;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_4">
+                <citation eId="cits_4__cit_1">
+                    <p>Vista la <ref eId="ref_5" href="/akn/it/act/direttivaUe/eu/2000/31/!main">direttiva 2000/31/CE del Parlamento europeo e del Consiglio, dell'8 giugno 2000</ref>, relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione, in particolare il commercio elettronico, nel mercato interno;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_5">
+                <citation eId="cits_5__cit_1">
+                    <p>Vista la preliminare deliberazione del Consiglio dei Ministri, adottata nella riunione del 24 gennaio 2003;</p>
+                </citation>
+            </citations>
+            <citations eId="cits_6">
+                <citation eId="cits_6__cit_1">
+                    <p>Vista la notifica alla Commissione europea effettuata ai sensi della <ref eId="ref_6" href="/akn/it/act/direttivaUe/eu/1998/34/!main">direttiva 98/34/CE</ref>, con nota n. 2003 DAR 0029/I del 24 gennaio 2003;</p>
+                </citation>
+            </citations>
+            <p>Acquisiti i pareri delle competenti Commissioni permanenti della Camera dei deputati e del Senato della Repubblica;</p>
+            <citations eId="cits_7">
+                <citation eId="cits_7__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 28 marzo 2003;</p>
+                </citation>
+            </citations>
+            <p>Sulla proposta dei Ministri per le politiche comunitarie, delle attivita' produttive e per l'innovazione e le tecnologie, di concerto con i Ministri degli affari esteri, della giustizia, dell'economia e delle finanze, dell'interno e per la funzione pubblica;</p>
+            <formula name="formulaFinalePreambolo">
+                <p>Emana il seguente decreto legislativo:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading>(Finalita')</heading>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il presente decreto e' diretto a promuovere la libera circolazione dei servizi della societa' dell'informazione, fra i quali il commercio elettronico. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_2">
+                    <num>2.</num>
+                    <list>
+                        <intro eId="art_1__para_2__intro_1">
+                            <p>Non rientrano nel campo di applicazione del presente decreto: 
+ 
+</p>
+                        </intro>
+                        <point eId="art_1__para_2.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>i rapporti fra contribuente e amministrazione finanziaria connessi con l'applicazione, anche tramite concessionari, delle disposizioni in materia di tributi nonche' la regolamentazione degli aspetti tributari dei servizi della societa' dell'informazione ed in particolare del commercio elettronico; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>le questioni relative al diritto alla riservatezza, con riguardo al trattamento dei dati personali nel settore delle telecomunicazioni di cui alla <ref eId="content__ref_7" href="/akn/it/act/legge/stato/1996-12-31/675/!main">legge 31 dicembre 1996, n. 675</ref>, e al <ref eId="content__ref_8" href="/akn/it/act/decretoLegislativo/stato/1998-05-13/171/!main">decreto legislativo 13 maggio 1998, n. 171</ref>, e successive modificazioni; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>le intese restrittive della concorrenza; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>le prestazioni di servizi della societa' dell'informazione effettuate da soggetti stabiliti in Paesi non appartenenti allo spazio economico europeo; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>le attivita', dei notai o di altre professioni, nella misura in cui implicano un nesso diretto e specifico con l'esercizio dei pubblici poteri; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_f">
+                            <num>f)</num>
+                            <content>
+                                <p>la rappresentanza e la difesa processuali; </p>
+                            </content>
+                        </point>
+                        <point eId="art_1__para_2.__point_g">
+                            <num>g)</num>
+                            <content>
+                                <p>i giochi d'azzardo, ove ammessi, che implicano una posta pecuniaria, i giochi di fortuna, compresi il lotto, le lotterie, le scommesse i concorsi pronostici e gli altri giochi come definiti dalla normativa vigente, nonche' quelli nei quali l'elemento aleatorio e' prevalente. 
+ 
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_1__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Sono fatte salve le disposizioni comunitarie e nazionali sulla tutela della salute pubblica e dei consumatori, sul regime autorizzatorio in ordine alle prestazioni di servizi investigativi o di vigilanza privata, nonche' in materia di ordine pubblico e di sicurezza, di prevenzione del riciclaggio del denaro, del traffico illecito di stupefacenti, di commercio, importazione ed esportazione di armi, munizioni ed esplosivi e dei materiali d'armamento di cui alla <ref eId="content__ref_9" href="/akn/it/act/legge/stato/1990-07-09/185/!main">legge 9 luglio 1990, n. 185</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_1" placement="bottom">
+                                <p> Avvertenza:
+ Il testo delle note qui pubblicato e' stato redatto ai sensi dell'art. 10 comma 3 del testo unico delle disposizioni sulla promulgazione delle leggi, sull'emanazione dei decreti del Presidente della Repubblica e sulle pubblicazioni ufficiali della Repubblica italiana, approvato con <ref eId="content__ref_10" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1985-12-28/1092/!main">decreto del Presidente della Repubblica 28 dicembre 1985, n. 1092</ref>, al solo fine d facilitare la lettura delle disposizioni di legge alle quali e' operato il rinvio. Restano invariati il valore e l'efficacia degli atti legislativi qui trascritti.
+ Per le direttive CEE vengono forniti gli estremi di pubblicazione nella Gazzetta Ufficiale delle Comunita' europee (GUCE).
+ Note alle premesse:
+ - L'<ref eId="content__ref_11" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_76">art. 76 della Costituzione</ref> stabilisce che l'esercizio della funzione legislativa non puo' essere delegato al Governo se non con determinazione di principi e criteri direttivi e soltanto per tempo limitato e per oggetti definiti.
+ - L'<ref eId="content__ref_12" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87">art. 87 della Costituzione</ref> conferisce, tra l'altro, al Presidente della Repubblica il potere di promulgare le leggi e di emanare i decreti aventi valore di legge ed i regolamenti.
+ - La <ref eId="content__ref_13" href="/akn/it/act/legge/stato/1988-08-23/400/!main">legge 23 agosto 1988, n. 400</ref>, reca:
+ «Disciplina dell'attivita' di Governo e ordinamento della Presidenza del Consiglio dei Ministri pubblicata nella Gazzetta Ufficiale 12 settembre 1988, n. 214, S.O.» L'art. 14, comma 1 cosi' recita:
+ 1. I decreti legislativi adottati dal Governo ai sensi dell'<ref eId="content__ref_14" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_76">articolo 76 della Costituzione</ref> sono emanati dal Presidente della Repubblica con la denominazione di «decreto legislativo» e con l'indicazione, nel preambolo, della legge di delegazione, della deliberazione del Consiglio dei Ministri e degli altri adempinienti del procedimento prescritti dalla legge di delegazione.
+ 2. L'emanazione del decreto legislativo deve avvenire entro il termine fissato dalla legge di delegazione; il testo del decreto legislativo adottato dal Governo e' trasmesso al Presidente della Repubblica, per la emanazione, almeno venti giorni prima della scadenza.
+ 3. Se la delega legislativa si riferisce ad una pluralita' di oggetti distinti suscettibili di separata disciplina, il Governo puo' esercitarla mediante piu' atti successivi per uno o piu' degli oggetti predetti. In relazione al termine finale stabilito dalla legge di delegazione, il Governo informa periodicamente le Camere sui criteri che segue nell'organizzazione dell'esercizio della delega.
+ 4. In ogni caso, qualora il termine previsto per l'esercizio della delega ecceda i due anni, il Governo e' tenuto a richiedere il parere delle Camere sugli schemi dei decreti delegati. Il parere e' espresso dalle Commissioni permanenti delle due Camere competenti per materia entro sessanta giorni, indicando specificamente le eventuali disposizioni non ritenute corrispondenti alle direttive della legge di delegazione. Il Governo, nei trenta giorni successivi, esaminato il parere, ritrasmette, con le sue osservazioni e con eventuali modificazioni, i testi alle Commissioni per il parere definitivo che deve essere espresso entro trenta giorni.
+ - La <ref eId="content__ref_15" href="/akn/it/act/legge/stato/2002-03-01/39/!main">legge 1° marzo 2002, n. 39</ref>, reca: «Disposizioni per l'adempimento di obblighi derivanti dall'appartenenza dell'Italia alle Comunita' europee. Legge comunitaria 2001.». L'art. 31 e l'allegato B sono i seguenti:
+ «Art. 31 (Attuazione della <ref eId="content__ref_16" href="/akn/it/act/direttivaUe/eu/2000/31/!main">direttiva 2000/31/CE</ref>, relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione, in particolare il commercio elettronico, nel mercato interno). - 1. Il Governo e' delegato ad emanare, entro il termine e con le modalita' di cui all'articolo 1, commi 1 e 2, un decreto legislativo per dare organica attuazione alla <ref eId="content__ref_17" href="/akn/it/act/direttivaUe/eu/2000/31/!main">direttiva 2000/31/CE del Parlamento europeo e del Consiglio, dell'8 giugno 2000</ref>, relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione, in particolare il commercio elettronico, nel mercato interno, nel rispetto dei principi e criteri direttivi generali di cui all'articolo 2, nonche' dei seguenti principi e criteri direttivi:
+ a) definire le informazioni obbligatorie generali che devono essere fornite dal prestatore di un servizio ai destinatari del servizio stesso ed alle competenti autorita' da designare ai sensi della normativa vigente nonche' le modalita' per renderle accessibili, in modo facile, diretto e permanente; in particolare, devono essere indicati in modo chiaro e inequivocabile i prezzi dei servizi, anche riguardo alle imposte e ai costi di consegna e deve essere reso esplicito che l'obbligo di registrazione della testata editoriale telematica si applica esclusivamente alle attivita' per le quali i prestatori del servizio intendano avvalersi delle provvidenze previste dalla <ref eId="content__ref_18" href="/akn/it/act/legge/stato/2001-03-07/62/!main">legge 7 marzo 2001, n. 62</ref>, o che comunque ne facciano specifica richiesta;
+ b) definire gli obblighi di informazione sia per la comunicazione commerciale che per la comunicazione non sollecitata; quanto a quest'ultima, ai sensi della normativa sul trattamento dei dati personali, devono essere incoraggiati ed agevolati sistemi di filtraggio da parte delle imprese. In ogni caso, l'invio di comunicazioni non sollecitate per posta elettronica non deve dare luogo a costi supplementari di comunicazione per il destinatario;
+ c) definire l'impiego di comunicazioni commerciali fornite da soggetti che esercitano una professione regolamentata, nel rispetto delle relative norme applicabili, nonche' forme e procedure di consultazione e cooperazione con gli ordini professionali, nel rispetto della loro autonomia, per la predisposizione delle pertinenti norme e per incoraggiare l'elaborazione di codici di condotta a livello comunitario che precisino le informazioni che possono essere fornite a fini di comunicazioni commerciali;
+ d) disciplinare la responsabilita' dei prestatori intermediari con riferimento all'attivita' di semplice trasporto; in particolare, il prestatore non sara' considerato responsabile delle informazioni trasmesse a condizione che:
+ 1) non sia esso stesso a dare origine alla trasmissione;
+ 2) non selezioni il destinatario della trasmissione;
+ 3) non selezioni ne' modifichi le informazioni trasmesse;
+ e) disciplinare la responsabilita' dei prestatori con riferimento alla memorizzazione temporanea detta «caching»; il prestatore non sara' considerato responsabile della memorizzazione automatica, intermedia e temporanea di tali informazioni, effettuata al solo scopo di rendere piu' efficace il successivo inoltro ad altri destinatari a loro richiesta, a condizione che egli:
+ 1) non modifichi le informazioni;
+ 2) si conformi alle condizioni di accesso alle informazioni;
+ 3) si conformi alle norme di aggiornamento delle informazioni;
+ 4) indichi tali informazioni in un modo ampiamente riconosciuto e utilizzato dalle imprese del settore;
+ 5) non interferisca con l'uso lecito delle tecnologie ampiamente riconosciute ed utilizzate nel settore per ottenere dati sull'impiego delle stesse informazioni;
+ 6) agisca prontamente per rimuovere le informazioni che ha memorizzato o per disabilitarne l'accesso, non appena venga effettivamente a conoscenza del fatto che le informazioni sono state rimosse dal luogo dove si trovavano inizialmente sulla rete o che l'accesso alle informazioni e' stato disabilitato oppure che un organo giurisdizionale o un'autorita' amministrativa ne ha disposto la rimozione o la disabilitazione dell'accesso;
+ f) disciplinare la responsabilita' dei prestatori con riferimento all'attivita' cosiddetta di «hosting»; il prestatore non sara' considerato responsabile delle informazioni memorizzate a richiesta di un destinatario del servizio, a condizione che egli:
+ 1) non sia effettivamente al corrente del fatto che l'attivita' o l'informazione e' illecita;
+ 2) per quanto attiene alle azioni risarcitorie, non sia al corrente dei fatti o di circostanze che rendano manifesta l'illegalita' dell'attivita' o dell'informazione;
+ 3) non appena al corrente di tali fatti, agisca immediatamente per rimuovere le informazioni o per disabilitarne l'accesso;
+ g) disciplinare le modalita' con le quali i prestatori di servizi delle societa' dell'informazione sono tenuti ad informare senza indugio la pubblica autorita' competente di presunte attivita' o informazioni illecite dei destinatari dei loro servizi o a comunicare alle autorita' competenti, a loro richiesta, informazioni che consentano l'identificazione dei destinatari dei loro servizi, con cui hanno accordi di memorizzazione dei dati;
+ h) favorire l'elaborazione, da parte di associazioni o di organizzazioni imprenditoriali, professionali o di consumatori, di codici di condotta per evitare violazioni dei diritti, garantire la protezione dei minori e salvaguardare la dignita' umana;
+ i) prevedere misure sanzionatorie effettive, proporzionate e dissuasive nei confronti delle violazioni;
+ l) prevedere che il prestatore di servizi e' civilmente responsabile del contenuto di tali servizi nel caso in cui, richiesto dall'autorita' giudiziaria o amministrativa, non ha agito prontamente per unpedire l'accesso a detto contenuto, ovvero se, avendo avuto conoscenza del carattere illecito o pregiudizievole per un terzo del contenuto di un servizio al quale assicura l'accesso, non ha usato la dovuta diligenza;
+ m) prevedere che, in caso di dissenso fra prestatore e destinatario del servizio della societa' dell'informazione, la composizione extragiudiziale delle controversie possa adeguatamente avvenire anche per via elettronica.».
+ Allegato B (Articolo 1, commi 1 e 3) 93/104/CE del Consiglio, del 23 novembre 1993, concernente taluni aspetti dell'organizzazione dell'orario di lavoro.
+ 94/45/CE del Consiglio, del 22 settembre 1994, riguardante l'istituzione di un comitato aziendale europeo o di una procedura per l'informazione e la consultazione dei lavoratori nelle imprese e nei gruppi di imprese di dimensioni comunitarie.
+ 96/61/CE del Consiglio, del 24 settembre 1996, sulla prevenzione e la riduzione integrate dell'inquinamento.
+ 1999/31/CE del Consiglio, del 26 aprile 1999, relativa alle discariche di rifiuti.
+ 1999/42/CE del Parlamento europeo e del Consiglio, del 7 giugno 1999, che istituisce un meccanismo di riconoscimento delle qualifiche per le attivita' professionali disciplinate dalle direttive di liberalizzazione e dalle direttive recanti misure transitorie e che completa il sistema generale di riconoscimento delle qualifiche.
+ 1999/63/CE del Consiglio, del 21 giugno 1999, relativa all'accordo sull'organizzazione dell'orario di lavoro della gente di mare concluso dall'Associazione armatori della Comunita' europea (ECSA) e dalla Federazione dei sindacati dei trasportatori dell'Unione europea (FST).
+ 1999/64/CE della Commissione, del 23 giugno 1999, che modifica la <ref eId="content__ref_19" href="/akn/it/act/direttivaUe/eu/1990/388/!main">direttiva 90/388/CEE</ref> al fine di garantire che le reti di telecomunicazioni e le reti televisive via cavo appartenenti ad un unico proprietario siano gestite da persone giuridiche distinte.
+ 1999/92/CE del Parlamento europeo e del Consiglio, del 16 dicembre 1999, relativa alle prescrizioni minime per il miglioramento della tutela della sicurezza e della salute dei lavoratori che possono essere esposti al rischio di atmosfere esplosive (quindicesima direttiva particolare ai sensi dell'<ref eId="content__ref_20" href="/akn/it/act/direttivaUe/eu/1989/391/!main">art. 16, paragrafo 1, della direttiva 89/391/CEE)</ref>.
+ 2000/13/CE del Parlamento europeo e del Consiglio, del 20 marzo 2000, relativa al ravvicinamento delle legislazioni degli Stati membri concernenti l'etichettatura e la presentazione dei prodotti alimentari, nonche' la relativa pubblicita'.
+ 2000/26/CE del Parlamento europeo e del Consiglio, del 16 maggio 2000, concernente il ravvicinamento delle legislazioni degli Stati membri in materia di assicurazione della responsabilita' civile risultante dalla circolazione di autoveicoli e che modifica le <ref eId="content__ref_21" href="/akn/it/act/direttivaUe/eu/1973/239/!main">direttive 73/239/CEE</ref> e <ref eId="content__ref_22" href="/akn/it/act/direttivaUe/eu/1988/357/!main">88/357/CEE del Consiglio</ref> (quarta direttiva assicurazione autoveicoli).
+ 2000/31/CE del Parlamento europeo e del Consiglio, dell'8 giugno 2000, relativa a taluni aspetti giuridici dei servizi della societa' dell'informazione, in particolare il commercio elettronico, nel mercato interno («direttiva sul commercio elettronico»).
+ 2000/34/CE del Parlamento europeo e del Consiglio, del 22 giugno 2000, che modifica la <ref eId="content__ref_23" href="/akn/it/act/direttivaUe/eu/1993/104/!main">direttiva 93/104/CE del Consiglio</ref> concernente taluni aspetti dell'organizzazione dell'orario di lavoro, al fine di comprendere i settori e le attivita' esclusi dalla suddetta direttiva.
+ 2000/35/CE del Parlamento europeo e del Consiglio, del 29 giugno 2000, relativa alla lotta contro i ritardi di pagamento nelle transazioni commerciali.
+ 2000/36/CE del Parlamento europeo e del Consiglio, del 23 giugno 2000, relativa ai prodotti di cacao e di cioccolato destinati all'alimentazione umana.
+ 2000/43/CE del Consiglio, del 29 giugno 2000, che attua il principio della parita' di trattamento fra le persone indipendentemente dalla razza e dall'origine etnica.
+ 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso.
+ 2000/59/CE del Parlamento europeo e del Consiglio, del 27 novembre 2000, relativa agli impianti portuali di raccolta per i rifiuti prodotti dalle navi e i residui del carico.
+ 2000/75/CE del Consiglio, del 20 novembre 2000, che stabilisce disposizioni specifiche relative alle misure di lotta e di eradicazione della febbre catarrale degli ovini. 2000/77/CE del Parlamento europeo e dei Consiglio, del 14 dicembre 2000, recante modifica della <ref eId="content__ref_24" href="/akn/it/act/direttivaUe/eu/1995/53/!main">direttiva 95/53/CE del Consiglio</ref> che fissa i principi relativi all'organizzazione dei controlli ufficiali nel settore dell'alimentazione animale.
+ 2000/78/CE del Consiglio, del 27 novembre 2000, che stabilisce un quadro generale per la parita' di trattamento in materia di occupazione e di condizioni di lavoro.
+ 2000/79/CE del Consiglio, del 27 novembre 2000, relativa all'attuazione dell'accordo europeo sull'organizzazione dell'orario di lavoro del personale di volo nell'aviazione civile concluso da Association of European Airlines (AEA), European Transport Workers' Federation (ETF), Buropean Cockpit Association (ECA), European Regions Airline Association (ERA) e International Air Carrier Association (IACA).
+ 2001/12/CE del Parlamento europeo e del Consiglio, del 26 febbraio 2001, che modifica la direttiva.
+ 91/440/CEE del Consiglio relativa allo sviluppo delle ferrovie comunitarie.
+ 2001/13/CE del Parlamento europeo e del Consiglio, del 26 febbraio 2001, che modifica la <ref eId="content__ref_25" href="/akn/it/act/direttivaUe/eu/1995/18/!main">direttiva 95/18/CE del Consiglio</ref> relativa alle licenze delle imprese ferroviarie. 2001/14/CE del Parlamento europeo e del Consiglio, del 26 febbraio 2001, relativa alla ripartizione della capacita' di infrastruttura ferroviaria, all'imposizione dei diritti per l'utilizzo dell'infrastruttura ferroviaria e alla certificazione di sicurezza.
+ 2001/15/CE della Commissione, del 15 febbraio 2001, sulle sostanze che possono essere aggiunte a scopi nutrizionali specifici ai prodotti alimentari destinati ad un'alimentazione particolare.
+ 2001/16/CE del Parlamento europeo e del Consiglio, del 19 marzo 2001, relativa all'interoperabilita' del sistema ferroviario transeuropeo convenzionale.
+ 2001/18/CE del Parlamento europeo e del Consiglio, del 12 marzo 2001, sull'emissione deliberata nell'ambiente di organismi geneticamente modificati e che abroga la <ref eId="content__ref_26" href="/akn/it/act/direttivaUe/eu/1990/220/!main">direttiva 90/220/CEE del Consiglio</ref>.
+ 2001/19/CE del Parlamento europeo e del Consiglio, del 14 maggio 2001, che modifica le <ref eId="content__ref_27" href="/akn/it/act/direttivaUe/eu/1989/48/!main">direttive 89/48/CEE</ref> e <ref eId="content__ref_28" href="/akn/it/act/direttivaUe/eu/1992/51/!main">92/51/CEE del Consiglio</ref> relative al sistema generale di riconoscimento delle qualifiche professionali e le <ref eId="content__ref_29" href="/akn/it/act/direttivaUe/eu/1977/452/!main">direttive 77/452/CEE</ref>, <ref eId="content__ref_30" href="/akn/it/act/direttivaUe/eu/1977/453/!main">77/453/CEE</ref>, <ref eId="content__ref_31" href="/akn/it/act/direttivaUe/eu/1978/686/!main">78/686/CEE</ref>, <ref eId="content__ref_32" href="/akn/it/act/direttivaUe/eu/1978/687/!main">78/687/CEE</ref>, <ref eId="content__ref_33" href="/akn/it/act/direttivaUe/eu/1978/1026/!main">78/1026/CEE</ref>, <ref eId="content__ref_34" href="/akn/it/act/direttivaUe/eu/1978/1027/!main">78/1027/CEE</ref>, <ref eId="content__ref_35" href="/akn/it/act/direttivaUe/eu/1980/154/!main">80/154/CEE</ref>, <ref eId="content__ref_36" href="/akn/it/act/direttivaUe/eu/1980/155/!main">80/155/CEE</ref>, <ref eId="content__ref_37" href="/akn/it/act/direttivaUe/eu/1985/384/!main">85/384/CEE</ref>, <ref eId="content__ref_38" href="/akn/it/act/direttivaUe/eu/1985/432/!main">85/432/CEE</ref>, <ref eId="content__ref_39" href="/akn/it/act/direttivaUe/eu/1985/433/!main">85/433/CEE</ref> e <ref eId="content__ref_40" href="/akn/it/act/direttivaUe/eu/1993/16/!main">93/16/CEE del Consiglio</ref> concernenti le professioni di infermiere responsabile dell'assistenza generale, dentista, veterinario, ostetrica, architetto, farmacista e medico.
+ 2001/23/CE del Consiglio, del 12 marzo 2001, concernente il ravvicinamento delle legislazioni degli Stati membri relative al mantenimento dei diritti dei lavoratori in caso di trasferimenti di imprese, di stabilimenti o di parti di imprese o di stabilimenti.
+ 2001/29/CE del Parlamento europeo e del Consiglio, del 22 maggio 2001, sull'armonizzazione di taluni aspetti del diritto d'autore e dei diritti connessi nella societa' dell'informazione.
+ 2001/42/CE del Parlamento europeo e del Consiglio, del 27 giugno 2001, concernente la valutazione degli effetti di determinati piani e programmi sull'ambiente.
+ 2001/45/CE del Parlamento europeo e del Consiglio, del 27 giugno 2001, che modifica la <ref eId="content__ref_41" href="/akn/it/act/direttivaUe/eu/1989/655/!main">direttiva 89/655/CEE del Consiglio</ref> relativa ai requisiti minimi di sicurezza e di salute per l'uso delle attrezzature di lavoro da parte dei lavoratori durante il lavoro (seconda direttiva particolare ai sensi dell'<ref eId="content__ref_42" href="/akn/it/act/direttivaUe/eu/1989/391/!main">art. 16, paragrafo 1, della direttiva 89/391/CEE)</ref>.
+ 2001/46/CE del Parlamento europeo e del Consiglio, del 23 luglio 2001, recante modificazione della <ref eId="content__ref_43" href="/akn/it/act/direttivaUe/eu/1995/53/!main">direttiva 95/53/CE del Consiglio</ref> che fissa i principi relativi all'organizzazione dei controlli ufficiali nel settore dell'alimentazione animale e delle <ref eId="content__ref_44" href="/akn/it/act/direttivaUe/eu/1970/524/!main">direttive 70/524/CEE</ref>, <ref eId="content__ref_45" href="/akn/it/act/direttivaUe/eu/1996/25/!main">96/25/CE</ref> e <ref eId="content__ref_46" href="/akn/it/act/direttivaUe/eu/1999/29/!main">1999/29/CE del Consiglio</ref>, relative all'alimentazione animale.
+ 2001/65/CE del Parlamento europeo e del Consiglio, del 27 settembre 2001, che modifica le <ref eId="content__ref_47" href="/akn/it/act/direttivaUe/eu/1978/660/!main">direttive 78/660/CEE</ref>, <ref eId="content__ref_48" href="/akn/it/act/direttivaUe/eu/1983/349/!main">83/349/CEE</ref> e <ref eId="content__ref_49" href="/akn/it/act/direttivaUe/eu/1986/635/!main">86/635/CEE</ref> per quanto riguarda le regole di valutazione per i conti annuali e consolidati di taluni tipi di societa' nonche' di banche e di altre istituzioni finanziarie.
+ 2001/77/CE del Parlamento europeo e del Consiglio, del 27 settembre 2001, sulla promozione dell'energia elettrica prodotta da fonti energetiche rinnovabili nel mercato interno dell'elettricita'.
+ 2001/84/CE del Parlamento europeo e del Consiglio, del 27 settembre 2001, relativa al diritto dell'autore di un'opera d'arte sulle successive vendite dell'originale.
+ 2001/86/CE del Consiglio, dell'8 ottobre 2001, che completa lo statuto della societa' europea per quanto riguarda il coinvolgimento dei lavoratori.».
+ - La <ref eId="content__ref_50" href="/akn/it/act/direttivaUe/eu/2000/31/!main">direttiva 2000/31/CE</ref> e' pubblicata in GUCE n. L. 178 del 17 luglio 2000.
+ - La <ref eId="content__ref_51" href="/akn/it/act/direttivaUe/eu/1998/34/!main">direttiva 98/34/CE</ref> e' pubblicata in GUCE n. L. 204 del 21 luglio 1998.
+ Note all'<ref eId="content__ref_52" href="/akn/it/act/legge/stato/1996-12-31/675/!main#art_1">art. 1
+ - La legge 31 dicembre 1996, n. 675</ref>, reca:
+ «Tutela delle persone e di altri soggetti rispetto al trattamento dei dati personali.».
+ - Il <ref eId="content__ref_53" href="/akn/it/act/decretoLegislativo/stato/1998-05-13/171/!main">decreto legislativo 13 maggio 1998, n. 171</ref>, reca: «Disposizioni in materia di tutela della vita privata nel settore delle telecomunicazioni, in attuazione della <ref eId="content__ref_54" href="/akn/it/act/direttivaUe/eu/1997/66/!main">direttiva 97/66/CE del Parlamento europeo e del Consiglio</ref>, ed in tema di attivita' giornalistica.».
+ - La <ref eId="content__ref_55" href="/akn/it/act/legge/stato/1990-07-09/185/!main">legge 9 luglio 1990, n. 185</ref>, reca:
+ «Nuove norme sul controllo dell'esportazione, importazione e transito dei materiali di armamento.».
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_2">
+                <num>Art. 2.</num>
+                <heading>(Definizioni)</heading>
+                <paragraph eId="art_2__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_2__para_1__intro_1">
+                            <p>Ai fini del presente decreto si intende per:
+
+</p>
+                        </intro>
+                        <point eId="art_2__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>"servizi della societa' dell'informazione": le attivita' economiche svolte in linea -on line-, nonche' i servizi definiti dall'<ref eId="content__ref_56" href="/akn/it/act/legge/stato/1986-06-21/317/!main#art_1-com1-letb">articolo 1, comma 1, lettera b), della legge 21 giugno 1986, n. 317</ref>, e successive modificazioni;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>"prestatore": la persona fisica o giuridica che presta un servizio della societa' dell'informazione;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>"prestatore stabilito": il prestatore che esercita effettivamente un'attivita' economica mediante una stabile organizzazione per un tempo indeterminato. La presenza e l'uso dei mezzi tecnici e delle tecnologie necessarie per prestare un servizio non costituiscono di per se' uno stabilimento del prestatore;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>"destinatario del servizio": il soggetto che, a scopi professionali e non, utilizza un servizio della societa' dell'informazione, in particolare per ricercare o rendere accessibili informazioni;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>"consumatore": qualsiasi persona fisica che agisca con finalita' non riferibili all'attivita' commerciale, imprenditoriale o professionale eventualmente svolta.</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_f">
+                            <num>f)</num>
+                            <content>
+                                <p>"comunicazioni commerciali": tutte le forme di comunicazione destinate, in modo diretto o indiretto, a promuovere beni, servizi o l'immagine di un'impresa, di un'organizzazione o di un soggetto che esercita un'attivita' agricola, commerciale, industriale, artigianale o una libera professione. Non sono di per se' comunicazioni commerciali:
+1) le informazioni che consentono un accesso diretto all'attivita' dell'impresa, del soggetto o dell'organizzazione, come un nome di dominio, o un indirizzo di posta elettronica;
+2) le comunicazioni relative a beni, servizi o all'immagine di tale impresa, soggetto o organizzazione, elaborate in modo indipendente, in particolare senza alcun corrispettivo;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_g">
+                            <num>g)</num>
+                            <content>
+                                <p>"professione regolamentata": professione riconosciuta ai sensi dell'<ref eId="content__ref_57" href="/akn/it/act/decretoLegislativo/stato/1992-01-27/115/!main#art_2">articolo 2 del decreto legislativo 27 gennaio 1992, n. 115</ref>, ovvero ai sensi dell'<ref eId="content__ref_58" href="/akn/it/act/decretoLegislativo/stato/1994-05-02/319/!main#art_2">articolo 2 del decreto legislativo 2 maggio 1994, n. 319</ref>;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_1.__point_h">
+                            <num>h)</num>
+                            <content>
+                                <p>"ambito regolamentato": le disposizioni applicabili ai prestatori di servizi o ai servizi della societa' dell'informazione, indipendentemente dal fatto che siano di carattere generale o loro specificamente destinate. L'ambito regolamentato riguarda le disposizioni che il prestatore deve soddisfare per quanto concerne:
+1) l'accesso all'attivita' di servizi della societa' dell'informazione, quali le disposizioni riguardanti le qualifiche e i regimi di autorizzazione o di notifica;
+2) l'esercizio dell'attivita' di un servizio della societa' dell'informazione, quali, ad esempio, le disposizioni riguardanti il comportamento del prestatore, la qualita' o i contenuti del servizio, comprese le disposizioni applicabili alla pubblicita' e ai contratti, ovvero alla responsabilita' del prestatore.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_2__para_2">
+                    <num>2.</num>
+                    <list>
+                        <intro eId="art_2__para_2__intro_1">
+                            <p>L'ambito regolamentato comprende unicamente i requisiti riguardanti le attivita' in linea e non comprende i requisiti legali relativi a:
+
+</p>
+                        </intro>
+                        <point eId="art_2__para_2.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>le merci in quanto tali, nonche' le merci, i beni e i prodotti per le quali le disposizioni comunitarie o nazionali nelle materie di cui all'articolo 1, comma 3, prevedono il possesso e l'esibizione di documenti, certificazioni, nulla osta o altri titoli autorizzatori di qualunque specie;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_2.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>la consegna o il trasporto delle merci;</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_2.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>i servizi non prestati per via elettronica.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_2__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Sono fatte salve, ove non espressamente derogate, le disposizioni in materia bancaria, finanziaria, assicurativa e dei sistemi di pagamento e le competenze degli organi amministrativi e degli organi di polizia aventi funzioni di vigilanza e di controllo, compreso il controllo sulle reti informatiche di cui alla <ref eId="content__ref_59" href="/akn/it/act/legge/stato/1997-07-31/249/!main">legge 31 luglio 1997, n. 249</ref>, e delle autorita' indipendenti di settore.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_2" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_60" href="/akn/it/act/legge/stato/1986-06-21/317/!main#art_2">art. 2:
+ La legge 21 giugno 1986, n. 317</ref>, reca: Procedura d'informazione nel settore delle norme e regolamentazioni tecniche e delle regole relative ai servizi della societa' dell'informazione in attuazione della <ref eId="content__ref_61" href="/akn/it/act/direttivaUe/eu/1998/34/!main">direttiva 98/34/CE del Parlamento europeo e del Consiglio del 22 giugno 1998</ref>, modificata dalla <ref eId="content__ref_62" href="/akn/it/act/direttivaUe/eu/1998/48/!main">direttiva 98/48/CE del Parlamento europeo e del Consiglio del 20 luglio 1998</ref>».
+ L'art. 1, comma 1, lettera b) cosi' recita:
+ «1. Ai fini della presente legge, nonche' per l'esercizio delle competenze di cui al <ref eId="content__ref_63" href="/akn/it/act/decretoLegge/stato/1982-06-30/390/!main">decreto-legge 30 giugno 1982, n. 390</ref>, convertito, con modificazioni dalla <ref eId="content__ref_64" href="/akn/it/act/legge/stato/1982-08-12/597/!main">legge 12 agosto 1982, n. 597</ref>, si intende per:
+ a) omissis.
+ b) «servizio»: qualsiasi servizio della societa' dell'informazione, vale a dire qualsiasi servizio prestato normalmente dietro retribuzione, a distanza, per via elettronica e a richiesta individuale di un destinatario di servizi. Ai fini della presente definizione si intende: per "servizio a distanza" un servizio fornito senza la presenza simultanea delle parti; per "servizio per via elettronica" un servizio inviato all'origine e ricevuto a destinazione mediante attrezzature elettroniche di trattamento, compresa la compressione digitale e di memorizzazione di dati e che e' interamente trasmesso, inoltrato e ricevuto mediante fili, radio, mezzi ottici od altri mezzi elettromagnetici; per "servizio a richiesta individuale di un destinatario di servizi" un servizio fornito mediante trasmissione di dati su richiesta individuale»:
+ - Il <ref eId="content__ref_65" href="/akn/it/act/decretoLegislativo/stato/1992-01-27/115/!main">decreto legislativo 27 gennaio 1992, n. 115</ref>, reca: «Attuazione della <ref eId="content__ref_66" href="/akn/it/act/direttivaUe/eu/1989/48/!main">direttiva n. 89/48/CEE</ref> relativa ad un sistema generale di riconoscimento dei diplomi di istruzione superiore che sanzionano formazioni professionali di una durata minima di tre anni». L'art. 2 cosi' recita:
+ «Art. 2 (Professioni). - 1. Ai fini del presente decreto si considerano professioni:
+ a) le attivita' per il cui esercizio e' richiesta la iscrizione in albi, registri ed elenchi, tenuti da amministrazioni o enti pubblici, se la iscrizione e' subordinata al possesso di una formazione professionale rispondente al requisito di cui al comma 3 dell'art. 1;
+ b) i rapporti di impiego pubblico o privato, se l'accesso ai medesimi e' subordinato, da disposizioni legislative o regolamentari, al possesso di una formazione professionale rispondente al requisito di cui al comma 3 dell'art. 1;
+ c) le attivita' esercitate con l'impiego di un titolo professionale il cui uso e' riservato a chi possiede una formazione professionale rispondente al requisito di cui al comma 3 dell'art. 1;
+ d) le attivita' attinenti al settore sanitario nei casi in cui il possesso di una formazione professionale rispondente al requisito di cui al comma 3 dell'art. 1 e' condizione determinante ai fini della retribuzione delle relative prestazioni o della ammissione al rimborso.
+ - Il <ref eId="content__ref_67" href="/akn/it/act/decretoLegislativo/stato/1994-05-02/319/!main">decreto legislativo, 2 maggio 1994, n. 319</ref>, reca: «Attuazione della <ref eId="content__ref_68" href="/akn/it/act/direttivaUe/eu/1992/51/!main">direttiva 92/51/CEE</ref> relativa ad un secondo sistema generale di riconoscimento della formazione professionale che integra la <ref eId="content__ref_69" href="/akn/it/act/direttivaUe/eu/1989/48/!main">direttiva 89/48/CEE</ref>». L'art. 2 cosi' recita:
+ «Art. 2 (Professioni). - 1. Ai fini del presente decreto si considerano professioni:
+ a) le attivita' per il cui esercizio e' richiesta la iscrizione in albi, registri ed elenchi, tenuti da amministrazioni o enti pubblici, se la iscrizione e' subordinata al possesso di una formazione professionale rispondente ai requisiti di cui ai commi 3 e 4 dell'art. 1;
+ b) i rapporti di impiego pubblico o privato, se l'accesso ai medesimi e' subordinato, da disposizioni legislative o regolamentari, al possesso di una formazione professionale rispondente ai requisiti di cui ai commi 3 e 4 dell'art. 1;
+ c) le attivita' esercitate con l'impiego di un titolo professionale il cui uso e' riservato a chi possiede una formazione professionale rispondente ai requisiti di cui ai commi 3 e 4 dell'art. 1;
+ d) le attivita' attinenti al settore sanitario nei casi in cui il possesso di una formazione professionale rispondente ai requisiti di cui ai commi 3 e 4 dell'art. 1 e' condizione determinante ai fini della retribuzione delle relative prestazioni o della ammissione al rimborso.
+ - La <ref eId="content__ref_70" href="/akn/it/act/legge/stato/1997-07-31/249/!main">legge 31 luglio 1997, n. 249</ref>, reca: «Istituzione dell'Autorita' per le garanzie nelle comunicazioni e norme sui sistemi delle telecomunicazioni e radiotelevisivo.».
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_3">
+                <num>Art. 3.</num>
+                <heading>(Mercato Interno)</heading>
+                <paragraph eId="art_3__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>I servizi della societa' dell'informazione forniti da un prestatore stabilito sul territorio italiano si conformano alle disposizioni nazionali applicabili nell'ambito regolamentato e alle norme del presente decreto.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Le disposizioni relative all'ambito regolamentato di cui all'articolo 2, comma 1 , lettera h), non possono limitare la libera circolazione dei servizi della societa' dell'informazione provenienti da un prestatore stabilito in un altro Stato membro.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Alle controversie che riguardano il prestatore stabilito si applicano le disposizioni del regolamento CE n. 44/2001 del Consiglio, del 22 dicembre 2000, concernente la competenza giurisdizionale, il riconoscimento e l'esecuzione delle decisioni in materia civile e commerciale.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_3" placement="bottom">
+                                <p> Note all'art. 3:
+ - Il regolamento CE n. 44/2001 e' pubblicato in GUCE n. L. 012 del 16 gennaio 2001.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_4">
+                <num>Art. 4.</num>
+                <heading>(Deroghe all'articolo 3)</heading>
+                <paragraph eId="art_4__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_4__para_1__intro_1">
+                            <p>Le disposizioni dei commi 1 e 2 dell'articolo 3, non si applicano nei seguenti casi:
+
+</p>
+                        </intro>
+                        <point eId="art_4__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>diritti d'autore, diritti assimilati, diritti di cui alla <ref eId="content__ref_71" href="/akn/it/act/legge/stato/1989-02-21/70/!main">legge 21 febbraio 1989, n. 70</ref>, e al <ref eId="content__ref_72" href="/akn/it/act/decretoLegislativo/stato/1999-05-06/169/!main">decreto legislativo 6 maggio 1999, n. 169</ref>, nonche' diritti di proprieta' industriale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>emissione di moneta elettronica da parte di istituti per i quali gli Stati membri hanno applicato una delle deroghe di cui all'<ref eId="content__ref_73" href="/akn/it/act/direttivaUe/eu/2000/46/!main">articolo 8, paragrafo 1, della direttiva 2000/46/CE del Parlamento europeo e del Consiglio</ref> riguardante l'avvio, l'esercizio e la vigilanza prudenziale dell'attivita' degli istituti di moneta elettronica;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>l'<ref eId="content__ref_74" href="/akn/it/act/direttivaUe/eu/1985/611/!main">articolo 44, paragrafo 2, della direttiva 85/611/CEE</ref>, in materia di pubblicita' degli organismi di investimento collettivo in valori mobiliari;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>all'attivita' assicurativa di cui all'articolo 30 e al titolo IV della <ref eId="content__ref_75" href="/akn/it/act/direttivaUe/eu/1992/49/!main">direttiva 92/49/CEE</ref>, terza direttiva sulle assicurazioni sui danni, agli <ref eId="content__ref_76" href="/akn/it/act///1988/357/!main#art_7">articoli 7</ref> e <ref eId="content__ref_77" href="/akn/it/act/direttivaUe/eu/1988/357/!main">8 della direttiva 88/357/CEE</ref>, seconda direttiva sulle assicurazioni sui danni; al titolo IV della <ref eId="content__ref_78" href="/akn/it/act/direttivaUe/eu/1992/96/!main">direttiva 92/96/CEE</ref>, terza direttiva sulle assicurazioni sulla vita, e all'<ref eId="content__ref_79" href="/akn/it/act/direttivaUe/eu/1990/619/!main">articolo 4 della direttiva 90/619/CEE</ref>, la seconda direttiva sulle assicurazioni sulla vita, come modificate dalla <ref eId="content__ref_80" href="/akn/it/act/direttivaUe/eu/2002/83/!main">direttiva 2002/83/CE</ref>;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>facolta' delle parti di scegliere la legge applicabile al loro contratto;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_f">
+                            <num>f)</num>
+                            <content>
+                                <p>obbligazioni contrattuali riguardanti i contratti conclusi dai consumatori;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_g">
+                            <num>g)</num>
+                            <content>
+                                <p>validita' dei contratti che istituiscono o trasferiscono diritti relativi a beni immobili nei casi in cui tali contratti devono soddisfare requisiti formali;</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_1.__point_h">
+                            <num>h)</num>
+                            <content>
+                                <p>ammissibilita' delle comunicazioni commerciali non sollecitate per posta elettronica.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_4" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_81" href="/akn/it/act/legge/stato/1989-02-21/70/!main#art_4">art. 4:
+ - La legge 21 febbraio 1989, n. 70</ref>, reca: «Norme per la tutela giuridica delle topografie dei prodotti a semiconduttori.».
+ - Il <ref eId="content__ref_82" href="/akn/it/act/decretoLegislativo/stato/1999-05-06/169/!main">decreto legislativo 6 maggio 1999, n. 169</ref>, reca: «Attuazione della <ref eId="content__ref_83" href="/akn/it/act/direttivaUe/eu/1996/9/!main">direttiva 96/9/CE</ref> relativa alla tutela giuridica delle banche di dati».
+ - La <ref eId="content__ref_84" href="/akn/it/act/direttivaUe/eu/2000/46/!main">direttiva 2000/46/CE</ref> e' pubblicata in GUCE n. L. 275 del 27 ottobre 2000. L'art. 8, paragrafo 1, cosi' recita: «Art. 8 (Deroghe). - 1. Gli Stati membri possono consentire alle loro autorita' competenti di dispensare gli istituti di moneta elettronica dall'applicazione di alcune o di tutte le disposizioni della presente direttiva e dall'applicazione della <ref eId="content__ref_85" href="/akn/it/act/direttivaUe/eu/2000/12/!main">direttiva 2000/12/CE</ref> nei seguenti casi:
+ a) le attivita' complessive del tipo indicato all'art. 1, paragrafo 3, lettera a), della presente direttiva dell'istituto generano un importo complessivo di passivita' finanziarie connesse alla moneta elettronica in circolazione che di norma non superi 5 milioni di EUR e in nessun momento superi 6 milioni di EUR; oppure
+ b) la moneta elettronica emessa dall'istituto e' accettata in pagamento solo da controllate dell'istituto che svolgono funzioni operative o altre funzioni accessorie connesse con la moneta elettronica emessa o distribuita dall'istituto, da controllanti dell'istituto emittente e da altre controllate del controllante; oppure
+ c) la moneta elettronica emessa dall'istituto e' accettata in pagamento solo da un numero limitato di imprese, che possono chiaramente essere individuate in base:
+ i) alla loro ubicazione negli stessi luoghi o un'altra area locale circoscritta; oppure
+ ii) al loro stretto rapporto finanziario o commerciale con l'istituto emittente, per esempio un sistema comune di commercializzazione o di distribuzione.
+ Gli accordi contrattuali sottostanti devono prevedere che il portafoglio elettronico messo a disposizione del detentore per l'effettuazione dei pagamenti e' soggetto a un limite di caricamento massimo di 150 EUR.
+ - La <ref eId="content__ref_86" href="/akn/it/act/direttivaUe/eu/1985/611/!main">direttiva 85/611/CEE</ref> e' pubblicata in GUCE n. L. 375 del 31 dicembre 1985. L'art. 44, paragrafo 2 cosi' recita: «2. Un o.i.c.v.m. puo' fare pubblicita' nello stato di commercializzazione. Esso deve rispettare le disposizioni di questo stato che disciplinano la pubblicita'.»
+ - La <ref eId="content__ref_87" href="/akn/it/act/direttivaUe/eu/1992/49/!main">direttiva 92/49/CEE</ref> e' pubblicata in GUCE n. L. 228 dell'11 agosto 1992. L'art. 30 cosi' recita': «Art. 30 - 1. All'<ref eId="content__ref_88" href="/akn/it/act/direttivaUe/eu/1988/357/!main">art. 8 della direttiva 88/357/CEE</ref>, il paragrafo 4, lettera a) e' abrogato. Di conseguenza il paragrafo 4, lettera a) e' cosi sostituito dal testo seguente:
+ «a) fatta salva la lettera c) del presente paragrafo, l'art. 7, paragrafo 2, terzo comma e' applicabile quando il contratto d'assicurazione fornisce la copertura in vari Stati membri di cui almeno uno imponga l'obbligo di contrarre un'assicurazione;».
+ 2. Nonostante qualsiasi disposizione contraria, uno Stato membro che imponga l'obbligo di sottoscrivere un'assicurazione puo' prescrivere che le condizioni generali e speciali delle assicurazioni obbligatorie siano comunicate prima delle loro applicazione alla sua autorita' competente.».
+ - Il titolo IV della predetta direttiva reca: «Disposizioni sulla liberta' di stabilimento e di prestazione dei servizi».
+ - La <ref eId="content__ref_89" href="/akn/it/act/direttivaUe/eu/1988/357/!main">direttiva 88/357/CEE</ref> e' pubblicata in GUCE n. L. 172 del 4 luglio 1988. «Gli articoli 7 e 8 cosi' recitano: «Art. 7 - 1. La legislazione applicabile ai contratti d'assicurazione contemplati nella presente direttiva e relativi ai rischi localizzati negli Stati membri viene determinata conformemente alle seguenti disposizioni:
+ a) Quando il contraente assicurato ha la residenza abituale o l'amministrazione centrale nel territorio dello Stato membro in cui il rischio e' situato, la legislazione applicabile ai contratti di assicurazione e' quella di tale Stato membro. Tuttavia, qualora la legislazione di tale Stato lo consenta, le parti possono scegliere la legislazione di un altro Paese.
+ b) Quando il contraente assicurato non ha la residenza abituale o l'amministrazione centrale nello Stato membro in cui il rischio e' situato, le parti del contratto di assicurazione possono scegliere o la legislazione dello Stato membro in cui il rischio e' situato o quella del Paese in cui il contraente ha la residenza abituale o l'amministrazione centrale.
+ c) Quando il contraente assicurato esercita un'attivita' commerciale, industriale o liberale e il contratto copre due o piu' rischi relativi a tali attivita' e localizzati in vari Stati membri, la liberta' di scelta della legislazione applicabile al contratto si estende alle legislazioni di questi Stati membri e del Paese in cui il contraente ha la residenza abituale o l'amministrazione centrale.
+ d) In deroga alle lettere b) e c), quando gli Stati membri di cui a queste lettere accordano una maggiore liberta' di scelta della legislazione applicabile al contratto, le parti possono avvalersi di tale liberta'.
+ e) In deroga alle lettere a), b) e c), quando i rischi coperti dal contratto sono limitati a sinistri che possono verificarsi in uno Stato membro diverso da quello in cui il rischio e' situato, quale definito dall'art. 2, lettera d), le parti possono sempre scegliere la legislazione del primo Stato.
+ f) Per i rischi di cui all'art. 5, lettera d), punto i) della prima direttiva, le parti contraenti possono scegliere qualsiasi legislazione.
+ g) La scelta di una legislazione ad opera delle parti nei casi di cui alle lettere a) o f), qualora nel momento della scelta tutti gli altri dati di fatto si riferiscano a un solo Stato membro, non puo' recare pregiudizio alle norme imperative di tale Stato, cioe' alle disposizioni cui la legislazione di tale Stato non consente di derogare per contratto.
+ h) La scelta di cui alle precedenti lettere deve essere esplicita o risultare in modo certo dalle clausole contrattuali o dalle circostanze del caso. Diversamente, o in caso di mancata scelta, il contratto e' disciplinato dalla legislazione del Paese tra quelli di cui alle precedenti lettere, con il quale presenta piu' stretti legami. Tuttavia, se una parte del contratto e' separabile dal resto del contratto e presenta piu' stretti legami con un altro dei Paesi di cui alle precedenti lettere, si potra' applicare, a titolo eccezionale, a detta parte del contratto la legislazione di quest'altro Paese. Si presume che il contratto presenti i piu' legami con lo Stato membro in cui il rischio e' situato.
+ i) Quando uno Stato comprende piu' unita' territoriali ciascuna delle quali abbia le proprie norme di diritto in materia di obbligazioni contrattuali, ciascuna unita' e' considerata come un Paese ai fini della determinazione della legislazione applicabile ai sensi della presente direttiva.
+ Uno Stato membro in cui diverse unita' territoriali abbiano le proprie norme di diritto in materia di obbligazioni contrattuali non e' tenuto ad applicare le disposizioni della presente direttiva ai conflitti che insorgono tra le diverse norme di diritto di tali unita'.
+ 2. Il presente articolo lascia impregiudicata l'applicazione delle norme del Paese del giudice che disciplinano imperativamente la situazione, indipendentemente dalla legislazione applicabile al contratto.
+ Qualora il diritto di uno Stato membro lo preveda, puo' essere data esecuzione alle norme imperative della legge dello Stato membro in cui e' situato il rischio o dello Stato membro che impone l'obbligo di contrarre un'assicurazione qualora e nella misura in cui, secondo la legge di detti Paesi, tali norme si applichino indipendentemente dalla legislazione che disciplina il contratto.
+ Quando il contratto copre rischi situati in piu' di uno Stato membro, ai fini dell'applicazione del presente paragrafo il contratto e' considerato come costituito da piu' contratti, ciascuno dei quali riferito ad un solo Stato membro.
+ 3. Fatti salvi i precedenti paragrafi, gli Stati membri applicano ai contratti di assicurazione di cui alla presente direttiva le loro norme generali di diritto internazionale privato in materia di obbligazioni contrattuali.»:
+ Art. 8 - 1. Secondo quanto disposto dal presente articolo, le imprese di assicurazione possono offrire e sottoscrivere contratti di assicurazione obbligatoria conformemente alle norme della presente direttiva e della prima direttiva.
+ 2. Quando uno Stato membro impone l'obbligo di contrarre un'assicurazione, il contatto soddisfa a tale obbligo solo qualora sia conforme alle disposizioni specifiche relative a detta assicurazione prevista dallo stesso Stato membro.
+ 3. Quando, in caso di assicurazione obbligatoria, le disposizioni della legge dello Stato membro in cui e' situato il rischio sono in contraddizione con quelle della legge dello Stato membro che impone l'obbligo di contrarre un'assicurazione, prevalgono queste ultime.
+ 4. a) Fatte salve le lettere b) e c) del presente paragrafo, l'art. 7, paragrafo 2, terzo comma si applica quando il contratto d'assicurazione fornisce la copertura in vari Stati membri di cui almeno uno imponga l'obbligo di contrarre un'assicurazione.
+ b) Uno Stato membro che, alla data della notifica della presente direttiva, impone l'approvazione delle condizioni generali e speciali delle assicurazioni obbligatorie ad ogni impresa stabilita nel proprio territorio puo', in deroga agli articoli 9 e 18, imporre l'approvazione ditali condizioni anche ad ogni impresa d'assicurazione che offre tale copertura nel suo territorio, alle condizioni previste all'art. 12, paragrafo 1.
+ c) In deroga all'art. 7, uno Stato membro puo' prescrivere che la legge applicabile al contratto di un'assicurazione obbligatoria sia quella dello Stato che impone l'obbligo dell'assicurazione.
+ d) Quando, in uno Stato membro che impone un obbligo di assicurazione, l'assicuratore deve dichiarare ogni cessazione di garanzia alle autorita' competenti, tale cessazione e' opponibile ai terzi lesi soltanto alle condizioni previste dalla legislazione di questo Stato membro.
+ 5. a) Ogni Stato membro comunica alla Commissione i rischi per i quali la sua legislazione impone un'obbligo di assicurazione, indicando:
+ le disposizioni specifiche relative a tale assicurazione,
+ gli elementi che devono figurare nell'attestato che l'assicuratore deve rilasciare all'assicurato, quando tale Stato esige una prova che e' stato rispettato l'obbligo di assicurazione. Tra questi elementi, ogni Stato membro puo' chiedere che figuri la dichiarazione dell'assicuratore che il contratto e' conforme alle disposizioni specifiche relative a tale assicurazione.
+ b) La Commissione pubblica le indicazioni di cui alla lettera a) nella Gazzetta Ufficiale delle Comunita' europee.
+ c) Ogni Stato membro accetta, come prova che e' stato rispettato l'obbligo di assicurazione, un attestato il cui contenuto e' conforme alla lettera a), secondo trattino.
+ - La <ref eId="content__ref_90" href="/akn/it/act/direttivaUe/eu/1992/96/!main">direttiva 92/96/CEE</ref> e' pubblicata in GUCE n. L. 360 del 9 dicembre 1992. Il titolo IV, cosi' recita: «Disposizioni sulla liberta' di stabilimento e di prestazione dei servizi».
+ - La <ref eId="content__ref_91" href="/akn/it/act/direttivaUe/eu/1990/619/!main">direttiva 90/619/CEE</ref> e' pubblicata in GUCE n. L. 330 del 29 novembre 1990. L'art. 4 cosi' recita:
+ «Art. 4. - 1. La legge applicabile ai contratti relativi alle attivita' previste dalla prima direttiva e' quella dello Stato membro dell'impegno. Tuttavia se il diritto di tale Stato lo permette, le parti possono scegliere la legge di un altro Paese.
+ 2. Quando il contraente e' una persona fisica e ha la residenza abituale in uno Stato membro diverso da quello di cui ha la cittadinanza, le parti possono scegliere la legge dello Stato membro di cui il contraente ha la cittadinanza.
+ 3. Se uno Stato membro si compone di piu' unita' territoriali di cui ciascuna ha le proprie norme in materia di obbligazioni contrattuali, ogni unita' e' considerata come un Paese ai fini della determinazione della legge applicabile ai sensi della presente direttiva.
+ (1) Gazzetta Ufficiale n. C 38 del 15 febbraio 1989, pag. 7, e Gazzetta Ufficiale n. C 72 del 22 marzo 1990, pag. 5.
+ (2) Gazzetta Ufficiale n. C 175 del 16 luglio 1990, pag. 107, e decisione del 24 ottobre 1990 (non ancora pubblicata nella Gazzetta Ufficiale).
+ (3) Gazzetta Ufficiale n. C 298 del 27 novembre 1989, pag. 2.
+ (4) Gazzetta Ufficiale n. L 63 del 13 marzo 1979, pag. 1
+ (1) Gazzetta Ufficiale n. L 228 del 16 agosto 1973, pag. 3.
+ (2) Gazzetta Ufficiale n. L. 172 del 4 luglio 1988, pag. 1.
+ (1) Gazzetta Ufficiale n. L. 193 del 18 luglio 1983, pag. 1.
+ Uno Stato membro in cui differenti unita' territoriali abbiano le proprie norme in materia di obbligazioni contrattuali non e' tenuto ad applicare le disposizioni della presente direttiva ai conflitti che insorgono fra le diverse norme di diritto di tali unita' territoriali.
+ 4. Il presente articolo non puo' pregiudicare l'applicazione delle norme in vigore nel Paese del giudice le quali disciplinano imperativamente la situazione, indipendentemente dalla legge applicabile al contratto.
+ Qualora il diritto di uno Stato membro lo preveda puo' essere data esecuzione alle norme imperative della legge dello Stato membro dell'impegno, se e nella misura in cui, secondo il diritto di questo Stato membro, tali norme siano applicabili indipendentemente dalla legge che disciplina il contratto.
+ 5. Fatti salvi i paragrafi precedenti, gli Stati membri applicano ai contratti di assicurazioni previsti dalla presente direttiva le loro norme generali di diritto internazionale privato in materia di obbligazioni contrattuali.».
+ - La <ref eId="content__ref_92" href="/akn/it/act/direttivaUe/eu/2002/83/!main">direttiva 2002/83/CE</ref> e' pubblicata in GUCE n. L. 345 del 19 dicembre 2002.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_5">
+                <num>Art. 5.</num>
+                <heading>(Deroghe)</heading>
+                <paragraph eId="art_5__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_5__para_1__intro_1">
+                            <p>La libera circolazione di un determinato servizio della societa' dell'informazione proveniente da un altro Stato membro puo' essere limitata, con provvedimento dell'autorita' giudiziaria o degli organi amministrativi di vigilanza o delle autorita' indipendenti di settore, per motivi di:
+
+</p>
+                        </intro>
+                        <point eId="art_5__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>ordine pubblico, per l'opera di prevenzione, investigazione, individuazione e perseguimento di reati, in particolare la tutela dei minori e la lotta contro l'incitamento all'odio razziale, sessuale, religioso o etnico, nonche' contro la violazione della dignita' umana;</p>
+                            </content>
+                        </point>
+                        <point eId="art_5__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>tutela della salute pubblica;</p>
+                            </content>
+                        </point>
+                        <point eId="art_5__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>pubblica sicurezza, compresa la salvaguardia della sicurezza e della difesa nazionale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_5__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>tutela dei consumatori, ivi compresi gli investitori.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_5__para_2">
+                    <num>2.</num>
+                    <list>
+                        <intro eId="art_5__para_2__intro_1">
+                            <p>I provvedimenti di cui al comma 1 possono essere adottati se, nel caso concreto, sono:
+
+</p>
+                        </intro>
+                        <point eId="art_5__para_2.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>necessari riguardo ad un determinato servizio della societa' dell'informazione lesivo degli obiettivi posti a tutela degli interessi pubblici di cui al comma 1, ovvero che costituisca un rischio serio e grave di pregiudizio agli stessi obiettivi;</p>
+                            </content>
+                        </point>
+                        <point eId="art_5__para_2.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>proporzionati a tali obiettivi.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_5__para_3">
+                    <num>3.</num>
+                    <list>
+                        <intro eId="art_5__para_3__intro_1">
+                            <p>Fatti salvi i procedimenti giudiziari e gli atti compiuti nell'ambito di un'indagine penale, l'autorita' competente, per il tramite del Ministero delle attivita' produttive ovvero l'autorita' indipendente di settore, deve, prima di adottare il provvedimento:
+
+</p>
+                        </intro>
+                        <point eId="art_5__para_3.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>chiedere allo Stato membro di cui al comma 1 di prendere provvedimenti e verificare che essi non sono stati presi o che erano inadeguati;</p>
+                            </content>
+                        </point>
+                        <point eId="art_5__para_3.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>notificare alla Commissione europea e allo Stato membro di cui al comma 1, la sua intenzione di adottare tali provvedimenti. Dei provvedimenti adottati dalle autorita' indipendenti, e' data periodicamente comunicazione al Ministero competente.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_5__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>In caso di urgenza, i soggetti di cui al comma 3 possono derogare alle condizioni poste nello stesso comma. I provvedimenti, in tal caso, sono notificati nel piu' breve tempo possibile alla Commissione e allo Stato membro, insieme ai motivi dell'urgenza.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_6">
+                <num>Art. 6.</num>
+                <heading>(Assenza di autorizzazione preventiva)</heading>
+                <paragraph eId="art_6__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>L'accesso all'attivita' di un prestatore di un servizio della societa' dell'informazione e il suo esercizio non sono soggetti, in quanto tali, ad autorizzazione preventiva o ad altra misura di effetto equivalente.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_6__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Sono fatte salve le disposizioni sui regimi di autorizzazione che non riguardano specificatamente ed esclusivamente i servizi della societa' dell'informazione o i regimi di autorizzazione nel settore dei servizi delle telecomunicazioni di cui al <ref eId="content__ref_93" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1997-09-19/318/!main">decreto del Presidente della Repubblica 19 settembre 1997, n. 318</ref>, dalla cui applicazione sono esclusi i servizi della societa' dell'informazione.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_5" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_94" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1997-09-19/318/!main#art_6">art. 6:
+ - Il decreto del Presidente della Repubblica 19 settembre 1997, n. 318</ref>, reca: «Regolamento per l'attuazione di direttive comunitarie nel settore delle telecomunicazioni».
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_7">
+                <num>Art. 7.</num>
+                <heading>(Informazioni generali obbligatorie)</heading>
+                <paragraph eId="art_7__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_7__para_1__intro_1">
+                            <p>Il prestatore, in aggiunta agli obblighi informativi previsti per specifici beni e servizi, deve rendere facilmente accessibili, in modo diretto e permanente, ai destinatari del servizio e alle Autorita' competenti le seguenti informazioni:
+
+</p>
+                        </intro>
+                        <point eId="art_7__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>il nome, la denominazione o la ragione sociale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>il domicilio o la sede legale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>gli estremi che permettono di contattare rapidamente il prestatore e di comunicare direttamente ed efficacemente con lo stesso, compreso l'indirizzo di posta elettronica;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>il numero di iscrizione al repertorio delle attivita' economiche, REA, o al registro delle imprese;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>gli elementi di individuazione, nonche' gli estremi della competente autorita' di vigilanza qualora un'attivita' sia soggetta a concessione, licenza od autorizzazione;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_f">
+                            <num>f)</num>
+                            <content>
+                                <p>per quanto riguarda le professioni regolamentate:
+1) l'ordine professionale o istituzione analoga, presso cui il prestatore sia iscritto e il numero di iscrizione;
+2) il titolo professionale e lo Stato membro in cui e' stato rilasciato;
+3) il riferimento alle norme professionali e agli eventuali codici di condotta vigenti nello Stato membro di stabilimento e le modalita' di consultazione dei medesimi;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_g">
+                            <num>g)</num>
+                            <content>
+                                <p>il numero della partita IVA o altro numero di identificazione considerato equivalente nello Stato membro, qualora il prestatore eserciti un'attivita' soggetta ad imposta;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_h">
+                            <num>h)</num>
+                            <content>
+                                <p>l'indicazione in modo chiaro ed inequivocabile dei prezzi e delle tariffe dei diversi servizi della societa' dell'informazione forniti, evidenziando se comprendono le imposte, i costi di consegna ed altri elementi aggiuntivi da specificare;</p>
+                            </content>
+                        </point>
+                        <point eId="art_7__para_1.__point_i">
+                            <num>i)</num>
+                            <content>
+                                <p>l'indicazione delle attivita' consentite al consumatore e al destinatario del servizio e gli estremi del contratto qualora un'attivita' sia soggetta ad autorizzazione o l'oggetto della prestazione sia fornito sulla base di un contratto di licenza d'uso.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_7__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il prestatore deve aggiornare le informazioni di cui al comma 1.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_7__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>La registrazione della testata editoriale telematica e' obbligatoria esclusivamente per le attivita' per le quali i prestatori del servizio intendano avvalersi delle provvidenze previste dalla <ref eId="content__ref_95" href="/akn/it/act/legge/stato/2001-03-07/62/!main">legge 7 marzo 2001, n. 62</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_6" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_96" href="/akn/it/act/legge/stato/2001-03-07/62/!main#art_7">art. 7:
+ - La legge 7 marzo 2001, n. 62</ref>, reca: «Nuove norme sull'editoria e sui prodotti editoriali e modifiche alla <ref eId="content__ref_97" href="/akn/it/act/legge/stato/1981-08-05/416/!main">legge 5 agosto 1981, n. 416</ref>.».
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_8">
+                <num>Art. 8.</num>
+                <heading>(Obblighi di informazione per la comunicazione commerciale)</heading>
+                <paragraph eId="art_8__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_8__para_1__intro_1">
+                            <p>In aggiunta agli obblighi informativi previsti per specifici beni e servizi, le comunicazioni commerciali che costituiscono un servizio della societa' dell'informazione o ne sono parte integrante, devono contenere, sin dal primo invio, in modo chiaro ed inequivocabile, una specifica informativa, diretta ad evidenziare:
+
+</p>
+                        </intro>
+                        <point eId="art_8__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>che si tratta di comunicazione commerciale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_8__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>la persona fisica o giuridica per conto della quale e' effettuata la comunicazione commerciale;</p>
+                            </content>
+                        </point>
+                        <point eId="art_8__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>che si tratta di un'offerta promozionale come sconti, premi, o omaggi e le relative condizioni di accesso;</p>
+                            </content>
+                        </point>
+                        <point eId="art_8__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>che si tratta di concorsi o giochi promozionali, se consentiti, e le relative condizioni di partecipazione.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+            </article>
+            <article eId="art_9">
+                <num>Art. 9.</num>
+                <heading>(Comunicazione commerciale non sollecitata)</heading>
+                <paragraph eId="art_9__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Fatti salvi gli obblighi previsti dal <ref eId="content__ref_98" href="/akn/it/act/decretoLegislativo/stato/1999-05-22/185/!main">decreto legislativo 22 maggio 1999, n. 185</ref>, e dal <ref eId="content__ref_99" href="/akn/it/act/decretoLegislativo/stato/1998-05-13/171/!main">decreto legislativo 13 maggio 1998, n. 171</ref>, le comunicazioni commerciali non sollecitate trasmesse da un prestatore per posta elettronica devono, in modo chiaro e inequivocabile, essere identificate come tali fin dal momento in cui il destinatario le riceve e contenere l'indicazione che il destinatario del messaggio puo' opporsi al ricevimento in futuro di tali comunicazioni.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>La prova del carattere sollecitato delle comunicazioni commerciali e' onere del prestatore.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_7" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_100" href="/akn/it/act/decretoLegislativo/stato/1999-05-22/185/!main#art_9">art. 9:
+ - Il decreto legislativo 22 maggio 1999, n. 185</ref>, reca: «Attuazione della <ref eId="content__ref_101" href="/akn/it/act/direttivaUe/eu/1997/7/!main">direttiva 97/7/CE</ref> relativa alla protezione dei consumatori in materia di contratti a distanza.».
+ - Per il <ref eId="content__ref_102" href="/akn/it/act/decretoLegislativo/stato/1998-05-13/171/!main">decreto legislativo 13 maggio 1998, n. 171</ref>, vedi note all'art. 1.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_10">
+                <num>Art. 10.</num>
+                <heading>(Uso delle comunicazioni commerciali nelle professioni
+ regolamentate)</heading>
+                <paragraph eId="art_10__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>L'impiego di comunicazioni commerciali che costituiscono un servizio della societa' dell'informazione o ne sono parte, fornite da chi esercita una professione regolamentata, deve essere conforme alle regole di deontologia professionale e in particolare, all'indipendenza, alla dignita', all'onore della professione, al segreto professionale e alla lealta' verso clienti e colleghi.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_11">
+                <num>Art. 11.</num>
+                <heading>(Esclusioni)</heading>
+                <paragraph eId="art_11__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_11__para_1__intro_1">
+                            <p>Il presente decreto non si applica a:
+
+</p>
+                        </intro>
+                        <point eId="art_11__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>contratti che istituiscono o trasferiscono diritti relativi a beni immobili, diversi da quelli in materia di locazione;</p>
+                            </content>
+                        </point>
+                        <point eId="art_11__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>contratti che richiedono per legge l'intervento di organi giurisdizionali, pubblici poteri o professioni che implicano l'esercizio di pubblici poteri;</p>
+                            </content>
+                        </point>
+                        <point eId="art_11__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>contratti di fideiussione o di garanzie prestate da persone che agiscono a fini che esulano dalle loro attivita' commerciali, imprenditoriali o professionali;</p>
+                            </content>
+                        </point>
+                        <point eId="art_11__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>contratti disciplinati dal diritto di famiglia o di successione.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+            </article>
+            <article eId="art_12">
+                <num>Art. 12.</num>
+                <heading>(Informazioni dirette alla conclusione del contratto)</heading>
+                <paragraph eId="art_12__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_12__para_1__intro_1">
+                            <p>Oltre agli obblighi informativi previsti per specifici beni e servizi, nonche' a quelli stabiliti dall'<ref eId="content__ref_103" href="/akn/it/act/decretoLegislativo/stato/1999-05-22/185/!main#art_3">articolo 3 del decreto legislativo 22 maggio 1999, n. 185</ref>, il prestatore, salvo diverso accordo tra parti che non siano consumatori, deve fornire in modo chiaro, comprensibile ed inequivocabile, prima dell'inoltro dell'ordine da parte del destinatario del servizio, le seguenti informazioni:
+
+</p>
+                        </intro>
+                        <point eId="art_12__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>le varie fasi tecniche da seguire per la conclusione del contratto;</p>
+                            </content>
+                        </point>
+                        <point eId="art_12__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>il modo in cui il contratto concluso sara' archiviato e le relative modalita' di accesso;</p>
+                            </content>
+                        </point>
+                        <point eId="art_12__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>i mezzi tecnici messi a disposizione del destinatario per individuare e correggere gli errori di inserimento dei dati prima di inoltrare l'ordine al prestatore;</p>
+                            </content>
+                        </point>
+                        <point eId="art_12__para_1.__point_d">
+                            <num>d)</num>
+                            <content>
+                                <p>gli eventuali codici di condotta cui aderisce e come accedervi per via telematica;</p>
+                            </content>
+                        </point>
+                        <point eId="art_12__para_1.__point_e">
+                            <num>e)</num>
+                            <content>
+                                <p>le lingue a disposizione per concludere il contratto oltre all'italiano;</p>
+                            </content>
+                        </point>
+                        <point eId="art_12__para_1.__point_f">
+                            <num>f)</num>
+                            <content>
+                                <p>l'indicazione degli strumenti di composizione delle controversie.
+
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_12__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il comma 1 non e' applicabile ai contratti conclusi esclusivamente mediante scambio di messaggi di posta elettronica o comunicazioni individuali equivalenti.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_12__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Le clausole e le condizioni generali del contratto proposte al destinatario devono essere messe a sua disposizione in modo che gli sia consentita la memorizzazione e la riproduzione.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_8" placement="bottom">
+                                <p> Note all'art. 12:
+ - Per il titolo del <ref eId="content__ref_104" href="/akn/it/act/decretoLegislativo/stato/1999-05-22/185/!main">decreto legislativo 22 maggio 1999, n. 185</ref>, vedi note all'art. 9.
+ L'art. 3 cosi' recita: «Art. 3 (Informazioni per il consumatore). - 1. In tempo utile, prima della conclusione di qualsiasi contratto a distanza, il consumatore deve ricevere le seguenti informazioni:
+ a) identita' del fornitore e, in caso di contratti che prevedono il pagamento anticipato, l'indirizzo del fornitore;
+ b) caratteristiche essenziali del bene o del servizio;
+ c) prezzo del bene o del servizio, comprese tutte le tasse o le imposte;
+ d) spese di consegna;
+ e) modalita' del pagamento, della consegna del bene o della prestazione del servizio e di ogni altra forma di esecuzione del contratto;
+ f) esistenza del diritto di recesso odi esclusione dello stesso ai sensi dell'art. 5, comma 3;
+ g) modalita' e tempi di restituzione o di ritiro del bene in caso di esercizio del diritto di recesso;
+ h) costo dell'utilizzo della tecnica di comunicazione a distanza, quando e' calcolato su una base diversa dalla tariffa di base;
+ i) durata della validita' dell'offerta e del prezzo;
+ l) durata minima del contratto in caso di contratti per la fornitura di prodotti o la prestazione di servizi ad esecuzione continuata o periodica.
+ 2. Le informazioni di cui al comma 1, il cui scopo commerciale deve essere inequivocabile, devono essere fornite in modo chiaro e comprensibile, con ogni mezzo adeguato alla tecnica di comunicazione a distanza impiegata, osservando in particolare i principi di buona fede e di lealta' in materia di transazioni commerciali, valutati alla stregua delle esigenze di protezione delle categorie di consumatori particolarmente vulnerabili.
+ 3. In caso di comunicazioni telefoniche, l'identita' del fornitore e lo scopo commerciale della telefonata devono essere dichiarati in modo inequivocabile all'inizio della conversazione con il consumatore, a pena di nullita' del contratto.
+ 4. Nel caso di utilizzazione di tecniche che consentono una comunicazione individuale, le informazioni di cui al comma 1 sono fornite, ove il consumatore lo richieda, in lingua italiana. In tal caso, sono fornite nella stessa lingua anche la conferma e le ulteriori informazioni di cui all'art. 4.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_13">
+                <num>Art. 13.</num>
+                <heading>(Inoltro dell'ordine)</heading>
+                <paragraph eId="art_13__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Le norme sulla conclusione dei contratti si applicano anche nei casi in cui il destinatario di un bene o di un servizio della societa' dell'informazione inoltri il proprio ordine per via telematica.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_13__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Salvo differente accordo tra patti diverse dai consumatori, il prestatore deve, senza ingiustificato ritardo e per via telematica, accusare ricevuta dell'ordine del destinatario contenente un riepilogo delle condizioni generali e particolari applicabili al contratto, le informazioni relative alle caratteristiche essenziali del bene o del servizio e l'indicazione dettagliata del prezzo, dei mezzi di pagamento, del recesso, dei costi di consegna e dei tributi applicabili.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_13__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>L'ordine e la ricevuta si considerano pervenuti quando le parti alle quali sono indirizzati hanno la possibilita' di accedervi.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_13__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Le disposizioni di cui ai commi 2 e 3 non si applicano ai contratti conclusi esclusivamente mediante scambio di messaggi di posta elettronica o comunicazioni individuali equivalenti.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_14">
+                <num>Art. 14.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_1">((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</ins>. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_15">
+                <num>Art. 15.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_2">((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</ins>. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_16">
+                <num>Art. 16.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_3">((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</ins>. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_17">
+                <num>Art. 17.</num>
+                <heading/>
+                <paragraph>
+                    <content>
+                        <p>
+                            <ins eId="ins_4">((ARTICOLO ABROGATO DAL D.LGS. 25 MARZO 2024, N. 50))</ins>. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_18">
+                <num>Art. 18.</num>
+                <heading>(Codici di condotta)</heading>
+                <paragraph eId="art_18__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Le associazioni o le organizzazioni imprenditoriali, professionali o di consumatori promuovono l'adozione di codici di condotta che trasmettono al Ministero delle attivita' produttive ed alla Commissione Europea, con ogni utile informazione sulla loro applicazione e sul loro impatto nelle pratiche e consuetudini relative al commercio elettronico.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_18__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il codice di condotta, se adottato, e' reso accessibile per via telematica e deve essere redatto, oltre che in lingua italiana e inglese, almeno in un'altra lingua comunitaria.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_18__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Nella redazione di codici di condotta deve essere garantita la protezione dei minori e salvaguardata la dignita' umana.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_19">
+                <num>Art. 19.</num>
+                <heading>(Composizione delle controversie)</heading>
+                <paragraph eId="art_19__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>In caso di controversie, prestatore e destinatario del servizio della societa' dell'informazione possono adire, anche organi di composizione extragiudiziale che operano anche per via telematica.
+Tali organi, se operano in conformita' ai principi previsti dall'ordinamento comunitario e da quello nazionale, sono notificati, su loro richiesta, alla Commissione dell'unione Europea per l'inserimento nella Rete europea di composizione extragiudiziale delle controversie.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_19__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Gli organi di composizione extragiudiziale delle controversie comunicano alla Commissione Europea, nonche' al Ministero delle attivita' produttive, che provvede a darne comunicazione alle Amministrazioni competenti per materia, le decisioni significative che adottano sui servizi della societa' dell'informazione, nonche' ogni altra informazione su pratiche, consuetudini od usi relativi al commercio elettronico.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_20">
+                <num>Art. 20.</num>
+                <heading>(Cooperazione)</heading>
+                <paragraph eId="art_20__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Presso il Ministero delle attivita' produttive e' istituito, senza maggiori oneri a carico del bilancio dello Stato, il punto di contatto nazionale che fornisce assistenza e collaborazione agli Stati membri e alla Commissione. Il punto di contatto e' accessibile anche per via telematica.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_20__para_2">
+                    <num>2.</num>
+                    <list>
+                        <intro eId="art_20__para_2__intro_1">
+                            <p>Il Ministero delle attivita' produttive, provvede affinche' sul proprio sito siano rese tempestivamente disponibili, per le Amministrazioni pubbliche, per i destinatari e per i fornitori di servizi:
+
+</p>
+                        </intro>
+                        <point eId="art_20__para_2.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>le informazioni generali sui diritti ed obblighi contrattuali e sui meccanismi di reclamo e ricorso disponibili in caso di controversie, nonche' sui codici di condotta elaborati con le associazioni di consumatori iscritte nell'elenco di cui all'<ref eId="content__ref_105" href="/akn/it/act/legge/stato/1998-07-30/281/!main#art_5">articolo 5 della legge 30 luglio 1998, n. 281</ref>;</p>
+                            </content>
+                        </point>
+                        <point eId="art_20__para_2.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>gli estremi delle autorita', organizzazioni o associazioni presso le quali possono ottenere ulteriori informazioni o assistenza;</p>
+                            </content>
+                        </point>
+                        <point eId="art_20__para_2.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>gli estremi e la sintesi delle decisioni significative riguardo a controversie sui servizi della societa' dell'informazione, comprese quelle adottate dagli organi di composizione extragiudiziale, nonche' informazioni su pratiche, consuetudini od usi relativi al commercio elettronico.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_9" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_106" href="/akn/it/act/legge/stato/1998-07-30/281/!main#art_20">art. 20:
+ - La legge 30 luglio 1998, n. 281</ref>, reca: «Disciplina dei diritti dei consumatori e degli utenti». L'art. 5 cosi' recita: «Art. 5. (Elenco delle associazioni dei consumatori e degli utenti rappresentative a livello nazionale). - 1.
+ Presso il Ministero dell'industria, del commercio e dell'artigianato e' istituito l'elenco delle associazioni dei consumatori e degli utenti rappresentative a livello nazionale.
+ 2. L'iscrizione nell'elenco e' subordinata al possesso, da comprovare con la presentazione di documentazione conforme alle prescrizioni e alle procedure stabilite con decreto del Ministro dell'industria, del commercio e dell'artigianato, da emanare entro sessanta giorni dalla data di entrata in vigore della presente legge, dei seguenti requisiti:
+ a) avvenuta costituzione, per atto pubblico o per scrittura privata autenticata, da almeno tre anni e possesso di uno statuto che sancisca un ordinamento a base democratica e preveda come scopo esclusivo la tutela dei consumatori e degli utenti, senza fine di lucro;
+ b) tenuta di un elenco degli iscritti, aggiornato, annualmente con l'indicazione delle quote versate direttamente all'associazione per gli scopi statutari;
+ c) numero di iscritti non inferiore allo 0,5 per mille della popolazione nazionale e presenza sul territorio di almeno cinque regioni o province autonome, con un numero di iscritti non inferiore allo 0,2 per mille degli abitanti di ciascuna di esse, da certificare con dichiarazione sostitutiva dell'atto di notorieta' resa dal legale rappresentante dell'associazione con le modalita' di cui all'<ref eId="content__ref_107" href="/akn/it/act/legge/stato/1968-01-04/15/!main#art_4">articolo 4 della legge 4 gennaio 1968, n. 15</ref>.
+ d) elaborazione di un bilancio annuale delle entrate e delle uscite con indicazione delle quote versate dagli associati e tenuta dei libri contabili, conformemente alle norme vigenti in materia di contabilita' delle associazioni non riconosciute;
+ e) svolgimento di un'attivita' continuativa nei tre anni precedenti;
+ f) non avere i suoi rappresentanti legali subito alcuna condanna, passata in giudicato, in relazione all'attivita' dell'associazione medesima, e non rivestire i medesimi rappresentanti la qualifica di imprenditori o di amministratori di imprese di produzione e servizi in qualsiasi forma costituite, per gli stessi settori in cui opera l'associazione.
+ 3. Alle associazioni dei consumatori e degli utenti e' preclusa ogni attivita' di promozione o pubblicita' commerciale avente per oggetto beni o servizi prodotti da terzi ed ogni connessione di interessi con imprese di produzione o di distribuzione.
+ 4. Il Ministro dell'industria, del commercio e dell'artigianato provvede annualmente all'aggiornamento dell'elenco.
+ 5. All'elenco di cui al presente articolo possono iscriversi anche le associazioni dei consumatori e degli utenti operanti esclusivamente nei territori ove risiedono minoranze linguistiche costituzionalmente riconosciute, in possesso dei requisiti di cui al comma 2, lettere a), b), d), e) e f)), nonche' con un numero di iscritti non inferiore allo 0,5 per mille degli abitanti della regione o provincia autonoma di riferimento, da certificare con dichiarazione sostitutiva dell'atto di notorieta' resa dal legale rappresentante dell'associazione con le modalita' di cui all'<ref eId="content__ref_108" href="/akn/it/act/legge/stato/1968-01-04/15/!main#art_4">articolo 4 della legge 4 gennaio 1968, n. 15</ref>.
+ 5-bis. Il Ministero dell'industria, del commercio e dell'artigianato comunica alla Commissione europea l'elenco di cui al presente articolo e le successive variazioni, al fine dell'iscrizione nell'elenco degli enti legittimati a proporre azioni inibitorie a tutela degli interessi collettivi dei consumatori.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_21">
+                <num>Art. 21.</num>
+                <heading>(Sanzioni)</heading>
+                <paragraph eId="art_21__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Salvo che il fatto costituisca reato, le violazioni di cui agli articoli 7, 8, 9, 10 e 12 sono punite con il pagamento di una sanzione amministrativa pecuniaria da 103 euro a 10.000 euro
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_21__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Nei casi di particolare gravita' o di recidiva i limiti minimo e massimo della sanzione indicata al comma 1 sono raddoppiati.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_21__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Le sanzioni sono applicate ai sensi della <ref eId="content__ref_109" href="/akn/it/act/legge/stato/1981-11-24/689/!main">legge 24 novembre 1981, n. 689</ref>. Fermo restando quanto previsto in ordine ai poteri di accertamento degli ufficiali e degli agenti di polizia giudiziaria dall'articolo 13 della citata <ref eId="content__ref_110" href="/akn/it/act/legge/stato/1981-11-24/689/!main">legge 24 novembre 1981, n. 689</ref>, all'accertamento delle violazioni provvedono, d'ufficio o su denunzia, gli organi di polizia amministrativa. Il rapporto di accertamento delle violazioni di cui al comma 1 e' presentato al Ministero delle attivita' produttive, fatta salva l'ipotesi di cui all'<ref eId="content__ref_111" href="/akn/it/act/legge/stato/1981-11-24/689/!main#art_24">articolo 24 della legge 24 novembre 1981, n. 689</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <section>
+                    <content>
+                        <p>
+                            <authorialNote eId="authorialNote_10" placement="bottom">
+                                <p> Note all'<ref eId="content__ref_112" href="/akn/it/act/legge/stato/1981-11-24/689/!main#art_21">art. 21:
+ - La legge 24 novembre 1981, n. 689</ref>, reca: «Modifiche al sistema penale». Gli articoli 13 e 24 cosi' recitano:
+ «Art. 13 (Atti di accertamento). - Gli organi addetti al controllo sull'osservanza delle disposizioni per la cui violazione e' prevista la sanzione amministrativa del pagamento di una somma di denaro possono, per l'accertamento delle violazioni di rispettiva competenza, assumere informazioni e procedere a ispezioni di cose e di luoghi diversi dalla privata dimora, a rilievi segnaletici, descrittivi e fotografici e ad ogni altra operazione tecnica.
+ Possono altresi' procedere al sequestro cautelare delle cose che possono formare oggetto di confisca amministrativa, nei modi e con i limiti con cui il <ref eId="content__ref_113" href="/akn/it/act/codice.procedura.penale/presidente.repubblica/1988-09-22/447/!main">codice di procedura penale</ref> consente il sequestro alla polizia giudiziaria.
+ E' sempre disposto il sequestro del veicolo a motore o del natante posto in circolazione senza essere coperto dall'assicurazione obbligatoria e del veicolo posto in circolazione senza che per lo stesso sia stato rilasciato il documento di circolazione.
+ All'accertamento delle violazioni punite con la sanzione amministrativa del pagamento di una somma di denaro possono procedere anche gli ufficiali e gli agenti di polizia giudiziaria, i quali, oltre che esercitare i poteri indicati nei precedenti commi, possono procedere, quando non sia possibile acquisire altrimenti gli elementi di prova, a perquisizioni in luoghi diversi dalla privata dimora, previa autorizzazione motivata del pretore del luogo ove le perquisizioni stesse dovranno essere effettuate. Si applicano le disposizioni del <ref eId="content__ref_114" href="/akn/it/act/codice.procedura.penale/presidente.repubblica/1988-09-22/447/!main#art_333-com1">primo comma dell'articolo 333</ref> e del <ref eId="content__ref_115" href="/akn/it/act/codice.procedura.penale/presidente.repubblica/1988-09-22/447/!main#art_334-com1">primo</ref> e <ref eId="content__ref_116" href="/akn/it/act/codice.procedura.penale/presidente.repubblica/1988-09-22/447/!main#art_334-com2">secondo comma dell'articolo 334 del codice di procedura penale</ref>.
+ E' fatto salvo l'esercizio degli specifici poteri di accertamento previsti dalle leggi vigenti».
+ «Art. 24 (Connessione obiettiva con un reato). - Qualora l'esistenza di un reato dipenda dall'accertamento di una violazione non costituente reato, e per questa non sia stato effettuato il pagamento in misura ridotta, il giudice penale competente a conoscere del reato e' pure competente a decidere sulla predetta violazione e ad applicare con la sentenza di condanna la sanzione stabilita dalla legge per la violazione stessa.
+ Se ricorre l'ipotesi prevista dal precedente comma, il rapporto di cui all'articolo 17 e' trasmesso, anche senza che si sia proceduto alla notificazione prevista dal secondo comma dell'articolo 14, alla autorita' giudiziaria competente per il reato, la quale, quando invia la comunicazione giudiziaria, dispone la notifica degli estremi della violazione amministrativa agli obbligati per i quali essa non e' avvenuta. Dalla notifica decorre il termine per il pagamento in misura ridotta.
+ Se l'autorita' giudiziaria non procede ad istruzione, il pagamento in misura ridotta puo' essere effettuato prima dell'apertura del dibattimento.
+ La persona obbligata in solido con l'autore della violazione deve essere citata nella istruzione o nel giudizio penale su richiesta del pubblico ministero. Il pretore ne dispone di ufficio la citazione. Alla predetta persona, per la difesa dei propri interessi, spettano i diritti e le garanzie riconosciuti all'imputato, esclusa la nomina del difensore d'ufficio.
+ Il pretore quando provvede con decreto penale, con lo stesso decreto applica, nei confronti dei responsabili, la sanzione stabilita dalla legge per la violazione.
+ La competenza del giudice penale in ordine alla violazione non costituente reato cessa se il procedimento penale si chiude per estinzione del reato e per difetto di una condizione di procedibilita'.
+</p>
+                            </authorialNote>
+                        </p>
+                    </content>
+                </section>
+            </article>
+            <article eId="art_22">
+                <num>Art. 22.</num>
+                <heading>(Entrata in vigore)</heading>
+                <paragraph eId="art_22__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il presente decreto entra in vigore il trentesimo giorno dalla data della sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana.
+ </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.</p>
+            </formula>
+            <p> Dato a Roma, addi' 9 aprile 2003</p>
+            <p>CIAMPI Berlusconi, Presidente del Consiglio dei Ministri Buttiglione, Ministro per le politiche comunitarie Marzano, Ministro delle attivita' produttive Stanca, Ministro per le innovazioni e le tecnologie Frattini, Ministro degli affari esteri Castelli, Ministro della giustizia Tremonti, Ministro dell'economia e delle finanze Pisanu, Ministro dell'interno Mazzella, Ministro per la funzione pubblica Visto, il Guardasigilli: Castelli</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

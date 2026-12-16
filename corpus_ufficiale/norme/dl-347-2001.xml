@@ -1,0 +1,887 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/2001-09-18/347/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/2001-09-18/347"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:decreto.legge:2001-09-18;347"/>
+                    <FRBRalias name="eli" value="eli/id/2001/09/19/001G0406/CONSOLIDATED/20140625"/>
+                    <FRBRdate date="2001-09-18" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625" aknrelname="eli/id/2001/09/19/001G0406/CONSOLIDATED/20140625">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content="Interventi urgenti in materia di spesa sanitaria. " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="001G0406" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                            <nrdfa:span content="2001-09-18" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/2001-09-18/347/ita@2014-06-25/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/2001-09-18/347/ita@2014-06-25"/>
+                    <FRBRdate date="2014-06-25" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/2001-09-18/347/ita@2014-06-25/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/2001-09-18/347/ita@2014-06-25.xml"/>
+                    <FRBRdate date="2001-09-18" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="2001-09-19" name="" number="218" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="2001-09-19" eId="eventRef_0" source="ro1"/>
+                <eventRef date="2001-11-17" eId="eventRef_1" source="rp1"/>
+                <eventRef date="2001-12-29" eId="eventRef_2" source="rp2"/>
+                <eventRef date="2002-07-08" eId="eventRef_3" source="rp3"/>
+                <eventRef date="2003-09-11" eId="eventRef_4" source="rp4"/>
+                <eventRef date="2003-10-02" eId="eventRef_5" source="rp5"/>
+                <eventRef date="2003-12-27" eId="eventRef_6" source="rp6"/>
+                <eventRef date="2004-12-31" eId="eventRef_7" source="rp7"/>
+                <eventRef date="2005-12-29" eId="eventRef_8" source="rp8"/>
+                <eventRef date="2007-10-02" eId="eventRef_9" source="rp9"/>
+                <eventRef date="2014-06-24" eId="eventRef_10" source="rp10"/>
+            </lifecycle>
+            <analysis source="">
+                <activeModifications>
+                    <textualMod eId="amod_0" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#1"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1992-12-30;502#1"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 1, comma 5) la modifica dell'art. 1, comma 2.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_1" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#1"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1997-12-15;446#50"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 4, comma 3-bis) la modifica dell'art. 50, comma 3.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_2" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#2"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1992-12-30;502#15 bis"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 2, comma 5-bis) la modifica dell'art. 15-bis, comma 3.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_3" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#2"/>
+                        <destination href="urn:nir:stato:legge:2000-12-23;388#85"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n.268), ha disposto (con l'art. 2, comma 6) la modifica dell'art. 85, comma 3.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_4" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#2"/>
+                        <destination href="urn:nir:stato:legge:2000-12-23;388#87"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n.268), ha disposto (con l'art. 2, comma 5) l'introduzione dei commi 5-bis, 5-ter e 5-quater all'art. 87.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_5" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#3"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1992-12-30;502#9 bis"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 3, comma 6, lettera a)) la modifica dell'art. 9-bis, comma 1; (con l'art. 3, comma 6, lettera b)) la modifica dell'art. 9-bis, comma 2.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_6" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#3"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1992-12-30;502#19"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 3, comma 1) l'introduzione del comma 2-bis all'art. 19.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_7" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#3"/>
+                        <destination href="urn:nir:stato:legge:1995-12-28;549#2"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n.268) ha disposto (con l'art.3, comma 4) la modifica dell'art. 2, comma 5.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_8" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#9"/>
+                        <destination href="urn:nir:stato:decreto.legge:1994-05-30;325#1"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268), ha disposto (con l'art. 9, comma 2) l'abrogazione del comma 6 dell'art. 1.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_9" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#9"/>
+                        <destination href="urn:nir:stato:decreto.legislativo:1998-04-29;124#3"/>
+                        <new>
+                            <nakn:text>, convertito, con modificazioni, dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268) ha disposto (con l'art. 9, comma 2) la modifica dell'art. 3, comma 9.</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="amod_10" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:2001-09-18;347#11"/>
+                        <destination href="urn:nir:stato:legge:1996-12-23;662#1"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 16 novembre 2001, n. 405 (in G.U. 17/11/2001, n. 268) ha disposto (con l'art. 11, comma 1) la modifica dell'art. 1, comma 40.</nakn:text>
+                        </new>
+                    </textualMod>
+                </activeModifications>
+                <passiveModifications>
+                    <textualMod eId="pmod_0" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_1"/>
+                        <new>
+                            <nakn:text>((sancito))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_1" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_2"/>
+                        <new>
+                            <nakn:text>((attuino i principi di cui all'articolo 26 della legge 23 dicembre 1999, n. 488, e all'articolo 59 della legge 23 dicembre 2000, n. 388, ovvero))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_2" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_3"/>
+                        <new>
+                            <nakn:text>((COMMA ABROGATO DALLA L. 24 DICEMBRE 2003, N. 350))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_3" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_4"/>
+                        <new>
+                            <nakn:text>((a) per stabilire l'obbligo delle aziende sanitarie ed ospedaliere nonche' delle aziende ospedaliere autonome, di garantire l'equilibrio economico;))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_4" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_5"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_5" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_6"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_6" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_7"/>
+                        <new>
+                            <nakn:text>((COMMA SOPPRESSO DALLA L. 16 NOVEMBRE 2001, N. 405))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_7" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_8"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_8" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_9"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_9" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_10"/>
+                        <new>
+                            <nakn:text>((7))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_10" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_11"/>
+                        <new>
+                            <nakn:text>((2-bis. Sono nulli i provvedimenti regionali di cui al comma 2, assunti in difformita' da quanto deliberato, ai sensi del comma 1, dalla Commissione unica del farmaco o, successivamente alla istituzione dell'AIFA, dalla Commissione consultiva tecnico-scientifica di tale Agenzia, fatte salve eventuali ratifiche adottate dall'AIFA antecedentemente al 1 ottobre 2007))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_11" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_12"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_12" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_13"/>
+                        <new>
+                            <nakn:text>((regionale))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_13" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_14"/>
+                        <new>
+                            <nakn:text>((1-bis. Fermo restando quanto previsto dal comma 1, nelle more della messa a regime sull'intero territorio nazionale della ricetta dematerializzata di cui al decreto del Ministro dell'economia e delle finanze del 2 novembre 2011, pubblicato nella Gazzetta Ufficiale n. 264 del 12 novembre 2011, per le patologie croniche individuate dai regolamenti di cui al comma 1, il medico puo' prescrivere medicinali fino ad un massimo di sei pezzi per ricetta, purche' gia' utilizzati dal paziente da almeno sei mesi. In tal caso, la durata della prescrizione non puo' comunque superare i 180 giorni di terapia.))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_14" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_15"/>
+                        <new>
+                            <nakn:text>(((Medicinali non soggetti a ricetta medica).))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_15" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_16"/>
+                        <new>
+                            <nakn:text>((1. Le confezioni esterne dei medicinali non soggette a ricetta medica immesse sul mercato a partire dal 1 marzo 2002 devono recare un bollino di riconoscimento che ne permetta la chiara individuazione da parte del consumatore; il bollino sara' definito con decreto non regolamentare del Ministro della salute da emanare entro sessanta giorni dalla data di entrata in vigore della legge di conversione del presente decreto. E' ammesso il libero e diretto accesso da parte dei cittadini ai medicinali di automedicazione in farmacia))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_16" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_17"/>
+                        <new>
+                            <nakn:text>((. . .))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_17" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_18"/>
+                        <new>
+                            <nakn:text>(((Percentuale di sconto a carica delle farmacie).))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_18" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_19"/>
+                        <new>
+                            <nakn:text>((1. Il terzo e quarto periodo dell'articolo 1, comma 40, della legge 23 dicembre 1996, n. 662, sono sostituiti dai seguenti: "Per le farmacie rurali che godono dell'indennita' di residenza ai sensi dell'articolo 2 della legge 8 marzo 1968, n. 221, e successive modificazioni, con un fatturato annuo in regime di Servizio sanitario nazionale al netto dell'IVA non superiore a lire 750 milioni, restano in vigore le quote di sconto di cui all'articolo 2, comma 1, della legge 28 dicembre 1995, n. 549. Per le farmacie con fatturato annuo in regime di Servizio sanitario nazionale al netto dell'IVA non superiore a lire 500 milioni, le percentuali previste dal presente comma sono ridotte in misura pari al 60 per cento"))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_19" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_20"/>
+                        <new>
+                            <nakn:text>(((Monitoraggio).))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_20" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_21"/>
+                        <new>
+                            <nakn:text>((1. Il Ministro della salute ed il Ministro dell'economia e delle finanze verificano periodicamente l'attuazione del presente decreto con particolare riferimento all'andamento della spesa farmaceutica))</nakn:text>
+                        </new>
+                    </textualMod>
+                </passiveModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/DECRETO-LEGGE/stato/2001-09-18/347/!main" showAs=""/>
+                <passiveRef eId="rp1" href="/akn/it/act/LEGGE/stato/2001-11-16/405/!main" showAs=""/>
+                <passiveRef eId="rp2" href="/akn/it/act/LEGGE/stato/2001-12-28/448/!main" showAs=""/>
+                <passiveRef eId="rp3" href="/akn/it/act/DECRETO-LEGGE/stato/2002-07-08/138/!main" showAs=""/>
+                <passiveRef eId="rp4" href="/akn/it/act/DECRETO_DEL_PRESIDENTE_DELLA_REPUBBLICA/stato/2003-07-15/254/!main" showAs=""/>
+                <passiveRef eId="rp5" href="/akn/it/act/DECRETO-LEGGE/stato/2003-09-30/269/!main" showAs=""/>
+                <passiveRef eId="rp6" href="/akn/it/act/LEGGE/stato/2003-12-24/350/!main" showAs=""/>
+                <passiveRef eId="rp7" href="/akn/it/act/LEGGE/stato/2004-12-30/311/!main" showAs=""/>
+                <passiveRef eId="rp8" href="/akn/it/act/LEGGE/stato/2005-12-23/266/!main" showAs=""/>
+                <passiveRef eId="rp9" href="/akn/it/act/DECRETO-LEGGE/stato/2007-10-01/159/!main" showAs=""/>
+                <passiveRef eId="rp10" href="/akn/it/act/DECRETO-LEGGE/stato/2014-06-24/90/!main" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it">Interventi urgenti in materia di spesa sanitaria. </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>001G0406</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                        <eli:date_document rdf:datatype="xsd:date">2001-09-18</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625"/>
+                        <eli:is_embodied_by rdf:resource="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/2001/09/19/001G0406/CONSOLIDATED/20140625/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>DECRETO-LEGGE</docType>
+                <docDate date="2001-09-18">18 settembre 2001</docDate>
+                <docNumber>347</docNumber>
+                <docTitle>Interventi urgenti in materia di spesa sanitaria.
+</docTitle>
+            </p>
+            <p>
+                <authorialNote eId="atn1" placement="bottom">
+                    <p>Entrata in vigore del decreto: 20-9-2001. Decreto-Legge convertito con modificazioni dalla <ref eId="content__ref_1" href="/akn/it/act/legge/stato/2001-11-16/405/!main">L. 16 novembre 2001, n. 405</ref> (in G.U. 17/11/2001, n.268).</p>
+                </authorialNote>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <citations eId="cits_1">
+                <citation eId="cits_1__cit_1">
+                    <p>Visti gli <ref eId="ref_2" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_77">articoli 77</ref> e <ref eId="ref_3" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87">87 della Costituzione</ref>;</p>
+                </citation>
+            </citations>
+            <p>Ritenuta la straordinaria necessita' ed urgenza di adottare misure finalizzate alla stabilizzazione della spesa sanitaria, sulla base di quanto stabilito nell'accordo Stato-regioni approvato in data 8 agosto 2001 dalla Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano;</p>
+            <citations eId="cits_2">
+                <citation eId="cits_2__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 14 settembre 2001;</p>
+                </citation>
+            </citations>
+            <p>Sulla proposta del Presidente del Consiglio dei Ministri, del Ministro dell'economia e delle finanze e del Ministro della salute, di concerto con il Ministro per gli affari regionali, con il Ministro per l'innovazione e le tecnologie e con il Ministro per la funzione pubblica;</p>
+            <formula name="formulaFinalePreambolo">
+                <p>Emana il seguente decreto-legge:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading> Patto di stabilita' interno</heading>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Ai fini del concorso delle autonomie regionali al rispetto degli obblighi comunitari della Repubblica ed alla conseguente realizzazione degli obiettivi di finanza pubblica per il triennio 2002-2004 il complesso delle spese correnti per l'esercizio 2002, al netto delle spese per interessi passivi, delle spese finanziate da programmi comunitari e delle spese relative all'assistenza sanitaria delle regioni a statuto ordinario non puo' superare l'ammontare degli impegni a tale titolo relativi all'esercizio 2000, aumentati del 4,5 per cento. Per gli esercizi 2003 e 2004 si applica un incremento pari al tasso di inflazione programmato indicato dal documento di programmazione economico finanziaria. L'ammontare delle spese per l'assistenza sanitaria resta regolato sino al 2004 nei termini stabiliti dall'accordo Stato-regioni <ins eId="ins_1">((sancito))</ins> l'8 agosto 2001 dalla Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>In deroga a quanto previsto dal comma 1, le regioni possono prevedere ulteriori spese correnti necessarie per l'esercizio delle funzioni statali ad esse trasferite a decorrere dall'anno 2000 e seguenti, nei limiti dei corrispondenti finanziamenti statali.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Le limitazioni percentuali di incremento di cui al comma 1, si applicano al complesso dei pagamenti per spese correnti, come definite dai commi 1 e 2, con riferimento ai pagamenti effettuati nell'esercizio 2000.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Le regioni a statuto speciale e le province autonome di Trento e di Bolzano concordano con il Ministero dell'economia e delle finanze il livello delle spese correnti e dei relativi pagamenti per gli esercizi 2002, 2003 e 2004.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>All'<ref eId="content__ref_4" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_1-com2">articolo 1, comma 2, del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni ed integrazioni, le parole: "risorse pubbliche" sono sostituite dalle seguenti: "le risorse finanziarie pubbliche individuate ai sensi del comma 3".
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_2">
+                <num>Art. 2.</num>
+                <heading> Disposizioni in materia di spesa nel settore sanitario</heading>
+                <paragraph eId="art_2__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Le regioni adottano le iniziative e le disposizioni necessarie affinche' le aziende sanitarie ed ospedaliere, nell'acquisto di beni e servizi, <ins eId="ins_2">((attuino i principi di cui all'articolo 26 della legge 23 dicembre 1999, n. 488, e all'articolo 59 della legge 23 dicembre 2000, n. 388, ovvero))</ins> altri strumenti di contenimento della spesa sanitaria approvati dal CIPE, su parere della Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome. Le regioni, inoltre, prevedono con legge le sanzioni da applicare nei confronti degli amministratori che non si adeguino. Le regioni, in conformita' alle direttive tecniche stabilite dal Ministro per l'innovazione e le tecnologie, di concerto con i Ministri della salute e dell'economia e delle finanze, adottano le opportune iniziative per favorire lo sviluppo del commercio elettronico e semplificare l'acquisto di beni e servizi in materia sanitaria.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_1-bis">
+                    <num>1-bis.</num>
+                    <content>
+                        <p>COMMA ABROGATO DALLA <ref eId="content__ref_5" href="/akn/it/act/legge/stato/2001-11-16/405/!main">L. 16 NOVEMBRE 2001, N. 405</ref>, COME MODIFICATA DAL <ref eId="content__ref_6" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/2003-07-15/254/!main">D.P.R. 15 LUGLIO 2003, N. 254</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>
+                            <ins eId="ins_3">((COMMA ABROGATO DALLA L. 24 DICEMBRE 2003, N. 350))</ins>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Le regioni, attraverso le proprie strutture ed unita' di controllo, attivano sistemi informatizzati per la raccolta di dati ed informazioni riguardanti la spesa per beni e servizi, e realizzano, entro il 31 dicembre 2001, l'Osservatorio regionale dei prezzi in materia sanitaria, rendendo disponibili i relativi dati su un apposito sito internet.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_4">
+                    <num>4.</num>
+                    <list>
+                        <intro eId="art_2__para_4__intro_1">
+                            <p>Nel monitoraggio della spesa sanitaria relativa alle singole regioni si attribuisce separata evidenza:
+ </p>
+                        </intro>
+                        <point eId="art_2__para_4.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>agli acquisti effettuati al di fuori delle convenzioni e per importi superiori ai prezzi di riferimento;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_4.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>alla spesa complessiva per il personale del comparto sanita', ivi compreso il personale dirigente, superiore al livello registrato nell'anno 2000, fatti salvi gli incrementi previsti dai rinnovi contrattuali.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_2__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>All'<ref eId="content__ref_7" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_87">articolo 87 della legge 23 dicembre 2000, n. 388</ref>, dopo il comma 5, sono inseriti i seguenti:
+ "5-bis. Le regioni adottano le necessarie iniziative per attivare, nel proprio territorio, il monitoraggio delle prescrizioni mediche, farmaceutiche, specialistiche ed ospedaliere previsto dal presente articolo, assicurando la tempestiva disponibilita' delle informazioni, anche per via telematica, ai Ministeri della salute e dell'economia e delle finanze, nonche' alla Presidenza del Consiglio dei Ministri - Dipartimento per gli affari regionali.
+ 5-ter. Le regioni garantiscono la standardizzazione dei dati e l'interoperabilita' delle soluzioni tecnologiche adottate con quelle che verranno definite nell'ambito del nuovo sistema informativo nazionale del Ministero della salute.
+ 5-quater. Le regioni determinano le modalita' e gli strumenti del monitoraggio. Le regioni determinano, inoltre, le sanzioni da applicare a carico dei soggetti che abbiano omesso gli adempimenti connessi al monitoraggio o che abbiano effettuato prescrizioni in misura superiore al livello appropriato.".
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_5-bis">
+                    <num>5-bis.</num>
+                    <content>
+                        <p>Al <ref eId="content__ref_8" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_15bis-com3">comma 3 dell'articolo 15-bis del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni, sono aggiunte, prima delle parole: "Sono soppressi" le seguenti: "A far data dal 1 febbraio 2002".
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_2__para_6">
+                    <num>6.</num>
+                    <list>
+                        <intro eId="art_2__para_6__intro_1">
+                            <p>All'<ref eId="content__ref_9" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_85-com3">articolo 85, comma 3, della legge 23 dicembre 2000, n. 388</ref>, sono apportate le seguenti modificazioni:
+ </p>
+                        </intro>
+                        <point eId="art_2__para_6.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>le parole: "A decorrere dal 1 gennaio 2002" sono sostituite dalle seguenti: "Dal 1 gennaio 2003";
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_2__para_6.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>le parole: "dal 1 gennaio 2003" sono sostituite dalle seguenti: "dal 1 gennaio 2004".
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+            </article>
+            <article eId="art_3">
+                <num>Art. 3.</num>
+                <heading> Disposizioni in materia di equilibrio dei presidi
+ ospedalieri e di sperimentazioni gestionali</heading>
+                <paragraph eId="art_3__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Dopo il <ref eId="content__ref_10" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_19-com2">comma 2 dell'articolo 19 del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni ed integrazioni, e' aggiunto il seguente:
+ "2-bis. Non costituiscono principi fondamentali, ai sensi dell'<ref eId="content__ref_11" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_117">articolo 117 della Costituzione</ref>, le materie di cui agli articoli 4, comma 1-bis, e 9-bis.".
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Le regioni adottano le disposizioni necessarie:
+ <ins eId="ins_4">((a) per stabilire l'obbligo delle aziende sanitarie ed ospedaliere nonche' delle aziende ospedaliere autonome, di garantire l'equilibrio economico;))</ins>
+ b) per individuare le tipologie degli eventuali provvedimenti di riequilibrio;
+ c) per determinare le misure a carico dei direttori generali nell'ipotesi di mancato raggiungimento dell'equilibrio economico.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Fino alla data di entrata in vigore delle leggi regionali o dei provvedimenti adottati in applicazione dei commi 1 e 2, continuano ad applicarsi tutte le disposizioni contenute nel <ref eId="content__ref_12" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main">decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni <ins eId="ins_5">((. . .))</ins>, come modificate dal presente articolo.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Nell'ambito della ristrutturazione della rete ospedaliera prevista dall'<ref eId="content__ref_13" href="/akn/it/act/legge/stato/1995-12-28/549/!main#art_2-com5">articolo 2, comma 5, della legge 28 dicembre 1995, n. 549</ref>, e successive modificazioni <ins eId="ins_6">((. . .))</ins>, le regioni adottano lo standard di dotazione media di 5 posti letto per mille abitanti di cui l'1 per mille riservato alla riabilitazione ed alla lungodegenza post-acuzie. Gli esuberi di personale risultanti dalla ristrutturazione sono prioritariamente riassorbiti nell'ambito delle strutture realizzate in sede di riconversione di quelle dismesse, per assicurare la sostituzione del personale cessato dal servizio nell'ambito della stessa azienda e per realizzare servizi medici ed infermieristici domiciliari per malati cronici e terminali. Per le ulteriori eccedenze di personale si applicano le disposizioni di cui agli <ref eId="content__ref_14" href="/akn/it/act/decretoLegislativo/stato/2001-03-30/165/!main#art_33">articoli 33</ref> e <ref eId="content__ref_15" href="/akn/it/act/decretoLegislativo/stato/2001-03-30/165/!main#art_34">34 del decreto legislativo 30 marzo 2001, n. 165</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>
+                            <ins eId="ins_7">((COMMA SOPPRESSO DALLA L. 16 NOVEMBRE 2001, N. 405))</ins>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_6">
+                    <num>6.</num>
+                    <list>
+                        <intro eId="art_3__para_6__intro_1">
+                            <p>All'<ref eId="content__ref_16" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_9bis">articolo 9-bis del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni <ins eId="ins_8">((. . .))</ins>, sono apportate le seguenti modificazioni:
+ </p>
+                        </intro>
+                        <point eId="art_3__para_6.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>al comma 1 le parole: "La Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, autorizza" sono sostituite dalle seguenti: "Le regioni e le province autonome di Trento e di Bolzano autorizzano";
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_3__para_6.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>al comma 2 le parole: "e' proposto dalla regione interessata" sono sostituite dalle seguenti: "e' adottato dalla regione o dalla provincia autonoma interessata".
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_3__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>Le regioni e le province autonome di Trento e di Bolzano trasmettono ai Ministeri della salute e dell'economia e delle finanze, nonche' alla Presidenza del Consiglio dei Ministri - Dipartimento per gli affari regionali, copia dei programmi di sperimentazione aventi ad oggetto i nuovi modelli gestionali adottati sulla base dell'<ref eId="content__ref_17" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_9bis">articolo 9-bis del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni <ins eId="ins_9">((. . .))</ins>, ovvero sulla base della normativa regionale o provinciale disciplinante la materia. Le regioni e le province autonome di Trento e di Bolzano trasmettono annualmente ai predetti Ministeri, nonche' alla Presidenza del Consiglio dei Ministri-Dipartimento per gli affari regionali, una relazione sui risultati conseguiti con la sperimentazione, sia sul piano economico sia su quello della qualita' dei servizi.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_4">
+                <num>Art. 4.</num>
+                <heading> Accertamento e copertura dei disavanzi</heading>
+                <paragraph eId="art_4__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Relativamente all'anno 2001, per le finalita' di cui al <ref eId="content__ref_18" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_83-com4">comma 4 dell'articolo 83, della legge 23 dicembre 2000, n. 388</ref>, ai fini della anticipazione delle misure di copertura degli eventuali disavanzi di gestione, l'accertamento di detti disavanzi e' effettuato con riferimento ai dati di preconsuntivo entro trenta giorni dalla data di entrata in vigore del presente decreto. Le risultanze dell'accertamento sono comunicate entro i successivi dieci giorni al Ministero della salute ed al Ministero dell'economia e delle finanze, nonche' alla Presidenza del Consiglio dei Ministri - Dipartimento per gli affari regionali.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Entro il 30 giugno dell'anno successivo le regioni comunicano al Ministero della salute, al Ministero dell'economia e delle finanze, nonche' alla Presidenza del Consiglio dei Ministri - Dipartimento per gli affari regionali, le risultanze dell'accertamento dei conti consuntivi della spesa sanitaria previsto dall'<ref eId="content__ref_19" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_83-com4">articolo 83, comma 4, della legge 23 dicembre 2000, n. 388</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_3">
+                    <num>3.</num>
+                    <list>
+                        <intro eId="art_4__para_3__intro_1">
+                            <p>Gli eventuali disavanzi di gestione accertati o stimati, nel rispetto dell'accordo Stato-regioni di cui all'articolo 1, comma 1, sono coperti dalle regioni con le modalita' stabilite da norme regionali che prevedano alternativamente o cumulativamente l'introduzione di:
+ </p>
+                        </intro>
+                        <point eId="art_4__para_3.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>misure di compartecipazione alla spesa sanitaria, ivi inclusa l'introduzione di forme di corresponsabilizzazione dei principali soggetti che concorrono alla determinazione della spesa;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_3.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>variazioni dell'aliquota dell'addizionale regionale all'imposta sul reddito delle persone fisiche o altre misure fiscali previste nella normativa vigente;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_4__para_3.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>altre misure idonee a contenere la spesa, ivi inclusa l'adozione di interventi sui meccanismi di distribuzione dei farmaci. (6) <ins eId="ins_10">((7))</ins>
+                                </p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+                <paragraph eId="art_4__para_3-bis">
+                    <num>3-bis.</num>
+                    <content>
+                        <p>Limitatamente all'anno 2002, in deroga ai termini ed alle modalita' previste dall'articolo 50, comma 3, secondo periodo, del <ref eId="content__ref_20" href="/akn/it/act/decretoLegislativo/stato/1997-12-15/446/!main#art_24-com1">decreto legislativo 15 dicembre 1997, n. 446, ed all'articolo 24, comma 1</ref>, del <ref eId="content__ref_21" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/504/!main">decreto legislativo 30 dicembre 1992, n. 504</ref>, le regioni possono disporre la maggiorazione dell'aliquota dell'addizionale regionale all'imposta sul reddito delle persone fisiche e determinare i tributi regionali di cui all'articolo 23 del citato <ref eId="content__ref_22" href="/akn/it/act/decretoLegislativo/stato/1992/504/!main">decreto legislativo n. 504 del 1992</ref> con propri provvedimenti da pubblicare nella Gazzetta Ufficiale entro il 31 dicembre 2001. La maggiorazione dell'addizionale regionale all'imposta sul reddito delle persone fisiche superiore alla aliquota dello 0,5 e' determinata con legge regionale.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Al fine di assicurare la copertura della quota dei disavanzi relativi all'anno 2000 di pertinenza regionale in base all'accordo tra lo Stato e le regioni citato all'articolo 1, comma 1, le regioni sono autorizzate a contrarre, anche in deroga alle limitazioni previste dalle vigenti disposizioni, mutui con oneri a carico dei rispettivi bilanci.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>----------------</p>
+                        <p>AGGIORNAMENTO (6)</p>
+                        <p> La <ref eId="23" href="/akn/it/act/legge/stato/2004-12-30/311/!main">L. 30 dicembre 2004, n. 311</ref> ha disposto (con l'art. 1, comma 164) che "Lo Stato, in deroga a quanto stabilito dall'<ref eId="24" href="/akn/it/act/decretoLegge/stato/2001-09-18/347/!main#art_4-com3">articolo 4, comma 3, del decreto-legge 18 settembre 2001, n. 347</ref>, convertito, con modificazioni, dalla <ref eId="25" href="/akn/it/act/legge/stato/2001-11-16/405/!main">legge 16 novembre 2001, n. 405</ref>, concorre al ripiano dei disavanzi del Servizio sanitario nazionale per gli anni 2001, 2002 e 2003".</p>
+                        <p>---------------</p>
+                        <p>AGGIORNAMENTO (7)</p>
+                        <p> La <ref eId="26" href="/akn/it/act/legge/stato/2005-12-23/266/!main">L. 23 dicembre 2005, n. 266</ref> ha disposto (con l'art. 1, comma 279) che "Lo Stato, in deroga a quanto stabilito dall'<ref eId="27" href="/akn/it/act/decretoLegge/stato/2001-09-18/347/!main#art_4-com3">articolo 4, comma 3, del decreto-legge 18 settembre 2001, n. 347</ref>, convertito, con modificazioni, dalla <ref eId="28" href="/akn/it/act/legge/stato/2001-11-16/405/!main">legge 16 novembre 2001, n. 405</ref>, concorre al ripiano dei disavanzi del Servizio sanitario nazionale per gli anni 2002, 2003 e 2004".</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_5">
+                <num>Art. 5.</num>
+                <heading> Tetti di spesa</heading>
+                <paragraph eId="art_5__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>A decorrere dall'anno 2002 l'onere a carico del Servizio sanitario nazionale per l'assistenza farmaceutica territoriale non puo' superare, a livello nazionale ed in ogni singola regione, il 13 per cento della spesa sanitaria complessiva. A tale fine le regioni adottano, sentite le associazioni di categoria interessate, i provvedimenti necessari ad assicurare il rispetto della disposizione di cui al presente articolo.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_6">
+                <num>Art. 6.</num>
+                <heading> Livelli di assistenza</heading>
+                <paragraph eId="art_6__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Nell'ambito della ridefinizione dei Livelli essenziali di assistenza (LEA), entro 60 giorni dalla data di entrata in vigore del presente decreto, la Commissione unica del farmaco, con proprio provvedimento, individua i farmaci che, in relazione al loro ruolo non essenziale, alla presenza fra i medicinali concedibili di prodotti aventi attivita' terapeutica sovrapponibile secondo il criterio delle categorie terapeutiche omogenee, possono essere totalmente o parzialmente esclusi dalla rimborsabilita'. Con decreto del Presidente del Consiglia dei ministri, da adottare entro il 30 novembre, su proposta del Ministro della salute di concerto con il Ministro dell'economia e delle finanze, d'intesa con la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, sono definiti i livelli essenziali di assistenza, ai sensi dell'<ref eId="content__ref_29" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_1">articolo 1 del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_6__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>La totale o parziale esclusione dalla rimborsabilita' dei farmaci di cui al comma 1 e' disposta, anche con provvedimento amministrativo della regione, tenuto conto dell'andamento della propria spesa farmaceutica rispetto al tetto di spesa programmato.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>((2-bis. Sono nulli i provvedimenti regionali di cui al comma 2, assunti in difformita' da quanto deliberato, ai sensi del comma 1, dalla Commissione unica del farmaco o, successivamente alla istituzione dell'AIFA, dalla Commissione consultiva tecnico-scientifica di tale Agenzia, fatte salve eventuali ratifiche adottate dall'AIFA antecedentemente al 1 ottobre 2007))</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_7">
+                <num>Art. 7.</num>
+                <heading> Prezzo di rimborso dei farmaci di uguale composizione</heading>
+                <paragraph eId="art_7__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>I medicinali, aventi uguale composizione in principi attivi, nonche' forma farmaceutica, via di somministrazione, modalita' di rilascio, numero di unita' posologiche e dosi unitarie uguali, sono rimborsati al farmacista dal Servizio sanitario nazionale fino alla concorrenza del prezzo piu' basso del corrispondente prodotto disponibile nel normale ciclo distributivo regionale, sulla base di apposite direttive definite dalla regione; <ins eId="ins_12">((. . .))</ins>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_7__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il medico nel prescrivere i farmaci di cui al comma 1, aventi un prezzo superiore al minimo, puo' apporre sulla ricetta adeguata indicazione secondo la quale il farmacista all'atto della presentazione, da parte dell'assistito, della ricetta non puo' sostituire il farmaco prescritto con un medicinale uguale avente un prezzo piu' basso di quello originariamente prescritto dal medico stesso.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_7__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Il farmacista, in assenza dell'indicazione di cui al comma 2, dopo aver informato l'assistito, consegna allo stesso il farmaco avente il prezzo piu' basso, disponibile nel normale ciclo distributivo regionale, in riferimento a quanto previsto nelle direttive regionali di cui al comma 1.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_7__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Qualora il medico apponga sulla ricetta l'indicazione di cui al comma 2, con cui ritiene il farmaco prescritto insostituibile ovvero l'assistito non accetti la sostituzione proposta dal farmacista, ai sensi del comma 3, la differenza fra il prezzo piu' basso ed il prezzo del farmaco prescritto e' a carico dell'assistito con l'eccezione dei pensionati di guerra titolari di pensioni vitalizie.</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_8">
+                <num>Art. 8.</num>
+                <heading> Particolari modalita' di erogazione
+ di medicinali agli assistiti</heading>
+                <paragraph eId="art_8__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_8__para_1__intro_1">
+                            <p>Le regioni e le province autonome di Trento e di Bolzano, anche con provvedimenti amministrativi, hanno facolta' di:
+ </p>
+                        </intro>
+                        <point eId="art_8__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>LETTERA SOPPRESSA DALLA <ref eId="content__ref_30" href="/akn/it/act/legge/stato/2001-11-16/405/!main">L. 16 NOVEMBRE 2001, N. 405</ref>.
+ a) stipulare accordi con le associazioni sindacali delle farmacie convenzionate, pubbliche e private, per consentire agli assistiti di rifornirsi delle categorie di medicinali che richiedono un controllo ricorrente del paziente anche presso le farmacie predette con le medesime modalita' previste per la distribuzione attraverso le strutture aziendali del Servizio sanitario nazionale, da definirsi in sede di convenzione <ins eId="ins_13">((regionale))</ins>;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_8__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>assicurare l'erogazione diretta da parte delle aziende sanitarie dei medicinali necessari al trattamento dei pazienti in assistenza domiciliare, residenziale e semiresidenziale;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_8__para_1.__point_c">
+                            <num>c)</num>
+                            <content>
+                                <p>disporre, al fine di garantire la continuita' assistenziale, che la struttura pubblica fornisca direttamente i farmaci, limitatamente al primo ciclo terapeutico completo, sulla base di direttive regionali, per il periodo immediatamente successivo alla dimissione dal ricovero ospedaliero o alla visita specialistica ambulatoriale.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+            </article>
+            <article eId="art_9">
+                <num>Art. 9.</num>
+                <heading> (Numero di confezioni prescrivibili per singola ricetta).</heading>
+                <paragraph eId="art_9__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Fermo restando quanto previsto dal <ref eId="content__ref_31" href="/akn/it/act/legge/stato/2000-12-23/388/!main#art_85-com12">comma 12 dell'articolo 85 della legge 23 dicembre 2000, n. 388</ref>, la prescrizione dei medicinali destinati al trattamento delle patologie individuate dai regolamenti emanati ai sensi dell'<ref eId="content__ref_32" href="/akn/it/act/decretoLegislativo/stato/1998-04-29/124/!main#art_5-com1-leta">articolo 5, comma 1, lettere a)</ref> e <ref eId="content__ref_33" href="/akn/it/act/decretoLegislativo/stato/1998-04-29/124/!main#art_5-com1-letb">b), del decreto legislativo 29 aprile 1998, n. 124</ref>, e' limitata al numero massimo di tre pezzi per ricetta. La prescrizione non puo' comunque superare i sessanta giorni di terapia. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>((</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_1-bis">
+                    <num>1-bis.</num>
+                    <content>
+                        <p>Fermo restando quanto previsto dal comma 1, nelle more della messa a regime sull'intero territorio nazionale della ricetta dematerializzata di cui al decreto del Ministro dell'economia e delle finanze del 2 novembre 2011, pubblicato nella Gazzetta Ufficiale n. 264 del 12 novembre 2011, per le patologie croniche individuate dai regolamenti di cui al comma 1, il medico puo' prescrivere medicinali fino ad un massimo di sei pezzi per ricetta, purche' gia' utilizzati dal paziente da almeno sei mesi. In tal caso, la durata della prescrizione non puo' comunque superare i 180 giorni di terapia.</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>))</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Sono abrogati il <ref eId="content__ref_34" href="/akn/it/act/decretoLegge/stato/1994-05-30/325/!main#art_1-com6">comma 6 dell'articolo 1 del decreto-legge 30 maggio 1994, n. 325</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_35" href="/akn/it/act/legge/stato/1994-07-19/467/!main">legge 19 luglio 1994, n. 467</ref>, nonche' il primo e il secondo periodo del <ref eId="content__ref_36" href="/akn/it/act/decretoLegislativo/stato/1998-04-29/124/!main#art_3-com9">comma 9 dell'articolo 3 del decreto legislativo 29 aprile 1998, n. 124</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Limitatamente ai medicinali a base di antibiotici in confezione monodose ai medicinali a base di interferone a favore dei soggetti affetti da epatite cronica e ai medicinali somministrati esclusivamente per fleboclisi e' confermata la possibilita' di prescrizione fino a sei pezzi per ricetta, ai sensi dell'<ref eId="content__ref_37" href="/akn/it/act/legge/stato/1994-12-23/724/!main#art_9-com1">articolo 9, comma 1, della legge 23 dicembre 1994, n. 724</ref>. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_9__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Per i farmaci analgesici oppiacei, utilizzati nella terapia del dolore di cui all'articolo 43, comma 3-bis, del testo unico delle leggi in materia di disciplina degli stupefacenti e sostanze psicotrope, di cui al <ref eId="content__ref_38" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1990-10-09/309/!main">decreto del Presidente della Repubblica 9 ottobre 1990, n. 309</ref>, e successive modificazioni, e' consentita la prescrizione in un'unica ricetta di un numero di confezioni sufficienti a coprire una terapia massima di trenta giorni. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_9-bis">
+                <num>Art. 9-bis.</num>
+                <heading>
+                    <ins eId="ins_15">(((Medicinali non soggetti a ricetta medica).))</ins>
+                </heading>
+                <paragraph>
+                    <content/>
+                </paragraph>
+            </article>
+            <article eId="art_10">
+                <num>Art. 10.</num>
+                <heading> Introduzione sperimentale del prezzo di rimborso dei farmaci</heading>
+                <paragraph eId="art_10__para_1">
+                    <num>1.</num>
+                    <list>
+                        <intro eId="art_10__para_1__intro_1">
+                            <p>Entro trenta giorni dalla data di entrata in vigore del presente decreto il Ministro della salute, sentita la Conferenza permanente per i rapporti tra lo Stato, le regioni e le province autonome di Trento e di Bolzano, avvia con le regioni interessate una sperimentazione della durata di sei mesi per l'introduzione del prezzo di rimborso di particolari categorie di farmaci in relazione alle due seguenti metodiche:
+ </p>
+                        </intro>
+                        <point eId="art_10__para_1.__point_a">
+                            <num>a)</num>
+                            <content>
+                                <p>adozione del prezzo di riferimento dei farmaci per categorie <ins eId="ins_17">((. . .))</ins> omogenee;
+</p>
+                            </content>
+                        </point>
+                        <point eId="art_10__para_1.__point_b">
+                            <num>b)</num>
+                            <content>
+                                <p>riduzione del prezzo del farmaco rimborsabile all'aumentare del fatturato relativo al farmaco medesimo.
+</p>
+                            </content>
+                        </point>
+                    </list>
+                </paragraph>
+            </article>
+            <article eId="art_11">
+                <num>Art. 11.</num>
+                <heading>
+                    <ins eId="ins_18">(((Percentuale di sconto a carica delle farmacie).))</ins>
+                </heading>
+                <paragraph>
+                    <content/>
+                </paragraph>
+            </article>
+            <article eId="art_11-bis">
+                <num>Art. 11-bis.</num>
+                <heading>
+                    <ins eId="ins_20">(((Monitoraggio).))</ins>
+                </heading>
+                <paragraph>
+                    <content/>
+                </paragraph>
+            </article>
+            <article eId="art_12">
+                <num>Art. 12.</num>
+                <heading> Norma finale</heading>
+                <paragraph eId="art_12__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>I principi desumibili dal presente decreto costituiscono norme fondamentali di riforma economico-sociale della Repubblica.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_13">
+                <num>Art. 13.</num>
+                <heading> Entrata in vigore</heading>
+                <paragraph eId="art_13__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il presente decreto entra in vigore il giorno successivo a quello della sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e sara' presentato alle Camere per la conversione in legge.
+ </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.</p>
+            </formula>
+            <p> Dato a Roma, addi' 18 settembre 2001</p>
+            <p>CIAMPI Berlusconi, Presidente del Consiglio dei Ministri Tremonti, Ministro dell'economia e delle finanze Sirchia, Ministro della salute La Loggia, Ministro per gli affari regionali Stanca, Ministro per l'innovazione e le tecnologie Frattini, Ministro per la funzione pubblica Visto, il Guardasigilli: Castelli</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

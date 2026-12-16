@@ -1,0 +1,36 @@
+Elenco antitrombotici - Allegato 2 alla Determina AIFA 653/2020 (Agg. 19/06/2020)
+                                                                                                                          Altre indicazioni
+                                                                                                  FANV
+                                                                                                                           terapeutiche
+   AIC                       Medicinale                           Principio Attivo
+                                                                                                         Regime di                    Regime di
+                                                                                       Rimborso SSN                  Rimborso SSN
+                                                                                                         fornitura                    fornitura
+011782012 SINTROM*20 cpr div 4 mg                      ACENOCUMAROLO                     A -Nota 97         RR            A              RR
+011782024 SINTROM*20 cpr 1 mg                          ACENOCUMAROLO                     A -Nota 97         RR            A              RR
+016366027 COUMADIN*30 cpr div 5 mg                     WARFARIN SODICO                   A -Nota 97         RR            A              RR
+041225095 ELIQUIS*60 cpr riv 5 mg                      APIXABAN                        A -PHT-Nota 97       RR         A -PHT-PT         RRL
+041225145 ELIQUIS*28 cpr riv 5 mg                      APIXABAN                        A -PHT-Nota 97       RR         A -PHT-PT         RRL
+041225018 ELIQUIS*10 cpr riv 2,5 mg                    APIXABAN                        A -PHT-Nota 97       RR         A -PHT-PT         RRL
+041225020 ELIQUIS*20 cpr riv 2,5 mg                    APIXABAN                        A -PHT-Nota 97       RR         A -PHT-PT         RRL
+041225032 ELIQUIS*60 cpr riv 2,5 mg                    APIXABAN                        A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038451011 PRADAXA*10x1 cps 75 mg                       DABIGATRAN ETEXILATO MESILATO                                    A -PHT           RRL
+038451023 PRADAXA*30x1 cps 75 mg                       DABIGATRAN ETEXILATO MESILATO                                    A -PHT           RRL
+038451050 PRADAXA*10x1 cps 110 mg                      DABIGATRAN ETEXILATO MESILATO   A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038451062 PRADAXA*30x1 cps 110 mg                      DABIGATRAN ETEXILATO MESILATO   A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038451074 PRADAXA*60x1 cps 110 mg                      DABIGATRAN ETEXILATO MESILATO   A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038451112 PRADAXA*60x1 cps 150 mg                      DABIGATRAN ETEXILATO MESILATO   A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315012 LIXIANA*10 cpr riv 15 mg                     EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315051 LIXIANA*28 cpr riv 30 mg                     EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315137 LIXIANA*10x1 cpr riv 30 mg                   EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315149 LIXIANA*50x1 cpr riv 30 mg dose unitaria     EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315164 LIXIANA*10x1 cpr riv 15 mg dose unitaria     EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315188 LIXIANA*28 cpr riv 60 mg                     EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315265 LIXIANA*10x1 cpr riv 60 mg                   EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+044315277 LIXIANA*50x1 cpr riv 60 mg                   EDOXABAN TOSILATO               A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038744138 XARELTO*42 cpr riv 15 mg                     RIVAROXABAN                     A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038744189 XARELTO*28 cpr riv 20 mg                     RIVAROXABAN                     A -PHT-Nota 97       RR         A -PHT-PT         RRL
+038744052 XARELTO*5 cpr riv 10 mg                      RIVAROXABAN                                                     A -PHT-PT         RRL
+038744064 XARELTO*10 cpr riv 10 mg                     RIVAROXABAN                                                     A -PHT-PT         RRL
+038744076 XARELTO*30 cpr riv 10 mg                     RIVAROXABAN                                                     A -PHT-PT         RRL
+

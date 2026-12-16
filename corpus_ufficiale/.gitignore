@@ -1,5 +1,3 @@
-pages/
-docs/
-text/
-gu/
 *.log
+.cookie
+__pycache__/
