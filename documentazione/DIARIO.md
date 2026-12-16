@@ -88,12 +88,45 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 - Non trovati con la regola sul titolo gli atti del 2026 delle Note 31, 51 e 85: da cercare a mano.
 - Il riquadro delle notizie nelle pagine AIFA causava un falso allarme su ogni pagina: corretto.
 
+## 16 dicembre 2026, notte · Ingestion automatica e database PostgreSQL
+
+**Richiesta dell'autore**: «il controllo non deve essere attraverso delle routine pianificate qui su cloud, ma un'ingestion automatica, penso che dovremmo farci il nostro db, proporrei Postgres».
+
+**Fatto**
+
+- Scritto lo schema del database: [`database/schema.sql`](../database/schema.sql), 19 tabelle, 3 viste, 6 funzioni. Nessuna tabella per dati di pazienti.
+- Scritto il primo carico: [`database/importa_corpus.py`](../database/importa_corpus.py) porta nel database la copia in `corpus_ufficiale/`.
+- Scritta l'ingestion: [`ingestione/ingestione.py`](../ingestione/ingestione.py) e [`ingestione/adattatori.py`](../ingestione/adattatori.py), con sette adattatori (elenco e pagine AIFA, documenti, archivio, sommari e atti della Gazzetta, Normattiva).
+- Scritte quattordici prove delle regole: [`database/prova_regole.sql`](../database/prova_regole.sql).
+- Scritto [ingestione-e-database.md](ingestione-e-database.md); aggiornati [aggiornamento-continuo.md](aggiornamento-continuo.md) e il piano (revisione 9).
+
+**Provato**, su un PostgreSQL 16 temporaneo:
+
+- Corpus caricato: 514 fonti, 493 versioni, 2.221 blocchi di testo, 41 Note, 766 rimandi, 245 voci del registro. Database di 32 MB.
+- Quattordici prove su quattordici superate.
+- Due passate sulle fonti reali. Prima: 105 fonti, 85 invariate, 19 nuove, 1 falso cambiamento. Seconda, dopo la correzione: 64 pagine AIFA invariate su 64, e un atto della Gazzetta reso sconosciuto apposta ritrovato, collegato alla Nota 97 e scaricato con la stessa impronta della copia.
+
+**Emerso**
+
+- Altri due falsi allarmi nelle pagine AIFA: il riquadro con i post di Instagram e gli elenchi di notizie che il sito riordina a ogni richiesta. L'impronta di una pagina ora considera solo i suoi contenuti propri.
+- La ricerca a testo intero trova poco nella Nota 97 perché parte del PDF è immagine: la lettura ottica è un lavoro in coda che nessuno esegue ancora.
+
+**Deciso dall'autore**
+
+- Niente compiti pianificati su servizi esterni: ingestion automatica con database PostgreSQL proprio.
+
+**Non fatto**
+
+- Database e ingestion non sono in esercizio: va deciso dove farli girare.
+- Nessuno esegue ancora i lavori in coda (analisi dei cambiamenti, lettura ottica, estrazione dei rimandi, ricostruzione del sito). Manca l'interfaccia di revisione.
+
 ## Prossimi passi
 
-1. Decidere dove far girare ogni giorno il controllo delle fonti.
-2. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA (dati aperti o richiesta diretta); scaricare a mano i quattro regolamenti europei.
-3. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
-4. Riallineare la Nota 13 dopo l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio.
-5. Individuare il revisore clinico e avviare la decisione delle 245 voci del registro delle ambiguità, a partire dalle quattro Note del prototipo.
-6. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità e sul calcolo dei punteggi clinici.
-7. Scegliere nome e forma di pubblicazione del sito di consultazione.
+1. Decidere dove far girare database e ingestion (un PostgreSQL, un processo sempre acceso, uno spazio per i file) e metterli in esercizio.
+2. Scrivere gli esecutori dei lavori in coda, a partire dalla ricostruzione del sito di consultazione dal database e dalla lettura ottica.
+3. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA (dati aperti o richiesta diretta); scaricare a mano i quattro regolamenti europei.
+4. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
+5. Riallineare la Nota 13 dopo l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio.
+6. Individuare il revisore clinico e avviare la decisione delle 245 voci del registro delle ambiguità, a partire dalle quattro Note del prototipo.
+7. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità e sul calcolo dei punteggi clinici.
+8. Scegliere nome e forma di pubblicazione del sito di consultazione.

@@ -187,7 +187,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 
 <main>
 <header class="doc">
-  <div class="kicker">cdss-note-aifa · 16 dicembre 2026 · rev. 8: controllo automatico degli aggiornamenti delle fonti; il repository tiene traccia di tutto il lavoro · nessuna modifica al codice</div>
+  <div class="kicker">cdss-note-aifa · 16 dicembre 2026 · rev. 9: ingestion automatica con database PostgreSQL proprio, scritta e provata sulle fonti vere · codice della tesi non modificato</div>
   <h1>Piano per il servizio Note AIFA</h1>
   <p class="lead">Prima rendere inattaccabile il sistema sulle quattro Note, poi estenderlo a tutte. Per questa revisione ho fatto controllare ogni regola contro il suo PDF, ho eseguito il motore su migliaia di casi limite e ho scaricato dal sito AIFA l'intero corpus ufficiale: le pagine di tutte le Note e i 133 documenti collegati, letti uno per uno.</p>
 </header>
@@ -205,6 +205,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <li><strong>Hai deciso: dosi e sicurezza calcolate sul paziente restano fuori dalla versione pubblica.</strong> Il servizio pubblico risponde sulla rimborsabilità e mostra dosi e avvertenze come testo ufficiale della Nota, uguale per tutti. Il calcolo sul paziente resta nell'ambiente di ricerca. Cade così il percorso da dispositivo medico per ciò che va in linea: niente marcatura CE, niente organismo notificato, tempi e costi molto più bassi.</li>
   <li><strong>«Corretto sempre» si traduce in una regola verificabile: mai un esito su qualcosa di non verificato.</strong> Il sistema copre tutte le 30 Note e i documenti collegati per strati dichiarati; quando una fonte cambia o non è verificabile, per quella Nota l'esito si sospende e la pagina lo dice.</li>
   <li><strong>Il corpus completo ora c'è.</strong> Tutte le 41 pagine delle Note (30 in vigore, 11 abolite) e i 133 documenti collegati, 1.065 pagine, sono scaricati, impronta per impronta, insieme a 82 atti in Gazzetta, 21 norme e 22 pagine AIFA sul contesto. Ogni Nota in vigore ha una scheda di lettura. Tutto è nel repository. Dentro i testi ufficiali ci sono 245 punti ambigui o in contraddizione: è il lavoro vero dell'estensione, e nessun automatismo lo risolve da solo.</li>
+  <li><strong>L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio</strong>, come hai chiesto: nessun compito pianificato su servizi esterni. Un processo sempre acceso chiede al database che cosa va ricontrollato e registra l'esito; la sospensione degli esiti quando una fonte cambia è una regola scritta nel database. Schema e processo sono nel repository e sono stati provati sulle fonti vere.</li>
   <li><strong>Il costo per ogni medico in più è vicino a zero</strong>, perché calcolo, lettura dei documenti e spiegazioni avvengono sul suo dispositivo o sono preparati prima. I costi veri sono fissi: revisione clinica, soggetto responsabile, assicurazione.</li>
 </ol>
 </div>
@@ -352,6 +353,8 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <h3>Fonti sempre aggiornate</h3>
 <p>Hai chiesto che il sistema segua da solo i cambiamenti di documenti e norme. Il corpus ha ora un controllo eseguibile, <code>verifica_aggiornamenti.py</code>, che confronta con la copia: l'elenco delle Note, il testo di ogni pagina e i documenti che collega, dimensione e data di ogni documento (o l'impronta, nel controllo completo), il testo vigente delle norme e i numeri nuovi della Gazzetta Ufficiale alla ricerca di atti sulle Note.</p>
 <p>Primo controllo, eseguito oggi: 615 fonti verificate, nessun cambiamento su pagine, documenti e norme; letti i 291 numeri della Gazzetta del 2026 e trovati otto atti sulle Note, fra cui quelli vigenti delle Note 39, 74, 97 e 99 e le abrogazioni delle Note 11 e 84. Il primo tentativo aveva dato un falso allarme su ogni pagina, per il riquadro delle notizie che AIFA aggiorna ogni giorno: ora il confronto lo ignora. Restano da trovare a mano gli atti del 2026 delle Note 31, 51 e 85, che la regola sul titolo non ha visto.</p>
+<p><strong>Ingestion e database.</strong> Hai chiesto che il controllo non passi da compiti pianificati su un servizio esterno, ma da un'ingestion automatica con un database nostro, e hai proposto PostgreSQL. È la scelta giusta e l'ho messa in pratica. Il database tiene fonti, versioni, controlli, rimandi, Note con le loro versioni nel tempo, cambiamenti, interpretazioni e pacchetti pubblicati; non contiene dati di pazienti. Un processo sempre acceso chiede al database quali fonti sono in scadenza, le scarica e registra l'esito.</p>
+<p>Che cosa ho provato su un PostgreSQL vero: caricato l'intero corpus (514 fonti, 493 versioni, 41 Note, 766 rimandi, 245 voci del registro); quattordici prove delle regole, tutte superate, fra cui la sospensione dell'esito quando cambia il testo di una Nota e il collegamento di sette Note quando cambia una determina condivisa; due passate sulle fonti reali, la seconda con 64 pagine AIFA invariate su 64 e un atto della Gazzetta, reso sconosciuto apposta, ritrovato e collegato alla Nota 97. Provando sono emersi altri due falsi allarmi, corretti: il riquadro di Instagram e gli elenchi di notizie che il sito riordina a ogni richiesta. Dettagli e ciò che manca in <code>documentazione/ingestione-e-database.md</code>.</p>
 <p>La regola è a due velocità. La consultazione si aggiorna da sola, lo stesso giorno. Gli esiti sul caso si sospendono per le Note toccate e si riaccendono solo dopo revisione e firma. Il progetto completo, con ciò che resta da costruire, è nel documento <code>documentazione/aggiornamento-continuo.md</code>.</p>
 <p>Due fonti non si lasciano scaricare da un programma: la banca dati dei farmaci di AIFA chiude la connessione ed EUR-Lex chiede un controllo riservato ai browser. Non le ho aggirate. Per schede tecniche e dati per confezione serve un canale che AIFA ammette: i dati aperti del suo catalogo o una richiesta diretta.</p>
 
@@ -360,6 +363,8 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <ul>
   <li><code>corpus_ufficiale/</code>: pagine e documenti delle Note, testo estratto, indici della Gazzetta e testi degli atti, norme, pagine collegate, con manifesti, impronte, grafo e i programmi che riscaricano tutto;</li>
   <li><code>corpus_ufficiale/aggiornamenti/</code>: esito e registro dei controlli sulle fonti;</li>
+  <li><code>database/</code>: schema PostgreSQL, primo carico del corpus e prove delle regole;</li>
+  <li><code>ingestione/</code>: il processo che tiene il database allineato alle fonti, con un adattatore per tipo di fonte;</li>
   <li><code>documentazione/DIARIO.md</code>: il diario di lavoro, aggiornato a ogni sessione insieme ai commit;</li>
   <li><code>documentazione/</code>: questo piano in capitoli, una scheda per ciascuna delle 30 Note, il registro delle ambiguità, il perimetro che tiene il sito fuori dalla qualifica di dispositivo medico, la mappa del contesto normativo con ciò che manca.</li>
 </ul>
@@ -770,7 +775,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <tr><td>Spiegazione</td><td>Generata e verificata alla costruzione, letta dal browser</td><td>Zero</td><td>Pochi euro a ogni nuova versione di una Nota</td></tr>
 <tr><td>Lettura e oscuramento dei documenti</td><td>Browser del medico</td><td>Zero. Uno scarico di modelli di qualche decina di megabyte, una volta, solo per chi usa la funzione</td><td>Nessuno</td></tr>
 <tr><td>Pagine del sito e pacchetti di regole</td><td>Rete di distribuzione di contenuti statici</td><td>Trascurabile: pochi megabyte, poi copia locale</td><td>Da zero a poche decine di euro al mese</td></tr>
-<tr><td>Sorveglianza quotidiana</td><td>Esecuzione pianificata</td><td>Zero</td><td>Vicino a zero</td></tr>
+<tr><td>Ingestion e database delle fonti</td><td>Un processo sempre acceso e un PostgreSQL, non esposto a internet</td><td>Zero</td><td>Poche decine di euro al mese</td></tr>
 <tr><td>Agente con browser e analisi delle modifiche</td><td>Modello via API, settimanale e a ogni cambiamento</td><td>Zero</td><td>Alcune decine di euro al mese</td></tr>
 <tr><td>Consultazione a domande libere</td><td>Unico servizio con costo per uso</td><td>Frazioni di centesimo, ridotte conservando le risposte frequenti; limite per utente</td><td>Variabile; può restare spenta senza toccare il resto</td></tr>
 <tr><td>Avvisi via email e segnalazioni</td><td>Piccolo servizio</td><td>Trascurabile</td><td>Poche decine di euro al mese</td></tr>
@@ -818,8 +823,8 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <g font-size="13" fill="currentColor" text-anchor="middle">
     <text x="115" y="70" font-weight="600">Fonti ufficiali</text>
     <text x="115" y="88" font-size="11.5">AIFA, Gazzetta, delibere CdA</text>
-    <text x="335" y="70" font-weight="600">Sentinelle</text>
-    <text x="335" y="88" font-size="11.5">grafo documenti + agente</text>
+    <text x="335" y="70" font-weight="600">Ingestion e database</text>
+    <text x="335" y="88" font-size="11.5">PostgreSQL, grafo, agente</text>
     <text x="555" y="70" font-weight="600">Fabbrica delle Note</text>
     <text x="555" y="88" font-size="11.5">modelli propongono, clinico firma</text>
     <text x="775" y="70" font-weight="600">Pacchetti di regole</text>
@@ -845,6 +850,8 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 </figure>
 <p>Rispetto al prototipo spariscono GPU, modello linguistico in linea, base vettoriale in linea, attese di decine di secondi, ripulitura con espressioni regolari e qualunque dato sanitario sul server. Il sito è in gran parte statico e funziona anche senza rete in ambulatorio.</p>
 <ul>
+  <li><strong>Il database delle fonti è PostgreSQL</strong> ed è il registro di tutto ciò che sta sopra la linea: fonti, versioni, controlli, rimandi, stato di ogni Nota, cambiamenti, interpretazioni, pacchetti pubblicati. I file originali stanno in un archivio a oggetti, indirizzati per impronta; le regole restano in git, dove si rivedono e si firmano. Nessun dato di pazienti entra nel database.</li>
+  <li><strong>Il sito non interroga il database.</strong> Le pagine di consultazione vengono ricostruite dal database a ogni cambiamento e servite come pagine statiche: il costo per utente resta vicino a zero e il database non è esposto.</li>
   <li><strong>Sopra la linea</strong> si aggiungono, rispetto allo schema: il grafo dei documenti, la lettura di tabelle e immagini, la generazione e verifica delle spiegazioni per firma.</li>
   <li><strong>Sotto la linea</strong> si aggiunge l'area documenti: lettura, oscuramento e conferma, tutta sul dispositivo.</li>
   <li><strong>Il motore viene riscritto in TypeScript</strong> per girare nel browser. È piccolo, e i vettori di conformità ricavati dai test attuali garantiscono che si comporti come quello in Python.</li>
@@ -962,7 +969,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <ul>
     <li>Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica.</li>
     <li>Ricerca per farmaco e per Nota; storico delle modifiche; avvisi via email.</li>
-    <li>Sorveglianza quotidiana delle 41 pagine e dei 133 documenti con il programma di scarico già scritto.</li>
+    <li>Database e ingestion in esercizio: sorveglianza di pagine, documenti, Gazzetta e norme con il processo già scritto.</li>
     <li>Nome e grafica propri, condizioni d'uso, informativa sui dati, dichiarazione che non è un servizio di AIFA. Nessun esito sul caso.</li>
   </ul>
   <p class="exit"><strong>Uscita:</strong> sito pubblico con tutte le Note in stato «solo consultazione»; una modifica reale di AIFA rilevata e pubblicata entro un giorno.</p>
@@ -1062,12 +1069,12 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 
 <section id="decisioni">
 <h2>Decisioni che spettano a te</h2>
-<p><span class="pill ok">deciso</span> Tutte le funzioni della tesi. <span class="pill ok">deciso</span> Prima la base sulle quattro Note. <span class="pill ok">deciso</span> Poi tutte le Note e i documenti collegati. <span class="pill ok">deciso</span> Documenti letti e oscurati in locale. <span class="pill ok">deciso</span> Tutto in regola e nessuna responsabilità personale. <span class="pill ok">deciso</span> Dosi e sicurezza sul paziente fuori dalla versione pubblica. <span class="pill ok">deciso</span> Pubblichi tu il sito. <span class="pill ok">deciso</span> Corpus e documentazione completi nel repository, documenti ufficiali compresi. <span class="pill ok">deciso</span> Fonti sempre aggiornate in automatico. <span class="pill ok">deciso</span> Il repository tiene traccia di tutto il lavoro.</p>
+<p><span class="pill ok">deciso</span> Tutte le funzioni della tesi. <span class="pill ok">deciso</span> Prima la base sulle quattro Note. <span class="pill ok">deciso</span> Poi tutte le Note e i documenti collegati. <span class="pill ok">deciso</span> Documenti letti e oscurati in locale. <span class="pill ok">deciso</span> Tutto in regola e nessuna responsabilità personale. <span class="pill ok">deciso</span> Dosi e sicurezza sul paziente fuori dalla versione pubblica. <span class="pill ok">deciso</span> Pubblichi tu il sito. <span class="pill ok">deciso</span> Corpus e documentazione completi nel repository, documenti ufficiali compresi. <span class="pill ok">deciso</span> Fonti sempre aggiornate in automatico. <span class="pill ok">deciso</span> Il repository tiene traccia di tutto il lavoro. <span class="pill ok">deciso</span> Ingestion automatica con database PostgreSQL proprio, senza compiti pianificati su servizi esterni.</p>
 <p>Restano aperte:</p>
 <ol>
   <li><strong>Con quale forma pubblichi.</strong> Hai deciso di pubblicare tu. Resta da scegliere se come persona o con una società: consiglio la consultazione subito, e la società prima di accendere l'esito sul caso.</li>
   <li><strong>Chi è il revisore clinico</strong> che firma regole e interpretazioni. Senza di lui la fase 1 non può chiudersi.</li>
-  <li><strong>Dove far girare il controllo quotidiano delle fonti.</strong> Un lavoro pianificato che esegue il controllo, registra i cambiamenti nel repository e ti avvisa.</li>
+  <li><strong>Dove far girare database e ingestion.</strong> Servono un PostgreSQL, un processo sempre acceso e uno spazio per i file, nell'Unione europea. Consiglio un solo piccolo server per cominciare e un PostgreSQL gestito quando il sito avrà utenti.</li>
   <li><strong>Come ottenere schede tecniche e dati per confezione.</strong> Dati aperti di AIFA o richiesta diretta: la banca dati non accetta programmi.</li>
   <li><strong>Regole regionali.</strong> Dichiararle fuori perimetro all'inizio (consigliato) oppure partire da una regione. Incidono su dodici Note.</li>
   <li><strong>Fino a dove seguire le schede tecniche.</strong> Consiglio: sorvegliarle tutte, formalizzare solo i paragrafi a cui la Nota rimanda.</li>

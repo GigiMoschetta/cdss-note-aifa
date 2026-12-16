@@ -224,6 +224,7 @@ Studio e materiale per portare il prototipo in linea ed estenderlo a tutte le No
 
 - [`documentazione/`](documentazione/README.md): piano in capitoli, schede delle 30 Note in vigore, registro delle ambiguità dei testi, perimetro che tiene il sito fuori dalla qualifica di dispositivo medico, mappa del contesto normativo.
 - [`corpus_ufficiale/`](corpus_ufficiale/README.md): documenti ufficiali scaricati da AIFA, Gazzetta Ufficiale e Normattiva, con impronte, grafo dei rimandi e programmi di scarico. Condizioni di riuso in [`FONTI-E-LICENZE.md`](corpus_ufficiale/FONTI-E-LICENZE.md).
+- [`database/`](database/README.md) e [`ingestione/`](ingestione/README.md): database PostgreSQL delle fonti e processo che lo tiene aggiornato da solo. Progetto e prove in [`documentazione/ingestione-e-database.md`](documentazione/ingestione-e-database.md).
 
 ## 📖 Come citare
 

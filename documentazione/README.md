@@ -1,6 +1,6 @@
 # Documentazione del progetto «servizio Note AIFA»
 
-Questa cartella raccoglie tutto ciò che serve per portare in linea il progetto di tesi ed estenderlo all'intero catalogo delle Note AIFA e al contesto normativo che le circonda. Non contiene codice nuovo: è studio, piano e materiale di partenza. Il codice della tesi in `Note_AIFA/` non è stato modificato.
+Questa cartella raccoglie tutto ciò che serve per portare in linea il progetto di tesi ed estenderlo all'intero catalogo delle Note AIFA e al contesto normativo che le circonda. È studio, piano e materiale di partenza. Il codice nuovo scritto finora sta in [`../database/`](../database/README.md) e [`../ingestione/`](../ingestione/README.md). Il codice della tesi in `Note_AIFA/` non è stato modificato.
 
 Stato al 16 dicembre 2026.
 
@@ -24,6 +24,7 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | Che cosa non funziona oggi nel prototipo | [piano/03-difetti-della-base.md](piano/03-difetti-della-base.md) |
 | In che ordine procedere | [piano/14-roadmap.md](piano/14-roadmap.md) |
 | Come il sistema resta aggiornato quando le fonti cambiano | [aggiornamento-continuo.md](aggiornamento-continuo.md) |
+| Come sono fatti il database e l'ingestion, e che cosa è stato provato | [ingestione-e-database.md](ingestione-e-database.md) |
 | Che cosa è stato fatto finora e che cosa viene dopo | [DIARIO.md](DIARIO.md) |
 
 ## Il piano, capitolo per capitolo
@@ -57,6 +58,9 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [perimetro-non-dispositivo-medico.md](perimetro-non-dispositivo-medico.md) | Destinazione d'uso, dieci regole verificabili, funzioni della tesi una per una, punti da far confermare a un avvocato |
 | [mappa-del-contesto.md](mappa-del-contesto.md) | Classi, regime di fornitura, piani terapeutici, registri, legge 648/96, liste di trasparenza, regole regionali, norme: fonte e stato di ciascuno |
 | [aggiornamento-continuo.md](aggiornamento-continuo.md) | Fonti sorvegliate, segnali di cambiamento, che cosa succede quando una fonte cambia, primo controllo eseguito |
+| [ingestione-e-database.md](ingestione-e-database.md) | Perché PostgreSQL, che cosa contiene, regole che fa rispettare, come lavora l'ingestion, prove eseguite, ciò che manca |
+| [`../database/`](../database/README.md) | Schema PostgreSQL, primo carico del corpus, prove delle regole |
+| [`../ingestione/`](../ingestione/README.md) | Il processo di ingestion e gli adattatori per tipo di fonte |
 | [DIARIO.md](DIARIO.md) | Diario di lavoro: fatto, emerso, deciso, prossimi passi |
 | [strumenti/](strumenti/genera_documentazione.py) | Programma che rigenera capitoli, schede e registro da `piano/piano.html` e dalle schede strutturate |
 | [`../corpus_ufficiale/`](../corpus_ufficiale/README.md) | I documenti ufficiali: pagine e documenti delle Note, atti in Gazzetta, norme, pagine AIFA collegate, con indici, impronte e programmi di scarico |
@@ -70,6 +74,7 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 - Il sito lo pubblica l'autore; la consultazione può uscire per prima.
 - Le fonti devono essere sempre le più aggiornate, con controllo automatico dei cambiamenti.
 - Il repository tiene traccia di tutto il lavoro.
+- L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio, senza compiti pianificati su servizi esterni.
 
 ## Avvertenze
 

@@ -19,7 +19,7 @@ Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore 
 
 - Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica.
 - Ricerca per farmaco e per Nota; storico delle modifiche; avvisi via email.
-- Sorveglianza quotidiana delle 41 pagine e dei 133 documenti con il programma di scarico già scritto.
+- Database e ingestion in esercizio: sorveglianza di pagine, documenti, Gazzetta e norme con il processo già scritto.
 - Nome e grafica propri, condizioni d'uso, informativa sui dati, dichiarazione che non è un servizio di AIFA. Nessun esito sul caso.
 
 **Uscita:** sito pubblico con tutte le Note in stato «solo consultazione»; una modifica reale di AIFA rilevata e pubblicata entro un giorno.

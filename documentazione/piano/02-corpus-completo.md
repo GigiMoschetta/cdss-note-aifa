@@ -119,6 +119,10 @@ Hai chiesto che il sistema segua da solo i cambiamenti di documenti e norme. Il 
 
 Primo controllo, eseguito oggi: 615 fonti verificate, nessun cambiamento su pagine, documenti e norme; letti i 291 numeri della Gazzetta del 2026 e trovati otto atti sulle Note, fra cui quelli vigenti delle Note 39, 74, 97 e 99 e le abrogazioni delle Note 11 e 84. Il primo tentativo aveva dato un falso allarme su ogni pagina, per il riquadro delle notizie che AIFA aggiorna ogni giorno: ora il confronto lo ignora. Restano da trovare a mano gli atti del 2026 delle Note 31, 51 e 85, che la regola sul titolo non ha visto.
 
+**Ingestion e database.** Hai chiesto che il controllo non passi da compiti pianificati su un servizio esterno, ma da un'ingestion automatica con un database nostro, e hai proposto PostgreSQL. È la scelta giusta e l'ho messa in pratica. Il database tiene fonti, versioni, controlli, rimandi, Note con le loro versioni nel tempo, cambiamenti, interpretazioni e pacchetti pubblicati; non contiene dati di pazienti. Un processo sempre acceso chiede al database quali fonti sono in scadenza, le scarica e registra l'esito.
+
+Che cosa ho provato su un PostgreSQL vero: caricato l'intero corpus (514 fonti, 493 versioni, 41 Note, 766 rimandi, 245 voci del registro); quattordici prove delle regole, tutte superate, fra cui la sospensione dell'esito quando cambia il testo di una Nota e il collegamento di sette Note quando cambia una determina condivisa; due passate sulle fonti reali, la seconda con 64 pagine AIFA invariate su 64 e un atto della Gazzetta, reso sconosciuto apposta, ritrovato e collegato alla Nota 97. Provando sono emersi altri due falsi allarmi, corretti: il riquadro di Instagram e gli elenchi di notizie che il sito riordina a ogni richiesta. Dettagli e ciò che manca in `documentazione/ingestione-e-database.md`.
+
 La regola è a due velocità. La consultazione si aggiorna da sola, lo stesso giorno. Gli esiti sul caso si sospendono per le Note toccate e si riaccendono solo dopo revisione e firma. Il progetto completo, con ciò che resta da costruire, è nel documento `documentazione/aggiornamento-continuo.md`.
 
 Due fonti non si lasciano scaricare da un programma: la banca dati dei farmaci di AIFA chiude la connessione ed EUR-Lex chiede un controllo riservato ai browser. Non le ho aggirate. Per schede tecniche e dati per confezione serve un canale che AIFA ammette: i dati aperti del suo catalogo o una richiesta diretta.
@@ -129,6 +133,8 @@ Tutto è nel repository del progetto, ramo `claude/elegant-carson-ep7nz6`:
 
 - `corpus_ufficiale/`: pagine e documenti delle Note, testo estratto, indici della Gazzetta e testi degli atti, norme, pagine collegate, con manifesti, impronte, grafo e i programmi che riscaricano tutto;
 - `corpus_ufficiale/aggiornamenti/`: esito e registro dei controlli sulle fonti;
+- `database/`: schema PostgreSQL, primo carico del corpus e prove delle regole;
+- `ingestione/`: il processo che tiene il database allineato alle fonti, con un adattatore per tipo di fonte;
 - `documentazione/DIARIO.md`: il diario di lavoro, aggiornato a ogni sessione insieme ai commit;
 - `documentazione/`: questo piano in capitoli, una scheda per ciascuna delle 30 Note, il registro delle ambiguità, il perimetro che tiene il sito fuori dalla qualifica di dispositivo medico, la mappa del contesto normativo con ciò che manca.
 
