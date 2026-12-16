@@ -1,0 +1,71 @@
+# Documentazione del progetto «servizio Note AIFA»
+
+Questa cartella raccoglie tutto ciò che serve per portare in linea il progetto di tesi ed estenderlo all'intero catalogo delle Note AIFA e al contesto normativo che le circonda. Non contiene codice nuovo: è studio, piano e materiale di partenza. Il codice della tesi in `Note_AIFA/` non è stato modificato.
+
+Stato al 16 dicembre 2026.
+
+## Obiettivo
+
+Diventare il sito di riferimento per i medici, soprattutto di medicina generale, che devono sapere se e a quali condizioni un medicinale è prescrivibile a carico del Servizio sanitario nazionale:
+
+- consultazione di tutte le Note in vigore e dei documenti collegati, sempre aggiornata e con la fonte ufficiale accanto;
+- le funzioni della tesi (decisione deterministica, spiegazione, tracciabilità) offerte in una forma che resta fuori dalla qualifica di dispositivo medico;
+- nessun dato di pazienti che lascia il dispositivo del medico.
+
+## Da dove cominciare
+
+| Se vuoi sapere | Leggi |
+|---|---|
+| Il piano in una pagina | [piano/00-sintesi.md](piano/00-sintesi.md) |
+| Che cosa il sito può fare senza diventare dispositivo medico | [perimetro-non-dispositivo-medico.md](perimetro-non-dispositivo-medico.md) |
+| Tutto ciò che sta intorno alle Note e che cosa manca ancora | [mappa-del-contesto.md](mappa-del-contesto.md) |
+| Che cosa dice ogni Nota e quanto lavoro richiede | [note/README.md](note/README.md) |
+| Dove i testi ufficiali sono ambigui o si contraddicono | [registro-ambiguita.md](registro-ambiguita.md) |
+| Che cosa non funziona oggi nel prototipo | [piano/03-difetti-della-base.md](piano/03-difetti-della-base.md) |
+| In che ordine procedere | [piano/14-roadmap.md](piano/14-roadmap.md) |
+
+## Il piano, capitolo per capitolo
+
+| Capitolo | Contenuto |
+|---|---|
+| [Sintesi](piano/00-sintesi.md) | I punti essenziali |
+| [Fonti ufficiali](piano/01-fonti-ufficiali.md) | Le quattro Note del prototipo confrontate con i testi ufficiali di oggi |
+| [Corpus completo](piano/02-corpus-completo.md) | Che cosa è stato scaricato e che cosa emerge leggendo tutte le Note |
+| [Difetti della base](piano/03-difetti-della-base.md) | Errori verificati nel motore, nelle regole e nei casi di prova |
+| [Base perfetta](piano/04-base-perfetta.md) | I dieci controlli misurabili |
+| [Lavoro sulla base](piano/05-lavoro-sulla-base.md) | Che cosa rifare sulle quattro Note |
+| [Funzioni della tesi](piano/06-funzioni-della-tesi.md) | Decisione, spiegazione, tracciabilità: come restano |
+| [Catena dei documenti](piano/07-catena-dei-documenti.md) | Grafo dei documenti, agente con browser, sorveglianza |
+| [Documenti del paziente](piano/08-documenti-del-paziente.md) | Lettura e oscuramento nel browser del medico |
+| [Responsabilita](piano/09-responsabilita.md) | Che cosa copre un'avvertenza, forme di pubblicazione, come pubblicare |
+| [Costi](piano/10-costi.md) | Costo per medico e costi fissi |
+| [Architettura](piano/11-architettura.md) | Modelli alla costruzione, motore nel browser, pacchetti firmati |
+| [Interfaccia](piano/12-interfaccia.md) | Dal dimostratore allo strumento da ambulatorio |
+| [Tutte le note](piano/13-tutte-le-note.md) | Ordine di estensione, strati del contesto, che cosa si può garantire |
+| [Roadmap](piano/14-roadmap.md) | Fasi, criteri di uscita, rischi |
+| [Decisioni](piano/15-decisioni.md) | Decise e aperte |
+| [Fonti](piano/16-fonti.md) | Fonti e ciò che non è stato verificato |
+
+## Le altre parti
+
+| Percorso | Contenuto |
+|---|---|
+| [note/](note/README.md) | Una scheda di lettura per ciascuna delle 30 Note in vigore: farmaci, indicazioni, soglie, chi prescrive, rimandi, punti ambigui |
+| [registro-ambiguita.md](registro-ambiguita.md) | Le 245 annotazioni di ambiguità, pronte per essere decise e firmate da un revisore clinico |
+| [perimetro-non-dispositivo-medico.md](perimetro-non-dispositivo-medico.md) | Destinazione d'uso, dieci regole verificabili, funzioni della tesi una per una, punti da far confermare a un avvocato |
+| [mappa-del-contesto.md](mappa-del-contesto.md) | Classi, regime di fornitura, piani terapeutici, registri, legge 648/96, liste di trasparenza, regole regionali, norme: fonte e stato di ciascuno |
+| [`../corpus_ufficiale/`](../corpus_ufficiale/README.md) | I documenti ufficiali: pagine e documenti delle Note, atti in Gazzetta, norme, pagine AIFA collegate, con indici, impronte e programmi di scarico |
+
+## Decisioni già prese
+
+- Restano tutte le funzioni della tesi.
+- Prima la base perfetta sulle quattro Note, poi tutte le altre.
+- Documenti del paziente letti e oscurati solo in locale.
+- Dosi e sicurezza calcolate sul paziente fuori dalla versione pubblica: il sito non deve essere un dispositivo medico.
+- Il sito lo pubblica l'autore; la consultazione può uscire per prima.
+
+## Avvertenze
+
+- Le schede delle Note e il registro delle ambiguità sono una prima lettura fatta da modelli linguistici, non una revisione clinica. Non vanno usati per decidere una prescrizione.
+- Le parti di diritto sono un inquadramento, non un parere legale.
+- Il piano è scritto rivolgendosi all'autore della tesi, in seconda persona.
