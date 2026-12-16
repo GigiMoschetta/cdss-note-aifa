@@ -1,0 +1,5776 @@
+{
+ "nodes": [
+  {
+   "id": "pagina:nota-01",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-01",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-02",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-02",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-04",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-04",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-08",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-08",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-11",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-11",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-13",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-13",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-15",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-15",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-28",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-28",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-31",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-31",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-36",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-36",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-39",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-39",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-41",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-41",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-42",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-42",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-48",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-48",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-51",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-51",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-55",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-55",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-56",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-56",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-65",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-65",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-66",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-66",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-74",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-74",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-75",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-75",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-79",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-79",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-82",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-82",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-83",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-83",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-84",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-84",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-85",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-85",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-87",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-87",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-88",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-88",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-89",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-89",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-90",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-90",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-91",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-91",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-92",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-92",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-93",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-93",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-95",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-95",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-96",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-96",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-97",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-97",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-98",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-98",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-99",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-99",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-100",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-100",
+   "stato": "in vigore"
+  },
+  {
+   "id": "pagina:nota-101",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-101",
+   "stato": "abolita"
+  },
+  {
+   "id": "pagina:nota-n01",
+   "tipo": "pagina AIFA",
+   "url": "https://www.aifa.gov.it/nota-n01",
+   "stato": "in vigore"
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "tipo": "atto",
+   "file": "docs/3471001__Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "sha256": "ed5e30f49d25ce473d635bedba08cf0906ae52e24b9570593bc2320c4a06466f",
+   "etichette": [
+    "Pres 238/2026 [0.69 Mb] [PDF] >",
+    "Pres n. 238/2026 [0.69 Mb] [PDF] >",
+    "Determina Presidenziale 4-03-2026 [0.69 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728013/Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "tipo": "atto",
+   "file": "docs/1728013__Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "sha256": "51a2fbb169308bfc93573a6e5bfc005cb0572d6455f8eef2b387c4ceb23c4f4e",
+   "etichette": [
+    "Pres 1033/2025 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728016/Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "tipo": "atto",
+   "file": "docs/1728016__Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "sha256": "8a592b26edb8e978b857d14946dfe37ad2e853b60568da1577a80a3aff9532b0",
+   "etichette": [
+    "Pres 1011/2025 [0.24 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728020/Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "tipo": "atto",
+   "file": "docs/1728020__Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "sha256": "acf279da1fdd96c3c8f421c15c69f0e53a052771f4665f756f470d6f04578644",
+   "etichette": [
+    "Pres 1519/2025 [0.28 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "tipo": "atto",
+   "file": "docs/1728023__Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "sha256": "d90911f3a398b1e7795a1616df600109c434fe5bccf4caa641b6f0f211e88da4",
+   "etichette": [
+    "Pres. 421/2026 [0.28 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728026/nota-13.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728026__nota-13.pdf",
+   "sha256": "83c327ea2fe8d757afd21488bafce50810dcd3667b5772e89104c5c008731a18",
+   "etichette": [
+    "Nota 13 [1.01 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "tipo": "atto",
+   "file": "docs/1728026__Determina_19_01_2013_nota13.pdf",
+   "sha256": "e1daa0984725d3f38192240cad028132216d330d02f0be376ddb0575579f5568",
+   "etichette": [
+    "Determina DG 19-01-2023 [1.86 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "tipo": "atto",
+   "file": "docs/1728026__Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "sha256": "e1439e9829d085ce7a2961de7a141933db2cd945d6145da88a09d69a2e7e05c6",
+   "etichette": [
+    "Determina DG 22-12-2022 - Rettifica determina 01/12/2022 [0.81 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "tipo": "atto",
+   "file": "docs/1728026__Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "sha256": "9ff5bdef0db3d781a5f3da42e4bf5d97c1ae1e9ccdf7b08f86186597fc54b5a6",
+   "etichette": [
+    "Determina DG n. 560 del 1° dicembre 2022 - Gazzetta n. 286 del 7 dicembre 2022 [0.79 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "tipo": "atto",
+   "file": "docs/1728026__Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "sha256": "efed8db829ab29fbf133f1650ae70827df30145c19f61f584ddd6bf4380f41dd",
+   "etichette": [
+    "Determina DG n. 196 del 10 maggio 2022 - Gazzetta n.114 del 17 maggio 2022 [6.34 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1157936/determina_598-2020_rettifica_nota13.pdf",
+   "tipo": "atto",
+   "file": "docs/1157936__determina_598-2020_rettifica_nota13.pdf",
+   "sha256": "373f29d309e77dce31a3a8d0ca524de06de4c7a8ce643b2ab60c5e76d5224194",
+   "etichette": [
+    "Determina n. 598 del 15 maggio 2020 - Rettifica alla Determina n. 475 del 16 aprile 2020 [0.05 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "tipo": "atto",
+   "file": "docs/1157936__Determina_475-2020_nota-13_07.05.2020.pdf",
+   "sha256": "9a58af65ffc28726158c5303a7b367cfe7c85ccd29bd03b818736cd86fa00175",
+   "etichette": [
+    "Determina n. 475 del 16 aprile 2020 - Gazzetta n. 113 del 4 maggio 2020 [0.05 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728035/nota-31.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728035__nota-31.pdf",
+   "sha256": "6bb03543c7a9186955c6f018b64231e6a71a4a136d17a01365173ef82feeaa06",
+   "etichette": [
+    "Nota 31 [0.13 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "tipo": "atto",
+   "file": "docs/1728035__Determina_Pres_20-10-2026_nota31.pdf",
+   "sha256": "872a97bd74aacc9acfc731a2e524d7347cc73e0bddf359ec90f2a4a3ac09102e",
+   "etichette": [
+    "Determina Pres. 20-10-2026 [0.34 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/632048__Revisione_Nota_36-GU_18.11.2010.pdf",
+   "sha256": "a740114cead11ab758b8a0f0a610966708e5e54726275b138a24e29f93465d49",
+   "etichette": [
+    "Revisione_Nota_36-GU_18.11.2010.pdf [0.02 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/nota-39.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728041__nota-39.pdf",
+   "sha256": "201e3287d4cf0f38f1c2ccefcd00f24643f89e85485333bf44d36b27c7fcc64e",
+   "etichette": [
+    "Nota 39 - in vigore dal 9 luglio 2026 [0.22 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/nota-39-old.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728041__nota-39-old.pdf",
+   "sha256": "b4ecca76689d5afd83d3935e0f17bf180b12bcfb5bfe5c6050a34948e41b8a6b",
+   "etichette": [
+    "Nota 39 - in vigore fino all'8 luglio 2026 [0.19 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_06-07-2026_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_Pres_06-07-2026_nota39.pdf",
+   "sha256": "16748c2541e4efd686683772237f2a8b0f57bc25b2219d7a80aa3051c8e3607b",
+   "etichette": [
+    "Determina Pres. 06-07-2026 [0.46 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_Pres_17-06-2026_nota39.pdf",
+   "sha256": "5fcf9e25cc2961c4bc7d85c0e41cd8bdd0b17d2cb8c8ea3c142b80da31eba97b",
+   "etichette": [
+    "Determina Pres. 17-06-2026 [0.16 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_21_03_2023_nota39.pdf",
+   "sha256": "eb020688800fdcddab5163bcfa162237741cd6045811a5a989f2af6aaf0f0825",
+   "etichette": [
+    "Determina DG 21-03-2023 [0.9 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2021_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_16-04-2021_nota39.pdf",
+   "sha256": "79a47be7dfc745dc7f18371be2983c4d9efb04b9df363c5a1b59bb2232f349ef",
+   "etichette": [
+    "Determina DG 16-04-2021 [0.12 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_06-04-2021_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_06-04-2021_nota39.pdf",
+   "sha256": "054c5f9a5ead28aa084d1cf76a2efdbae695d5c688e4a0f61c7a8e6de2257dfb",
+   "etichette": [
+    "Determina DG 06-04-2021 [0.22 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_16-04-2020_nota39.pdf",
+   "sha256": "4f459c04f4cb18de8cf1abc0920c13b26ca186b10e064479512470d7acb7282c",
+   "etichette": [
+    "Determina DG 16-04-2020 [0.13 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_19-06-2014_nota39.pdf",
+   "sha256": "e8222857d477ef173d9b6b3384bc9d0776c360053857d755d438dfcba6fb1e24",
+   "etichette": [
+    "Determina DG 19-06-2014 [0.65 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_29-07-2010_nota39.pdf",
+   "sha256": "99db04b323df17a4f9ce6f369a75b6120406602ea8eae38144272b093e7db07b",
+   "etichette": [
+    "Determina DG 29-07-2010 [0.1 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_26-11-2009_nota39-83.pdf",
+   "sha256": "fe87293e964db8add46e0bf7e163a60a702272eb50234190af1c910f27c3cbb1",
+   "etichette": [
+    "Determina DG 26-11-2009 [1.9 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "tipo": "atto",
+   "file": "docs/1728041__Determina_22-09-2009_nota39.pdf",
+   "sha256": "2495141a2db311d3f2101860f6bc4a96230fd2801dce4e81d44473d8827a755c",
+   "etichette": [
+    "Determina DG 22-09-2009 [0.52 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_04-01-2007.pdf",
+   "sha256": "6359dc9d12ee8efee0fb19c56b5e6638b89d19960891d9aa2f8388aedd34ec85",
+   "etichette": [
+    "Determina DG 04-01-2007 [2.67 Mb] [PDF] >",
+    "Determina 04-01-2007 [2.67 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728044/Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "tipo": "atto",
+   "file": "docs/1728044__Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "sha256": "6832016b3a6457cb8929bc87dea018f53368eb663d0b96eeec5861ae4d0d6bdf",
+   "etichette": [
+    "Pres 1012/2025 [0.24 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/nota-51.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728053__nota-51.pdf",
+   "sha256": "ec6817d4409c0c5a699b1fe1a349d94dacce33f50707e58aca30683593804fa6",
+   "etichette": [
+    "Nota 51 [0.22 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_Pres_22-05-2026_nota51.pdf",
+   "sha256": "cea1f7a984e360af0a2746a4d93d39c113b375e7fc146fb963adafe6b51fc709",
+   "etichette": [
+    "Determina Pres 22-05-2026 - Avviso in GU del 28-05-2026 [0.38 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_Pres_15-05-2025_nota51.pdf",
+   "sha256": "0e06c7d567f3728a9a2d04d69e0f6e6ae9752f38b5bf0b3f8e69d3cd38f40f75",
+   "etichette": [
+    "Determina Pres 15-05-2025 [0.51 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_Pres_22-10-2024_nota51.pdf",
+   "sha256": "ee9641254b23ed7fd61df7fe299e4a48434bdf9fa0c90fe1c7246eccb8bc999c",
+   "etichette": [
+    "Determina Pres 22-10-2024 [0.37 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_23-05-2023_nota51.pdf",
+   "sha256": "1dc845d84450ca9f27637e80c2cde9f1be361556302f2a6a390dfede6b8d14bb",
+   "etichette": [
+    "Determina DG 23-05-2023 [0.69 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_03-12-2021_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_03-12-2021_nota51.pdf",
+   "sha256": "de97e73bf1165a9fbe985584cbae70d89297830e020958aa99f6d856827f7f83",
+   "etichette": [
+    "Determina DG 03-12-2021 [0.5 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728053/Determina_16-10-2016_nota51.pdf",
+   "tipo": "atto",
+   "file": "docs/1728053__Determina_16-10-2016_nota51.pdf",
+   "sha256": "5c6705e41d15196871041161e07dd3afb82f0649dd470c4b5a07edbad0858970",
+   "etichette": [
+    "Determina DG 16-10-2016 [2.84 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/nota-65.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728062__nota-65.pdf",
+   "sha256": "f0650fb323c7d3c9a134ff4e416901f301f45baa6ae7c2066b6e2ce1cdfa5871",
+   "etichette": [
+    "Nota 65 [0.17 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_15-09-2022_nota65.pdf",
+   "sha256": "e8c3d6599b8108f215029814f988b8cd44d6c286cd44ab2808b2d9145c80d9eb",
+   "etichette": [
+    "Determina DG 15-09-2022 [0.84 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_02-03-2018_nota65.pdf",
+   "sha256": "1cae34cf5622a73fa2f90c8e1a3a81f35d09aa35795f7e4e4fb344d4af4b6027",
+   "etichette": [
+    "Determina DG 02-03-2018 [0.09 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_26-02-2016_nota65.pdf",
+   "sha256": "9c3383800376c4a25032377cbffb74f8acfdaf5b3655d8b4389de18afecc040e",
+   "etichette": [
+    "Determina DG 26-02-2016 [1.65 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_07-08-2012_nota65.pdf",
+   "sha256": "3d5a6086d44593820fbb2b3641c66cdeef20238b33140a3c75580c9b29d9655b",
+   "etichette": [
+    "Determina DG 07-08-2012 [0.21 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_18-03-2009_nota65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_18-03-2009_nota65.pdf",
+   "sha256": "d325b4eb7f1b2eec8c0e315b59c68698515c7c75df97015cc06fe190bdc5bb80",
+   "etichette": [
+    "Determina DG 18-03-2009 [0.23 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_17-07-2008_nota4-65.pdf",
+   "sha256": "0c4cedbf0dde5e502527dc22eceec1295c25e9f0ad883a288a4fae77b7be8594",
+   "etichette": [
+    "Determina DG 17-07-2008 [0.28 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728062__Determina_23-02-2007_nota4-13-65-74.pdf",
+   "sha256": "d8acd871d8584094f3db809e2afc4ce9fd33492025639c90057ea78f51aa9d03",
+   "etichette": [
+    "Determina DG 23-02-2007 [0.73 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "tipo": "atto",
+   "file": "docs/241076__determinazione_nota_66.pdf",
+   "sha256": "0e33e028e796fedc1f3276db15aa6a0b73604cfc6103b5bf53bdbcda1cb7a11d",
+   "etichette": [
+    "Determina AIFA (G.U. n°197 del 24 agosto 2012 [0.33 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/241076/Modifica_alla_Nota_66-G.U._n._246_del_22.10.2018.pdf",
+   "tipo": "atto",
+   "file": "docs/241076__Modifica_alla_Nota_66-G.U._n._246_del_22.10.2018.pdf",
+   "sha256": "71162b85abd35c4eb8187da1ace772cb8ade8d158139bfc42c88bdfd6eaaabef",
+   "etichette": [
+    "Modifica alla Nota 66 - G.U. n° 246 del 22 ottobre 2018 [4.32 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/nota-74.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728068__nota-74.pdf",
+   "sha256": "eb84ad363e2caa447f06147b97a84fd7e06153db5c566fd95a2638d8f7b0a2aa",
+   "etichette": [
+    "Nota 74 - in vigore dal 9 luglio 2026 [0.57 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/nota-74-old.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728068__nota-74-old.pdf",
+   "sha256": "2867a48b7a1b4a58b1cdaddbe8edf182700ffa3778964ac8d65231b014a39ac7",
+   "etichette": [
+    "Nota 74 - in vigore fino all'8 luglio 2026 [0.76 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_Pres_17-06-2026_nota74.pdf",
+   "sha256": "75f428bc7d74d213b6ab8cb2c0880f4526d37646a11108e7640cb94cf14719f9",
+   "etichette": [
+    "Determina Pres. 17-06-2026 [0.16 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_10-08-2018_nota74.pdf",
+   "sha256": "50c7cc313f743a6e8285eb0aa5dd26e51955743c35f7b2d121c68f1da7690108",
+   "etichette": [
+    "Determina DG 10-08-2018 [0.34 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_04-08-2016_nota74.pdf",
+   "sha256": "b75d8d4b4a62d60ed1c1d98c67e2b1cc89e218f34216315183949d0f022848a2",
+   "etichette": [
+    "Determina DG 04-08-2016 [0.18 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_27-04-2010_nota74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_27-04-2010_nota74.pdf",
+   "sha256": "2086644077ed9c6c125833482749aa66a99d3648147f2f9b57848c0d08ceed30",
+   "etichette": [
+    "Determina DG 27-04-2010 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_23-02-2007_nota4-13-65-74.pdf",
+   "sha256": "d8acd871d8584094f3db809e2afc4ce9fd33492025639c90057ea78f51aa9d03",
+   "etichette": [
+    "Determina 23-02-2007 [0.73 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-01-2007.pdf",
+   "tipo": "atto",
+   "file": "docs/1728068__Determina_04-01-2007.pdf",
+   "sha256": "6359dc9d12ee8efee0fb19c56b5e6638b89d19960891d9aa2f8388aedd34ec85",
+   "etichette": [
+    "Determina 04-01-2007 [2.67 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/0/Nota75_GU10012017.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/0__Nota75_GU10012017.pdf",
+   "sha256": "fd3bc1921001d72bf4b6b83ca73c5e96dbaed9b18a6a23bdc0195b914d43d4e8",
+   "etichette": [
+    "Nota75_GU10012017 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/nota-79.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728074__nota-79.pdf",
+   "sha256": "05d880a6e32965e5aa72fddd265efccdff30c7fda2739f847572b02f6447b12d",
+   "etichette": [
+    "Nota 79 [0.27 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/PT_Abaloparatide_Nota-79.pdf",
+   "tipo": "piano terapeutico",
+   "file": "docs/1728074__PT_Abaloparatide_Nota-79.pdf",
+   "sha256": "a9f9516fb49e01318bd9b4138c2b286618bb8d311fbd75c5934b8c2ddcbbab19",
+   "etichette": [
+    "Piano Terapeutico per la prescrizione di Abaloparatide [0.12 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_08-09-2025_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina-Pres_08-09-2025_nota79.pdf",
+   "sha256": "b0c05830f167ac24052eb0cddb5f4a0f60d27db6cb260be0a2756d756036dd8e",
+   "etichette": [
+    "Determina Pres. 08-09-2025 [1.52 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina-Pres_13-02-2025_nota79.pdf",
+   "sha256": "e48e7635312c36450d578c4fcfa2e08a0c8fc8e04f3c2a0fd6c6a58e5c71fddc",
+   "etichette": [
+    "Determina Pres. 13-02-2025 [0.62 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_19-01-2023_nota79.pdf",
+   "sha256": "775db31613b2be96c1f5308fa7aafdb9df553de5d08a5f144a26448d5666206b",
+   "etichette": [
+    "Determina DG 19-01-2023 [0.94 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_05-08-2022_nota79.pdf",
+   "sha256": "15874726172ef4a3823cd914d616cc27ac4a9adb24725671920320bab87e855d",
+   "etichette": [
+    "Determina DG 05-08-2022 [0.39 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_14-03-2017_nota79.pdf",
+   "sha256": "196a029e714836c5888d4b6521113e1a6f064b39037fed9e7b099393f36a5892",
+   "etichette": [
+    "Determina DG 14-03-2017 [1.94 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_14-05-2015_nota79.pdf",
+   "sha256": "08940ce1c19d877c3cde93af50bc31b4567b184f6b17667203923d0c49318cba",
+   "etichette": [
+    "Determina DG 14-05-2015 [3.85 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_07-06-2011_nota79.pdf",
+   "sha256": "0915cfc7629789a6684ffd2d1efdac133ced0b02dac8fa7cb5e1b60ec086913a",
+   "etichette": [
+    "Determina DG 07-06-2011 [1.3 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_16-07-2009_nota79.pdf",
+   "sha256": "e3b802d8bfe01d0dd95781cfe629217227a26231c5c642457156f32b68384b3c",
+   "etichette": [
+    "Determina DG 16-07-2009 [0.99 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "tipo": "atto",
+   "file": "docs/1728074__Determina_22-05-2009_nota79.pdf",
+   "sha256": "60ff0e6e71cac6e7aa3fd7166593a5ff488cab9a5b52f857da6048afbca7532c",
+   "etichette": [
+    "Determina DG 22-05-2009 [0.34 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728080/nota-83.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728080__nota-83.pdf",
+   "sha256": "73505c25b81699d114f7f7d17a8ecfdc04b4f92b95072638925c7ea34a86f8a1",
+   "etichette": [
+    "Nota 83 [0.55 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "tipo": "atto",
+   "file": "docs/1728080__Determina_19-01-2023_nota83.pdf",
+   "sha256": "8bc41783bbce1a893d80e31dcaaa5d2475975078599218115c18e2dfa0454cd0",
+   "etichette": [
+    "Determina DG 19-01-2023 [0.84 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "tipo": "atto",
+   "file": "docs/1728083__Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "sha256": "f3064c2a083b5e63c4e9ce62b14f512364bbbdee41aa5276cbf3aa09e2cada95",
+   "etichette": [
+    "Pres. 422/2026 [0.3 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/nota-85.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728086__nota-85.pdf",
+   "sha256": "c8c40e2c893de80310f997b90c39e5dfd843a2487a9bdb5c87d804deb1699320",
+   "etichette": [
+    "Nota 85 [0.14 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/nota-85_all_PT.pdf",
+   "tipo": "piano terapeutico",
+   "file": "docs/1728086__nota-85_all_PT.pdf",
+   "sha256": "2437a67d97d48e952d05d8b79385eae132915968a23ba403a578c46db074735f",
+   "etichette": [
+    "Nota 85 - Piano terapeutico [0.15 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/Determina-Pres_09-02-2026_nota85.pdf",
+   "tipo": "atto",
+   "file": "docs/1728086__Determina-Pres_09-02-2026_nota85.pdf",
+   "sha256": "f2ad1f71e1e3006ab7968bbae73b08cb71841b5b70127fcd4c9d8c30679f75ac",
+   "etichette": [
+    "Determina Presidenziale 09-02-2026 [1.37 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "tipo": "atto",
+   "file": "docs/1728086__Determina_21_03_2023_nota85.pdf",
+   "sha256": "89d1b8d3833edd21103f0a26a835f5fefda5dd142aae2ad283d8299e840884a3",
+   "etichette": [
+    "Determina DG 21-03-2023 [0.85 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "tipo": "atto",
+   "file": "docs/1728086__Determina_22-09-2009_nota85.pdf",
+   "sha256": "1b8504f85200c22ddfcda779be0980672a21f4786c68560e0f81c2aeac552f63",
+   "etichette": [
+    "Determina DG 22-09-2009 [0.47 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728086/Determina_06-03-2009_nota85.pdf",
+   "tipo": "atto",
+   "file": "docs/1728086__Determina_06-03-2009_nota85.pdf",
+   "sha256": "44d3f6de16eef2e185e56f56ce35e21a5a4a4ec7f110d36a81557a17cda45088",
+   "etichette": [
+    "Determina DG 06-03-2009 [0.45 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728089/nota-87.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728089__nota-87.pdf",
+   "sha256": "9f8f2c9c62d6c76ad0628f1aed6e3e5246076eaedc58b18e65ece861a6c8bb8e",
+   "etichette": [
+    "Nota 87 [0.12 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "tipo": "atto",
+   "file": "docs/1728089__Determina_01-03-2024.pdf",
+   "sha256": "7b19025b1be481c64bd648f7bc1ae657dd78937738b3039172c1f33b8873a826",
+   "etichette": [
+    "Determina DTS 01-03-2024 [0.24 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728089/Determina_27-09-2019_nota87.pdf",
+   "tipo": "atto",
+   "file": "docs/1728089__Determina_27-09-2019_nota87.pdf",
+   "sha256": "b16aa0ad29b56054b3cc57444d7c0ef5dede77d98d8e5acd3af24102ab3389c4",
+   "etichette": [
+    "Determina DG 27-09-2019 [1.84 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1171956/Nota-90_GU-111-del-30.04.2020%29.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1171956__Nota-90_GU-111-del-30.04.2020_.pdf",
+   "sha256": "97f831dfb7e6dbea7e65de9c79a50a34a76d1dfd4325bace54a5d3f384f2aedb",
+   "etichette": [
+    "Nota 90 - GU n. 111 del 30/04/2020 [0.35 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1171956/Determina_459-2020.pdf",
+   "tipo": "atto",
+   "file": "docs/1171956__Determina_459-2020.pdf",
+   "sha256": "a396fdd4ee4caaa85ccdfee535b7eb4ba40a4d4ccbc062c2a9aa8b5251af748b",
+   "etichette": [
+    "Determina 459 del 16 aprile 2020 [0.05 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1322-2025_rett_Det_Pres-1224-2025.pdf",
+   "tipo": "atto",
+   "file": "docs/1728104__Determina_Pres-1322-2025_rett_Det_Pres-1224-2025.pdf",
+   "sha256": "2f280866ed908cceee4189be1e7b777a70043c6c20c584304f2e24e3811c0435",
+   "etichette": [
+    "Determina Presidenziale 1322/2025 [0.16 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "tipo": "atto",
+   "file": "docs/1728104__Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "sha256": "b01c5a093a5715536327c5f651b7f50b52a494ba7f3c3295be9d2593238eb628",
+   "etichette": [
+    "Determina Presidenziale 1224/2025 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728107/Determina_DG-507-2023_abolizione_nota93.pdf",
+   "tipo": "atto",
+   "file": "docs/1728107__Determina_DG-507-2023_abolizione_nota93.pdf",
+   "sha256": "9d886b37fa47872748e296eefd23fa8c3c6e5c26ba1f6d7f3b64ee229b78f9e5",
+   "etichette": [
+    "Determina DG n. 507/2023 [0.17 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/nota-95.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728110__nota-95.pdf",
+   "sha256": "f96c1bd712b7390f3692eef1b68a6e5d8721996fc40613971e26fa3104d70e71",
+   "etichette": [
+    "Nota 95 [0.19 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_23_06_2023_nota95.pdf",
+   "sha256": "bf5256374d3ae3260a83450cbb4df659dbe6436cdbea5c99d83643e1c78aa924",
+   "etichette": [
+    "Determina DG 23/06/2023 [0.27 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_14-11-2022_nota95.pdf",
+   "sha256": "76aa016e65770ae931b1a4a3860a3be7580c5117c9e7b7cad3d84b10e9a1498f",
+   "etichette": [
+    "Determina DG 14/11/2022 [0.85 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_12-09-2022_nota95.pdf",
+   "sha256": "68c0980a398ec654b1fd9dfa3919bff63d61976dc5b256bdc8e0a0dbcbfbe950",
+   "etichette": [
+    "Determina DG 12/09/2022 [0.18 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_21-04-2021_nota95.pdf",
+   "sha256": "4e7ab9dd3b3380f4df81127ddd1c41227a0b99dca7a23b75d70e1bb939876476",
+   "etichette": [
+    "Determina DG 21/04/2021 [0.28 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_03-07-2020_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_03-07-2020_nota95.pdf",
+   "sha256": "2d8f49205de2e29dfbd8008f0359d05ad7fc38bcb8789e960d4cd633fdf1389b",
+   "etichette": [
+    "Determina DG 03/07/2020 [3.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_17-09-2018_nota95.pdf",
+   "sha256": "db5ed178654d10a632641893802160c2f6683e4c9852cba3bf0b7d7a7754ea1e",
+   "etichette": [
+    "Determina DG 17/09/2018 [0.15 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728110/Determina_25-11-2016_nota95.pdf",
+   "tipo": "atto",
+   "file": "docs/1728110__Determina_25-11-2016_nota95.pdf",
+   "sha256": "308b6d81d3b9e1a19e3042c9a7ae0a4698d1ba9e7b7f31c76b0a36349144f850",
+   "etichette": [
+    "Determina DG 25/11/2016 [0.74 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728113/nota-96.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728113__nota-96.pdf",
+   "sha256": "1c685998b16e83da40280e5f17637616f2151e9e65a816941ef2336fdf484a5e",
+   "etichette": [
+    "Nota 96 [0.67 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728113/nota-96-all-1.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728113__nota-96-all-1.pdf",
+   "sha256": "cbf1639e427739bfaa50b7719e7ce217fd366fb3aac1e96bdc9eefe839b95d0a",
+   "etichette": [
+    "Nota 96 - Allegato 1 [0.44 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "tipo": "atto",
+   "file": "docs/1728113__determina_48-10.02.2023_nota96.pdf",
+   "sha256": "dab782726b2273cbc7bf0fff0d5a35164c562a5ac5c2b97d1bb1aef7e5e471a7",
+   "etichette": [
+    "Determina 10/02/2023 [0.24 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728113/Determina_30-10-2019_nota96.pdf",
+   "tipo": "atto",
+   "file": "docs/1728113__Determina_30-10-2019_nota96.pdf",
+   "sha256": "32c632f561fdf7b4797c7aeda1a4bbf6697755bd92542606746bc139a0190be4",
+   "etichette": [
+    "Determina 30/10/2019 [0.08 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728113/Determina_22-10-2019_nota96.pdf",
+   "tipo": "atto",
+   "file": "docs/1728113__Determina_22-10-2019_nota96.pdf",
+   "sha256": "ba1dcf5505df9ee0e0f8b0e6b5364250c16b896698b776178ae8edb0f7caf2bc",
+   "etichette": [
+    "Determina 22/10/2019 [0.38 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/nota-97.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728116__nota-97.pdf",
+   "sha256": "7afb94b77297d8fbe6d6a111b84e2768a9a92b9be721f92dfbc01943d2e7226b",
+   "etichette": [
+    "Nota 97 - in vigore dal 9 luglio 2026 [0.52 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-old-con-allegati.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728116__nota-97-old-con-allegati.pdf",
+   "sha256": "b685ce36b52d95c87fb80f37cbf819cb13b7739ff2c8749472b79a53fc2e353a",
+   "etichette": [
+    "Nota 97 - in vigore fino all'8 luglio 2026 [1.94 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "tipo": "atto",
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "sha256": "2ded6e6030fa782a043e40830b7f1be5a4b494bfa2b9e3de4828871ee710f4b5",
+   "etichette": [
+    "Determina Pres. 17-06-2026 [0.16 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "tipo": "atto",
+   "file": "docs/1728116__Determina_14-10-2020_nota97.pdf",
+   "sha256": "29fd198644d2ed0f3de7d23897cff916da482d9f82a5992d9b8f4b21a7009863",
+   "etichette": [
+    "Determina 14/10/2020 [0.1 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "tipo": "atto",
+   "file": "docs/1728116__Determina_12-06-2020_nota97.pdf",
+   "sha256": "2195208e05350993cb976d40d2c1de89107a51edeb16cbae1e1a80e035d57276",
+   "etichette": [
+    "Determina 12/06/2020 [0.1 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-elenco_antitrombotici.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728116__nota-97-elenco_antitrombotici.pdf",
+   "sha256": "8db3234734a700bab05b70c6e39b8bcba8cde4529c817d2e5f152ceeb455c51d",
+   "etichette": [
+    "Allegato alla Det. 12/06/2020 - Elenco antitrombotici (aggiornamento del 19/06/2020) [0.04 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/823882/Comunicato_AIFA_601.pdf",
+   "tipo": "chiarimento o comunicazione",
+   "file": "docs/823882__Comunicato_AIFA_601.pdf",
+   "sha256": "f8f56e7b57815658afcc0d7dbaa9abd476b0635022075a174a14e4f849fb8901",
+   "etichette": [
+    "Nota 97: restano per ora i piani terapeutici, saranno presto informatizzate le nuove schede di prescrizione - 26/06/2020 >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-lettera_a_Commissione-Salute_Conferenza_Regioni_e_PA.pdf",
+   "tipo": "chiarimento o comunicazione",
+   "file": "docs/1728116__nota-97-lettera_a_Commissione-Salute_Conferenza_Regioni_e_PA.pdf",
+   "sha256": "f8f499d775df82eda6e278755b4b7d70fcf09c52624a77acd1ff170d3270892a",
+   "etichette": [
+    "Lettera alla Commissione Salute della Conferenza delle Regioni e delle PA [0.31 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728119__nota-98.pdf",
+   "sha256": "4c647a0a104f5b7d2d6587b76c8aa9931b742d0d53c8a9e386277d8f1b29e103",
+   "etichette": [
+    "Nota 98 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-all-1.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728119__nota-98-all-1.pdf",
+   "sha256": "f6374ac2d0b180fe5d85e69b15a5b7cfd133b85f97f00782a98866b2131969bd",
+   "etichette": [
+    "Nota 98 - Allegato 1 [0.59 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-all-2.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728119__nota-98-all-2.pdf",
+   "sha256": "36be4ab2182124581dbf598a42b10f96114791381761c1493135a88c796dec65",
+   "etichette": [
+    "Nota 98 - Allegato 2 [0.47 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina-Pres_15-09-2025_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina-Pres_15-09-2025_nota98.pdf",
+   "sha256": "f2afe1e982c43afe6dab611b7024d8873bcb8492dc8bc852a16d88366c05f7a7",
+   "etichette": [
+    "Determina 15/09/2025 [1.56 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_Pres_06-06-2025_nota98.pdf",
+   "sha256": "d965538f243c4f7208314e374a93f6b6a98170ed3e6250fab8c44e8ded677a99",
+   "etichette": [
+    "Determina 06/06/2025 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_Pres_30-09-2024_nota98.pdf",
+   "sha256": "da70fd26da0385685bcbf78a0c54219ef49c41c4de28e278ca0232a9448ab0e9",
+   "etichette": [
+    "Determina 30/09/2024 [0.18 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_25-01-2024_nota98.pdf",
+   "sha256": "adca9b8dd6d7be29e3cf3f7041a7dddd181dd9454ad886b10e4db4611f5ebaa2",
+   "etichette": [
+    "Determina 25/01/2024 [0.37 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_14-12-2023_nota98.pdf",
+   "sha256": "22317ba3c82d7a359961cc4f4ffd12d1586be2623f6748737bc40e69f44a9ae8",
+   "etichette": [
+    "Determina 14/12/2023 [0.17 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_29-09-2023_nota98.pdf",
+   "sha256": "1f2161b94006ee64784d99ec042e4a9b2398f2b22b695c596a2e024f20c736c1",
+   "etichette": [
+    "Determina 29/09/2023 [0.23 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/Determina_28-12-2020_nota98.pdf",
+   "tipo": "atto",
+   "file": "docs/1728119__Determina_28-12-2020_nota98.pdf",
+   "sha256": "32c4a2cbe83d7b375f6a6ab767ae61425703e741875a7381f9cf78eaf1d28fed",
+   "etichette": [
+    "Determina 28/12/2020 [2.14 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728119__nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "sha256": "82392d58fb74e4bea6065a1c4079456e701e8e30cdfe21c4d046e6c66b462929",
+   "etichette": [
+    "Principi di appropriatezza anti-VEGF-IVT [1.16 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/nota-99.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728122__nota-99.pdf",
+   "sha256": "161bdf18fe281b010bd884607067ed9f68ba47ce66ef874536bf7fb447ed98c8",
+   "etichette": [
+    "Nota 99 - in vigore dal 9 luglio 2026 [0.28 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/nota-99-old-con-allegato.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728122__nota-99-old-con-allegato.pdf",
+   "sha256": "c197b6d23419e6ed3a6dbacfc1538722e355dadb79d24c2e9f3061e67288c8a5",
+   "etichette": [
+    "Nota 99 - in vigore fino all'8 luglio 2026 [0.76 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_Pres_17-06-2026_nota99.pdf",
+   "sha256": "78b7186b1f78e852711eabcb042af777a35236ff1c9368d0b1b9eee57c707cfe",
+   "etichette": [
+    "Determina Pres. 17-06-2026 [0.17 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_DG-92-2022_nota99.pdf",
+   "sha256": "750891f890089bbc285257cdd9baac554a6bb4fca6c2afdc21a4a92f008ba1b8",
+   "etichette": [
+    "Determina DG 15/02/2022 [0.41 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_DG-31-2022_nota99.pdf",
+   "sha256": "74208bb50b5d8ae3a48d050064e02621feb75172049ef68ba1aabbe8bc3041a3",
+   "etichette": [
+    "Determina DG 28/01/2022 [0.43 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_10-01-2022_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_10-01-2022_nota99.pdf",
+   "sha256": "b60b88de9041f67b84e64b0918055523f9993254ea220d70145aae930458d72a",
+   "etichette": [
+    "Determina 10/01/2022 [0.43 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_06-09-2021_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_06-09-2021_nota99.pdf",
+   "sha256": "fdbd79ad45df372d43ba4abb0517df7af5782b683c44e0bac0a6bccc39390b1c",
+   "etichette": [
+    "Determina 06/09/2021 [0.41 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/Determina_12-08-2021_nota99.pdf",
+   "tipo": "atto",
+   "file": "docs/1728122__Determina_12-08-2021_nota99.pdf",
+   "sha256": "cd3ef7fecaccfe8dc55c738aa726bbf10b531f998eadce912aa8938c550aec23",
+   "etichette": [
+    "Determina 12/08/2021 [0.52 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728122/FAQ_Nota_99_BPCO_15.11.2022.pdf",
+   "tipo": "chiarimento o comunicazione",
+   "file": "docs/1728122__FAQ_Nota_99_BPCO_15.11.2022.pdf",
+   "sha256": "eba5df948c31806b968ab1320dc38460408675affe23ee28154034b224057855",
+   "etichette": [
+    "Domande e risposte relative all’applicazione della Nota 99 (aggiornamento del 15/11/2022) [0.04 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728125/nota-100.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/1728125__nota-100.pdf",
+   "sha256": "b3c04f284dea2a5efd6c584e433b3c4fdcb629d1ffa5ee856ca4b4d460a4f5ea",
+   "etichette": [
+    "Nota 100 [0.32 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728125/nota-100-all-1a.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728125__nota-100-all-1a.pdf",
+   "sha256": "d3c15e2e49fd5fa443b9589ec740fd3eb5bd4f0b0878d449601ef1385d771bc8",
+   "etichette": [
+    "Nota 100 - Allegato 1a - Scheda di prima prescrizione [0.45 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728125/nota-100-all-1b.pdf",
+   "tipo": "allegato",
+   "file": "docs/1728125__nota-100-all-1b.pdf",
+   "sha256": "c65344f49f97b4347310ef2401fabc309169cc5e56932808933f520298e56662",
+   "etichette": [
+    "Nota 100 - Allegato 1b - Scheda di rinnovo della prescrizione [0.45 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "tipo": "atto",
+   "file": "docs/1728125__Determina_31-07-2025_nota100.pdf",
+   "sha256": "87fd442f8c09d715f368621a4632361c731ede5995f48714d6a6211940a4f98c",
+   "etichette": [
+    "Determina Pres 31/07/2025 [0.25 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/1728125/Determina_21-01-2022_nota100.pdf",
+   "tipo": "atto",
+   "file": "docs/1728125__Determina_21-01-2022_nota100.pdf",
+   "sha256": "89af1f406b06a49b1c80ec0dcf998fb6f58d0f4bfd325cdf1df4ae1218240d9c",
+   "etichette": [
+    "Determina 21/01/2022 [0.24 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/2064209/Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "tipo": "atto",
+   "file": "docs/2064209__Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "sha256": "1c134121f72e66aa39fece384d1fa30b182499f453b1ae7c79805bc4cdeb3cea",
+   "etichette": [
+    "Pres 1520/2025 [0.26 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/3471001/nota-N01.pdf",
+   "tipo": "testo della Nota",
+   "file": "docs/3471001__nota-N01.pdf",
+   "sha256": "c34b38d67a26ed8668912599f9471f78e4a41248e4773f521afd77e18dd53b9d",
+   "etichette": [
+    "Nota N01 [0.19 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/3471001/Q%26A_NOTA_N01.pdf",
+   "tipo": "chiarimento o comunicazione",
+   "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+   "sha256": "3ea33852c9421b5914ff3b17cb911390724fb7605cdc77faf070f53bfd166007",
+   "etichette": [
+    "Q&A sull'applicazione della Nota N01 (16/06/2026) [0.22 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "https://www.aifa.gov.it/documents/20142/3471001/Social_Nota_AIFA_N01_IPP.pdf",
+   "tipo": "chiarimento o comunicazione",
+   "file": "docs/3471001__Social_Nota_AIFA_N01_IPP.pdf",
+   "sha256": "e3fe39a844ae4bc3b93fcc2d524e84f547538a96b360a20242cb0f4c1d20411f",
+   "etichette": [
+    "Novità AIFA sui protettori gastrici IPP - Social (16/06/2026) [5.83 Mb] [PDF] >"
+   ]
+  },
+  {
+   "id": "gu:2024-01-15:n11",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 11,
+   "data": "2024-01-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2024/01/15/11/sg/html",
+   "risolto": false,
+   "citazioni": 22,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2025-09-22:n220",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 220,
+   "data": "2025-09-22",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2025/09/22/220/sg/html",
+   "risolto": false,
+   "citazioni": 12,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2004-11-04:n259",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 259,
+   "data": "2004-11-04",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2004/11/04/259/sg/html",
+   "risolto": true,
+   "citazioni": 16,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Note AIFA 2004 (Revisione delle note CUF). (Suppl. Ordinario n. 162)",
+     "codice_redazionale": "04A10760"
+    }
+   ]
+  },
+  {
+   "id": "gu:2016-06-17:n140",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 140,
+   "data": "2016-06-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2016/06/17/140/sg/html",
+   "risolto": false,
+   "citazioni": 32,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2007-01-10:n7",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 7,
+   "data": "2007-01-10",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2007/01/10/7/sg/html",
+   "risolto": true,
+   "citazioni": 59,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Note AIFA 2006-2007 per l'uso appropriato dei farmaci. (Suppl. Ordinario n. 6)",
+     "codice_redazionale": "07A00095"
+    }
+   ]
+  },
+  {
+   "id": "gu:2005-11-18:n269",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 269,
+   "data": "2005-11-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2005/11/18/269/sg/html",
+   "risolto": true,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Annullamento e sostituzione della determinazione 27 ottobre 2005, recante: «Modifiche alla determinazione 29 ottobre 2004 \"Note AIFA 2004 (revisione delle Note CUF)\"». Pag. 47",
+     "codice_redazionale": "05A10837"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-12-07:n286",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 286,
+   "data": "2022-12-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/12/07/286/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della nota AIFA 13 di cui alla determina AIFA n. 191/2022 del 6 maggio 2022. (Determina n. DG/560/2022). (22A06967) Pag. 27",
+     "codice_redazionale": "22A06967"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-05-17:n114",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 114,
+   "data": "2022-05-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/05/17/114/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 13 di cui alla determina n. 457 del 16 aprile 2020. (Determina n. DG/196/2022). (22A02914) Pag. 118",
+     "codice_redazionale": "22A02914"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-05-04:n113",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 113,
+   "data": "2020-05-04",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/05/04/113/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della Nota AIFA 13 di cui alla determina AIFA n. 617/2014. (Determina n. 475/2020). (20A02374) Pag. 10",
+     "codice_redazionale": "20A02374"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-05-26:n134",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 134,
+   "data": "2020-05-26",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/05/26/134/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Rettifica della determina n. 475/2020 del 16 aprile 2020, concernente la modifica della Nota AIFA 13 di cui alla determina n. 617/2014. (Determina n. DG/598/2020). (20A02742) Pag. 42",
+     "codice_redazionale": "20A02742"
+    }
+   ]
+  },
+  {
+   "id": "gu:2007-03-14:n61",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 61,
+   "data": "2007-03-14",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2007/03/14/61/sg/html",
+   "risolto": true,
+   "citazioni": 5,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche alla determinazione 4 gennaio 2007, recante: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». Pag. 46",
+     "codice_redazionale": "07A02256"
+    }
+   ]
+  },
+  {
+   "id": "gu:2013-04-09:n83",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 83,
+   "data": "2013-04-09",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2013/04/09/83/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla Nota 13 di cui alla determina del 14 novembre 2012. (Determina n. 319/2013). (13A02963) Pag. 21",
+     "codice_redazionale": "13A02963"
+    }
+   ]
+  },
+  {
+   "id": "gu:2006-06-21:n142",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 142,
+   "data": "2006-06-21",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/06/21/142/sg/html",
+   "risolto": false,
+   "citazioni": 17,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2011-07-15:n163",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 163,
+   "data": "2011-07-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2011/07/15/163/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche alla Nota AIFA 13 di cui alla Determinazione del 23 febbraio 2007. (Determinazione n. STDG/989.P) (11A09263) Pag. 96",
+     "codice_redazionale": "11A09263"
+    }
+   ]
+  },
+  {
+   "id": "gu:2012-11-27:n277",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 277,
+   "data": "2012-11-27",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2012/11/27/277/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla Nota 13 di cui alla determina n. 163 del 15 luglio 2011. (Determina n. STDG 2049.P) (12A12365) Pag. 83",
+     "codice_redazionale": "12A12365"
+    }
+   ]
+  },
+  {
+   "id": "gu:2010-11-18:n270",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 270,
+   "data": "2010-11-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2010/11/18/270/sg/html",
+   "risolto": true,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla nota AIFA 36 di cui alla determinazione del 4 gennaio 2007. (10A13524) Pag. 52",
+     "codice_redazionale": "10A13524"
+    },
+    {
+     "titolo": "Modifica alla nota AIFA 39 di cui alla determinazione del 26 novembre 2009. (10A13525) Pag. 54",
+     "codice_redazionale": "10A13525"
+    },
+    {
+     "titolo": "Aggiornamento del piano terapeutico AIFA per prescrizione servizio sanitario nazionale di eritropoietine (ex nota 12) di cui alla determinazione 18 marzo 2009. (10A13526) Pag. 59",
+     "codice_redazionale": "10A13526"
+    },
+    {
+     "titolo": "Aggiornamento del «Piano terapeutico Aifa per prescrizione di fattori di crescita granulocitari (ex Nota 30 e 30 bis)». (10A13527) Pag. 62",
+     "codice_redazionale": "10A13527"
+    }
+   ]
+  },
+  {
+   "id": "gu:1993-12-31:n306",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 306,
+   "data": "1993-12-31",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/1993/12/31/306/sg/html",
+   "risolto": false,
+   "citazioni": 18,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2023-03-28:n74",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 74,
+   "data": "2023-03-28",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2023/03/28/74/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 39 di cui alla determina n. 390/2021 del 6 aprile 2021. (Determina n. DG/104/2023). (23A01960) Pag. 22",
+     "codice_redazionale": "23A01960"
+    }
+   ]
+  },
+  {
+   "id": "gu:2021-04-27:n100",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 100,
+   "data": "2021-04-27",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2021/04/27/100/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Rettifica dell'allegato alla determina n. 390/2021 del 6 aprile 2021, concernente la modifica della Nota AIFA 39 di cui alla determina AIFA n. 458/2020. (Determina n. DG/430/2021). (21A02402) Pag. 25",
+     "codice_redazionale": "21A02402"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-05-08:n117",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 117,
+   "data": "2020-05-08",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/05/08/117/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della Nota AIFA 39 di cui alla determina AIFA n. 617/2014. (Determina n. 458/2020). (20A02428) Pag. 22",
+     "codice_redazionale": "20A02428"
+    }
+   ]
+  },
+  {
+   "id": "gu:2014-07-05:n154",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 154,
+   "data": "2014-07-05",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2014/07/05/154/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla Nota 39 di cui alla determina del 29 luglio 2010. (Determina n. 616/2014). (14A05064) Pag. 10",
+     "codice_redazionale": "14A05064"
+    }
+   ]
+  },
+  {
+   "id": "gu:2006-07-07:n156",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 156,
+   "data": "2006-07-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/07/07/156/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2009-10-31:n254",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 254,
+   "data": "2009-10-31",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/10/31/254/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2009-12-09:n286",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 286,
+   "data": "2009-12-09",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/12/09/286/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modificazione al «Piano terapeutico AIFA per prescrizione SSN di \"Lamivudina\" (ex nota 32-bis)», di cui all'allegato 1 della determinazione pubblicata nella Gazzetta Ufficiale n. 45 del 22 febbraio 2008 - serie generale. (09A14539) (Suppl. Ordinario n. 229)",
+     "codice_redazionale": "09A14539"
+    },
+    {
+     "titolo": "Modifiche, con riferimento alla nota AIFA 83, alla determinazione AIFA del 4 gennaio 2007 «Note AIFA 2006-2007 per l'uso appropriato dei farmaci» pubblicata nel supplemento ordinario alla Gazzetta Ufficiale n. 7 del 10 gennaio 2007 - serie generale. (09A14540) (Suppl. Ordinario n. 229)",
+     "codice_redazionale": "09A14540"
+    },
+    {
+     "titolo": "Modifica alla nota AIFA 39 cui alla determinazione del 22 settembre 2009. (09A14541) (Suppl. Ordinario n. 229)",
+     "codice_redazionale": "09A14541"
+    },
+    {
+     "titolo": "Modifica alla nota AIFA 4 di cui alla determinazione del 17 luglio 2008 pubblicata nella Gazzetta Ufficiale n. 182 del 5 agosto 2008. (09A14542) (Suppl. Ordinario n. 229)",
+     "codice_redazionale": "09A14542"
+    }
+   ]
+  },
+  {
+   "id": "gu:2008-08-05:n182",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 182,
+   "data": "2008-08-05",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2008/08/05/182/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». Pag. 25",
+     "codice_redazionale": "08A05504"
+    }
+   ]
+  },
+  {
+   "id": "gu:2009-10-13:n238",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 238,
+   "data": "2009-10-13",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/10/13/238/sg/html",
+   "risolto": true,
+   "citazioni": 4,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica, con riferimento alla Nota AIFA 39, alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (09A11814) Pag. 22",
+     "codice_redazionale": "09A11814"
+    },
+    {
+     "titolo": "Modifica alla Nota AIFA 55, di cui alla determinazione 4 gennaio 2007: «Note Aifa 2006-2007 per l'uso appropriato dei farmaci». (09A11815) Pag. 27",
+     "codice_redazionale": "09A11815"
+    },
+    {
+     "titolo": "Modifiche alla Nota AIFA 85, di cui alla determinazione del 6 marzo 2009. (09A11816) Pag. 29",
+     "codice_redazionale": "09A11816"
+    },
+    {
+     "titolo": "Modifiche, con riferimento alla Nota AIFA 42, alla determinazione del 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (09A11817) Pag. 34",
+     "codice_redazionale": "09A11817"
+    },
+    {
+     "titolo": "Modifica alla Nota AIFA 1, di cui alla determinazione dell'11 febbraio 2008. (09A11818) Pag. 36",
+     "codice_redazionale": "09A11818"
+    },
+    {
+     "titolo": "Abolizione della Nota 3 «Farmaci per la terapia del dolore», di cui alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (09A11819) Pag. 40",
+     "codice_redazionale": "09A11819"
+    }
+   ]
+  },
+  {
+   "id": "gu:2025-05-15:n111",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 111,
+   "data": "2025-05-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2025/05/15/111/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2024-11-07:n261",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 261,
+   "data": "2024-11-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2024/11/07/261/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 51 di cui alla determina n. DG/236/2023 del 23 maggio 2023. (Determina n. 620/2024). (24A05794) Pag. 32",
+     "codice_redazionale": "24A05794"
+    }
+   ]
+  },
+  {
+   "id": "gu:2023-05-31:n126",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 126,
+   "data": "2023-05-31",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2023/05/31/126/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 51 di cui alla determina n. 1475/2021 del 3 dicembre 2021. (Determina n. DG/236/2023). (23A03153) Pag. 41",
+     "codice_redazionale": "23A03153"
+    }
+   ]
+  },
+  {
+   "id": "gu:2021-12-18:n300",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 300,
+   "data": "2021-12-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2021/12/18/300/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 51 di cui alla determina AIFA n. 1448/2016 del 26 ottobre 2016. (Determina n. DG/1475/2021). (21A07356) Pag. 9",
+     "codice_redazionale": "21A07356"
+    }
+   ]
+  },
+  {
+   "id": "gu:2018-03-08:n56",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 56,
+   "data": "2018-03-08",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2018/03/08/56/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota 65 di cui alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci» e contestuale modifica, per le specialita' medicinali inserite in Nota, delle condizioni e modalita' di impiego di cui all'allegato 2 e successive modifiche, alla determinaz",
+     "codice_redazionale": "18A01668"
+    }
+   ]
+  },
+  {
+   "id": "gu:2001-01-10:n7",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 7,
+   "data": "2001-01-10",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2001/01/10/7/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2016-03-18:n65",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 65,
+   "data": "2016-03-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2016/03/18/65/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica alla nota 65 di cui alla determinazione dell'8 novembre 2011. (Determina n. 314/2016). (16A02148) Pag. 73",
+     "codice_redazionale": "16A02148"
+    }
+   ]
+  },
+  {
+   "id": "gu:2001-08-03:n179",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 179,
+   "data": "2001-08-03",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2001/08/03/179/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2012-08-21:n194",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 194,
+   "data": "2012-08-21",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2012/08/21/194/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento alla nota Aifa 2006-2007 per l'uso appropriato dei farmaci. (12A09098) Pag. 18",
+     "codice_redazionale": "12A09098"
+    }
+   ]
+  },
+  {
+   "id": "gu:2007-11-30:n279",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 279,
+   "data": "2007-11-30",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2007/11/30/279/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2009-03-31:n75",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 75,
+   "data": "2009-03-31",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/03/31/75/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento del piano terapeutico AIFA (template) che sostituisce la ex nota AIFA 12, di cui alla determinazione 11 febbraio 2008: «Approvazione dei piani terapeutici AIFA (template) relativi alle ex note AIFA 12, 32, 32-bis». Pag. 40",
+     "codice_redazionale": "09A03170"
+    },
+    {
+     "titolo": "Modifiche, con riferimento alla Nota AIFA 65, alla determinazione 17 luglio 2008: «Modifica alla determinazione 4 gennaio 2007: “Note AIFA 2006-2007 per l'uso appropriato dei farmaci”». Pag. 44",
+     "codice_redazionale": "09A03167"
+    }
+   ]
+  },
+  {
+   "id": "gu:2012-08-24:n194",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 194,
+   "data": "2012-08-24",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2012/08/24/194/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2006-01-10:n7",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 7,
+   "data": "2006-01-10",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/01/10/7/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2005-08-01:n177",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 177,
+   "data": "2005-08-01",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2005/08/01/177/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2006-11-23:n273",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 273,
+   "data": "2006-11-23",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/11/23/273/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2006-12-15:n291",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 291,
+   "data": "2006-12-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/12/15/291/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2006-12-23:n298",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 298,
+   "data": "2006-12-23",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2006/12/23/298/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2018-08-28:n199",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 199,
+   "data": "2018-08-28",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2018/08/28/199/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota 74 di cui alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (Determina n. 1334/2018). (18A05648) Pag. 16",
+     "codice_redazionale": "18A05648"
+    }
+   ]
+  },
+  {
+   "id": "gu:2024-12-27:n302",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 302,
+   "data": "2024-12-27",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2024/12/27/302/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2016-08-29:n201",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 201,
+   "data": "2016-08-29",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2016/08/29/201/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Sostituzione del testo della Nota 74 di cui alla Determinazione del 27 aprile 2010. (Determina n. 1073/2016). (16A06376) Pag. 24",
+     "codice_redazionale": "16A06376"
+    }
+   ]
+  },
+  {
+   "id": "gu:2010-04-27:n113",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 113,
+   "data": "2010-04-27",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2010/04/27/113/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2023-02-07:n31",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 31,
+   "data": "2023-02-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2023/02/07/31/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA n. 13 di cui alla determina n. DG 560 del 1° dicembre 2022. (Determina n. DG/26/2023). (23A00572) Pag. 42",
+     "codice_redazionale": "23A00572"
+    },
+    {
+     "titolo": "Aggiornamento della Nota AIFA 79 di cui alla determina n. 363/2022 del 5 agosto 2022. (Determina n. DG/28/2023). (23A00574) Pag. 59",
+     "codice_redazionale": "23A00574"
+    },
+    {
+     "titolo": "Aggiornamento della Nota AIFA 83 di cui alla determina del 26 novembre 2009. (Determina n. DG/29/2023). (23A00575) Pag. 68",
+     "codice_redazionale": "23A00575"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-08-29:n201",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 201,
+   "data": "2022-08-29",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/08/29/201/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 79 di cui alla determina n. 446/2017 del 14 marzo 2017. (Determina n. DG/363/2022). (22A04796) Pag. 25",
+     "codice_redazionale": "22A04796"
+    }
+   ]
+  },
+  {
+   "id": "gu:2017-03-30:n75",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 75,
+   "data": "2017-03-30",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2017/03/30/75/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota 79 di cui alla determina 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (Determina n. 446/2017). (17A02253) Pag. 32",
+     "codice_redazionale": "17A02253"
+    }
+   ]
+  },
+  {
+   "id": "gu:2009-07-01:n150",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 150,
+   "data": "2009-07-01",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/07/01/150/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche, con riferimento alla nota AIFA 79, alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (09A07503) Pag. 49",
+     "codice_redazionale": "09A07503"
+    }
+   ]
+  },
+  {
+   "id": "gu:2015-05-20:n115",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 115,
+   "data": "2015-05-20",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2015/05/20/115/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche alla nota 79 di cui alla determinazione del 7 giugno 2011. (Determina n. 589/2015). (15A03762) Pag. 54",
+     "codice_redazionale": "15A03762"
+    }
+   ]
+  },
+  {
+   "id": "gu:2011-06-15:n137",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 137,
+   "data": "2011-06-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2011/06/15/137/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche alla Nota AIFA 79 di cui alla Determinazione dell'Agenzia Italiana del Farmaco del 16 luglio 2009. (Determinazione STDG/854). (11A07973) Pag. 49",
+     "codice_redazionale": "11A07973"
+    }
+   ]
+  },
+  {
+   "id": "gu:2009-08-05:n180",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 180,
+   "data": "2009-08-05",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/08/05/180/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche alla Nota AIFA 79 di cui alla determinazione dell'Agenzia Italiana del Farmaco del 22 maggio 2009. (09A09390) Pag. 37",
+     "codice_redazionale": "09A09390"
+    },
+    {
+     "titolo": "Abolizione della Nota 5 «Enzimi pancreatici: pancrelipasi» di cui alla determinazione 4 gennaio 2007. (09A09388) Pag. 42",
+     "codice_redazionale": "09A09388"
+    },
+    {
+     "titolo": "Abolizione della Nota 57 «Antiemetici (antagonisti dei recettori serotoninergici)», di cui alla determinazione 4 gennaio 2007. (09A09389) Pag. 42",
+     "codice_redazionale": "09A09389"
+    }
+   ]
+  },
+  {
+   "id": "gu:2009-06-20:n141",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 141,
+   "data": "2009-06-20",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/06/20/141/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifiche, relativamente all'inserimento della nota 90, alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». Pag. 12",
+     "codice_redazionale": "09A06916"
+    }
+   ]
+  },
+  {
+   "id": "gu:2009-03-19:n65",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 65,
+   "data": "2009-03-19",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2009/03/19/65/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della nota 85, di cui alla determinazione 4 gennaio 2007: «Note Aifa 2006-2007 per l'uso appropriato dei farmaci». Pag. 78",
+     "codice_redazionale": "09A02683"
+    }
+   ]
+  },
+  {
+   "id": "gu:2019-10-10:n238",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 238,
+   "data": "2019-10-10",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2019/10/10/238/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della Nota AIFA 13 di cui alla determina AIFA n. 617/2014. (Determina n. DG/1432/2019). (19A06232) Pag. 10",
+     "codice_redazionale": "19A06232"
+    },
+    {
+     "titolo": "Modifica della Nota AIFA 87, di cui alla determinazione AIFA del 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (Determina n. DG/1433/2019). (19A06230) Pag. 19",
+     "codice_redazionale": "19A06230"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-11-25:n276",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 276,
+   "data": "2022-11-25",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/11/25/276/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 95 di cui alla determina AIFA n. DG/384/2022 del 12 settembre 2022. (Determina n. DG/528/2022). (22A06667) Pag. 41",
+     "codice_redazionale": "22A06667"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-09-22:n222",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 222,
+   "data": "2022-09-22",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/09/22/222/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 95 di cui alla determina AIFA n. DG/439/2021 del 21 aprile 2022. (Determina n. DG/384/2022). (22A05331) Pag. 63",
+     "codice_redazionale": "22A05331"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-04-24:n98",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 98,
+   "data": "2022-04-24",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/04/24/98/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2021-04-17:n92",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 92,
+   "data": "2021-04-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2021/04/17/92/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2020-07-15:n177",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 177,
+   "data": "2020-07-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/07/15/177/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della nota Aifa 95 di cui alla determina Aifa n. 1435/2018. (Determina n. DG 699/2020). (20A03638) Pag. 47",
+     "codice_redazionale": "20A03638"
+    }
+   ]
+  },
+  {
+   "id": "gu:2018-09-25:n223",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 223,
+   "data": "2018-09-25",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2018/09/25/223/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota 95 di cui alla determinazione 4 gennaio 2007: «Note AIFA 2006-2007 per l'uso appropriato dei farmaci». (Determina n. 1435/2018). (18A06184) Pag. 24",
+     "codice_redazionale": "18A06184"
+    }
+   ]
+  },
+  {
+   "id": "gu:2016-12-01:n281",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 281,
+   "data": "2016-12-01",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2016/12/01/281/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Istituzione della nota Aifa n. 95. (Determina n. 1466/2016). (16A08334) Pag. 16",
+     "codice_redazionale": "16A08334"
+    }
+   ]
+  },
+  {
+   "id": "gu:2019-11-04:n258",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 258,
+   "data": "2019-11-04",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2019/11/04/258/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Integrazione della determina n. 1533 del 22 ottobre 2019, riferita alla istituzione della Nota AIFA 96 relativa alla prescrizione, a carico del SSN, dei farmaci indicati per la prevenzione ed il trattamento della carenza di vitamina D nell'adulto (>18 anni). (Determina n. 1630/2019). (19A06860) Pag.",
+     "codice_redazionale": "19A06860"
+    }
+   ]
+  },
+  {
+   "id": "gu:2019-10-26:n252",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 252,
+   "data": "2019-10-26",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2019/10/26/252/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Istituzione della Nota AIFA 96 relativa alla prescrizione, a carico del SSN, dei farmaci indicati per la prevenzione ed il trattamento della carenza di vitamina D nell'adulto (>18 anni). (Determina n. 1533/ 2019). (19A06668) Pag. 108",
+     "codice_redazionale": "19A06668"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-06-17:n152",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 152,
+   "data": "2020-06-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/06/17/152/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Adozione della Nota 97 relativa alla prescrivibilita' dei nuovi anticoagulanti orali ai pazienti con fibrillazione atriale non valvolare (FANV). (Determina n. DG 653/2020). (20A03228) Pag. 64",
+     "codice_redazionale": "20A03228"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-05-17:n126",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 126,
+   "data": "2020-05-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/05/17/126/sg/html",
+   "risolto": false,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2020-10-07:n248",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 248,
+   "data": "2020-10-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/10/07/248/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2020-10-15:n255",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 255,
+   "data": "2020-10-15",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/10/15/255/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Adozione definitiva della Nota 97 relativa alla prescrivibilita' dei nuovi anticoagulanti orali ai pazienti con fibrillazione atriale non valvolare (FANV). (Determina n. DG/1034/2020). (20A05639) Pag. 6",
+     "codice_redazionale": "20A05639"
+    }
+   ]
+  },
+  {
+   "id": "gu:2015-02-16:n38",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 38,
+   "data": "2015-02-16",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2015/02/16/38/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2018-04-17:n89",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 89,
+   "data": "2018-04-17",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2018/04/17/89/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2017-05-18:n114",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 114,
+   "data": "2017-05-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2017/05/18/114/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2014-06-27:n147",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 147,
+   "data": "2014-06-27",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2014/06/27/147/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2020-06-18:n153",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 153,
+   "data": "2020-06-18",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/06/18/153/sg/html",
+   "risolto": false,
+   "citazioni": 3,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2024-10-08:n236",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 236,
+   "data": "2024-10-08",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2024/10/08/236/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 98 di cui alla determina n. 20/2024 del 25 gennaio 2024. (Determina n. 505/2024). (24A05248) Pag. 29",
+     "codice_redazionale": "24A05248"
+    }
+   ]
+  },
+  {
+   "id": "gu:2024-02-02:n27",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 27,
+   "data": "2024-02-02",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2024/02/02/27/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 98, di cui alla determina AIFA n. DG 500/2023 del 14 dicembre 2023. (Determina n. DG/20/2024). (24A00559) Pag. 32",
+     "codice_redazionale": "24A00559"
+    }
+   ]
+  },
+  {
+   "id": "gu:2023-12-21:n297",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 297,
+   "data": "2023-12-21",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2023/12/21/297/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA n. 98, di cui alla determina AIFA n. DG/382/2023 del 29 settembre 2023. (Determina n. DG/500/2023). (23A06942) Pag. 56",
+     "codice_redazionale": "23A06942"
+    }
+   ]
+  },
+  {
+   "id": "gu:2023-10-07:n235",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 235,
+   "data": "2023-10-07",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2023/10/07/235/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 98 di cui alla determina n. 1379/2020 del 28 dicembre 2020, concernente l'istituzione della Nota AIFA 98 relativa alla prescrizione e alla somministrazione intravitreale di anti-VEGF nella nAMD e DME. (Determina n. DG/382/2023). (23A05529) Pag. 59",
+     "codice_redazionale": "23A05529"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-12-31:n323",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 323,
+   "data": "2020-12-31",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/12/31/323/sg/html",
+   "risolto": true,
+   "citazioni": 2,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Istituzione della Nota AIFA 98 relativa alla prescrizione e alla somministrazione intravitreale di anti-VEGF nella AMD e DME. (Determina n. DG/1379/2020). (20A07338) Pag. 89",
+     "codice_redazionale": "20A07338"
+    }
+   ]
+  },
+  {
+   "id": "gu:2014-06-04:n24",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 24,
+   "data": "2014-06-04",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2014/06/04/24/sg/html",
+   "risolto": false,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": []
+  },
+  {
+   "id": "gu:2022-02-25:n47",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 47,
+   "data": "2022-02-25",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/02/25/47/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 99 di cui alla determina AIFA n. 31/2022 del 28 gennaio 2022. (Determina n. DG/92/2022). (22A01266) Pag. 23",
+     "codice_redazionale": "22A01266"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-02-05:n30",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 30,
+   "data": "2022-02-05",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/02/05/30/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 99 di cui alla determina n. DG/2/2022 del 10 gennaio 2022. (Determina n. DG/31/2022). (22A00744) Pag. 20",
+     "codice_redazionale": "22A00744"
+    }
+   ]
+  },
+  {
+   "id": "gu:2022-01-12:n8",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 8,
+   "data": "2022-01-12",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2022/01/12/8/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della nota AIFA 99 di cui alla determina AIFA n. 1025/2021 del 6 settembre 2021. (Determina n. DG 02/2022). (22A00191) Pag. 14",
+     "codice_redazionale": "22A00191"
+    }
+   ]
+  },
+  {
+   "id": "gu:2021-09-11:n218",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 218,
+   "data": "2021-09-11",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2021/09/11/218/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 99 di cui alla determina AIFA n. 965/2021 del 12 agosto 2021, relativa alla prescrizione, a carico del Servizio sanitario nazionale, della terapia inalatoria di mantenimento con LABA, LAMA, ICS e relative associazioni precostituite (LABA/ICS, LABA/LAMA, LABA/LAMA/ICS) n",
+     "codice_redazionale": "21A05378"
+    }
+   ]
+  },
+  {
+   "id": "gu:2020-04-30:n111",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 111,
+   "data": "2020-04-30",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2020/04/30/111/sg/html",
+   "risolto": true,
+   "citazioni": 1,
+   "indice_scaricato": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Modifica della Nota AIFA 90 di cui alla determina AIFA n. 493/2017. (Determina n. 459/2020). (20A02372) Pag. 83",
+     "codice_redazionale": "20A02372"
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "da": "pagina:nota-01",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-48",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-n01",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "pagina:nota-01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "pagina:nota-48",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf",
+   "a": "pagina:nota-n01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-02",
+   "a": "https://www.aifa.gov.it/documents/20142/1728013/Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728013/Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728013/Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728013/Determina_Pres-1033-2025_abolizione_nota2.pdf",
+   "a": "pagina:nota-02",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-04",
+   "a": "https://www.aifa.gov.it/documents/20142/1728016/Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728016/Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728016/Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728016/Determina_Pres-1011-2025_abolizione_nota4.pdf",
+   "a": "pagina:nota-04",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-08",
+   "a": "https://www.aifa.gov.it/documents/20142/1728020/Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728020/Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728020/Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728020/Determina_Pres-1519-2025_abolizione_nota8.pdf",
+   "a": "pagina:nota-08",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-11",
+   "a": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "gu:2005-11-18:n269",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728023/Determina-Pres_01-04-2026_abrogazione_11.pdf",
+   "a": "pagina:nota-11",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1728026/nota-13.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/nota-13.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "a": "gu:2022-12-07:n286",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "a": "pagina:nota-01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_19_01_2013_nota13.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "a": "gu:2022-05-17:n114",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "a": "gu:2022-12-07:n286",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_22_12_2022_Rettifica_det_01-12-2022_nota13.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "a": "gu:2022-05-17:n114",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "a": "pagina:nota-01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_560-2022_nota-13_01.12.2022.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "a": "gu:2020-05-04:n113",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728026/Determina_DG_196-2022_nota-13_10.05.2022.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1157936/determina_598-2020_rettifica_nota13.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/determina_598-2020_rettifica_nota13.pdf",
+   "a": "gu:2020-05-26:n134",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/determina_598-2020_rettifica_nota13.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2007-03-14:n61",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2013-04-09:n83",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2020-05-04:n113",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2011-07-15:n163",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "gu:2012-11-27:n277",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1157936/Determina_475-2020_nota-13_07.05.2020.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-31",
+   "a": "https://www.aifa.gov.it/documents/20142/1728035/nota-31.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-31",
+   "a": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728035/Determina_Pres_20-10-2026_nota31.pdf",
+   "a": "pagina:nota-31",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-36",
+   "a": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "a": "gu:2010-11-18:n270",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/632048/Revisione_Nota_36-GU_18.11.2010.pdf",
+   "a": "pagina:nota-36",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/nota-39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/nota-39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/nota-39-old.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/nota-39-old.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_06-07-2026_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_06-07-2026_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "gu:2023-03-28:n74",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_Pres_17-06-2026_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "a": "gu:2021-04-27:n100",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_21_03_2023_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2021_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2021_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_06-04-2021_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_06-04-2021_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "a": "gu:2007-03-14:n61",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "a": "gu:2020-05-08:n117",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_16-04-2020_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2014-07-05:n154",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2006-07-07:n156",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2009-10-31:n254",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:2010-11-18:n270",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_19-06-2014_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "a": "gu:2010-11-18:n270",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "a": "gu:2009-12-09:n286",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_29-07-2010_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-83",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "gu:2008-08-05:n182",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "gu:2009-10-13:n238",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "pagina:nota-04",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_26-11-2009_nota39-83.pdf",
+   "a": "pagina:nota-83",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "a": "gu:2009-10-13:n238",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728041/Determina_22-09-2009_nota39.pdf",
+   "a": "pagina:nota-39",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-83",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-87",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_04-01-2007.pdf",
+   "a": "pagina:nota-75",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-41",
+   "a": "https://www.aifa.gov.it/documents/20142/1728044/Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728044/Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728044/Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728044/Determina_Pres-1012-2025_abolizione_nota41.pdf",
+   "a": "pagina:nota-41",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/nota-51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2025-05-15:n111",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "gu:2005-11-18:n269",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-05-2026_nota51.pdf",
+   "a": "pagina:nota-51",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "a": "gu:2024-11-07:n261",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_15-05-2025_nota51.pdf",
+   "a": "pagina:nota-51",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "a": "gu:2023-05-31:n126",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_Pres_22-10-2024_nota51.pdf",
+   "a": "pagina:nota-51",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "a": "gu:2021-12-18:n300",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_23-05-2023_nota51.pdf",
+   "a": "pagina:nota-51",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_03-12-2021_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_03-12-2021_nota51.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_03-12-2021_nota51.pdf",
+   "a": "gu:2021-12-18:n300",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728053/Determina_03-12-2021_nota51.pdf",
+   "a": "pagina:nota-51",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://www.aifa.gov.it/documents/20142/1728053/Determina_16-10-2016_nota51.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/nota-65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "a": "gu:2018-03-08:n56",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_15-09-2022_nota65.pdf",
+   "a": "pagina:nota-65",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2001-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2018-03-08:n56",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2016-03-18:n65",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2001-08-03:n179",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2012-08-21:n194",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_02-03-2018_nota65.pdf",
+   "a": "pagina:nota-65",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "a": "gu:2012-08-21:n194",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "a": "gu:2007-11-30:n279",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_26-02-2016_nota65.pdf",
+   "a": "pagina:nota-65",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2009-03-31:n75",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2006-07-07:n156",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2012-08-24:n194",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2009-10-31:n254",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_07-08-2012_nota65.pdf",
+   "a": "pagina:nota-65",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_18-03-2009_nota65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "gu:2008-08-05:n182",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "pagina:nota-04",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_17-07-2008_nota4-65.pdf",
+   "a": "pagina:nota-65",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2007-03-14:n61",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2005-08-01:n177",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-11-23:n273",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-12-15:n291",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-12-23:n298",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-04",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728062/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-74",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-66",
+   "a": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "a": "gu:2009-10-31:n254",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/241076/determinazione_nota_66.pdf",
+   "a": "pagina:nota-66",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-66",
+   "a": "https://www.aifa.gov.it/documents/20142/241076/Modifica_alla_Nota_66-G.U._n._246_del_22.10.2018.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/nota-74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/nota-74-old.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2018-08-28:n199",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "gu:2024-12-27:n302",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_Pres_17-06-2026_nota74.pdf",
+   "a": "pagina:nota-74",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "gu:2018-08-28:n199",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "gu:2016-08-29:n201",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_10-08-2018_nota74.pdf",
+   "a": "pagina:nota-74",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "a": "gu:2010-04-27:n113",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "a": "gu:2007-11-30:n279",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-08-2016_nota74.pdf",
+   "a": "pagina:nota-74",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_27-04-2010_nota74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2007-03-14:n61",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2005-08-01:n177",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-11-23:n273",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-12-15:n291",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:2006-12-23:n298",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-04",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-13",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_23-02-2007_nota4-13-65-74.pdf",
+   "a": "pagina:nota-74",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-01-2007.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728068/Determina_04-01-2007.pdf",
+   "a": "pagina:nota-75",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-75",
+   "a": "https://www.aifa.gov.it/documents/20142/0/Nota75_GU10012017.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/0/Nota75_GU10012017.pdf",
+   "a": "pagina:nota-75",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/nota-79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/nota-79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/PT_Abaloparatide_Nota-79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/PT_Abaloparatide_Nota-79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_08-09-2025_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "a": "gu:2023-02-07:n31",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina-Pres_13-02-2025_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "a": "gu:2022-08-29:n201",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_19-01-2023_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "a": "gu:2017-03-30:n75",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_05-08-2022_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "a": "gu:2009-07-01:n150",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "a": "gu:2001-08-03:n179",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-03-2017_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2007-03-14:n61",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2015-05-20:n115",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2011-06-15:n137",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2009-08-05:n180",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_14-05-2015_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "a": "gu:2011-06-15:n137",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_07-06-2011_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "a": "gu:2009-06-20:n141",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "a": "gu:2009-07-01:n150",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_16-07-2009_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728074/Determina_22-05-2009_nota79.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-83",
+   "a": "https://www.aifa.gov.it/documents/20142/1728080/nota-83.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-83",
+   "a": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "a": "gu:2009-12-09:n286",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728080/Determina_19-01-2023_nota83.pdf",
+   "a": "pagina:nota-83",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-84",
+   "a": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "gu:2005-11-18:n269",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728083/Determina-Pres_01-04-2026_abrogazione_84.pdf",
+   "a": "pagina:nota-84",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/nota-85.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/nota-85.pdf",
+   "a": "pagina:nota-85",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/nota-85_all_PT.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/Determina-Pres_09-02-2026_nota85.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "a": "gu:2009-10-13:n238",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_21_03_2023_nota85.pdf",
+   "a": "pagina:nota-85",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "gu:2009-03-19:n65",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "gu:2009-10-13:n238",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728086/Determina_22-09-2009_nota85.pdf",
+   "a": "pagina:nota-85",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://www.aifa.gov.it/documents/20142/1728086/Determina_06-03-2009_nota85.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-87",
+   "a": "https://www.aifa.gov.it/documents/20142/1728089/nota-87.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/nota-87.pdf",
+   "a": "pagina:nota-87",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-87",
+   "a": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "a": "gu:2019-10-10:n238",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728089/Determina_01-03-2024.pdf",
+   "a": "pagina:nota-87",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-87",
+   "a": "https://www.aifa.gov.it/documents/20142/1728089/Determina_27-09-2019_nota87.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-90",
+   "a": "https://www.aifa.gov.it/documents/20142/1171956/Nota-90_GU-111-del-30.04.2020%29.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-90",
+   "a": "https://www.aifa.gov.it/documents/20142/1171956/Determina_459-2020.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1171956/Determina_459-2020.pdf",
+   "a": "pagina:nota-90",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-92",
+   "a": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1322-2025_rett_Det_Pres-1224-2025.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1322-2025_rett_Det_Pres-1224-2025.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1322-2025_rett_Det_Pres-1224-2025.pdf",
+   "a": "pagina:nota-92",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-92",
+   "a": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728104/Determina_Pres-1224-2025_abolizione_nota92.pdf",
+   "a": "pagina:nota-92",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-93",
+   "a": "https://www.aifa.gov.it/documents/20142/1728107/Determina_DG-507-2023_abolizione_nota93.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728107/Determina_DG-507-2023_abolizione_nota93.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728107/Determina_DG-507-2023_abolizione_nota93.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728107/Determina_DG-507-2023_abolizione_nota93.pdf",
+   "a": "pagina:nota-93",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/nota-95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "a": "gu:2022-11-25:n276",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_23_06_2023_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "a": "gu:2022-09-22:n222",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_14-11-2022_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "a": "gu:2022-04-24:n98",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_12-09-2022_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "a": "gu:2021-04-17:n92",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "a": "gu:2020-07-15:n177",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_21-04-2021_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_03-07-2020_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "gu:2006-06-21:n142",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "gu:2018-09-25:n223",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "gu:2016-12-01:n281",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "gu:1993-12-31:n306",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_17-09-2018_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://www.aifa.gov.it/documents/20142/1728110/Determina_25-11-2016_nota95.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728110/Determina_25-11-2016_nota95.pdf",
+   "a": "pagina:nota-95",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://www.aifa.gov.it/documents/20142/1728113/nota-96.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/nota-96.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://www.aifa.gov.it/documents/20142/1728113/nota-96-all-1.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "a": "gu:2019-11-04:n258",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/determina_48-10.02.2023_nota96.pdf",
+   "a": "pagina:nota-96",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://www.aifa.gov.it/documents/20142/1728113/Determina_30-10-2019_nota96.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_30-10-2019_nota96.pdf",
+   "a": "gu:2019-10-26:n252",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_30-10-2019_nota96.pdf",
+   "a": "gu:2019-11-04:n258",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_30-10-2019_nota96.pdf",
+   "a": "pagina:nota-96",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://www.aifa.gov.it/documents/20142/1728113/Determina_22-10-2019_nota96.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_22-10-2019_nota96.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_22-10-2019_nota96.pdf",
+   "a": "pagina:nota-79",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728113/Determina_22-10-2019_nota96.pdf",
+   "a": "pagina:nota-96",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/nota-97.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-old-con-allegati.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-old-con-allegati.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "gu:2020-06-17:n152",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "a": "gu:2020-05-17:n126",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "a": "gu:2020-10-07:n248",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "a": "gu:2020-10-15:n255",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_14-10-2020_nota97.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "a": "gu:2020-05-17:n126",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "a": "gu:2020-06-17:n152",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/Determina_12-06-2020_nota97.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-elenco_antitrombotici.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-elenco_antitrombotici.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/823882/Comunicato_AIFA_601.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/823882/Comunicato_AIFA_601.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-lettera_a_Commissione-Salute_Conferenza_Regioni_e_PA.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728116/nota-97-lettera_a_Commissione-Salute_Conferenza_Regioni_e_PA.pdf",
+   "a": "pagina:nota-97",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "a": "gu:2015-02-16:n38",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "a": "gu:2018-04-17:n89",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "a": "gu:2017-05-18:n114",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "a": "gu:2014-06-27:n147",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98.pdf",
+   "a": "gu:2020-06-18:n153",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-all-1.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-all-2.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina-Pres_15-09-2025_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "a": "gu:2024-10-08:n236",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_06-06-2025_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "a": "gu:2024-02-02:n27",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_Pres_30-09-2024_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2015-02-16:n38",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2018-04-17:n89",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2017-05-18:n114",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2014-06-27:n147",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2020-06-18:n153",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "gu:2023-12-21:n297",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_25-01-2024_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "a": "gu:2023-10-07:n235",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_14-12-2023_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "a": "gu:2020-12-31:n323",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_29-09-2023_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/Determina_28-12-2020_nota98.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_28-12-2020_nota98.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_28-12-2020_nota98.pdf",
+   "a": "gu:2020-12-31:n323",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/Determina_28-12-2020_nota98.pdf",
+   "a": "pagina:nota-98",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2014-06-04:n24",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2015-02-16:n38",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2018-04-17:n89",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2017-05-18:n114",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2014-06-27:n147",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "gu:2020-06-18:n153",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "pagina:nota-01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728119/nota-98-Principi_di_appropriatezza_anti-VEGF-IVT.pdf",
+   "a": "pagina:nota-02",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/nota-99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/nota-99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/nota-99-old-con-allegato.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/nota-99-old-con-allegato.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "gu:2022-02-25:n47",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "gu:2004-11-04:n259",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_Pres_17-06-2026_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "a": "gu:2022-02-05:n30",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-92-2022_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "a": "gu:2022-01-12:n8",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_DG-31-2022_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_10-01-2022_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_10-01-2022_nota99.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_10-01-2022_nota99.pdf",
+   "a": "gu:2021-09-11:n218",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_10-01-2022_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_06-09-2021_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_06-09-2021_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/Determina_12-08-2021_nota99.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/Determina_12-08-2021_nota99.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://www.aifa.gov.it/documents/20142/1728122/FAQ_Nota_99_BPCO_15.11.2022.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728122/FAQ_Nota_99_BPCO_15.11.2022.pdf",
+   "a": "pagina:nota-99",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://www.aifa.gov.it/documents/20142/1728125/nota-100.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/nota-100.pdf",
+   "a": "pagina:nota-100",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://www.aifa.gov.it/documents/20142/1728125/nota-100-all-1a.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://www.aifa.gov.it/documents/20142/1728125/nota-100-all-1b.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_31-07-2025_nota100.pdf",
+   "a": "pagina:nota-100",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://www.aifa.gov.it/documents/20142/1728125/Determina_21-01-2022_nota100.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_21-01-2022_nota100.pdf",
+   "a": "gu:2007-01-10:n7",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_21-01-2022_nota100.pdf",
+   "a": "gu:2016-06-17:n140",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/1728125/Determina_21-01-2022_nota100.pdf",
+   "a": "pagina:nota-100",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-101",
+   "a": "https://www.aifa.gov.it/documents/20142/2064209/Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/2064209/Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "a": "gu:2024-01-15:n11",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/2064209/Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "a": "gu:2025-09-22:n220",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/2064209/Determina_Pres-1520-2025_abolizione_nota101.pdf",
+   "a": "pagina:nota-101",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-n01",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/nota-N01.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-n01",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/Q%26A_NOTA_N01.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Q%26A_NOTA_N01.pdf",
+   "a": "pagina:nota-01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Q%26A_NOTA_N01.pdf",
+   "a": "pagina:nota-48",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "https://www.aifa.gov.it/documents/20142/3471001/Q%26A_NOTA_N01.pdf",
+   "a": "pagina:nota-n01",
+   "tipo": "cita Nota"
+  },
+  {
+   "da": "pagina:nota-n01",
+   "a": "https://www.aifa.gov.it/documents/20142/3471001/Social_Nota_AIFA_N01_IPP.pdf",
+   "tipo": "collega"
+  },
+  {
+   "da": "pagina:nota-01",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-02",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-04",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-08",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-11",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-13",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-15",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-28",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-31",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-36",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-39",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-41",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-42",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-48",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-51",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-55",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-56",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-65",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-66",
+   "a": "http://www.ema.europa.eu/ema/index.jsp?curl=pages/medicines/human/public_health_alerts/2011/06/human_pha_detail_000030.jsp&mid=WC0b01ac058001d126",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-66",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-74",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-75",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-79",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-82",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-83",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-84",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-85",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-87",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-88",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-89",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-90",
+   "a": "gu:2020-04-30:n111",
+   "tipo": "cita Gazzetta"
+  },
+  {
+   "da": "pagina:nota-90",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-91",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-92",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-93",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-95",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-96",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-97",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-98",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-99",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-100",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-101",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  },
+  {
+   "da": "pagina:nota-n01",
+   "a": "https://form.agid.gov.it/view/df78cec2-8365-4ed4-8eb5-0b9333b3696d/",
+   "tipo": "collega esterno"
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+  "nota": "15",
+  "area_terapeutica": "Epatologia/nefrologia/gastroenterologia: albumina umana (emoderivato)",
+  "fonte_testo_vigente": "pagina web (text/page_nota-15.txt); nessun PDF collegato",
+  "ultimo_atto": {
+    "descrizione": "La pagina non collega né cita alcun atto. Il riquadro della Nota coincide con quello della Determinazione AIFA 4 gennaio 2007 «Note AIFA 2006-2007» (controllato sull'immagine di p.30 del PDF scannerizzato docs/1728074__Determina_04-01-2007.pdf, collegato da altre Note)",
+    "data": "2007-01-04",
+    "gazzetta": "GU Serie Generale n. 7 del 10/01/2007, Supplemento Ordinario n. 6 (attribuzione per confronto, non dichiarata dalla pagina)"
+  },
+  "in_vigore_dal": null,
+  "farmaci": [
+    "Albumina umana"
+  ],
+  "farmaci_n": 1,
+  "indicazioni": [
+    "dopo paracentesi evacuativa a largo volume nella cirrosi epatica",
+    "grave ritenzione idrosalina nella cirrosi ascitica, nella sindrome nefrosica o nelle sindromi da malassorbimento (ad es. intestino corto post-chirurgico o da proteino-dispersione), non responsiva a un trattamento diuretico appropriato, specie se associata ad ipoalbuminemia e in particolare a segni clinici di ipovolemia"
+  ],
+  "indicazioni_n": 2,
+  "indicazioni_nota": "La seconda voce copre tre patologie di base (cirrosi ascitica, sindrome nefrosica, malassorbimento).",
+  "tipi_condizione": [
+    "diagnosi",
+    "linea di terapia o fallimento precedente",
+    "giudizio clinico non definito"
+  ],
+  "soglie_numeriche": [],
+  "soglie_nota": "Nessuna soglia nel riquadro: «largo volume», «ipoalbuminemia» e «grave» non sono quantificati. I numeri del testo (RR, 25 g/settimana) sono solo descrittivi degli studi.",
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "specialista (strutture specialistiche delle Aziende Sanitarie)",
+    "frase": "«La prescrizione a carico del SSN, su diagnosi e piano terapeutico di strutture specialistiche delle Aziende Sanitarie, è limitata alle seguenti condizioni»"
+  },
+  "piano_terapeutico": {
+    "valore": true,
+    "nota": "diagnosi e piano terapeutico di strutture specialistiche delle Aziende Sanitarie; modello e durata del piano non indicati"
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": "solo dosi riferite a uno studio («25g/settimana nel primo anno, 25g/ogni due settimane nel secondo anno»), non prescrittive"
+  },
+  "durata_trattamento_nel_testo": false,
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [],
+    "altre_note": [],
+    "rcp": "indiretto: «L'albumina non è rimborsata dal Servizio Sanitario Nazionale per altre indicazioni autorizzate»",
+    "norme": [],
+    "regioni": null,
+    "esterni": [
+      "Linee guida University Hospital Consortium (aggiornamento maggio 2000)",
+      "AASLD Practice Guidelines 1998 (Runyon)",
+      "Revisioni Cochrane su albumina e colloidi",
+      "Committee on Safety of Medicines (UK)"
+    ]
+  },
+  "termini_di_giudizio": [
+    "«a largo volume»",
+    "«grave ritenzione idrosalina»",
+    "«non responsiva a un trattamento diuretico appropriato»",
+    "«specie se associata ad ipoalbuminemia»",
+    "«in particolare a segni clinici di ipovolemia»",
+    "«ipovolemia clinicamente manifesta (ipotensione, tachicardia, oliguria)»"
+  ],
+  "incoerenze_o_ambiguita": [
+    "«specie se associata ad ipoalbuminemia e in particolare a segni clinici di ipovolemia»: non è chiaro se siano requisiti o solo elementi rafforzativi.",
+    "Il Background indica come specifica indicazione nella cirrosi anche la «peritonite batterica spontanea», che però non è tra le condizioni rimborsate del riquadro.",
+    "Il Background dice che «l'ipoalbuminemia di per sé non è un'indicazione», mentre il riquadro la cita come elemento favorente: nessun valore di albuminemia è fissato.",
+    "Bibliografia della pagina web in ordine alterato (voci 7-17 numerate, poi 7 voci senza numero): difetto di impaginazione, non di contenuto."
+  ],
+  "variabili_paziente_stimate": 8,
+  "variabili_nota": "cirrosi, paracentesi evacuativa a largo volume, ascite/ritenzione idrosalina grave, sindrome nefrosica, sindrome da malassorbimento, risposta al diuretico, ipoalbuminemia, segni di ipovolemia (+ presenza del piano terapeutico specialistico)",
+  "complessita": "S",
+  "motivo_complessita": "Un solo farmaco e due indicazioni senza soglie; la difficoltà è nei termini di giudizio, non nella struttura.",
+  "adatta_a_mmg": "media-bassa: diagnosi e piano terapeutico sono della struttura specialistica; il MMG interviene per la prescrizione in continuità sul territorio verificando che esista un piano valido.",
+  "non_verificato": [
+    "Atto di riferimento: la pagina non ne indica; l'attribuzione alla Determinazione 4 gennaio 2007 deriva dal confronto del solo riquadro e dell'inizio del testo (p.30 dell'atto), non dell'intero testo né di eventuali modifiche successive.",
+    "Modello, durata e modalità regionali del piano terapeutico: non presenti nel testo."
+  ]
+}

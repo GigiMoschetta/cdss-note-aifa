@@ -1,0 +1,81 @@
+{
+  "nota": "36",
+  "area_terapeutica": "Endocrinologia/andrologia: ormoni androgeni (testosterone)",
+  "fonte_testo_vigente": "docs/632048__Revisione_Nota_36-GU_18.11.2010.pdf (testo della determinazione con Allegato 1, 3 pagine); stesso testo sulla pagina web",
+  "ultimo_atto": {
+    "descrizione": "Determinazione AIFA 29 luglio 2010 «Modifica alla nota AIFA 36 di cui alla determinazione del 4 gennaio 2007» (10A13524)",
+    "data": "2010-07-29",
+    "gazzetta": "GU Serie Generale n. 270 del 18/11/2010"
+  },
+  "in_vigore_dal": "2010-11-19",
+  "in_vigore_dal_nota": "Art. 2: «entra in vigore il giorno successivo a quello della pubblicazione» (GU del 18/11/2010). La pagina web riporta «Last update 20 giugno 2011».",
+  "farmaci": [
+    "testosterone"
+  ],
+  "farmaci_n": 1,
+  "indicazioni": [
+    "ipogonadismi maschili primitivi e secondari caratterizzati da ridotte concentrazioni di testosterone totale (< 12 nmoli/L o 350 ng/dL) in presenza di sintomi tipici"
+  ],
+  "indicazioni_n": 1,
+  "tipi_condizione": [
+    "diagnosi",
+    "soglia numerica",
+    "sesso o gravidanza",
+    "esame strumentale o di laboratorio richiesto",
+    "giudizio clinico non definito"
+  ],
+  "soglie_numeriche": [
+    "testosterone totale «(< 12 nmoli/L o 350 ng/dL)» — operatore < verificato sull'immagine di p.2"
+  ],
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "specialista (strutture specialistiche), con modalità regionali",
+    "frase": "«La prescrizione a carico del SSN, su diagnosi e piano terapeutico di strutture specialistiche, secondo modalità adottate dalle Regioni e dalle Province autonome di Trento e Bolzano, è limitata alle seguenti condizioni»"
+  },
+  "piano_terapeutico": {
+    "valore": true,
+    "nota": "diagnosi e piano terapeutico di strutture specialistiche; modello e durata demandati a Regioni e Province autonome"
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": "solo «verificare i risultati terapeutici e ottimizzare le dosi», senza valori"
+  },
+  "durata_trattamento_nel_testo": false,
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [
+      "Allegato 1 della determinazione (è il testo stesso della Nota)"
+    ],
+    "altre_note": [],
+    "rcp": null,
+    "norme": [
+      "Determinazione 4 gennaio 2007 (testo sostituito), SO n. 6 alla GU n. 7 del 10/01/2007"
+    ],
+    "regioni": "Le modalità di diagnosi e piano terapeutico sono «adottate dalle Regioni e dalle Province autonome di Trento e Bolzano»: individuazione delle strutture e modello di piano dipendono dalla regione",
+    "esterni": [
+      "Consenso società andrologiche ISA, ISSAM, EAU, EAA, ASA (Wang et al. 2008, citato in Lenzi et al. 2009)"
+    ]
+  },
+  "termini_di_giudizio": [
+    "«sintomi tipici (riduzione del desiderio e potenza sessuale, osteoporosi, riduzione forza muscolare, obesità viscerale, alterazioni del tono dell'umore)»",
+    "«ridotte concentrazioni»",
+    "«opportunamente seguito»"
+  ],
+  "incoerenze_o_ambiguita": [
+    "Non è indicato quanti sintomi tipici servano (uno, più di uno, tutti).",
+    "«(< 12 nmoli/L o 350 ng/dL)»: l'operatore è scritto una sola volta; nessuna indicazione su numero di dosaggi, orario del prelievo o conferma.",
+    "Elenco dei sintomi diverso tra riquadro («obesità viscerale») e Background («alterata distribuzione del grasso corporeo»).",
+    "Il riquadro parla di ipogonadismi «primitivi e secondari» senza richiedere la documentazione della causa.",
+    "Refusi senza effetto sul senso: pagina web «n'osteoporosi»; testo GU «produzione di testosterone e gli spermatozoi»."
+  ],
+  "variabili_paziente_stimate": 5,
+  "variabili_nota": "sesso maschile, diagnosi di ipogonadismo (primitivo/secondario), testosterone totale, presenza di sintomi tipici (5 voci), piano terapeutico specialistico valido",
+  "complessita": "S",
+  "motivo_complessita": "Un farmaco, un'indicazione con una soglia di laboratorio e un elenco di sintomi; unica dipendenza esterna le modalità regionali del piano terapeutico.",
+  "adatta_a_mmg": "media: diagnosi e piano terapeutico spettano allo specialista; il MMG prescrive in continuità e deve verificare soglia, sintomi e validità del piano secondo le regole regionali.",
+  "non_verificato": [
+    "Modalità adottate da ciascuna Regione/Provincia autonoma (strutture autorizzate, durata del piano): non presenti nel corpus.",
+    "Eventuali atti successivi al 2010 non collegati dalla pagina."
+  ]
+}

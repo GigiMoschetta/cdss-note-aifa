@@ -1,0 +1,100 @@
+{
+ "nota": "89",
+ "area_terapeutica": "Allergologia: antistaminici sistemici",
+ "fonte_testo_vigente": "pagina web (text/page_nota-89.txt); nessun PDF collegato",
+ "ultimo_atto": {
+  "descrizione": null,
+  "data": null,
+  "gazzetta": null
+ },
+ "in_vigore_dal": null,
+ "farmaci": [
+  "Prometazina",
+  "Oxatomide",
+  "Mizolastina",
+  "Loratadina",
+  "Levocetirizina",
+  "Ketotifene",
+  "Fexofenadina",
+  "Ebastina",
+  "Desloratadina",
+  "Cetirizina",
+  "Acrivastina",
+  "Rupatadina"
+ ],
+ "farmaci_n": 12,
+ "indicazioni": [
+  "Rinocongiuntivite allergica stagionale di grado medio e grave, per trattamenti prolungati (superiori ai 60 giorni)",
+  "Orticaria persistente non vasculitica di grado medio e grave, per trattamenti prolungati (superiori ai 60 giorni)"
+ ],
+ "indicazioni_n": 2,
+ "tipi_condizione": [
+  "diagnosi",
+  "durata o tempo",
+  "soglia numerica",
+  "giudizio clinico non definito"
+ ],
+ "soglie_numeriche": [
+  "trattamenti prolungati \"(superiori ai 60 giorni)\"",
+  "Solo Background (definizione ARIA di rinite persistente, non vincolante): sintomi \"per più di quattro giorni alla settimana e per più di quattro settimane consecutive\""
+ ],
+ "punteggi_o_carte": [
+  "Classificazione ARIA della rinite allergica (intermittente/persistente e intensità dei sintomi): citata nel Background, non richiamata nel riquadro"
+ ],
+ "prescrittore": {
+  "chi": "Non specificato: qualunque medico SSN, MMG incluso",
+  "frase": "\"La prescrizione a carico del SSN è limitata alle seguenti condizioni\" (nessun riferimento a specialisti o centri)"
+ },
+ "piano_terapeutico": {
+  "richiesto": false,
+  "nota": "Non menzionato"
+ },
+ "scheda_o_registro": null,
+ "dosi_nel_testo": {
+  "presenti": false,
+  "dove": null
+ },
+ "durata_trattamento_nel_testo": true,
+ "durata_nota": "La durata è una condizione di accesso (trattamento superiore ai 60 giorni), non un limite massimo.",
+ "pagine_solo_immagine_rilevanti": [],
+ "rimandi": {
+  "allegati": [],
+  "altre_note": [],
+  "rcp": null,
+  "norme": [],
+  "regioni": null,
+  "esterni": [
+   "ARIA Document 'Allergic Rhinitis and its Impact on Asthma' (OMS; Bousquet 2001)",
+   "GINA (citata come 'Gina 2001'; in bibliografia 'updated April, 2002')"
+  ]
+ },
+ "termini_di_giudizio": [
+  "\"patologie su base allergica di grado medio e grave\" (gravità non definita)",
+  "\"orticaria persistente\" (durata non definita)",
+  "\"trattamenti prolungati\" (definiti solo come 'superiori ai 60 giorni', senza periodo di riferimento)",
+  "\"non vasculitica\""
+ ],
+ "incoerenze_o_ambiguita": [
+  "Riquadro: le due patologie sono fra parentesi senza 'ad es.': non è chiaro se l'elenco sia tassativo (lettura più prudente: sì) o esemplificativo di 'patologie su base allergica'.",
+  "Riquadro: 'rinocongiuntivite allergica stagionale', ma il Background sottolinea il peso delle 'forme perenni' e adotta la classificazione ARIA intermittente/persistente: la rinite perenne/persistente non stagionale non risulta coperta alla lettera.",
+  "'grado medio e grave' non corrisponde alle categorie ARIA né a una scala citata; nessun criterio operativo.",
+  "'superiori ai 60 giorni': non è detto se siano giorni continuativi, cumulati nell'anno/stagione, previsti o già effettuati; la prima prescrizione di un trattamento che si prevede lungo è rimborsabile? Non chiarito.",
+  "'orticaria persistente' non definita (il testo parla altrove di 'orticaria cronica' e 'acuta').",
+  "Avvertenze: 'non supportano l'uso di antistaminici nella terapia dell'asma', 'non sono indicati nel raffreddore comune', 'nella dermatite atopica ... non hanno effetto sul decorso': esclusioni implicite utili come controlli negativi, ma non formulate come condizioni.",
+  "La pagina non riporta data, determina né Gazzetta."
+ ],
+ "variabili_paziente_stimate": 4,
+ "variabili_paziente_dettaglio": [
+  "diagnosi (rinocongiuntivite allergica stagionale / orticaria persistente)",
+  "natura non vasculitica dell'orticaria",
+  "grado medio o grave",
+  "durata del trattamento > 60 giorni"
+ ],
+ "complessita": "S",
+ "motivo_complessita": "Elenco di 12 principi attivi con due indicazioni e una sola soglia di durata; nessun percorso, punteggio o allegato. Ambiguità solo interpretative.",
+ "adatta_a_mmg": "alta: prescrizione tipica della medicina generale, senza vincolo specialistico né piano terapeutico.",
+ "non_verificato": [
+  "Atto di riferimento e Gazzetta (non riportati nella pagina; atti storici non letti)",
+  "Corrispondenza fra i 12 principi attivi e le confezioni oggi in classe A con Nota 89"
+ ]
+}
