@@ -152,6 +152,36 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 - Nessuna installazione, nessuna prova sul server. Nessuna riga di codice nuovo: solo documenti di progetto.
 - Le assunzioni elencate in [revisione-del-progetto.md](revisione-del-progetto.md) restano da verificare.
 
+## 16 dicembre 2026 · Web app, motore verificato e doppia formalizzazione (lavoro interrotto, da riprendere)
+
+**Richiesta.** Un'analisi più approfondita, una web app semplice per i medici su tutte le Note, logica verificata «al 100%», e la valutazione di un VPS Aruba al posto del server di casa. Il lavoro è stato fermato a metà su richiesta dell'autore: questo è lo stato esatto.
+
+**Fatto e verificato**
+
+- `sito/motore/`: motore di valutazione a tre valori in due scritture indipendenti (`motore.js` per il browser, `riferimento.py` di controllo) e `SPECIFICA.md`. `python3 sito/prove/verifica.py motore`: superato (tabelle di verità, 1.500 espressioni generate su 18.000 casi senza differenze fra i due motori, confini numerici, impronte uguali).
+- `sito/prove/verifica.py`: per ogni pacchetto di regole controlla fonte (impronta sul manifesto e sul file), citazioni alla lettera, tutti i casi ai valori di confine, uguaglianza dei due motori. `confronta` mette a confronto due formalizzazioni indipendenti e distingue differenze di sostanza e di sola forma.
+- `sito/regole/nota-97.json`: verifica superata (91.854 casi, 35 citazioni). Doppia formalizzazione: nessuna differenza di sostanza. Dall'arbitrato è nata una condizione in più: un NAO/DOAC a un paziente con protesi valvolare cardiaca meccanica dà «non rimborsabile» (punto D della Nota).
+- `sito/regole/nota-66.json`: doppia formalizzazione senza differenze di sostanza.
+- `sito/regole/nota-n01.json`: prima formalizzazione, verifica superata (158.399 casi, 64 citazioni). La seconda formalizzazione era in corso ed è stata fermata.
+- `sito/`: web app statica (`costruisci.py`, `sorgente/`, `servi.py`). Provata nel browser con le intestazioni di sicurezza di produzione: nessun errore, nessun contatto con altri siti, esiti corretti alle soglie, verbale rieseguibile, manomissione del verbale rilevata. Nel sito pubblico entra solo ciò che è firmato per la sua impronta in `sito/revisioni.json`; le bozze si vedono solo con `--anteprima`.
+- `corpus_ufficiale/strumenti/ripara_legature.py` e `text_riparato/`: il PDF della Nota 97 ha le legature tipografiche dichiarate male; il testo è stato riparato. `lettura_ottica.py` e `text_ocr/`: lettura ottica dell'atto del 2018 della Nota 66, che è di sole immagini.
+
+**Scoperte sui testi ufficiali**
+
+- Nota 97, punto C: la frase è monca anche nell'originale («dovrà essere:» senza participio). La versione precedente diceva «dovrà essere INIZIATA», con le stesse soglie. Resta da decidere se la soglia del punteggio è condizione di rimborsabilità o solo obbligo di trattare.
+- Nota 66: la pagina AIFA elenca 26 principi attivi in monoterapia, l'atto in Gazzetta del 2018 ne elenca 21. Mancano acemetacina, acido mefenamico, fentiazac, furprofene, sulindac. Per questi cinque il motore non dà alcun esito («farmaco sospeso»), finché una persona non decide.
+
+**Lasciato a metà: da sistemare alla ripresa**
+
+1. `verifica.py pacchetto sito/regole/nota-66.json` **non passa** dopo l'ultima modifica (farmaci sospesi): il verificatore conta come errori i casi di prova dei farmaci sospesi. È un difetto del verificatore appena modificato, non ancora corretto.
+2. `sito/regole/nota-13.json`: scritto da una formalizzazione interrotta. **Non verificato, da considerare incompleto.**
+3. Seconda formalizzazione di N01 e di 13: da rifare.
+4. `sito/sorgente/app.js` non mostra ancora il motivo quando un farmaco è sospeso.
+5. Non scritti: `sito/README.md`, `documentazione/analisi-approfondita.md`, la variante VPS Aruba in `infrastruttura.md`, la revisione 11 del piano.
+6. La web app non è stata pubblicata da nessuna parte.
+
+**Non verificato.** Correttezza clinica: nessun clinico ha rivisto le regole, che restano bozze. Nulla è stato eseguito su alcun server.
+
 ## Prossimi passi
 
 1. Decidere i cinque punti aperti di [infrastruttura.md](infrastruttura.md): durata dell'attestato di freschezza, servizio per le pagine statiche e dominio, custodia della chiave di pubblicazione, collegamento delle schede video alla coda, avviso a chi altro amministra il server.

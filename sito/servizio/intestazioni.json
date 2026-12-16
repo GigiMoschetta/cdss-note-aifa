@@ -1,0 +1,9 @@
+{
+ "_nota": "Intestazioni di sicurezza con cui il sito va servito. La prima è la garanzia tecnica che i dati inseriti non lascino il dispositivo: la pagina può caricare e contattare solo se stessa. Le usano sito/servi.py (prova in locale) e la configurazione del server web descritta in documentazione/infrastruttura.md.",
+ "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+ "Referrer-Policy": "no-referrer",
+ "X-Content-Type-Options": "nosniff",
+ "Permissions-Policy": "camera=(), microphone=(), geolocation=(), interest-cohort=()",
+ "Cross-Origin-Opener-Policy": "same-origin",
+ "Strict-Transport-Security": "max-age=63072000; includeSubDomains"
+}

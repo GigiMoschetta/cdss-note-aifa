@@ -1,0 +1,497 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "66",
+ "stato": "bozza",
+ "fonte": {
+  "file": "pages/nota-66.html",
+  "sha256": "217e6df345ce1feb2e9d572fa6982214e7e705797a2c4ead68ac03552c55a272",
+  "url": "https://www.aifa.gov.it/nota-66",
+  "etichetta": "Nota 66 (pagina AIFA)",
+  "in_vigore_dal": null,
+  "atto": "Determinazione AIFA pubblicata nella G.U. n. 197 del 24 agosto 2012; Modifica alla Nota 66 pubblicata nella G.U. Serie generale n. 246 del 22 ottobre 2018"
+ },
+ "variabili": {
+  "artropatia_connettivitica": {
+   "tipo": "booleano",
+   "etichetta": "Artropatia su base connettivitica",
+   "domanda": "Il paziente ha un'artropatia su base connettivitica?",
+   "aiuto": "«Artropatie su base connettivitica» sono parole della Nota, che non elenca le malattie comprese: la valutazione è del medico.",
+   "giudizio": true
+  },
+  "osteoartrosi": {
+   "tipo": "booleano",
+   "etichetta": "Osteoartrosi",
+   "domanda": "Il paziente ha un'osteoartrosi?"
+  },
+  "fase_algica": {
+   "tipo": "booleano",
+   "etichetta": "Osteoartrosi in fase algica",
+   "domanda": "L'osteoartrosi è in fase algica?",
+   "aiuto": "«Fase algica»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico.",
+   "giudizio": true
+  },
+  "fase_infiammatoria": {
+   "tipo": "booleano",
+   "etichetta": "Osteoartrosi in fase infiammatoria",
+   "domanda": "L'osteoartrosi è in fase infiammatoria?",
+   "aiuto": "«Fase infiammatoria»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico.",
+   "giudizio": true
+  },
+  "dolore_neoplastico": {
+   "tipo": "booleano",
+   "etichetta": "Dolore neoplastico",
+   "domanda": "Il paziente ha un dolore neoplastico?"
+  },
+  "attacco_acuto_gotta": {
+   "tipo": "booleano",
+   "etichetta": "Attacco acuto di gotta",
+   "domanda": "Il paziente ha un attacco acuto di gotta?"
+  },
+  "dolore_acuto": {
+   "tipo": "booleano",
+   "etichetta": "Dolore acuto",
+   "domanda": "Il farmaco è prescritto per trattare un dolore acuto?",
+   "aiuto": "«Dolore acuto»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico. La stessa espressione è usata per nimesulide e per ibuprofene/codeina.",
+   "giudizio": true
+  },
+  "trattamento_breve_durata": {
+   "tipo": "booleano",
+   "etichetta": "Trattamento di breve durata",
+   "domanda": "Il trattamento prescritto è di breve durata?",
+   "aiuto": "«Breve durata»: la Nota non indica un numero di giorni; la valutazione è del medico. La stessa espressione è usata per nimesulide e per ibuprofene/codeina.",
+   "giudizio": true
+  },
+  "dolore_entita_moderata": {
+   "tipo": "booleano",
+   "etichetta": "Dolore di entità moderata",
+   "domanda": "Il dolore è di entità moderata?",
+   "aiuto": "«Entità moderata»: il riquadro della Nota non dà una soglia. Il testo di accompagnamento (Background) riporta la scala analgesica dell'OMS con la scala visuo-analogica (VAS da 0 a 10): dolore lieve VAS 1-4, lieve-moderato VAS 5-6, grave o da moderato a grave VAS 7-10; nessuna di queste classi è chiamata «moderata». La valutazione è del medico.",
+   "giudizio": true
+  },
+  "dolore_non_controllato_altri_antidolorifici": {
+   "tipo": "booleano",
+   "etichetta": "Dolore non adeguatamente controllato con altri antidolorifici assunti singolarmente",
+   "domanda": "Con altri antidolorifici assunti singolarmente il dolore resta non adeguatamente controllato?",
+   "aiuto": "Rispondere «sì» se il dolore non è adeguatamente controllato. La Nota non precisa quali antidolorifici, né per quanto tempo, né che cosa sia un controllo «adeguato»: la valutazione è del medico.",
+   "giudizio": true
+  }
+ },
+ "farmaci": [
+  {
+   "id": "aceclofenac",
+   "nome": "Aceclofenac"
+  },
+  {
+   "id": "acemetacina",
+   "nome": "Acemetacina"
+  },
+  {
+   "id": "acidomefenamico",
+   "nome": "Acido mefenamico"
+  },
+  {
+   "id": "acidotiaprofenico",
+   "nome": "Acido tiaprofenico"
+  },
+  {
+   "id": "amtolmetinaguacile",
+   "nome": "Amtolmetina guacile"
+  },
+  {
+   "id": "celecoxib",
+   "nome": "Celecoxib"
+  },
+  {
+   "id": "cinnoxicam",
+   "nome": "Cinnoxicam"
+  },
+  {
+   "id": "dexibuprofene",
+   "nome": "Dexibuprofene"
+  },
+  {
+   "id": "diclofenac",
+   "nome": "Diclofenac"
+  },
+  {
+   "id": "diclofenacmisoprostolo",
+   "nome": "Diclofenac + misoprostolo"
+  },
+  {
+   "id": "etoricoxib",
+   "nome": "Etoricoxib"
+  },
+  {
+   "id": "fentiazac",
+   "nome": "Fentiazac"
+  },
+  {
+   "id": "flurbiprofene",
+   "nome": "Flurbiprofene"
+  },
+  {
+   "id": "furprofene",
+   "nome": "Furprofene"
+  },
+  {
+   "id": "ibuprofene",
+   "nome": "Ibuprofene"
+  },
+  {
+   "id": "indometacina",
+   "nome": "Indometacina"
+  },
+  {
+   "id": "ketoprofene",
+   "nome": "Ketoprofene"
+  },
+  {
+   "id": "lornoxicam",
+   "nome": "Lornoxicam"
+  },
+  {
+   "id": "meloxicam",
+   "nome": "Meloxicam"
+  },
+  {
+   "id": "nabumetone",
+   "nome": "Nabumetone"
+  },
+  {
+   "id": "naprossene",
+   "nome": "Naprossene"
+  },
+  {
+   "id": "oxaprozina",
+   "nome": "Oxaprozina"
+  },
+  {
+   "id": "piroxicam",
+   "nome": "Piroxicam"
+  },
+  {
+   "id": "proglumetacina",
+   "nome": "Proglumetacina"
+  },
+  {
+   "id": "sulindac",
+   "nome": "Sulindac"
+  },
+  {
+   "id": "tenoxicam",
+   "nome": "Tenoxicam"
+  },
+  {
+   "id": "nimesulide",
+   "nome": "Nimesulide"
+  },
+  {
+   "id": "ibuprofenecodeina",
+   "nome": "Ibuprofene/Codeina"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "criteri": [
+    {
+     "id": "I1.C1",
+     "condizione": {
+      "vero": "artropatia_connettivitica"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Artropatie su base connettivitica;"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "criteri": [
+    {
+     "id": "I2.C1",
+     "condizione": {
+      "vero": "osteoartrosi"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Osteoartrosi in fase algica o infiammatoria;"
+     }
+    },
+    {
+     "id": "I2.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "fase_algica"
+       },
+       {
+        "vero": "fase_infiammatoria"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Osteoartrosi in fase algica o infiammatoria;"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "criteri": [
+    {
+     "id": "I3.C1",
+     "condizione": {
+      "vero": "dolore_neoplastico"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Dolore neoplastico;"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "criteri": [
+    {
+     "id": "I4.C1",
+     "condizione": {
+      "vero": "attacco_acuto_gotta"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Attacco acuto di gotta."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I5",
+   "farmaci": [
+    "nimesulide"
+   ],
+   "criteri": [
+    {
+     "id": "I5.C1",
+     "condizione": {
+      "vero": "trattamento_breve_durata"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Trattamento di breve durata del dolore acuto nell’ambito delle patologie sopra descritte"
+     }
+    },
+    {
+     "id": "I5.C2",
+     "condizione": {
+      "vero": "dolore_acuto"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Trattamento di breve durata del dolore acuto nell’ambito delle patologie sopra descritte"
+     }
+    },
+    {
+     "id": "I5.C3",
+     "condizione": {
+      "o": [
+       {
+        "vero": "artropatia_connettivitica"
+       },
+       {
+        "e": [
+         {
+          "vero": "osteoartrosi"
+         },
+         {
+          "o": [
+           {
+            "vero": "fase_algica"
+           },
+           {
+            "vero": "fase_infiammatoria"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "vero": "dolore_neoplastico"
+       },
+       {
+        "vero": "attacco_acuto_gotta"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "- Trattamento di breve durata del dolore acuto nell’ambito delle patologie sopra descritte"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I6",
+   "farmaci": [
+    "ibuprofenecodeina"
+   ],
+   "criteri": [
+    {
+     "id": "I6.C1",
+     "condizione": {
+      "vero": "trattamento_breve_durata"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "Trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente."
+     }
+    },
+    {
+     "id": "I6.C2",
+     "condizione": {
+      "vero": "dolore_acuto"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "Trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente."
+     }
+    },
+    {
+     "id": "I6.C3",
+     "condizione": {
+      "vero": "dolore_entita_moderata"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "Trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente."
+     }
+    },
+    {
+     "id": "I6.C4",
+     "condizione": {
+      "vero": "dolore_non_controllato_altri_antidolorifici"
+     },
+     "citazione": {
+      "pagina": null,
+      "testo": "Trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente."
+     }
+    }
+   ]
+  }
+ ]
+}

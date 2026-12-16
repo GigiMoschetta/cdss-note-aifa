@@ -1,0 +1,1234 @@
+{
+  "formato": "regole-nota/1",
+  "nota": "N01",
+  "titolo": "Indicazioni per la prescrivibilità a carico del SSN degli inibitori di pompa protonica",
+  "stato": "bozza",
+  "fonte": {
+    "file": "docs/3471001__nota-N01.pdf",
+    "sha256": "c34b38d67a26ed8668912599f9471f78e4a41248e4773f521afd77e18dd53b9d",
+    "url": "https://www.aifa.gov.it/documents/20142/3471001/nota-N01.pdf",
+    "etichetta": "Nota N01",
+    "in_vigore_dal": "2026-03-22",
+    "atto": "Determina del Presidente AIFA n. 238/2026 del 4 marzo 2026, «Istituzione della Nota AIFA N01 e contestuale abrogazione delle Note AIFA n. 1 e 48», Gazzetta Ufficiale - Serie generale n. 55 del 7 marzo 2026 (codice 26A01195); ha effetto dal quindicesimo giorno successivo alla pubblicazione (data calcolata: 22 marzo 2026)"
+  },
+  "citazioni": {
+    "c1": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "INDICAZIONI PER LA PRESCRIVIBILITÀ A CARICO DEL SSN DEGLI INIBITORI DI POMPA PROTONICA"
+    },
+    "c2": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "Trattamento della Malattia da Reflusso"
+    },
+    "c3": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "Durata del trattamento: 4-8 settimane di IPP, con"
+    },
+    "c4": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "rivalutazione clinica al termine del periodo"
+    },
+    "c5": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "pazienti che rispondono al trattamento, la terapia va sospesa o ridotta a un regime ondemand"
+    },
+    "c6": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "terapia cronica va evitata in assenza di indicazioni"
+    },
+    "c7": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "Terapia di mantenimento: indicata per pazienti"
+    },
+    "c8": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "con recidive frequenti o sintomatologia refrattaria alla sospensione"
+    },
+    "c9": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "minimo efficace (standard o on-demand) per prevenire le complicanze di malattia, e deve essere"
+    },
+    "c10": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "rivalutata clinicamente ogni 6-12 mesi"
+    },
+    "c11": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "inoltre, in pazienti con malattia complicata (esofagite erosiva moderata-severa, stenosi esofagee)"
+    },
+    "c12": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "Profilassi delle complicanze gravi del tratto gastrointestinale superiore nei pazienti in terapia cronica con: FANS, ANTICOAGULANTI, DOPPIA ANTIAGGREGAZIONE, CORTICOSTEROIDI"
+    },
+    "c13": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "Profilassi primaria: è rimborsabile solo in pazienti ad alto rischio di sanguinamento e/o perforazione gastrointestinale [cirrosi epatica con ipertensione portale, insufficienza renale cronica avanzata, comorbidità gravi (scompenso cardiaco, neoplasie, diabete non controllato, etc.)] e/o un’età ≥65 anni, nelle seguenti condizioni:"
+    },
+    "c14": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "cirrosi epatica con ipertensione portale"
+    },
+    "c15": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "insufficienza renale cronica avanzata"
+    },
+    "c16": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "comorbidità gravi (scompenso cardiaco, neoplasie, diabete non controllato, etc.)"
+    },
+    "c17": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "A. Pazienti in trattamento cronico con FANS (almeno 3 volte/settimana per almeno tre mesi);"
+    },
+    "c18": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "B. Pazienti in terapia con Anticoagulanti;"
+    },
+    "c19": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "C. Pazienti in trattamento con doppia antiaggregazione;"
+    },
+    "c20": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 1,
+      "testo": "A. Pazienti in trattamento cronico con FANS (almeno 3 volte/settimana per almeno tre mesi); B. Pazienti in terapia con Anticoagulanti; C. Pazienti in trattamento con doppia antiaggregazione;"
+    },
+    "c21": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "D. Pazienti in trattamento cronico con corticosteroidi per via orale o parenterale."
+    },
+    "c22": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "La durata del trattamento con IPP va in accordo con la durata della terapia con i suddetti farmaci privilegiando il dosaggio più basso utile, dopodiché è indicata la sospensione degli IPP, a meno che non vi siano indicazioni continuative."
+    },
+    "c23": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Profilassi secondaria: In pazienti con anamnesi di ulcera peptica o sanguinamento da ulcera, l’uso di IPP va mantenuto per tutta la durata della terapia con FANS, Anticoagulanti, ASA a basse dosi o doppia antiaggregazione, corticosteroidi per via orale o parenterale."
+    },
+    "c24": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Si suggerisce la rivalutazione clinica del paziente ogni 6-12 mesi, per valutare la sospensione degli IPP nel caso in cui si possano ridurre o sospendere FANS, anticoagulanti, ASA a basse dosi o doppia antiaggregazione, corticosteroidi."
+    },
+    "c25": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Trattamento dell’ulcera peptica 4-8 settimane di IPP a dosaggio standard con rivalutazione clinica e/o strumentale al termine del periodo."
+    },
+    "c26": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Gli IPP sono rimborsati in combinazione con gli antibiotici per l’eradicazione di Helicobacter pylori nei pazienti con infezione documentata, in particolare se associata a ulcera gastrica o duodenale, linfoma MALT o dispepsia resistente."
+    },
+    "c27": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "La durata della terapia è di 10-14 giorni, in base allo schema antibiotico utilizzato."
+    },
+    "c28": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Al termine della terapia, è indicata la sospensione degli IPP in pazienti senza ulcera attiva salvo l’eventuale persistenza dell’infezione."
+    },
+    "c29": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Nei casi di patologie ipersecretorie come la sindrome di Zollinger-Ellison, il trattamento a lungo termine con IPP è giustificato per il controllo della secrezione gastrica."
+    },
+    "c30": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 3,
+      "testo": "La necessità della terapia va valutata regolarmente e, quando possibile, il dosaggio dovrebbe essere titolato al minimo efficace."
+    },
+    "c31": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 3,
+      "testo": "La terapia a lungo termine con IPP dovrebbe essere prescritta solo quando strettamente necessaria, con rivalutazione clinica periodica per ridurre dosaggio o sospendere il farmaco se i sintomi risultano sotto controllo."
+    },
+    "c32": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 3,
+      "testo": "Effetti avversi associati a un uso cronico, come infezioni gastrointestinali, disbiosi, deficit di vitamina B12 e magnesio, rischio di osteoporosi e nefropatia, giustificano la necessità di minimizzare il trattamento prolungato."
+    },
+    "c33": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 3,
+      "testo": "I medici specialisti in ambito ambulatoriale o i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle presenti indicazioni ai fini della rimborsabilità incluse nella presente Nota."
+    },
+    "c34": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 5,
+      "testo": "TABELLA DI APPROFONDIMENTO DI DOSAGGI E TIPOLOGIA IPP PER LE INDICAZIONI TERAPEUTICHE"
+    },
+    "c35": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 5,
+      "testo": "4-8 settimane: primo episodio di"
+    },
+    "c37": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 6,
+      "testo": "alto rischio (età >65 anni,"
+    },
+    "c38": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 6,
+      "testo": "anamnesi positiva per ulcera o sanguinamento gastrointestinale,"
+    },
+    "c39": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 5,
+      "testo": "Omeprazolo4 10/20/40 mg die/20 mg bid"
+    },
+    "c40": {
+      "file": "docs/3471001__nota-N01.pdf",
+      "pagina": 2,
+      "testo": "Trattamento delle Condizioni Ipersecretorie (es. Sindrome di Zollinger-Ellison)"
+    },
+    "q1": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 2,
+      "testo": "La Nota N01 rappresenta un aggiornamento delle condizioni in cui sono rimborsati dal SSN i farmaci IPP somministrati per via orale."
+    },
+    "q2a": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 2,
+      "testo": "la durata massima del trattamento nella Malattia da Reflusso Gastroesofageo (MRGE) e nell’ulcera peptica è estesa a 8 settimane"
+    },
+    "q2b": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 2,
+      "testo": "non è rimborsato il trattamento prolungato dell’ulcera peptica"
+    },
+    "q2c": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 2,
+      "testo": "non è prevista la rimborsabilità in prevenzione primaria per i pazienti di età ≥65 anni in trattamento con aspirina (ASA) a basse dosi"
+    },
+    "q2d": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 2,
+      "testo": "le rivalutazioni del trattamento nelle condizioni ipersecretorie, come la sindrome di Zollinger-Ellison, non sono obbligatorie con cadenza annuale"
+    },
+    "q6": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 3,
+      "testo": "Per “sintomatologia refrattaria alla sospensione” si intende la persistenza della sintomatologia alla sospensione del trattamento iniziale di 4-8 settimane previsto per la MRGE."
+    },
+    "q7": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 3,
+      "testo": "La Nota N01 richiede una valutazione clinica, non necessariamente specialistica, per il rinnovo della prescrizione degli IPP."
+    },
+    "q8": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 3,
+      "testo": "Con il termine “terapia con anticoagulanti” si fa riferimento al trattamento cronico sia con farmaci antagonisti della vitamina K (AVK) sia con anticoagulanti orali ad azione diretta (DOAC)."
+    },
+    "q9": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 3,
+      "testo": "Con il termine “doppia antiaggregazione” si fa riferimento al trattamento con ASA a basse dosi (<300 mg/die) associata a un altro farmaco antiaggregante (es. clopidogrel, prasugrel o ticagrelor)."
+    },
+    "q10": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 3,
+      "testo": "No, la Nota N01 non prevede il rimborso del trattamento con IPP in prevenzione primaria nel paziente in terapia antiaggregante con ASA a basse dosi, indipendentemente dall’età"
+    },
+    "q11": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 4,
+      "testo": "La Nota N01 prevede infatti che il trattamento con IPP in prevenzione primaria sia rimborsato nel paziente in trattamento cronico con corticosteroidi per via orale o parenterale di età ≥65 anni."
+    },
+    "q13": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 4,
+      "testo": "deve essere certamente considerato il grado di scompenso (diabete non controllato se HbA1c >75 mmol/mol) ma anche la presenza di complicanze croniche"
+    },
+    "q16": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 5,
+      "testo": "Il criterio generale è di tenere conto delle gravi condizioni morbose in atto che non è possibile esplicitare in maniera esaustiva nel testo della Nota ma che, a giudizio del medico che ha in cura il paziente, configurano un alto rischio di sanguinamento e/o perforazione gastrointestinale"
+    },
+    "q18": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 5,
+      "testo": "corticosteroidi ad alta intensità di trattamento sistemico per via orale o parenterale"
+    },
+    "q19": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 6,
+      "testo": "L’esofago di Barrett è una complicanza della malattia da reflusso gastroesofageo per la quale è prevista la rimborsabilità del trattamento con IPP secondo Nota N01."
+    },
+    "q20": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 6,
+      "testo": "Per i pazienti con esofagite eosinofila è prevista la rimborsabilità del trattamento con IPP secondo Nota N01 soltanto nel caso di associata malattia da reflusso gastroesofageo."
+    },
+    "q21": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 6,
+      "testo": "No, la rimborsabilità è prevista solo in caso di positività all’infezione da H. pylori e in associazione a terapia antibiotica."
+    },
+    "q22": {
+      "file": "docs/3471001__Q_A_NOTA_N01.pdf",
+      "pagina": 6,
+      "testo": "La terapia di mantenimento con la dose minima efficace è indicata nei pazienti con recidive frequenti o refrattarietà alla sospensione e nei pazienti con malattia complicata."
+    },
+    "g1": {
+      "file": "gu_atti/26A01195.txt",
+      "testo": "La presente determina ha effetto dal quindicesimo giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana"
+    },
+    "g2": {
+      "file": "gu_atti/26A01195.txt",
+      "testo": "I medicinali a base di famotidina e misoprostolo, di cui alle suddette Note 1 e 48 e non rientranti nella Nota AIFA N01, gia' collocati nella classe a) ai sensi dell'art. 8, comma 10, della legge n. 537/1993, e successive modificazioni ed integrazioni, sono prescrivibili a carico del Servizio sanitario nazionale senza le limitazioni previste dalle Note AIFA n. 1 e 48, a partire dall'entrata in vigore del presente provvedimento."
+    },
+    "g3": {
+      "file": "gu_atti/26A01195.txt",
+      "testo": "I medicinali a base di esomeprazolo, lansoprazolo, omeprazolo, pantoprazolo, rabeprazolo, rimborsati a carico del Servizio sanitario nazionale, sono assoggettati alla disciplina introdotta con l'istituzione della Nota AIFA N01 e successivi aggiornamenti."
+    },
+    "g4": {
+      "file": "gu_atti/26A01195.txt",
+      "testo": "in seguito alla prescrizione in ambito territoriale da parte dei medici di medicina generale e i pediatri di libera scelta"
+    },
+    "g5": {
+      "file": "gu_atti/26A01195.txt",
+      "testo": "Nota AIFA 1 (NO1) INDICAZIONI PER LA PRESCRIVIBILITA' A CARICO DEL SSN DEGLI INIBITORI DI POMPA PROTONICA Parte di provvedimento in formato grafico"
+    },
+    "w1": {
+      "file": "pages/nota-01.html",
+      "testo": "La Nota 01 è stata abolita con la Determina PRES. n. 238/2026 pubblicata in Gazzetta Ufficiale il 7 marzo 2026 che ha istituito la Nota AIFA N01."
+    },
+    "w2": {
+      "file": "pages/nota-n01.html",
+      "testo": "Farmaci a carico SSN inclusi nella Nota N01: Esomeprazolo,Lansoprazolo, Omeprazolo, Pantoprazolo, Rabeprazolo."
+    }
+  },
+  "variabili": {
+    "malattia_reflusso": {
+      "tipo": "booleano",
+      "etichetta": "Malattia da reflusso gastroesofageo",
+      "domanda": "Il paziente ha una malattia da reflusso gastroesofageo?",
+      "aiuto": "Chiarimenti AIFA (Q&A del giugno 2026, nn. 19 e 20): l'esofago di Barrett è una complicanza della malattia da reflusso; l'esofagite eosinofila rientra nella Nota solo se associata a malattia da reflusso.",
+      "citazione": "c2"
+    },
+    "settimane_trattamento": {
+      "tipo": "numero",
+      "etichetta": "Durata del periodo di trattamento con IPP",
+      "domanda": "Quante settimane dura in tutto questo periodo di trattamento con IPP, compresa la prescrizione di oggi?",
+      "unita": "settimane",
+      "min": 1,
+      "max": 520,
+      "decimali": 0,
+      "aiuto": "La Nota indica 4-8 settimane, con rivalutazione al termine del periodo. Qui si controlla solo il limite di 8 settimane, che il chiarimento AIFA (Q&A n. 2) chiama «durata massima». La Nota non dice come contare periodi di trattamento ripetuti.",
+      "citazione": "c3"
+    },
+    "recidive_frequenti": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Recidive frequenti",
+      "domanda": "Il paziente ha recidive frequenti della malattia da reflusso?",
+      "aiuto": "La Nota non dice quante recidive, né in quanto tempo, siano «frequenti»: lo valuta il medico.",
+      "citazione": "c8"
+    },
+    "sintomi_refrattari_sospensione": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Sintomatologia refrattaria alla sospensione",
+      "domanda": "Il paziente ha una sintomatologia refrattaria alla sospensione del trattamento?",
+      "aiuto": "La Nota non definisce il termine. Chiarimento AIFA (Q&A n. 6): persistenza della sintomatologia alla sospensione del trattamento iniziale di 4-8 settimane.",
+      "citazione": "c8"
+    },
+    "malattia_complicata": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Malattia da reflusso complicata",
+      "domanda": "Il paziente ha una malattia da reflusso complicata (esofagite erosiva moderata-severa, stenosi esofagee)?",
+      "aiuto": "La Nota non dice come graduare l'esofagite «moderata-severa». Il chiarimento AIFA (Q&A n. 19) considera complicanza della malattia da reflusso anche l'esofago di Barrett.",
+      "citazione": "c11"
+    },
+    "eta": {
+      "tipo": "numero",
+      "etichetta": "Età",
+      "domanda": "Quanti anni ha il paziente?",
+      "unita": "anni",
+      "min": 0,
+      "max": 120,
+      "decimali": 0,
+      "citazione": "c13"
+    },
+    "cirrosi_ipertensione_portale": {
+      "tipo": "booleano",
+      "etichetta": "Cirrosi epatica con ipertensione portale",
+      "domanda": "Il paziente ha una cirrosi epatica con ipertensione portale?",
+      "citazione": "c14"
+    },
+    "insufficienza_renale_avanzata": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Insufficienza renale cronica avanzata",
+      "domanda": "Il paziente ha un'insufficienza renale cronica avanzata?",
+      "aiuto": "La Nota non definisce «avanzata» (non indica uno stadio né un valore di filtrato): lo valuta il medico.",
+      "citazione": "c15"
+    },
+    "comorbidita_gravi": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Comorbidità gravi che danno alto rischio di sanguinamento o perforazione",
+      "domanda": "Il paziente ha comorbidità gravi (scompenso cardiaco, neoplasie, diabete non controllato, ecc.) che lo rendono ad alto rischio di sanguinamento e/o perforazione gastrointestinale?",
+      "aiuto": "L'elenco della Nota è aperto («etc.») e la gravità non è definita: valuta il medico. Chiarimenti AIFA (Q&A nn. 12-16): avere scompenso cardiaco, diabete o una neoplasia non basta da solo; serve una valutazione complessiva del singolo paziente. Esempi dati dal Q&A: scompenso con grave disfunzione ventricolare (classe NYHA III-IV), paziente allettato o con altri fattori di rischio; diabete non controllato se HbA1c >75 mmol/mol, considerando anche le complicanze croniche; neoplasie a localizzazione gastrointestinale o in trattamento con farmaci gastrolesivi o che aumentano il rischio di sanguinamento.",
+      "citazione": "c16"
+    },
+    "fans_volte_settimana": {
+      "tipo": "numero",
+      "etichetta": "FANS: volte alla settimana",
+      "domanda": "Quante volte alla settimana il paziente assume FANS? (0 se non li assume)",
+      "unita": "volte/settimana",
+      "min": 0,
+      "max": 28,
+      "decimali": 0,
+      "citazione": "c17"
+    },
+    "fans_mesi": {
+      "tipo": "numero",
+      "etichetta": "FANS: durata del trattamento",
+      "domanda": "Quanti mesi dura in tutto il trattamento con FANS a questa frequenza?",
+      "unita": "mesi",
+      "min": 0,
+      "max": 600,
+      "decimali": 0,
+      "aiuto": "La Nota dice «per almeno tre mesi» e non precisa se i tre mesi devono essere già trascorsi o possono essere quelli previsti: vedi le interpretazioni.",
+      "citazione": "c17"
+    },
+    "terapia_anticoagulanti": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Terapia cronica con anticoagulanti",
+      "domanda": "Il paziente è in terapia cronica con anticoagulanti?",
+      "aiuto": "La Nota non definisce «cronica» per gli anticoagulanti. Chiarimento AIFA (Q&A n. 8): trattamento cronico con antagonisti della vitamina K (AVK) o con anticoagulanti orali ad azione diretta (DOAC).",
+      "citazione": "c18"
+    },
+    "doppia_antiaggregazione": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Doppia antiaggregazione",
+      "domanda": "Il paziente è in trattamento cronico con doppia antiaggregazione?",
+      "aiuto": "La Nota non definisce «cronico» per la doppia antiaggregazione. Chiarimento AIFA (Q&A n. 9): ASA a basse dosi (<300 mg/die) associata a un altro antiaggregante (es. clopidogrel, prasugrel o ticagrelor).",
+      "citazione": "c19"
+    },
+    "corticosteroidi_sistemici": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Corticosteroidi per via orale o parenterale, trattamento cronico",
+      "domanda": "Il paziente è in trattamento cronico con corticosteroidi per via orale o parenterale?",
+      "aiuto": "La Nota non indica durata né dose che rendano «cronico» il trattamento: lo valuta il medico.",
+      "citazione": "c21"
+    },
+    "anamnesi_ulcera": {
+      "tipo": "booleano",
+      "etichetta": "Anamnesi di ulcera peptica o sanguinamento da ulcera",
+      "domanda": "Il paziente ha in anamnesi un'ulcera peptica o un sanguinamento da ulcera?",
+      "citazione": "c23"
+    },
+    "terapia_cronica_fans": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Terapia cronica con FANS",
+      "domanda": "Il paziente è in terapia cronica con FANS?",
+      "aiuto": "Per la profilassi secondaria la Nota non ripete la definizione data per la profilassi primaria («almeno 3 volte/settimana per almeno tre mesi»): lo valuta il medico.",
+      "citazione": "c23"
+    },
+    "asa_basse_dosi": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Terapia cronica con ASA a basse dosi",
+      "domanda": "Il paziente è in terapia cronica con ASA a basse dosi?",
+      "aiuto": "La Nota non definisce «basse dosi». Il chiarimento AIFA (Q&A n. 9) indica <300 mg/die.",
+      "citazione": "c23"
+    },
+    "ulcera_peptica": {
+      "tipo": "booleano",
+      "etichetta": "Ulcera peptica da trattare",
+      "domanda": "Il paziente ha un'ulcera peptica da trattare?",
+      "citazione": "c25"
+    },
+    "infezione_hp_documentata": {
+      "tipo": "booleano",
+      "etichetta": "Infezione da Helicobacter pylori documentata",
+      "domanda": "Il paziente ha un'infezione da Helicobacter pylori documentata?",
+      "aiuto": "La Nota non dice con quale esame l'infezione deve essere documentata.",
+      "citazione": "c26"
+    },
+    "ipp_con_antibiotici": {
+      "tipo": "booleano",
+      "etichetta": "IPP insieme agli antibiotici per l'eradicazione",
+      "domanda": "L'IPP è prescritto in combinazione con gli antibiotici per l'eradicazione dell'Helicobacter pylori?",
+      "citazione": "c26"
+    },
+    "patologia_ipersecretoria": {
+      "tipo": "booleano",
+      "giudizio": true,
+      "etichetta": "Patologia ipersecretoria",
+      "domanda": "Il paziente ha una patologia ipersecretoria, come la sindrome di Zollinger-Ellison?",
+      "aiuto": "La Nota nomina solo la sindrome di Zollinger-Ellison come esempio e non elenca le altre patologie ipersecretorie: lo valuta il medico.",
+      "citazione": "c29"
+    }
+  },
+  "farmaci": [
+    {
+      "id": "esomeprazolo",
+      "nome": "Esomeprazolo",
+      "gruppo": "Inibitori di pompa protonica (IPP)"
+    },
+    {
+      "id": "lansoprazolo",
+      "nome": "Lansoprazolo",
+      "gruppo": "Inibitori di pompa protonica (IPP)"
+    },
+    {
+      "id": "omeprazolo",
+      "nome": "Omeprazolo",
+      "gruppo": "Inibitori di pompa protonica (IPP)"
+    },
+    {
+      "id": "pantoprazolo",
+      "nome": "Pantoprazolo",
+      "gruppo": "Inibitori di pompa protonica (IPP)"
+    },
+    {
+      "id": "rabeprazolo",
+      "nome": "Rabeprazolo",
+      "gruppo": "Inibitori di pompa protonica (IPP)"
+    }
+  ],
+  "indicazioni": [
+    {
+      "id": "I1",
+      "titolo": "Malattia da reflusso gastroesofageo: trattamento (4-8 settimane)",
+      "descrizione": "Periodo di trattamento della malattia da reflusso gastroesofageo, di 4-8 settimane, con rivalutazione clinica al termine.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c3",
+      "criteri": [
+        {
+          "id": "I1.C1",
+          "testo": "Il paziente ha una malattia da reflusso gastroesofageo.",
+          "condizione": {
+            "vero": "malattia_reflusso"
+          },
+          "citazione": "c2"
+        },
+        {
+          "id": "I1.C2",
+          "testo": "Il periodo di trattamento con IPP non supera le 8 settimane.",
+          "condizione": {
+            "cfr": "settimane_trattamento",
+            "op": "<=",
+            "valore": 8
+          },
+          "citazione": "c3"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "Durata del trattamento: 4-8 settimane di IPP.",
+          "citazione": "c3"
+        },
+        {
+          "tipo": "rivalutazione",
+          "testo": "Rivalutazione clinica al termine del periodo di trattamento.",
+          "citazione": "c4"
+        },
+        {
+          "tipo": "altro",
+          "testo": "Nei pazienti che rispondono al trattamento la terapia va sospesa o ridotta a un regime on demand.",
+          "citazione": "c5"
+        }
+      ]
+    },
+    {
+      "id": "I2",
+      "titolo": "Malattia da reflusso gastroesofageo: terapia di mantenimento",
+      "descrizione": "Terapia di mantenimento della malattia da reflusso gastroesofageo nei pazienti con recidive frequenti, con sintomatologia refrattaria alla sospensione o con malattia complicata.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c7",
+      "criteri": [
+        {
+          "id": "I2.C1",
+          "testo": "Il paziente ha una malattia da reflusso gastroesofageo.",
+          "condizione": {
+            "vero": "malattia_reflusso"
+          },
+          "citazione": "c2"
+        },
+        {
+          "id": "I2.C2",
+          "testo": "Almeno una fra: recidive frequenti; sintomatologia refrattaria alla sospensione; malattia complicata (esofagite erosiva moderata-severa, stenosi esofagee).",
+          "condizione": {
+            "o": [
+              {
+                "vero": "recidive_frequenti"
+              },
+              {
+                "vero": "sintomi_refrattari_sospensione"
+              },
+              {
+                "vero": "malattia_complicata"
+              }
+            ]
+          },
+          "citazione": "c8"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "rivalutazione",
+          "testo": "La terapia di mantenimento deve essere rivalutata clinicamente ogni 6-12 mesi.",
+          "citazione": "c10"
+        }
+      ]
+    },
+    {
+      "id": "I3",
+      "titolo": "Profilassi primaria delle complicanze gravi del tratto gastrointestinale superiore",
+      "descrizione": "Pazienti in terapia cronica con FANS, anticoagulanti, doppia antiaggregazione o corticosteroidi, che sono ad alto rischio di sanguinamento e/o perforazione gastrointestinale e/o hanno almeno 65 anni.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c13",
+      "criteri": [
+        {
+          "id": "I3.C1",
+          "testo": "Paziente ad alto rischio di sanguinamento e/o perforazione gastrointestinale (cirrosi epatica con ipertensione portale, insufficienza renale cronica avanzata, comorbidità gravi) e/o di età pari o superiore a 65 anni.",
+          "condizione": {
+            "o": [
+              {
+                "cfr": "eta",
+                "op": ">=",
+                "valore": 65
+              },
+              {
+                "vero": "cirrosi_ipertensione_portale"
+              },
+              {
+                "vero": "insufficienza_renale_avanzata"
+              },
+              {
+                "vero": "comorbidita_gravi"
+              }
+            ]
+          },
+          "citazione": "c13"
+        },
+        {
+          "id": "I3.C2",
+          "testo": "Almeno una fra: trattamento cronico con FANS (almeno 3 volte alla settimana per almeno tre mesi); terapia con anticoagulanti; trattamento con doppia antiaggregazione; trattamento cronico con corticosteroidi per via orale o parenterale.",
+          "condizione": {
+            "o": [
+              {
+                "e": [
+                  {
+                    "cfr": "fans_volte_settimana",
+                    "op": ">=",
+                    "valore": 3
+                  },
+                  {
+                    "cfr": "fans_mesi",
+                    "op": ">=",
+                    "valore": 3
+                  }
+                ]
+              },
+              {
+                "vero": "terapia_anticoagulanti"
+              },
+              {
+                "vero": "doppia_antiaggregazione"
+              },
+              {
+                "vero": "corticosteroidi_sistemici"
+              }
+            ]
+          },
+          "citazione": "c20"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "La durata del trattamento con IPP segue la durata della terapia con i farmaci indicati (FANS, anticoagulanti, doppia antiaggregazione, corticosteroidi); dopo è indicata la sospensione degli IPP, a meno che non vi siano indicazioni continuative.",
+          "citazione": "c22"
+        }
+      ]
+    },
+    {
+      "id": "I4",
+      "titolo": "Profilassi secondaria delle complicanze gravi del tratto gastrointestinale superiore",
+      "descrizione": "Pazienti con anamnesi di ulcera peptica o sanguinamento da ulcera, per tutta la durata della terapia con FANS, anticoagulanti, ASA a basse dosi o doppia antiaggregazione, corticosteroidi per via orale o parenterale.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c23",
+      "criteri": [
+        {
+          "id": "I4.C1",
+          "testo": "Il paziente ha in anamnesi un'ulcera peptica o un sanguinamento da ulcera.",
+          "condizione": {
+            "vero": "anamnesi_ulcera"
+          },
+          "citazione": "c23"
+        },
+        {
+          "id": "I4.C2",
+          "testo": "Il paziente è in terapia cronica con almeno uno fra: FANS; anticoagulanti; ASA a basse dosi; doppia antiaggregazione; corticosteroidi per via orale o parenterale.",
+          "condizione": {
+            "o": [
+              {
+                "vero": "terapia_cronica_fans"
+              },
+              {
+                "vero": "terapia_anticoagulanti"
+              },
+              {
+                "vero": "asa_basse_dosi"
+              },
+              {
+                "vero": "doppia_antiaggregazione"
+              },
+              {
+                "vero": "corticosteroidi_sistemici"
+              }
+            ]
+          },
+          "citazione": "c23"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "L'uso di IPP va mantenuto per tutta la durata della terapia con FANS, anticoagulanti, ASA a basse dosi o doppia antiaggregazione, corticosteroidi per via orale o parenterale.",
+          "citazione": "c23"
+        },
+        {
+          "tipo": "rivalutazione",
+          "testo": "Si suggerisce la rivalutazione clinica del paziente ogni 6-12 mesi, per valutare la sospensione degli IPP se si possono ridurre o sospendere i farmaci indicati.",
+          "citazione": "c24"
+        }
+      ]
+    },
+    {
+      "id": "I5",
+      "titolo": "Trattamento dell'ulcera peptica (4-8 settimane)",
+      "descrizione": "Trattamento dell'ulcera peptica per 4-8 settimane, con rivalutazione clinica e/o strumentale al termine del periodo.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c25",
+      "criteri": [
+        {
+          "id": "I5.C1",
+          "testo": "Il paziente ha un'ulcera peptica da trattare.",
+          "condizione": {
+            "vero": "ulcera_peptica"
+          },
+          "citazione": "c25"
+        },
+        {
+          "id": "I5.C2",
+          "testo": "Il periodo di trattamento con IPP non supera le 8 settimane.",
+          "condizione": {
+            "cfr": "settimane_trattamento",
+            "op": "<=",
+            "valore": 8
+          },
+          "citazione": "c25"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "Durata del trattamento: 4-8 settimane di IPP.",
+          "citazione": "c25"
+        },
+        {
+          "tipo": "rivalutazione",
+          "testo": "Rivalutazione clinica e/o strumentale al termine del periodo di trattamento.",
+          "citazione": "c25"
+        }
+      ]
+    },
+    {
+      "id": "I6",
+      "titolo": "Eradicazione dell'Helicobacter pylori",
+      "descrizione": "IPP in combinazione con gli antibiotici per l'eradicazione dell'Helicobacter pylori nei pazienti con infezione documentata.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c26",
+      "criteri": [
+        {
+          "id": "I6.C1",
+          "testo": "Il paziente ha un'infezione da Helicobacter pylori documentata.",
+          "condizione": {
+            "vero": "infezione_hp_documentata"
+          },
+          "citazione": "c26"
+        },
+        {
+          "id": "I6.C2",
+          "testo": "L'IPP è prescritto in combinazione con gli antibiotici per l'eradicazione.",
+          "condizione": {
+            "vero": "ipp_con_antibiotici"
+          },
+          "citazione": "c26"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "La durata della terapia è di 10-14 giorni, in base allo schema antibiotico utilizzato.",
+          "citazione": "c27"
+        },
+        {
+          "tipo": "durata",
+          "testo": "Al termine della terapia è indicata la sospensione degli IPP nei pazienti senza ulcera attiva, salvo l'eventuale persistenza dell'infezione.",
+          "citazione": "c28"
+        }
+      ]
+    },
+    {
+      "id": "I7",
+      "titolo": "Condizioni ipersecretorie (es. sindrome di Zollinger-Ellison)",
+      "descrizione": "Trattamento a lungo termine delle patologie ipersecretorie, come la sindrome di Zollinger-Ellison, per il controllo della secrezione gastrica.",
+      "farmaci": [
+        "esomeprazolo",
+        "lansoprazolo",
+        "omeprazolo",
+        "pantoprazolo",
+        "rabeprazolo"
+      ],
+      "citazione": "c40",
+      "criteri": [
+        {
+          "id": "I7.C1",
+          "testo": "Il paziente ha una patologia ipersecretoria, come la sindrome di Zollinger-Ellison.",
+          "condizione": {
+            "vero": "patologia_ipersecretoria"
+          },
+          "citazione": "c29"
+        }
+      ],
+      "adempimenti": [
+        {
+          "tipo": "prescrittore",
+          "testo": "Il testo della Nota non indica limiti di prescrittore. Precisa che anche i medici specialisti in ambito ambulatoriale e i medici ospedalieri in fase di dimissione dal ricovero si devono attenere alle indicazioni della Nota ai fini della rimborsabilità.",
+          "citazione": "c33"
+        },
+        {
+          "tipo": "durata",
+          "testo": "Il trattamento a lungo termine con IPP è giustificato per il controllo della secrezione gastrica.",
+          "citazione": "c29"
+        },
+        {
+          "tipo": "rivalutazione",
+          "testo": "La necessità della terapia va valutata regolarmente.",
+          "citazione": "c30"
+        }
+      ]
+    }
+  ],
+  "fuori_nota": [
+    {
+      "testo": "Famotidina e misoprostolo non rientrano nella Nota N01: secondo l'atto istitutivo sono prescrivibili a carico del SSN senza le limitazioni delle abrogate Note 1 e 48.",
+      "citazione": "g2"
+    },
+    {
+      "testo": "Profilassi primaria nel paziente in terapia con la sola ASA a basse dosi, a qualunque età: non rimborsata, a meno che l'ASA sia associata a una delle condizioni previste (FANS in trattamento cronico, altro antiaggregante, anticoagulanti, corticosteroidi in trattamento cronico). Fonte: chiarimento AIFA, Q&A n. 10; il riquadro della Nota non nomina l'ASA a basse dosi fra le condizioni della profilassi primaria.",
+      "citazione": "q10"
+    },
+    {
+      "testo": "Trattamento prolungato dell'ulcera peptica: non rimborsato. Fonte: chiarimento AIFA, Q&A n. 2; il riquadro della Nota indica 4-8 settimane.",
+      "citazione": "q2b"
+    },
+    {
+      "testo": "Dispepsia in paziente negativo per infezione da Helicobacter pylori: non rimborsata; la rimborsabilità è prevista solo con positività all'infezione e in associazione a terapia antibiotica. Fonte: chiarimento AIFA, Q&A n. 21.",
+      "citazione": "q21"
+    },
+    {
+      "testo": "Esofagite eosinofila non associata a malattia da reflusso gastroesofageo: non rimborsata. Fonte: chiarimento AIFA, Q&A n. 20.",
+      "citazione": "q20"
+    }
+  ],
+  "avvertenze": [
+    {
+      "testo": "La terapia cronica va evitata in assenza di indicazioni chiare, per minimizzare gli effetti avversi.",
+      "citazione": "c6"
+    },
+    {
+      "testo": "La terapia a lungo termine con IPP dovrebbe essere prescritta solo quando strettamente necessaria, con rivalutazione clinica periodica per ridurre il dosaggio o sospendere il farmaco se i sintomi risultano sotto controllo.",
+      "citazione": "c31"
+    },
+    {
+      "testo": "Effetti avversi associati a un uso cronico: infezioni gastrointestinali, disbiosi, deficit di vitamina B12 e magnesio, rischio di osteoporosi e nefropatia. Giustificano la necessità di minimizzare il trattamento prolungato.",
+      "citazione": "c32"
+    }
+  ],
+  "interpretazioni": [
+    {
+      "id": "int-1",
+      "punto": "Che cosa è prescrittivo: riquadro (pp. 1-3) e Tabella di approfondimento (pp. 5-7).",
+      "lettura": "I criteri vengono solo dal riquadro delle pp. 1-3 (farmaci inclusi, indicazioni 1-5, limitazioni alla prescrizione cronica, frase sui medici specialisti). La Tabella di approfondimento su dosaggi e tipologia di IPP è testo di accompagnamento: dove dice cose diverse dal riquadro vale il riquadro.",
+      "alternativa": "Trattare anche la Tabella come prescrittiva: cambierebbero la soglia di età (>65), la definizione di alto rischio e la durata del reflusso («primo episodio»). Vedi int-2, int-6, int-16, int-18.",
+      "citazione": "c1"
+    },
+    {
+      "id": "int-2",
+      "punto": "Soglia di età nella profilassi primaria: il riquadro dice «≥65 anni», la Tabella di approfondimento «>65 anni».",
+      "lettura": "Età pari o superiore a 65 anni, come nel riquadro (p. 1); anche i chiarimenti AIFA (Q&A nn. 1, 8, 9, 11) scrivono ≥65.",
+      "alternativa": "Età superiore a 65 anni, come nella Tabella (p. 6): un paziente di 65 anni esatti non rientrerebbe per la sola età.",
+      "citazione": "c37"
+    },
+    {
+      "id": "int-3",
+      "punto": "«alto rischio […] e/o un'età ≥65 anni, nelle seguenti condizioni»: come si combinano rischio, età e farmaci.",
+      "lettura": "Basta una delle due (alto rischio oppure età ≥65), e insieme serve almeno una delle condizioni A-D sui farmaci. Il chiarimento AIFA (Q&A n. 11) conferma che con 65 anni o più l'età basta da sola e che sotto i 65 serve l'alto rischio.",
+      "alternativa": "Leggere «e/o» come se l'età dovesse sempre accompagnarsi all'alto rischio: lettura esclusa dal Q&A n. 11.",
+      "citazione": "q11"
+    },
+    {
+      "id": "int-4",
+      "punto": "«alto rischio di sanguinamento e/o perforazione gastrointestinale [cirrosi epatica con ipertensione portale, insufficienza renale cronica avanzata, comorbidità gravi (…, etc.)]»: definizione chiusa o giudizio del medico.",
+      "lettura": "La parentesi quadra è letta come contenuto dell'alto rischio, in tre domande separate: cirrosi epatica con ipertensione portale (fatto); insufficienza renale cronica avanzata («avanzata» non definita: giudizio del medico); comorbidità gravi (elenco aperto da «etc.»: giudizio del medico). Secondo i chiarimenti AIFA (Q&A nn. 12-16) scompenso, diabete o neoplasia non bastano da soli: serve una valutazione complessiva, a giudizio del medico che ha in cura il paziente.",
+      "alternativa": "Una sola domanda di giudizio («il paziente è ad alto rischio?») con l'elenco come esempi; oppure elenco chiuso in cui ogni scompenso cardiaco, neoplasia o diabete non controllato basta di per sé (lettura esclusa dai Q&A nn. 12-14).",
+      "citazione": "q16"
+    },
+    {
+      "id": "int-5",
+      "punto": "Soglie citate solo nei chiarimenti AIFA: HbA1c >75 mmol/mol, classe NYHA III-IV, sede e terapia della neoplasia.",
+      "lettura": "Non sono criteri: la Nota non le contiene e il Q&A le presenta come elementi di una valutazione complessiva, non come soglie sufficienti. Sono riportate nell'aiuto della domanda sulle comorbidità gravi.",
+      "alternativa": "Chiedere HbA1c e classe NYHA come numeri e confrontarli con le soglie del Q&A.",
+      "citazione": "q13"
+    },
+    {
+      "id": "int-6",
+      "punto": "La Tabella di approfondimento (p. 6) indica come alto rischio in profilassi primaria «età >65 anni, anamnesi positiva per ulcera o sanguinamento gastrointestinale, uso concomitante dei farmaci indicati» e non cita le comorbidità del riquadro.",
+      "lettura": "Vale il riquadro: alto rischio per le condizioni fra parentesi quadre e/o età ≥65. L'anamnesi di ulcera o di sanguinamento da ulcera è trattata nella profilassi secondaria (I4). L'uso contemporaneo di più farmaci fra quelli indicati non è, da solo, alto rischio.",
+      "alternativa": "Considerare alto rischio in profilassi primaria anche l'anamnesi di sanguinamento gastrointestinale non da ulcera e l'uso concomitante di più farmaci indicati, come nella Tabella.",
+      "citazione": "c38"
+    },
+    {
+      "id": "int-7",
+      "punto": "«trattamento cronico con FANS (almeno 3 volte/settimana per almeno tre mesi)»: mesi già trascorsi o previsti; «volte» alla settimana.",
+      "lettura": "Si chiedono due numeri (volte alla settimana e mesi di durata complessiva del trattamento) e il motore li confronta con 3 e 3. Il testo dice «per almeno tre mesi», non «da almeno tre mesi»: la domanda chiede la durata complessiva del trattamento e lascia al medico se contare anche i mesi previsti. «Volte» è lasciato com'è nel testo (non «giorni»).",
+      "alternativa": "Richiedere che i tre mesi siano già trascorsi al momento della prescrizione; oppure contare i giorni di assunzione alla settimana anziché le assunzioni.",
+      "citazione": "c17"
+    },
+    {
+      "id": "int-8",
+      "punto": "«terapia cronica» per anticoagulanti, doppia antiaggregazione e corticosteroidi: il titolo del paragrafo 2 dice «terapia cronica con», la lettera B dice solo «in terapia con Anticoagulanti», la lettera C «in trattamento con doppia antiaggregazione»; nessuna durata è indicata.",
+      "lettura": "Il titolo del paragrafo vale per tutte le voci: le domande chiedono se la terapia è cronica e il termine, non definito, è dichiarato dal medico (giudizio). Il chiarimento AIFA (Q&A n. 8) parla di «trattamento cronico» con anticoagulanti.",
+      "alternativa": "Per anticoagulanti e doppia antiaggregazione non richiedere che la terapia sia cronica, stando alla sola lettera delle voci B e C.",
+      "citazione": "c12"
+    },
+    {
+      "id": "int-9",
+      "punto": "Quali anticoagulanti: la Nota dice «Anticoagulanti» senza distinguere.",
+      "lettura": "La domanda chiede degli anticoagulanti in genere, come la Nota. Il chiarimento AIFA (Q&A n. 8) nomina antagonisti della vitamina K e anticoagulanti orali ad azione diretta ed è riportato nell'aiuto; non è usato per escludere altri anticoagulanti.",
+      "alternativa": "Limitare la condizione ad AVK e DOAC, escludendo per esempio le eparine in uso prolungato, che il Q&A non nomina.",
+      "citazione": "q8"
+    },
+    {
+      "id": "int-10",
+      "punto": "«doppia antiaggregazione» e «ASA a basse dosi»: termini non definiti nella Nota.",
+      "lettura": "Restano dichiarati dal medico; nell'aiuto è riportata la definizione del chiarimento AIFA (Q&A n. 9): ASA a basse dosi (<300 mg/die) associata a un altro antiaggregante.",
+      "alternativa": "Chiedere la dose giornaliera di ASA come numero e confrontarla con 300 mg/die: la soglia però sta solo nel Q&A.",
+      "citazione": "q9"
+    },
+    {
+      "id": "int-11",
+      "punto": "ASA a basse dosi da sola: il titolo del paragrafo 2 e le condizioni A-D della profilassi primaria non la nominano; la profilassi secondaria sì.",
+      "lettura": "In profilassi primaria (I3) la sola ASA a basse dosi non è una condizione; in profilassi secondaria (I4) lo è. I chiarimenti AIFA lo confermano (Q&A nn. 2, 10 e 18).",
+      "alternativa": "Nessuna alternativa sostenuta dal testo; la differenza fra titolo del paragrafo e profilassi secondaria è comunque da controllare sull'originale.",
+      "citazione": "q2c"
+    },
+    {
+      "id": "int-12",
+      "punto": "Corticosteroidi: il chiarimento AIFA sulla profilassi secondaria (Q&A n. 18) scrive «corticosteroidi ad alta intensità di trattamento sistemico per via orale o parenterale»; la Nota non parla di intensità.",
+      "lettura": "Si segue la Nota: trattamento cronico con corticosteroidi per via orale o parenterale, senza requisito di intensità o dose.",
+      "alternativa": "Richiedere anche l'«alta intensità» del trattamento, come nel Q&A n. 18 (termine a sua volta non definito).",
+      "citazione": "q18"
+    },
+    {
+      "id": "int-13",
+      "punto": "FANS nella profilassi secondaria: vale la definizione «almeno 3 volte/settimana per almeno tre mesi» data alla lettera A della profilassi primaria?",
+      "lettura": "No: la profilassi secondaria dice solo «per tutta la durata della terapia con FANS». La domanda chiede se il paziente è in terapia cronica con FANS (termine del titolo del paragrafo) e lo dichiara il medico.",
+      "alternativa": "Applicare anche alla profilassi secondaria le soglie di 3 volte alla settimana e 3 mesi.",
+      "citazione": "c23"
+    },
+    {
+      "id": "int-14",
+      "punto": "«Si suggerisce la rivalutazione clinica del paziente ogni 6-12 mesi…»: a quale profilassi si riferisce.",
+      "lettura": "È riportata come adempimento della sola profilassi secondaria (I4): nel riquadro segue il capoverso della profilassi secondaria, ne ripete l'elenco dei farmaci (compresa l'ASA a basse dosi) e la Tabella di approfondimento la colloca sotto «Profilassi secondaria».",
+      "alternativa": "Riferirla a tutto il paragrafo 2, quindi anche alla profilassi primaria: nel PDF il capoverso non è rientrato sotto il punto elenco della profilassi secondaria.",
+      "citazione": "c24"
+    },
+    {
+      "id": "int-15",
+      "punto": "«4-8 settimane di IPP» per reflusso (I1) e ulcera peptica (I5): condizione di rimborsabilità o indicazione su come prescrivere.",
+      "lettura": "Il limite superiore di 8 settimane è formalizzato come criterio: il chiarimento AIFA (Q&A n. 2) lo chiama «durata massima» e dice che il trattamento prolungato dell'ulcera peptica non è rimborsato; oltre le 8 settimane, per il reflusso, il riquadro prevede la terapia di mantenimento con le sue condizioni (I2). Il limite inferiore di 4 settimane non è un criterio. La durata è riportata anche come adempimento.",
+      "alternativa": "Considerare «4-8 settimane» solo un'indicazione su come prescrivere (adempimento) e non chiedere la durata: il riquadro non scrive «rimborsabile per» accanto alla durata. Oppure applicare anche il minimo di 4 settimane.",
+      "citazione": "q2a"
+    },
+    {
+      "id": "int-16",
+      "punto": "Come contare le settimane: periodi ripetuti, nuovi episodi, ulcera non guarita alla rivalutazione. La Tabella di approfondimento riferisce le 4-8 settimane al «primo episodio» di reflusso.",
+      "lettura": "La domanda chiede la durata complessiva del periodo di trattamento in corso. Il riquadro non limita il trattamento al primo episodio e non dice se, dopo la rivalutazione, sia rimborsato un nuovo periodo: il pacchetto non lo decide e lascia al medico stabilire quando comincia un nuovo periodo.",
+      "alternativa": "Limitare I1 al primo episodio di reflusso, come nella Tabella (p. 5); oppure sommare tutti i periodi di trattamento del paziente.",
+      "citazione": "c35"
+    },
+    {
+      "id": "int-17",
+      "punto": "Reflusso: «Nei pazienti che rispondono al trattamento, la terapia va sospesa o ridotta a un regime ondemand». Il regime on demand dopo il periodo iniziale è a carico del SSN anche senza le condizioni della terapia di mantenimento?",
+      "lettura": "Il testo non lo dice. La frase è riportata come adempimento di I1; il pacchetto non ha un'indicazione per il regime on demand dei pazienti che rispondono: oltre le 8 settimane la terapia è valutata solo come mantenimento (I2).",
+      "alternativa": "Considerare rimborsato il regime on demand nei pazienti che rispondono, anche senza recidive frequenti, refrattarietà o malattia complicata.",
+      "citazione": "c5"
+    },
+    {
+      "id": "int-18",
+      "punto": "Terapia di mantenimento del reflusso: «indicata per pazienti con recidive frequenti o sintomatologia refrattaria alla sospensione» e «È indicata, inoltre, in pazienti con malattia complicata». La Tabella di approfondimento dice «Indicata solo per» e non cita la malattia complicata.",
+      "lettura": "«Indicata per» è letto come condizione di rimborsabilità; le tre situazioni sono alternative (ne basta una), come conferma il chiarimento AIFA (Q&A n. 22).",
+      "alternativa": "Escludere la malattia complicata, come nella Tabella (p. 5); oppure leggere «indicata» come raccomandazione clinica e non come condizione.",
+      "citazione": "q22"
+    },
+    {
+      "id": "int-19",
+      "punto": "«recidive frequenti» e «sintomatologia refrattaria alla sospensione»: termini non definiti nella Nota.",
+      "lettura": "Sono dichiarati dal medico (giudizio). Per il secondo l'aiuto riporta la definizione del chiarimento AIFA (Q&A n. 6). Per «frequenti» non esiste alcuna soglia né nella Nota né nel Q&A.",
+      "alternativa": "Nessuna soglia ricavabile dal testo.",
+      "citazione": "q6"
+    },
+    {
+      "id": "int-20",
+      "punto": "«malattia complicata (esofagite erosiva moderata-severa, stenosi esofagee)»: elenco chiuso o esempi.",
+      "lettura": "Una sola domanda di giudizio con le parole della Nota. L'elenco non è trattato come chiuso perché il chiarimento AIFA (Q&A n. 19) considera complicanza rimborsata anche l'esofago di Barrett; «moderata-severa» non è definita.",
+      "alternativa": "Elenco chiuso: solo esofagite erosiva moderata-severa e stenosi esofagee, con due domande separate.",
+      "citazione": "q19"
+    },
+    {
+      "id": "int-21",
+      "punto": "Helicobacter pylori: «in particolare se associata a ulcera gastrica o duodenale, linfoma MALT o dispepsia resistente».",
+      "lettura": "«In particolare» non restringe: le condizioni sono due, infezione documentata e IPP in combinazione con gli antibiotici. Il chiarimento AIFA (Q&A n. 21) indica le stesse due condizioni. La Nota non dice con quale esame l'infezione deve essere documentata.",
+      "alternativa": "Rimborsare solo se l'infezione è associata a ulcera gastrica o duodenale, linfoma MALT o dispepsia resistente.",
+      "citazione": "c26"
+    },
+    {
+      "id": "int-22",
+      "punto": "Helicobacter pylori: «La durata della terapia è di 10-14 giorni, in base allo schema antibiotico utilizzato» e «salvo l'eventuale persistenza dell'infezione».",
+      "lettura": "La durata è riportata come adempimento e non come criterio: dipende dallo schema antibiotico e il criterio «in combinazione con gli antibiotici» già lega l'IPP alla terapia eradicante; a differenza delle 8 settimane di reflusso e ulcera, nessun chiarimento la chiama durata massima. Che cosa sia rimborsato se l'infezione persiste non è detto dal testo e non è formalizzato.",
+      "alternativa": "Chiedere i giorni di terapia e non rimborsare oltre i 14.",
+      "citazione": "c27"
+    },
+    {
+      "id": "int-23",
+      "punto": "Condizioni ipersecretorie: la Nota nomina solo la sindrome di Zollinger-Ellison («es.», «come»).",
+      "lettura": "Domanda di giudizio su «patologia ipersecretoria», con l'esempio della Nota. La rivalutazione «regolare» è un adempimento senza cadenza; il chiarimento AIFA (Q&A n. 2) dice che non è obbligatoria con cadenza annuale.",
+      "alternativa": "Limitare l'indicazione alla sola sindrome di Zollinger-Ellison.",
+      "citazione": "q2d"
+    },
+    {
+      "id": "int-24",
+      "punto": "«Limitazioni alla Prescrizione Cronica degli IPP»: condizione di rimborsabilità o avvertenza.",
+      "lettura": "Avvertenza generale mostrata a tutti: il testo usa il condizionale («dovrebbe essere prescritta solo quando strettamente necessaria») e non indica una condizione verificabile.",
+      "alternativa": "Trattarla come condizione di ogni terapia a lungo termine, con una domanda di giudizio sulla «stretta necessità».",
+      "citazione": "c31"
+    },
+    {
+      "id": "int-25",
+      "punto": "Farmaci inclusi: l'elenco di p. 1 riporta per ogni principio attivo alcuni dosaggi fra parentesi; l'atto istitutivo (art. 1) assoggetta alla Nota «i medicinali a base di» esomeprazolo, lansoprazolo, omeprazolo, pantoprazolo, rabeprazolo, senza indicare dosaggi.",
+      "lettura": "Il pacchetto distingue solo i cinque principi attivi, come l'articolato dell'atto e la pagina AIFA, e non dice se un singolo dosaggio o una confezione è incluso nella Nota. Vedi «non formalizzato».",
+      "alternativa": "Considerare inclusi nella Nota solo i dosaggi elencati a p. 1: il formato del pacchetto non lo può rappresentare.",
+      "citazione": "g3"
+    },
+    {
+      "id": "int-26",
+      "punto": "Omeprazolo: l'elenco di p. 1 riporta «10/20 mg», la Tabella di approfondimento anche 40 mg; nella Tabella compaiono asterischi («10*», «20*») senza legenda.",
+      "lettura": "Il pacchetto non decide se l'omeprazolo 40 mg sia incluso nella Nota e non usa i dosaggi della Tabella.",
+      "alternativa": "Escludere l'omeprazolo 40 mg perché assente dall'elenco di p. 1, oppure includerlo perché presente nella Tabella.",
+      "citazione": "c39"
+    },
+    {
+      "id": "int-27",
+      "punto": "Via di somministrazione: la Nota non la indica; il chiarimento AIFA (Q&A n. 1) parla di «IPP somministrati per via orale».",
+      "lettura": "Il pacchetto non distingue la via di somministrazione, come il testo della Nota.",
+      "alternativa": "Limitare il pacchetto alle formulazioni orali.",
+      "citazione": "q1"
+    },
+    {
+      "id": "int-28",
+      "punto": "Rivalutazioni e rinnovo della prescrizione: quale valutazione serve.",
+      "lettura": "La Nota chiede rivalutazioni cliniche senza indicare uno specialista; per l'ulcera «clinica e/o strumentale». Il chiarimento AIFA (Q&A n. 7) precisa che la valutazione clinica non è necessariamente specialistica. Le rivalutazioni sono riportate come adempimenti, non come criteri.",
+      "alternativa": "Trattare l'avvenuta rivalutazione come condizione di rimborsabilità del rinnovo, con una domanda apposita.",
+      "citazione": "q7"
+    },
+    {
+      "id": "int-29",
+      "punto": "Chi può prescrivere: la Nota non pone limiti di prescrittore; dice solo che anche specialisti ambulatoriali e medici ospedalieri in dimissione devono attenersi alle sue indicazioni.",
+      "lettura": "Nessun limite di prescrittore. L'atto istitutivo riferisce le Note alla prescrizione in ambito territoriale dei medici di medicina generale e dei pediatri di libera scelta.",
+      "alternativa": "Nessuna alternativa sostenuta dal testo.",
+      "citazione": "g4"
+    },
+    {
+      "id": "int-30",
+      "punto": "Data da cui la Nota ha effetto: né l'atto né la pagina AIFA la scrivono come data.",
+      "lettura": "22 marzo 2026, calcolata: l'atto ha effetto «dal quindicesimo giorno successivo» alla pubblicazione in Gazzetta Ufficiale, avvenuta il 7 marzo 2026 (vedi int-31); il primo giorno successivo è l'8 marzo, il quindicesimo il 22 marzo.",
+      "alternativa": "Lasciare la data vuota finché una fonte ufficiale non la scrive per esteso; contando anche il giorno di pubblicazione si avrebbe il 21 marzo 2026.",
+      "citazione": "g1"
+    },
+    {
+      "id": "int-31",
+      "punto": "Estremi di pubblicazione dell'atto: il testo dell'atto nel corpus non riporta numero e data della Gazzetta né il numero della determina.",
+      "lettura": "Determina del Presidente n. 238/2026, pubblicata in Gazzetta Ufficiale il 7 marzo 2026: lo scrive la pagina AIFA della Nota 01 abolita (e, uguale, quella della Nota 48). Il numero della Gazzetta (Serie generale n. 55) viene dall'indice del corpus e dall'indirizzo ufficiale dell'atto, non da un testo citabile.",
+      "alternativa": "Nessuna; gli estremi sono da controllare sulla Gazzetta.",
+      "citazione": "w1"
+    },
+    {
+      "id": "int-32",
+      "punto": "Testo della Nota allegato all'atto: nella Gazzetta l'allegato è intitolato «Nota AIFA 1 (NO1)» ed è pubblicato solo in formato grafico.",
+      "lettura": "Il pacchetto segue il PDF della Nota pubblicato sul sito AIFA (fonte del pacchetto) e usa la sigla «N01» dell'articolato dell'atto e del sito. Il testo dell'allegato in Gazzetta non è disponibile come testo nel corpus e non è stato confrontato con il PDF.",
+      "alternativa": "Nessuna: il confronto fra allegato in Gazzetta e PDF del sito resta da fare sull'originale.",
+      "citazione": "g5"
+    }
+  ],
+  "non_formalizzato": [
+    {
+      "testo": "Dosaggi indicati fra parentesi accanto a ciascun principio attivo nell'elenco «Inibitori di Pompa Protonica inclusi nella Nota AIFA» (p. 1): esomeprazolo 10/20/40 mg, lansoprazolo 15/30 mg, omeprazolo 10/20 mg, pantoprazolo 20/40 mg, rabeprazolo 10/20 mg.",
+      "motivo": "Il formato del pacchetto distingue i farmaci per principio attivo, non per dosaggio o confezione: non può dire se un dosaggio non elencato (per esempio omeprazolo 40 mg, che la Tabella di approfondimento invece riporta) sia fuori dalla Nota (vedi int-25 e int-26). Inoltre nel testo estratto la colonna dei farmaci è intrecciata riga per riga con la colonna delle indicazioni e non si può citare alla lettera: i dosaggi sono stati letti sull'immagine della p. 1 del PDF. La citazione è la frase della pagina AIFA, che elenca i soli principi attivi.",
+      "citazione": "w2"
+    },
+    {
+      "testo": "Ulcera peptica: «a dosaggio standard».",
+      "motivo": "Le dosi non entrano nel pacchetto; «dosaggio standard» non è definito nel riquadro.",
+      "citazione": "c25"
+    },
+    {
+      "testo": "Terapia di mantenimento del reflusso: «va effettuata con il dosaggio minimo efficace (standard o on-demand) per prevenire le complicanze di malattia».",
+      "motivo": "Le dosi non entrano nel pacchetto.",
+      "citazione": "c9"
+    },
+    {
+      "testo": "Profilassi primaria: «privilegiando il dosaggio più basso utile».",
+      "motivo": "Le dosi non entrano nel pacchetto.",
+      "citazione": "c22"
+    },
+    {
+      "testo": "Condizioni ipersecretorie: «quando possibile, il dosaggio dovrebbe essere titolato al minimo efficace».",
+      "motivo": "Le dosi non entrano nel pacchetto.",
+      "citazione": "c30"
+    },
+    {
+      "testo": "Helicobacter pylori: «in particolare se associata a ulcera gastrica o duodenale, linfoma MALT o dispepsia resistente».",
+      "motivo": "«In particolare» non pone una condizione: non è un criterio (vedi int-21).",
+      "citazione": "c26"
+    },
+    {
+      "testo": "Helicobacter pylori: «salvo l'eventuale persistenza dell'infezione».",
+      "motivo": "Il testo non dice per quanto tempo né a quali condizioni l'IPP resti rimborsato se l'infezione persiste: riportato solo nel testo dell'adempimento (vedi int-22).",
+      "citazione": "c28"
+    },
+    {
+      "testo": "Reflusso: regime on demand nei pazienti che rispondono al trattamento iniziale.",
+      "motivo": "Il testo non dice se il regime on demand, fuori dalle condizioni della terapia di mantenimento, sia a carico del SSN: riportato solo come adempimento di I1 (vedi int-17).",
+      "citazione": "c5"
+    },
+    {
+      "testo": "Limite inferiore di 4 settimane nelle durate «4-8 settimane» di reflusso e ulcera peptica.",
+      "motivo": "Non è trattato come condizione di rimborsabilità: il chiarimento AIFA parla solo di durata massima (vedi int-15).",
+      "citazione": "c3"
+    },
+    {
+      "testo": "Tabella di approfondimento di dosaggi e tipologia di IPP per le indicazioni terapeutiche (pp. 5-7).",
+      "motivo": "Testo di accompagnamento fatto di dosi, che non entrano nel pacchetto. Nel testo estratto le colonne sono intrecciate e gli asterischi («10*», «20*») non hanno legenda: testo non leggibile con certezza. Le differenze rispetto al riquadro sono in int-2, int-6, int-16, int-18, int-26.",
+      "citazione": "c34"
+    }
+  ]
+}

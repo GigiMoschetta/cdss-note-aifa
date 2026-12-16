@@ -1,0 +1,5 @@
+{
+ "_come_si_usa": "Registro delle revisioni umane. «schede»: per codice di Nota, {\"scheda\":\"rivista\",\"da\":nome,\"il\":data}. «regole»: per slug (es. \"97\"), {\"sha256\": impronta del file sito/regole/nota-<slug>.json, \"da\": nome del clinico, \"il\": data}. Nel sito pubblico entra solo ciò che è registrato qui; la firma di un pacchetto vale solo per i byte con quell'impronta.",
+ "schede": {},
+ "regole": {}
+}

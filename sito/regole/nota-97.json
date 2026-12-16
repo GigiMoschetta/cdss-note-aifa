@@ -1,0 +1,622 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "97",
+ "titolo": "Anticoagulanti orali nella fibrillazione atriale non valvolare",
+ "stato": "bozza",
+ "fonte": {
+  "file": "docs/1728116__nota-97.pdf",
+  "sha256": "7afb94b77297d8fbe6d6a111b84e2768a9a92b9be721f92dfbc01943d2e7226b",
+  "url": "https://www.aifa.gov.it/documents/20142/1728116/nota-97.pdf",
+  "etichetta": "Nota 97 - in vigore dal 9 luglio 2026",
+  "in_vigore_dal": "2026-07-09",
+  "atto": "Determina AIFA (Presidente) n. 821/2026 del 17 giugno 2026, «Aggiornamento della Nota AIFA 97», pubblicata nella Gazzetta Ufficiale n. 144 del 24 giugno 2026 (codice 26A03203); ha effetto dal quindicesimo giorno successivo alla pubblicazione (9 luglio 2026)"
+ },
+ "citazioni": {
+  "c1": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La prescrizione della terapia anticoagulante orale è a carico del SSN limitatamente alla FANV e al rispetto del percorso decisionale illustrato ai punti A, B, C, D.",
+   "pagina": 1
+  },
+  "c2": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Il regime di fornitura delle altre indicazioni di AVK e NAO/NOAC rimane invariato.",
+   "pagina": 1
+  },
+  "c3": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La diagnosi di FANV deve essere sempre confermata da un elettrocardiogramma e dalla valutazione clinica del paziente.",
+   "pagina": 1
+  },
+  "c4": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La decisione di iniziare un trattamento anticoagulante per la prevenzione primaria o secondaria di ictus ed embolia sistemica in pazienti adulti con FANV deve avvenire dopo una accurata valutazione del rischio trombo-embolico e del rischio emorragico del singolo paziente.",
+   "pagina": 1
+  },
+  "c5": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Lo score validato per la definizione del rischio trombo-embolico attualmente più utilizzato e raccomandato dalla Società Europea di Cardiologia (ESC)1 è il CHA2DS2-VASc2,3. Le tab. 1 e 2 illustrano come calcolare lo score e qual è il rischio trombo-embolico associato.",
+   "pagina": 1
+  },
+  "c6": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Punteggio CHA2DS2VASc2 ≤4: basso/moderato rischio tromboembolico (TE) >4: alto rischio TE.",
+   "pagina": 1
+  },
+  "c7": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "C. LA TERAPIA ANTICOAGULANTE DOVRÀ ESSERE: • in tutti i pazienti con punteggio CHA2DS2-VASc: ≥2 (se maschi) e ≥3 (se femmine).",
+   "pagina": 2
+  },
+  "c8": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La scelta terapeutica finale dipenderà comunque dalla valutazione clinica e dovrà considerare la presenza di fattori di rischio emorragico anche in rapporto alle loro caratteristiche.",
+   "pagina": 2
+  },
+  "c9": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Esistono vari strumenti validati per definire il rischio emorragico individuale, ma nessuno di questi è considerato realmente predittivo in quanto il rischio complessivo dipende anche da fattori individuali non considerati da tali strumenti",
+   "pagina": 2
+  },
+  "c10": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La Tab. 3 elenca i fattori, che correlano in modo indipendente con l’aumento del rischio emorragico, inclusi nei diversi strumenti e distinti in modificabili, potenzialmente modificabili, non modificabili e legati a biomarker.",
+   "pagina": 2
+  },
+  "c11": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Gli anticoagulanti orali inibitori della vit. K (AVK) e inibitori diretti della trombina o del fattore Xa (NAO/DOAC) sono gli unici farmaci attualmente disponibili di provata efficacia per la prevenzione dell’ictus e dell’embolia arteriosa periferica nei pazienti con FANV",
+   "pagina": 2
+  },
+  "c12": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "In considerazione delle evidenze scientifiche disponibili, relativamente all’uso prevalente nell’indicazione terapeutica FANV, i quattro DOAC (dabigatran, rivaroxaban, apixaban, edoxaban) possono essere considerati globalmente sovrapponibili",
+   "pagina": 3
+  },
+  "c13": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "I criteri generali per la scelta dell’anticoagulante da utilizzare in diverse tipologie di pazienti sono i seguenti:",
+   "pagina": 3
+  },
+  "c14": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "I NAO/DOAC sono generalmente preferibili: • per i pazienti che sono già in trattamento con AVK con scarsa qualità del controllo (Tempo nel Range Terapeutico (TTR) <70% o percentuale dei controlli in range < 60% negli ultimi 6 mesi) e/o oggettive difficoltà ad accedere ad un regolare monitoraggio dell’INR18; • per i pazienti in AVK con pregressa emorragia intracranica, o ad alto rischio di svilupparla.",
+   "pagina": 3
+  },
+  "c15": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Gli AVK sono generalmente preferibili: • per i pazienti con grave riduzione della funzionalità renale (VFG <15 mL/min) • per i pazienti che assumono farmaci che potrebbero interferire con i NAO/DOAC",
+   "pagina": 3
+  },
+  "c16": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Gli AVK sono l’unico trattamento anticoagulante indicato per i pazienti con protesi valvolari cardiache meccaniche e/o fibrillazione atriale valvolare. I NAO/NOAC non si sono dimostrati né efficaci né sicuri in tali pazienti.",
+   "pagina": 3
+  },
+  "c17": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La diagnosi di fibrillazione atriale valvolare comprende i portatori di valvulopatia su base reumatica, sostanzialmente la stenosi mitralica moderata o grave.",
+   "pagina": 3
+  },
+  "c18": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Non sembra esserci correlazione fra la scelta dell’anticoagulante e il rischio trombo embolico nella insufficienza mitralica e nella valvulopatia aortica.",
+   "pagina": 3
+  },
+  "c19": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "La terapia anticoagulante nella FANV deve essere personalizzata considerando innanzitutto il rischio trombo-embolico ed emorragico individuale, ma anche le caratteristiche di ciascun paziente tenendo conto in particolare della presenza di fattori in grado di influenzare la scelta terapeutica (es. le terapie farmacologiche concomitanti, la storia clinica, le patologie concomitanti e la compliance al trattamento).",
+   "pagina": 4
+  },
+  "c20": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "In particolare, la prescrizione di una terapia anticoagulante richiede una più accurata valutazione nei soggetti anziani/grandi anziani.",
+   "pagina": 4
+  },
+  "c21": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "In questi soggetti è necessario uno stretto monitoraggio clinico e di laboratorio per cogliere tempestivamente variazioni che richiedano una rivalutazione del tipo e/o del dosaggio del farmaco anticoagulante utilizzato",
+   "pagina": 4
+  },
+  "c22": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Si veda l’Allegato 1 per • Caratteristiche farmacologiche di AVK e NAO/DOAC; • Controindicazioni/avvertenze d’uso; • Dosaggi e modalità di somministrazione e follow-up; • Passaggio da AVK a NAO/DOAC; • Passaggio da NAO/DOAC ad AVK; • Avvertenze particolari; • Domande frequenti.",
+   "pagina": 4
+  },
+  "c23": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Si veda l’Allegato 2 per • Raccomandazioni pratiche sulla gestione in occasione di procedure diagnostiche/chirurgiche: - in pazienti in trattamento con AVK - in pazienti in trattamento con NAO/DOAC",
+   "pagina": 4
+  },
+  "c24": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "sconsigliano fortemente l’inizio di una terapia anticoagulante con AVK o NAO/DOAC:",
+   "pagina": 7
+  },
+  "c25": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "impongono una particolare attenzione nel definire il bilancio fra i benefici e i rischi del trattamento:",
+   "pagina": 7
+  },
+  "c26": {
+   "file": "docs/1728116__nota-97.pdf",
+   "testo": "Anche se esistono differenze nella eliminazione renale fra i vari NAO per tutti si rendono necessari periodici controlli (almeno semestrali) della funzione renale per consentire eventuali adeguamenti della dose o la sospensione del trattamento stesso.",
+   "pagina": 11
+  },
+  "c27": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "Tenuto conto che la Nota AIFA 97 disciplina, a carico del Servizio Sanitario Nazionale, la prescrizione dei farmaci anticoagulanti orali ad azione diretta (NAO/DOAC: dabigatran, apixaban, edoxaban, rivaroxoban) e dei farmaci antagonisti della vitamina K (AVK: warfarin e acenocumarolo) limitatamente alla Fibrillazione Atriale Non Valvolare (FANV)",
+   "pagina": 3
+  },
+  "c28": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "si è ritenuto di dover procedere all’aggiornamento della Nota AIFA 97 con l’abrogazione della Scheda di Prescrizione e Valutazione relativa ai medicinali a base di apixaban, dabigatran, edoxaban, rivaroxaban, warfarin sodico, acenocumarolo",
+   "pagina": 3
+  },
+  "c29": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "L’Allegato al presente provvedimento, che ne costituisce parte integrante e sostanziale, sostituisce il testo della Nota AIFA 97, ed i relativi Allegati, annesso alla determinazione AIFA n. 653/2020 del 12/06/2020",
+   "pagina": 4
+  },
+  "c30": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "Le Regioni e le aziende sanitarie sono comunque tenute a verificare l’appropriatezza delle prescrizioni in ambito territoriale dei farmaci oggetto del presente provvedimento.",
+   "pagina": 4
+  },
+  "c31": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "La presente determinazione ha effetto dal quindicesimo giorno successivo alla sua pubblicazione nella Gazzetta Ufficiale della Repubblica Italiana.",
+   "pagina": 4
+  },
+  "c32": {
+   "file": "docs/1728116__Determina_Pres_17-06-2026_nota97.pdf",
+   "testo": "L’Agenzia, come da parere reso dalla Commissione Scientifica ed Economica del Farmaco e riportato in premessa, provvederà al monitoraggio della spesa e dei consumi, a 6 ed a 12 mesi dalla data di efficacia del presente atto, dei farmaci assoggettati alla Nota AIFA 97, al fine di verificare l’impatto della decisione, riservandosi la facoltà di avviare d’ufficio un nuovo procedimento di rinegoziazione dei medicinali interessati qualora i consumi si discostino dal trend precedente.",
+   "pagina": 4
+  },
+  "c33": {
+   "file": "gu_atti/26A03203.txt",
+   "testo": "NOTA 97 Parte di provvedimento in formato grafico"
+  },
+  "c34": {
+   "file": "pages/nota-97.html",
+   "testo": "Chiusura piattaforma AIFA per la prescrizione con PT degli anticoagulanti orali ai pazienti con Fanv – PT Web-based AIFA - 18/03/2022"
+  },
+  "c35": {
+   "file": "docs/1728116__nota-97-old-con-allegati.pdf",
+   "testo": "C. LA TERAPIA ANTICOAGULANTE DOVRÀ ESSERE INIZIATA",
+   "pagina": 3
+  }
+ },
+ "variabili": {
+  "diagnosi_confermata_ecg": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi confermata da elettrocardiogramma",
+   "domanda": "La diagnosi di fibrillazione atriale non valvolare (FANV) è confermata da un elettrocardiogramma?",
+   "citazione": "c3"
+  },
+  "diagnosi_confermata_valutazione_clinica": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi confermata dalla valutazione clinica",
+   "domanda": "La diagnosi di fibrillazione atriale non valvolare (FANV) è confermata dalla valutazione clinica del paziente?",
+   "citazione": "c3"
+  },
+  "paziente_adulto": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Paziente adulto",
+   "domanda": "Il paziente è adulto?",
+   "aiuto": "La Nota parla di «pazienti adulti con FANV» e non indica un'età.",
+   "citazione": "c4"
+  },
+  "valutazione_rischio_tromboembolico": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Valutazione del rischio trombo-embolico",
+   "domanda": "La decisione di iniziare il trattamento anticoagulante è avvenuta dopo una accurata valutazione del rischio trombo-embolico del paziente?",
+   "aiuto": "La Nota non definisce «accurata valutazione». Per il rischio trombo-embolico indica il punteggio CHA2DS2-VASc (Tab. 1 e 2, pagina 1 della Nota).",
+   "citazione": "c4"
+  },
+  "valutazione_rischio_emorragico": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Valutazione del rischio emorragico",
+   "domanda": "La decisione di iniziare il trattamento anticoagulante è avvenuta dopo una accurata valutazione del rischio emorragico del paziente?",
+   "aiuto": "La Nota non definisce «accurata valutazione» e non impone uno strumento. I fattori di rischio emorragico sono elencati nella Tab. 3 (pagina 2 della Nota).",
+   "citazione": "c4"
+  },
+  "punteggio_cha2ds2_vasc": {
+   "tipo": "numero",
+   "etichetta": "Punteggio CHA2DS2-VASc",
+   "domanda": "Qual è il punteggio CHA2DS2-VASc totale del paziente?",
+   "unita": "punti",
+   "min": 0,
+   "max": 9,
+   "decimali": 0,
+   "aiuto": "Inserire il punteggio già calcolato. La Nota spiega il calcolo nella Tab. 1 «Calcolo del punteggio CHA2DS2-VASc» (pagina 1); la Tab. 2 riporta i punteggi totali da 0 a 9.",
+   "citazione": "c7"
+  },
+  "sesso": {
+   "tipo": "scelta",
+   "etichetta": "Sesso",
+   "domanda": "Qual è il sesso del paziente?",
+   "valori": [
+    {
+     "id": "m",
+     "etichetta": "Maschio"
+    },
+    {
+     "id": "f",
+     "etichetta": "Femmina"
+    }
+   ],
+   "aiuto": "La soglia del punteggio CHA2DS2-VASc è diversa per maschi e femmine.",
+   "citazione": "c7"
+  },
+  "protesi_valvolare_meccanica": {
+   "tipo": "booleano",
+   "etichetta": "Protesi valvolare cardiaca meccanica",
+   "domanda": "Il paziente è portatore di una protesi valvolare cardiaca meccanica?",
+   "aiuto": "Conta solo se prescrivi un NAO/DOAC: per i pazienti con protesi valvolari cardiache meccaniche la Nota indica gli AVK come unico trattamento anticoagulante.",
+   "citazione": "c16"
+  }
+ },
+ "farmaci": [
+  {
+   "id": "warfarin",
+   "nome": "Warfarin",
+   "gruppo": "AVK"
+  },
+  {
+   "id": "acenocumarolo",
+   "nome": "Acenocumarolo",
+   "gruppo": "AVK"
+  },
+  {
+   "id": "dabigatran",
+   "nome": "Dabigatran",
+   "gruppo": "NAO/DOAC"
+  },
+  {
+   "id": "apixaban",
+   "nome": "Apixaban",
+   "gruppo": "NAO/DOAC"
+  },
+  {
+   "id": "edoxaban",
+   "nome": "Edoxaban",
+   "gruppo": "NAO/DOAC"
+  },
+  {
+   "id": "rivaroxaban",
+   "nome": "Rivaroxaban",
+   "gruppo": "NAO/DOAC"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "titolo": "Fibrillazione atriale non valvolare (FANV) in pazienti adulti",
+   "descrizione": "Trattamento anticoagulante orale per la prevenzione primaria o secondaria di ictus ed embolia sistemica in pazienti adulti con fibrillazione atriale non valvolare (FANV). È l'unica indicazione regolata dalla Nota 97. Per la Nota è «valvolare», e quindi fuori da questa indicazione, la fibrillazione atriale dei portatori di valvulopatia su base reumatica, sostanzialmente la stenosi mitralica moderata o grave.",
+   "farmaci": [
+    "warfarin",
+    "acenocumarolo",
+    "dabigatran",
+    "apixaban",
+    "edoxaban",
+    "rivaroxaban"
+   ],
+   "citazione": "c1",
+   "criteri": [
+    {
+     "id": "I1.C1",
+     "testo": "Punto A: la diagnosi di FANV è confermata da un elettrocardiogramma.",
+     "condizione": {
+      "vero": "diagnosi_confermata_ecg"
+     },
+     "citazione": "c3"
+    },
+    {
+     "id": "I1.C2",
+     "testo": "Punto A: la diagnosi di FANV è confermata dalla valutazione clinica del paziente.",
+     "condizione": {
+      "vero": "diagnosi_confermata_valutazione_clinica"
+     },
+     "citazione": "c3"
+    },
+    {
+     "id": "I1.C3",
+     "testo": "Punto B: il paziente è adulto.",
+     "condizione": {
+      "vero": "paziente_adulto"
+     },
+     "citazione": "c4"
+    },
+    {
+     "id": "I1.C4",
+     "testo": "Punto B: la decisione di iniziare il trattamento è avvenuta dopo una accurata valutazione del rischio trombo-embolico del paziente.",
+     "condizione": {
+      "vero": "valutazione_rischio_tromboembolico"
+     },
+     "citazione": "c4"
+    },
+    {
+     "id": "I1.C5",
+     "testo": "Punto B: la decisione di iniziare il trattamento è avvenuta dopo una accurata valutazione del rischio emorragico del paziente.",
+     "condizione": {
+      "vero": "valutazione_rischio_emorragico"
+     },
+     "citazione": "c4"
+    },
+    {
+     "id": "I1.C6",
+     "testo": "Punto C: punteggio CHA2DS2-VASc di almeno 2 se il paziente è maschio, di almeno 3 se è femmina.",
+     "condizione": {
+      "o": [
+       {
+        "cfr": "punteggio_cha2ds2_vasc",
+        "op": ">=",
+        "valore": 3
+       },
+       {
+        "e": [
+         {
+          "in": "sesso",
+          "valori": [
+           "m"
+          ]
+         },
+         {
+          "cfr": "punteggio_cha2ds2_vasc",
+          "op": ">=",
+          "valore": 2
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": "c7"
+    },
+    {
+     "id": "I1.C7",
+     "testo": "Punto D: il farmaco scelto non è un NAO/DOAC in un paziente con protesi valvolare cardiaca meccanica (per questi pazienti la Nota indica soltanto gli AVK).",
+     "condizione": {
+      "non": {
+       "e": [
+        {
+         "farmaco_in": [
+          "dabigatran",
+          "apixaban",
+          "edoxaban",
+          "rivaroxaban"
+         ]
+        },
+        {
+         "vero": "protesi_valvolare_meccanica"
+        }
+       ]
+      }
+     },
+     "citazione": "c16"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    },
+    {
+     "tipo": "scheda",
+     "testo": "La Scheda di Prescrizione e Valutazione che accompagnava la Nota 97 è stata abrogata con l'aggiornamento in vigore dal 9 luglio 2026: il testo vigente della Nota non prevede alcuna scheda da compilare.",
+     "citazione": "c28"
+    },
+    {
+     "tipo": "piano_terapeutico",
+     "testo": "Il testo vigente della Nota e la determina che lo ha introdotto non prevedono un piano terapeutico. Questo pacchetto considera solo la Nota 97 e il suo atto: non considera eventuali altri atti sui singoli medicinali."
+    },
+    {
+     "tipo": "altro",
+     "testo": "Le Regioni e le aziende sanitarie sono tenute a verificare l'appropriatezza delle prescrizioni territoriali di questi farmaci.",
+     "citazione": "c30"
+    }
+   ]
+  }
+ ],
+ "fuori_nota": [
+  {
+   "testo": "Tutte le indicazioni di AVK e NAO/DOAC diverse dalla fibrillazione atriale non valvolare: la Nota 97 non le regola e il loro regime di fornitura resta quello già previsto.",
+   "citazione": "c2"
+  },
+  {
+   "testo": "Fibrillazione atriale valvolare: la Nota vale solo per la fibrillazione atriale non valvolare. Per la Nota la fibrillazione atriale valvolare comprende i portatori di valvulopatia su base reumatica, sostanzialmente la stenosi mitralica moderata o grave.",
+   "citazione": "c17"
+  }
+ ],
+ "avvertenze": [
+  {
+   "testo": "Protesi valvolari cardiache meccaniche e fibrillazione atriale valvolare: gli AVK sono l'unico trattamento anticoagulante indicato; i NAO/DOAC non si sono dimostrati né efficaci né sicuri in questi pazienti.",
+   "citazione": "c16"
+  },
+  {
+   "testo": "La scelta terapeutica finale dipende comunque dalla valutazione clinica e deve considerare la presenza di fattori di rischio emorragico, anche in rapporto alle loro caratteristiche.",
+   "citazione": "c8"
+  },
+  {
+   "testo": "Criteri generali di scelta indicati dalla Nota. I NAO/DOAC sono generalmente preferibili: per i pazienti già in trattamento con AVK con scarsa qualità del controllo (Tempo nel Range Terapeutico (TTR) <70% o percentuale dei controlli in range <60% negli ultimi 6 mesi) e/o oggettive difficoltà ad accedere a un regolare monitoraggio dell'INR; per i pazienti in AVK con pregressa emorragia intracranica, o ad alto rischio di svilupparla.",
+   "citazione": "c14"
+  },
+  {
+   "testo": "Criteri generali di scelta indicati dalla Nota. Gli AVK sono generalmente preferibili: per i pazienti con grave riduzione della funzionalità renale (VFG <15 mL/min); per i pazienti che assumono farmaci che potrebbero interferire con i NAO/DOAC.",
+   "citazione": "c15"
+  },
+  {
+   "testo": "La terapia anticoagulante nella FANV deve essere personalizzata considerando innanzitutto il rischio trombo-embolico ed emorragico individuale, ma anche le caratteristiche di ciascun paziente (per esempio terapie farmacologiche concomitanti, storia clinica, patologie concomitanti e compliance al trattamento).",
+   "citazione": "c19"
+  },
+  {
+   "testo": "Soggetti anziani e grandi anziani: la prescrizione richiede una valutazione più accurata.",
+   "citazione": "c20"
+  },
+  {
+   "testo": "Soggetti anziani e grandi anziani: è necessario uno stretto monitoraggio clinico e di laboratorio, per cogliere tempestivamente variazioni che richiedano una rivalutazione del tipo e/o del dosaggio dell'anticoagulante.",
+   "citazione": "c21"
+  },
+  {
+   "testo": "Allegato 1 della Nota - condizioni che sconsigliano fortemente l'inizio di una terapia anticoagulante con AVK o NAO/DOAC: una emorragia maggiore in atto; una diatesi emorragica congenita nota; la gravidanza; una ipersensibilità documentata al farmaco. Per una trattazione completa la Nota rimanda alle schede tecniche dei singoli farmaci.",
+   "citazione": "c24"
+  },
+  {
+   "testo": "Allegato 1 della Nota - condizioni che impongono una particolare attenzione nel definire il bilancio fra benefici e rischi del trattamento: ulcera gastrointestinale in corso o recente; presenza di neoplasie ad elevato rischio di sanguinamento; recente lesione cerebrale o spinale; intervento chirurgico maggiore recente, specie se a livello cerebrale, spinale od oftalmico, o trauma recente; recente emorragia intracranica, intraoculare, spinale, retroperitoneale; varici esofagee accertate o sospette, malformazioni arterovenose, aneurismi vascolari o anomalie vascolari maggiori o intracerebrali; piastrinopenia/piastrinopatia; ipertensione arteriosa grave/non controllata; altre condizioni ad elevato rischio di sanguinamento (es. pericardite, endocardite in atto, ecc).",
+   "citazione": "c25"
+  },
+  {
+   "testo": "Allegato 1 della Nota - NAO/DOAC: per tutti sono necessari controlli periodici (almeno semestrali) della funzione renale, per consentire eventuali adeguamenti della dose o la sospensione del trattamento.",
+   "citazione": "c26"
+  },
+  {
+   "testo": "Dosi, modalità di somministrazione, follow-up, passaggio da un anticoagulante all'altro e gestione in occasione di procedure diagnostiche o chirurgiche sono negli Allegati 1 e 2 della Nota: questo strumento non li riporta e non propone dosi.",
+   "citazione": "c22"
+  }
+ ],
+ "interpretazioni": [
+  {
+   "id": "int-1",
+   "punto": "Punto C: la frase è incompleta. Dopo «LA TERAPIA ANTICOAGULANTE DOVRÀ ESSERE:» manca il participio (che cosa la terapia «dovrà essere») e segue un solo punto elenco, con le soglie del punteggio CHA2DS2-VASc. Il testo non dice in modo espresso che sotto la soglia la terapia non è a carico del SSN.",
+   "lettura": "La soglia è trattata come condizione di rimborsabilità: la Nota limita la rimborsabilità «al rispetto del percorso decisionale illustrato ai punti A, B, C, D» e il punto C individua come destinatari della terapia solo i pazienti con punteggio ≥2 (maschi) o ≥3 (femmine). Con un punteggio inferiore l'esito è «non rimborsabile». La versione precedente della Nota, nello stesso punto, scriveva «DOVRÀ ESSERE INIZIATA» (vedi int-12): la parola caduta è con ogni probabilità «iniziata».",
+   "alternativa": "Il punto C impone soltanto di trattare tutti i pazienti sopra la soglia, senza escludere dalla rimborsabilità quelli sotto la soglia: in questa lettura il punteggio non sarebbe un criterio. La lacuna del testo va verificata sull'originale; la Gazzetta Ufficiale riporta la Nota come «parte di provvedimento in formato grafico» e non aiuta a scioglierla.",
+   "citazione": "c7"
+  },
+  {
+   "id": "int-2",
+   "punto": "Punto C: «≥2 (se maschi) e ≥3 (se femmine)».",
+   "lettura": "La «e» distribuisce le due soglie fra i due sessi: almeno 2 per i maschi, almeno 3 per le femmine, soglia compresa (il testo usa «≥»). La condizione è scritta come «punteggio ≥3, oppure maschio con punteggio ≥2», che per un sesso noto è la stessa cosa e permette di rispondere anche senza il sesso quando il punteggio è almeno 3 o è inferiore a 2.",
+   "alternativa": "Nessuna lettura alternativa sensata: una congiunzione vera e propria (≥2 e insieme ≥3) renderebbe inutile la distinzione per sesso. La Nota non precisa che cosa intende per «maschi» e «femmine»; la Tab. 1 assegna un punto al «Sesso Femminile».",
+   "citazione": "c7"
+  },
+  {
+   "id": "int-3",
+   "punto": "Punto B: «pazienti adulti con FANV». La Nota non indica un'età.",
+   "lettura": "L'essere adulto è trattato come condizione, perché il percorso decisionale di cui la Nota chiede il rispetto è scritto per i pazienti adulti; è chiesto come sì/no dichiarato dal medico, senza inventare una soglia di età.",
+   "alternativa": "(a) «adulti» è solo descrittivo e non è una condizione; (b) «adulto» va inteso come età di almeno 18 anni, soglia che però il testo non scrive.",
+   "citazione": "c4"
+  },
+  {
+   "id": "int-4",
+   "punto": "Punto B: «accurata valutazione del rischio trombo-embolico e del rischio emorragico». La Nota non definisce quando una valutazione è «accurata» e, per il rischio emorragico, dichiara che nessuno strumento è realmente predittivo.",
+   "lettura": "Due domande sì/no dichiarate dal medico, una per ciascun rischio, con le parole della Nota. Nessuno strumento è imposto per il rischio emorragico; per il rischio trombo-embolico il punteggio CHA2DS2-VASc è chiesto a parte perché serve al punto C.",
+   "alternativa": "Considerare soddisfatta la valutazione del rischio trombo-embolico per il solo fatto che il punteggio CHA2DS2-VASc è stato calcolato, senza una domanda separata.",
+   "citazione": "c4"
+  },
+  {
+   "id": "int-5",
+   "punto": "Punto D («La scelta dell'anticoagulante da utilizzare»): la Nota chiede il rispetto dei punti A, B, C, D, ma il punto D contiene «criteri generali» di preferenza («generalmente preferibili») e una frase categorica: gli AVK sono «l'unico trattamento anticoagulante indicato» per i pazienti con protesi valvolari cardiache meccaniche e/o fibrillazione atriale valvolare.",
+   "lettura": "Le preferenze fra AVK e NAO/DOAC («generalmente preferibili») sono guida alla scelta e sono mostrate come avvertenze: non cambiano l'esito. La frase sulle protesi valvolari cardiache meccaniche è invece categorica (gli AVK sono «l'unico trattamento anticoagulante indicato») e il punto D è fra quelli di cui la Nota chiede il rispetto: è trattata come condizione per i soli NAO/DOAC. Un NAO/DOAC a un paziente con protesi valvolare meccanica dà «non rimborsabile»; per gli AVK la risposta non cambia l'esito. La fibrillazione atriale valvolare è fuori dalla Nota perché la Nota vale solo per la FANV. Scelta fatta nel confronto fra le due formalizzazioni indipendenti: entrambe avevano segnalato il punto.",
+   "alternativa": "Trattare anche la frase sulle protesi meccaniche come sola avvertenza, senza effetto sull'esito: il testo non dice in modo espresso che in quel caso il NAO/DOAC non è a carico del SSN. Oppure considerare il paziente con protesi meccanica fuori dalla Nota (non è FANV), con esito «fuori nota» anziché «non rimborsabile». Da decidere in revisione clinica.",
+   "citazione": "c16"
+  },
+  {
+   "id": "int-6",
+   "punto": "Definizione di fibrillazione atriale valvolare: «comprende i portatori di valvulopatia su base reumatica, sostanzialmente la stenosi mitralica moderata o grave». Il verbo «comprende» e l'avverbio «sostanzialmente» non chiudono l'elenco; il testo non dice se la fibrillazione atriale in un portatore di protesi valvolare meccanica è «valvolare».",
+   "lettura": "Che la fibrillazione atriale sia non valvolare lo stabilisce il medico scegliendo l'indicazione; la definizione della Nota è riportata in «fuori nota» e la frase sulle protesi meccaniche in avvertenza.",
+   "alternativa": "Chiedere con domande separate se il paziente ha una stenosi mitralica moderata o grave su base reumatica o una protesi valvolare meccanica ed escluderlo dall'indicazione: il testo però non dà un elenco chiuso su cui costruire le domande.",
+   "citazione": "c17"
+  },
+  {
+   "id": "int-7",
+   "punto": "Inizio e prosecuzione: la frase generale parla di «prescrizione della terapia anticoagulante orale», il punto B della «decisione di iniziare un trattamento». La Nota non distingue fra prima prescrizione e prosecuzione e non dice in quale momento va rilevato il punteggio CHA2DS2-VASc.",
+   "lettura": "Gli stessi criteri valgono per ogni prescrizione. Le domande del punto B chiedono se la decisione di iniziare è avvenuta dopo la valutazione dei rischi, così valgono anche per chi è già in trattamento; il punteggio è quello che il medico attribuisce al paziente al momento della prescrizione.",
+   "alternativa": "I punti B e C riguardano solo l'inizio del trattamento: per le prescrizioni di prosecuzione conterebbe il punteggio rilevato all'inizio, oppure B e C non sarebbero richiesti.",
+   "citazione": "c4"
+  },
+  {
+   "id": "int-8",
+   "punto": "Scheda di prescrizione: l'abrogazione della Scheda di Prescrizione e Valutazione è scritta solo nelle premesse della determina; l'articolo 1 dispone la sostituzione del testo della Nota e dei relativi allegati, senza nominare la scheda.",
+   "lettura": "Dal 9 luglio 2026 la scheda non è più richiesta: il testo e gli allegati che sostituiscono i precedenti non contengono alcuna scheda, e le premesse dichiarano che l'aggiornamento avviene «con l'abrogazione» della scheda.",
+   "alternativa": "Ritenere la scheda ancora dovuta perché il dispositivo della determina non la abroga con una disposizione espressa.",
+   "citazione": "c29"
+  },
+  {
+   "id": "int-9",
+   "punto": "Piano terapeutico: né la Nota vigente né la determina nominano un piano terapeutico per questi farmaci. La pagina web AIFA della Nota elenca ancora, fra i documenti correlati, comunicazioni del 2020 e del 2022 su piani terapeutici e schede di prescrizione.",
+   "lettura": "Il testo vigente non prevede un piano terapeutico; le comunicazioni elencate nella pagina web sono precedenti all'atto vigente e non sono state considerate.",
+   "alternativa": "Ritenere ancora dovuto un piano terapeutico in forza di atti precedenti o di atti sui singoli medicinali, che questo pacchetto non considera.",
+   "citazione": "c34"
+  },
+  {
+   "id": "int-10",
+   "punto": "Testo di riferimento: la Gazzetta Ufficiale pubblica la Nota e i suoi allegati come «parte di provvedimento in formato grafico», quindi il testo dell'atto in Gazzetta non contiene le parole della Nota.",
+   "lettura": "Il testo della Nota è preso dal PDF pubblicato sul sito AIFA come «Nota 97 - in vigore dal 9 luglio 2026»; della Gazzetta sono usati solo gli estremi e gli articoli della determina.",
+   "alternativa": "Controllare il testo della Nota sull'immagine pubblicata in Gazzetta, in particolare il punto C (vedi int-1).",
+   "citazione": "c33"
+  },
+  {
+   "id": "int-11",
+   "punto": "Sigle: il testo usa «NAO/DOAC», «NAO/NOAC», «NAO» e «DOAC»; la determina scrive «rivaroxoban».",
+   "lettura": "Le sigle indicano sempre gli stessi quattro farmaci elencati nella Nota (dabigatran, apixaban, edoxaban, rivaroxaban); «rivaroxoban» è un refuso per rivaroxaban.",
+   "alternativa": "Nessuna.",
+   "citazione": "c27"
+  },
+  {
+   "id": "int-12",
+   "punto": "Punto C, confronto con la versione precedente della Nota 97 (non più in vigore): lì la frase era completa, «LA TERAPIA ANTICOAGULANTE DOVRÀ ESSERE INIZIATA» in tutti i pazienti con punteggio CHA2DS2-VASc ≥2 (se maschi) e ≥3 (se femmine). Controllato sull'immagine della pagina: nel testo estratto del vecchio PDF il segno «≥» compare come «>» perché è scritto con un «>» sottolineato.",
+   "lettura": "Nel testo vigente è caduto il participio «iniziata»; le soglie non sono cambiate. La versione precedente serve solo a capire la frase monca: le condizioni restano quelle del testo vigente.",
+   "alternativa": "«Dovrà essere iniziata in tutti i pazienti sopra la soglia» è un obbligo di trattare chi è sopra la soglia, non un divieto di rimborso per chi è sotto: è la lettura alternativa di int-1, che questa formulazione rende più plausibile. Decisione clinica e regolatoria aperta.",
+   "citazione": "c35"
+  }
+ ],
+ "non_formalizzato": [
+  {
+   "testo": "Paragrafo «Rischio tromboembolico», Tab. 1 (calcolo del punteggio CHA2DS2-VASc) e Tab. 2 (eventi cardioembolici per punteggio).",
+   "motivo": "Spiegano come si calcola il punteggio e quale rischio vi è associato: il punteggio si chiede al medico già calcolato e non si calcola. Nella Tab. 2 la riga del punteggio 5 riporta un intervallo (14.35-16.24) che non contiene il valore 12.56: è così anche nel PDF.",
+   "citazione": "c5"
+  },
+  {
+   "testo": "Classificazione sotto le tabelle: punteggio ≤4 basso/moderato rischio tromboembolico, >4 alto rischio.",
+   "motivo": "È una classificazione descrittiva: nessun punto del percorso decisionale la usa come condizione.",
+   "citazione": "c6"
+  },
+  {
+   "testo": "Paragrafo «Rischio emorragico»: nessuno strumento validato è considerato realmente predittivo.",
+   "motivo": "Testo esplicativo, senza condizioni né soglie: la valutazione del rischio emorragico è chiesta come sì/no dichiarato dal medico.",
+   "citazione": "c9"
+  },
+  {
+   "testo": "Tab. 3, fattori di rischio emorragico (modificabili, parzialmente modificabili, non modificabili, legati a biomarker).",
+   "motivo": "Elenco di fattori da considerare, non condizioni. Inoltre nel testo estratto le colonne della tabella sono intrecciate (testo non leggibile con certezza); la tabella intitola «Parzialmente modificabili» la colonna che il paragrafo chiama «potenzialmente modificabili».",
+   "citazione": "c10"
+  },
+  {
+   "testo": "Punto D, parte iniziale: AVK e NAO/DOAC sono gli unici farmaci di provata efficacia per la prevenzione dell'ictus e dell'embolia arteriosa periferica nei pazienti con FANV; confronto di efficacia e sicurezza fra AVK e NAO/DOAC.",
+   "motivo": "Sintesi delle evidenze, senza condizioni di rimborsabilità.",
+   "citazione": "c11"
+  },
+  {
+   "testo": "Punto D: i quattro DOAC (dabigatran, rivaroxaban, apixaban, edoxaban) «possono essere considerati globalmente sovrapponibili».",
+   "motivo": "Valutazione delle evidenze, senza condizioni di rimborsabilità. Il motore non sceglie fra farmaci.",
+   "citazione": "c12"
+  },
+  {
+   "testo": "Punto D: «I criteri generali per la scelta dell'anticoagulante da utilizzare in diverse tipologie di pazienti».",
+   "motivo": "Sono criteri di preferenza («generalmente preferibili»), non condizioni: sono riportati come avvertenze e non entrano nell'esito (vedi int-5).",
+   "citazione": "c13"
+  },
+  {
+   "testo": "Punto D: «Non sembra esserci correlazione fra la scelta dell'anticoagulante e il rischio trombo embolico nella insufficienza mitralica e nella valvulopatia aortica».",
+   "motivo": "Considerazione clinica, senza condizioni.",
+   "citazione": "c18"
+  },
+  {
+   "testo": "Rinvii all'Allegato 1 (caratteristiche farmacologiche, controindicazioni e avvertenze, dosaggi, passaggi fra AVK e NAO/DOAC, domande frequenti) e all'Allegato 2 (gestione in occasione di procedure diagnostiche e chirurgiche).",
+   "motivo": "Gli Allegati sono guida clinica: dosi e gestione non entrano nel pacchetto. Solo alcune avvertenze dell'Allegato 1 sono riportate come testo. La Tabella 2 dell'Allegato 1 (dosaggi dei NAO) è un'immagine a pagina 11 e non ha testo estratto.",
+   "citazione": "c23"
+  },
+  {
+   "testo": "Determina, articolo 1: monitoraggio della spesa e dei consumi da parte dell'AIFA a 6 e a 12 mesi, con possibile rinegoziazione dei medicinali.",
+   "motivo": "Riguarda l'Agenzia e le aziende titolari, non la singola prescrizione.",
+   "citazione": "c32"
+  },
+  {
+   "testo": "Determina, articolo 2: decorrenza dell'efficacia dal quindicesimo giorno successivo alla pubblicazione in Gazzetta Ufficiale.",
+   "motivo": "È riportata nella fonte (in vigore dal 9 luglio 2026), non è una condizione.",
+   "citazione": "c31"
+  }
+ ]
+}
