@@ -23,6 +23,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | Dove i testi ufficiali sono ambigui o si contraddicono | [registro-ambiguita.md](registro-ambiguita.md) |
 | Che cosa non funziona oggi nel prototipo | [piano/03-difetti-della-base.md](piano/03-difetti-della-base.md) |
 | In che ordine procedere | [piano/14-roadmap.md](piano/14-roadmap.md) |
+| Come il sistema resta aggiornato quando le fonti cambiano | [aggiornamento-continuo.md](aggiornamento-continuo.md) |
+| Che cosa è stato fatto finora e che cosa viene dopo | [DIARIO.md](DIARIO.md) |
 
 ## Il piano, capitolo per capitolo
 
@@ -54,6 +56,9 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [registro-ambiguita.md](registro-ambiguita.md) | Le 245 annotazioni di ambiguità, pronte per essere decise e firmate da un revisore clinico |
 | [perimetro-non-dispositivo-medico.md](perimetro-non-dispositivo-medico.md) | Destinazione d'uso, dieci regole verificabili, funzioni della tesi una per una, punti da far confermare a un avvocato |
 | [mappa-del-contesto.md](mappa-del-contesto.md) | Classi, regime di fornitura, piani terapeutici, registri, legge 648/96, liste di trasparenza, regole regionali, norme: fonte e stato di ciascuno |
+| [aggiornamento-continuo.md](aggiornamento-continuo.md) | Fonti sorvegliate, segnali di cambiamento, che cosa succede quando una fonte cambia, primo controllo eseguito |
+| [DIARIO.md](DIARIO.md) | Diario di lavoro: fatto, emerso, deciso, prossimi passi |
+| [strumenti/](strumenti/genera_documentazione.py) | Programma che rigenera capitoli, schede e registro da `piano/piano.html` e dalle schede strutturate |
 | [`../corpus_ufficiale/`](../corpus_ufficiale/README.md) | I documenti ufficiali: pagine e documenti delle Note, atti in Gazzetta, norme, pagine AIFA collegate, con indici, impronte e programmi di scarico |
 
 ## Decisioni già prese
@@ -63,6 +68,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 - Documenti del paziente letti e oscurati solo in locale.
 - Dosi e sicurezza calcolate sul paziente fuori dalla versione pubblica: il sito non deve essere un dispositivo medico.
 - Il sito lo pubblica l'autore; la consultazione può uscire per prima.
+- Le fonti devono essere sempre le più aggiornate, con controllo automatico dei cambiamenti.
+- Il repository tiene traccia di tutto il lavoro.
 
 ## Avvertenze
 

@@ -5,7 +5,7 @@ Documenti ufficiali scaricati da aifa.gov.it il 15 e 16 dicembre 2026. L'elenco 
 - [AIFA, Elenco Note AIFA](https://www.aifa.gov.it/elenco-note-aifa), da cui si raggiungono le 41 pagine delle Note
 - [AIFA, note legali e condizioni di riuso](https://www.aifa.gov.it/copyright)
 - [AIFA, liste dei farmaci di classe A e H](https://www.aifa.gov.it/liste-farmaci-a-h)
-- [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/): indici degli 86 numeri citati e testo di 75 atti
+- [Gazzetta Ufficiale](https://www.gazzettaufficiale.it/): indici degli 86 numeri citati e testo di 82 atti
 - [Normattiva](https://www.normattiva.it/): 21 norme nel testo vigente
 - [AIFA, esiti del CdA del 30 novembre 2026](https://www.aifa.gov.it/-/esiti-cda-30-novembre-2026): revisione del Prontuario
 - [AIFA, elenco dei registri e dei piani terapeutici](https://www.aifa.gov.it/registri-e-piani-terapeutici1)
@@ -22,4 +22,4 @@ Altre fonti:
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR), motore di riconoscimento ottico open source di Baidu
 - [AIFA, tavolo tecnico per la revisione di Note e piani terapeutici](https://www.aifa.gov.it/-/aifa-convoca-tavolo-tecnico-revisione-note-pt)
 
-Non verificato in questa sessione: il contenuto degli atti in Gazzetta Ufficiale e delle norme (scaricati, non riletti), gli estremi di Gazzetta delle versioni vigenti modificate nel 2026, gli atti delle nove Note pubblicate solo come pagina web, la fonte ufficiale che abbina confezioni e Note, le versioni precedenti delle Note 97 e 99, le schede tecniche dei farmaci, le regole regionali, i registri e le schede AIFA di prescrizione, la struttura reale dei documenti del Fascicolo Sanitario Elettronico, i prezzi dei servizi. I punti di diritto sono un inquadramento e vanno confermati da professionisti.
+Non verificato in questa sessione: il contenuto degli atti in Gazzetta Ufficiale e delle norme (scaricati, non riletti), gli estremi di Gazzetta degli atti del 2026 delle Note 31, 51 e 85, gli atti delle nove Note pubblicate solo come pagina web, la fonte ufficiale che abbina confezioni e Note, le versioni precedenti delle Note 97 e 99, le schede tecniche dei farmaci, le regole regionali, i registri e le schede AIFA di prescrizione, la struttura reale dei documenti del Fascicolo Sanitario Elettronico, i prezzi dei servizi. I punti di diritto sono un inquadramento e vanno confermati da professionisti.

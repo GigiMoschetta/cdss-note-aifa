@@ -103,7 +103,7 @@ Su tua richiesta il corpus è stato esteso a ciò che circonda le Note, sempre d
 
 | Cosa                                      | Fonte              | Quanto                                                                                                                                                                                                                      |
 |-------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Testo integrale degli atti sulle Note     | Gazzetta Ufficiale | 75 atti, 71 con testo estraibile; fra questi atti sulle Note 42 e 55, che sul sito AIFA esistono solo come pagina web                                                                                                       |
+| Testo integrale degli atti sulle Note     | Gazzetta Ufficiale | 82 atti, 78 con testo estraibile; fra questi atti sulle Note 42 e 55, che sul sito AIFA esistono solo come pagina web                                                                                                       |
 | Norme generali nel testo vigente          | Normattiva         | 21 norme: classi di rimborso, obbligo di rispettare le Note, legge 648/96, uso fuori indicazione, codice dei medicinali, responsabilità sanitaria, prodotti difettosi, dati personali, dispositivi medici, diritto d'autore |
 | Pagine AIFA sul contesto e loro documenti | aifa.gov.it        | 22 pagine e 121 documenti, 107 copiati: registri e piani terapeutici, elenchi di classe A e H, liste di trasparenza, legge 648/96, fondo 5%, innovativi, carenti, biosimilari, note legali                                  |
 
@@ -111,15 +111,27 @@ Tre cose trovate in queste pagine contano per il piano:
 
 - **Il Prontuario viene rivisto ogni anno.** Il comunicato AIFA del 2 dicembre 2026 annuncia, in base alla legge di bilancio 2026, l'uscita dalla rimborsabilità dei medicinali a base di omega-3 dal 1° gennaio. Gli omega-3 sono fra i farmaci della Nota 13: la base va riallineata subito.
 - **I piani terapeutici sono molti più delle Note.** In un comunicato sul tavolo tecnico di revisione AIFA ne contava 144; Note e piani insieme riguardano circa 350 principi attivi. L'elenco AIFA scaricato ne riporta 19 gestiti sulla sua piattaforma, su 399 voci attive fra registri e piani; gli altri stanno nelle singole determine.
-- **Gli atti più recenti non sono citati per numero di Gazzetta** in nessun documento delle pagine. Per le versioni vigenti delle Note modificate nel 2026 gli estremi di pubblicazione vanno cercati uno per uno.
+- **Gli atti più recenti non sono citati per numero di Gazzetta** in nessun documento delle pagine. Il controllo sulla Gazzetta del 2026 ha trovato quelli delle Note N01, 39, 74, 97 e 99; mancano ancora quelli delle Note 31, 51 e 85.
+
+## Fonti sempre aggiornate
+
+Hai chiesto che il sistema segua da solo i cambiamenti di documenti e norme. Il corpus ha ora un controllo eseguibile, `verifica_aggiornamenti.py`, che confronta con la copia: l'elenco delle Note, il testo di ogni pagina e i documenti che collega, dimensione e data di ogni documento (o l'impronta, nel controllo completo), il testo vigente delle norme e i numeri nuovi della Gazzetta Ufficiale alla ricerca di atti sulle Note.
+
+Primo controllo, eseguito oggi: 615 fonti verificate, nessun cambiamento su pagine, documenti e norme; letti i 291 numeri della Gazzetta del 2026 e trovati otto atti sulle Note, fra cui quelli vigenti delle Note 39, 74, 97 e 99 e le abrogazioni delle Note 11 e 84. Il primo tentativo aveva dato un falso allarme su ogni pagina, per il riquadro delle notizie che AIFA aggiorna ogni giorno: ora il confronto lo ignora. Restano da trovare a mano gli atti del 2026 delle Note 31, 51 e 85, che la regola sul titolo non ha visto.
+
+La regola è a due velocità. La consultazione si aggiorna da sola, lo stesso giorno. Gli esiti sul caso si sospendono per le Note toccate e si riaccendono solo dopo revisione e firma. Il progetto completo, con ciò che resta da costruire, è nel documento `documentazione/aggiornamento-continuo.md`.
+
+Due fonti non si lasciano scaricare da un programma: la banca dati dei farmaci di AIFA chiude la connessione ed EUR-Lex chiede un controllo riservato ai browser. Non le ho aggirate. Per schede tecniche e dati per confezione serve un canale che AIFA ammette: i dati aperti del suo catalogo o una richiesta diretta.
 
 ## Dove sta il corpus
 
 Tutto è nel repository del progetto, ramo `claude/elegant-carson-ep7nz6`:
 
 - `corpus_ufficiale/`: pagine e documenti delle Note, testo estratto, indici della Gazzetta e testi degli atti, norme, pagine collegate, con manifesti, impronte, grafo e i programmi che riscaricano tutto;
+- `corpus_ufficiale/aggiornamenti/`: esito e registro dei controlli sulle fonti;
+- `documentazione/DIARIO.md`: il diario di lavoro, aggiornato a ogni sessione insieme ai commit;
 - `documentazione/`: questo piano in capitoli, una scheda per ciascuna delle 30 Note, il registro delle ambiguità, il perimetro che tiene il sito fuori dalla qualifica di dispositivo medico, la mappa del contesto normativo con ciò che manca.
 
 I documenti sono copie senza modifiche, con la fonte citata, per studio e senza fini di lucro: è l'uso che le note legali di AIFA ammettono. Prima di qualunque ricavo va chiesto ad AIFA il permesso scritto. Il sito pubblico dovrà comunque collegare al documento originale.
 
-> Limiti di questa lettura. Le schede sono una prima lettura fatta da modelli, non una revisione clinica: servono a misurare il lavoro e a preparare il registro, non a dare esiti. Gli atti in Gazzetta e le norme sono stati scaricati ma non riletti per intero. Schede tecniche dei medicinali, regole regionali, schede dei registri e regolamenti europei non sono nel corpus.
+> Limiti di questa lettura. Le schede sono una prima lettura fatta da modelli, non una revisione clinica: servono a misurare il lavoro e a preparare il registro, non a dare esiti. Gli atti in Gazzetta e le norme sono stati scaricati ma non riletti per intero. Schede tecniche dei medicinali, regole regionali, schede dei registri e regolamenti europei non sono nel corpus: le prime e gli ultimi stanno su siti che rifiutano lo scarico automatico.

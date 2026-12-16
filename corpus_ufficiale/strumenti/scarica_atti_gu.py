@@ -41,14 +41,24 @@ EXTRA = [
     {"data": "2026-03-07", "numero": 55, "codice_redazionale": "26A01195",
      "titolo": "Istituzione della Nota AIFA N01 e contestuale abrogazione delle Note AIFA n. 1 e 48 (Determina Pres. 238/2026)"},
 ]
+# Atti trovati dal controllo degli aggiornamenti nei numeri nuovi della Gazzetta
+np_ = f"{OUT}/aggiornamenti/gazzetta_nuovi_atti.json"
+if os.path.exists(np_):
+    for cod, v in json.load(open(np_, encoding="utf-8")).items():
+        if cod not in [e["codice_redazionale"] for e in EXTRA]:
+            EXTRA.append({"data": v["data"], "numero": v["numero"], "codice_redazionale": cod, "titolo": v["titolo"]})
 ids = {n["id"] for n in G["nodes"]}
 for e in EXTRA:
     nid = f"gu:{e['data']}:n{e['numero']}"
-    if nid not in ids:
-        G["nodes"].append({"id": nid, "tipo": "Gazzetta Ufficiale", "numero": e["numero"], "data": e["data"],
-                           "url_eli": f"{GU}/eli/gu/{e['data'].replace('-', '/')}/{e['numero']}/sg/html", "risolto": True,
-                           "citazioni": 0, "indice_scaricato": False, "aggiunto_a_mano": True,
-                           "atti_sulle_note": [{"titolo": e["titolo"], "codice_redazionale": e["codice_redazionale"]}]})
+    node = next((n for n in G["nodes"] if n["id"] == nid), None)
+    if node is None:
+        node = {"id": nid, "tipo": "Gazzetta Ufficiale", "numero": e["numero"], "data": e["data"],
+                "url_eli": f"{GU}/eli/gu/{e['data'].replace('-', '/')}/{e['numero']}/sg/html", "risolto": True,
+                "citazioni": 0, "indice_scaricato": False, "aggiunto_dal_controllo": True, "atti_sulle_note": []}
+        G["nodes"].append(node)
+    if e["codice_redazionale"] not in [a.get("codice_redazionale") for a in node.get("atti_sulle_note", [])]:
+        node.setdefault("atti_sulle_note", []).append({"titolo": e["titolo"], "codice_redazionale": e["codice_redazionale"]})
+        node["risolto"] = True
 for n in G["nodes"]:
     if n.get("tipo") != "Gazzetta Ufficiale":
         continue

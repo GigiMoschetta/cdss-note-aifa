@@ -17,7 +17,7 @@ Le descrizioni degli strumenti sono un riassunto di orientamento, in parte scrit
 |---|---|---|---|
 | **Note AIFA in vigore** (30) | Le condizioni cliniche in cui un medicinale di classe A è rimborsato | Pagina di ogni Nota su aifa.gov.it e determina in Gazzetta Ufficiale | nel corpus: `pages/`, `docs/`, `text/`; schede in `documentazione/note/` |
 | **Note abolite** (11) | Nulla oggi; servono per lo storico e per chi cerca una Nota che non c'è più | Stesse pagine | nel corpus |
-| **Atti che istituiscono o modificano le Note** | Testo che fa fede, data di efficacia | Gazzetta Ufficiale, serie generale | nel corpus: 133 documenti da AIFA; 75 testi integrali da Gazzetta in `gu_atti/`; indici dei numeri in `gu/` |
+| **Atti che istituiscono o modificano le Note** | Testo che fa fede, data di efficacia | Gazzetta Ufficiale, serie generale | nel corpus: 133 documenti da AIFA; 82 testi integrali da Gazzetta in `gu_atti/`; indici dei numeri in `gu/` |
 | **Chiarimenti ufficiali** (domande e risposte, comunicati) | Come AIFA legge la propria Nota | Pagina della Nota | nel corpus, con stato da assegnare (vigente o superato) |
 | **Ex Note diventate piani terapeutici** (eritropoietine, fattori di crescita, interferoni, lamivudina) | Prescrizione su piano dello specialista | Pagina «Note AIFA» | nel corpus: `collegati/docs/` |
 
@@ -104,7 +104,7 @@ Le norme sono nel testo vigente alla data di scarico, come pubblicato da Normatt
 6. **Elenco dei medicinali in distribuzione diretta e per conto.**
 7. **Specifiche dei documenti del Fascicolo sanitario elettronico e della ricetta dematerializzata.**
 8. **Regolamenti europei** su dispositivi medici, dati, intelligenza artificiale, prodotti difettosi.
-9. **Estremi di Gazzetta delle versioni vigenti.** Gli atti più recenti (Note modificate nel 2026) non sono citati per numero di Gazzetta in nessun documento delle pagine: vanno cercati uno per uno. Per la N01 è già stato fatto.
+9. **Atti del 2026 delle Note 31, 51 e 85.** Il controllo sulla Gazzetta del 2026 ha trovato gli atti delle Note N01, 39, 74, 97 e 99; questi tre no.
 10. **Atti in Gazzetta non ricondotti in automatico**: 29 numeri su 86 citati.
 
 ## Fonti che non si lasciano scaricare da un programma

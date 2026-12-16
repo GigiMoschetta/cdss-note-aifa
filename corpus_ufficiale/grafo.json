@@ -2911,6 +2911,87 @@
      "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/03/07/26A01195/sg"
     }
    ]
+  },
+  {
+   "id": "gu:2026-04-11:n84",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 84,
+   "data": "2026-04-11",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2026/04/11/84/sg/html",
+   "risolto": true,
+   "citazioni": 0,
+   "indice_scaricato": false,
+   "aggiunto_dal_controllo": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Abrogazione della Nota AIFA n. 11. (Determina n. 421/2026). (26A01765) Pag. 10",
+     "codice_redazionale": "26A01765",
+     "testo": "gu_atti/26A01765.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/04/11/26A01765/sg"
+    },
+    {
+     "titolo": "Abrogazione della Nota AIFA n. 84. (Determina n. 422/2026). (26A01766) Pag. 12",
+     "codice_redazionale": "26A01766",
+     "testo": "gu_atti/26A01766.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/04/11/26A01766/sg"
+    }
+   ]
+  },
+  {
+   "id": "gu:2026-06-24:n144",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 144,
+   "data": "2026-06-24",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2026/06/24/144/sg/html",
+   "risolto": true,
+   "citazioni": 0,
+   "indice_scaricato": false,
+   "aggiunto_dal_controllo": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Aggiornamento della Nota AIFA 39. (Determina n. 819/2026). (26A03201) Pag. 31",
+     "codice_redazionale": "26A03201",
+     "testo": "gu_atti/26A03201.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/06/24/26A03201/sg"
+    },
+    {
+     "titolo": "Aggiornamento della Nota AIFA 74. (Determina n. 820/2026). (26A03202) Pag. 37",
+     "codice_redazionale": "26A03202",
+     "testo": "gu_atti/26A03202.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/06/24/26A03202/sg"
+    },
+    {
+     "titolo": "Aggiornamento della Nota AIFA 97. (Determina n. 821/2026). (26A03203) Pag. 45",
+     "codice_redazionale": "26A03203",
+     "testo": "gu_atti/26A03203.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/06/24/26A03203/sg"
+    },
+    {
+     "titolo": "Aggiornamento della Nota AIFA 99. (Determina n. 822/2026). (26A03204) Pag. 63",
+     "codice_redazionale": "26A03204",
+     "testo": "gu_atti/26A03204.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/06/24/26A03204/sg"
+    }
+   ]
+  },
+  {
+   "id": "gu:2026-07-09:n157",
+   "tipo": "Gazzetta Ufficiale",
+   "numero": 157,
+   "data": "2026-07-09",
+   "url_eli": "https://www.gazzettaufficiale.it/eli/gu/2026/07/09/157/sg/html",
+   "risolto": true,
+   "citazioni": 0,
+   "indice_scaricato": false,
+   "aggiunto_dal_controllo": true,
+   "atti_sulle_note": [
+    {
+     "titolo": "Sostituzione dell'allegato della determina n. 819/2026 del 17 luglio 2026, concernente: «Aggiornamento Nota AIFA 39». (Determina n. 914/2026). (26A03467) Pag. 37",
+     "codice_redazionale": "26A03467",
+     "testo": "gu_atti/26A03467.txt",
+     "url_eli": "https://www.gazzettaufficiale.it/eli/id/2026/07/09/26A03467/sg"
+    }
+   ]
   }
  ],
  "edges": [
