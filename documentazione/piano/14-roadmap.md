@@ -2,6 +2,8 @@
 
 Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore clinico qualche ora a settimana. Ogni fase ha un criterio di uscita: finché non è raggiunto non si passa oltre.
 
+> **Ordine di costruzione, aggiornato il 16 dicembre.** Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sul server di casa, con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in `documentazione/revisione-del-progetto.md`.
+
 ## Fase 0 · Decisioni e fonti
 
 *2–3 settimane*
@@ -97,16 +99,20 @@ Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore 
 
 ## Rischi principali
 
-| Rischio                                                                                 | Contromisura                                                                                                                      |
-|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Una regola sbagliata arriva a un medico                                                 | Dieci controlli, doppia formalizzazione, firma clinica, segnalazione in un clic                                                   |
-| Un cambiamento sfugge, anche in un documento collegato                                  | Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale                                             |
-| Una dose mancante viene letta come dose piena                                           | Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi                                                           |
-| Un valore letto male da un documento cambia l'esito                                     | Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria                                                              |
-| Nessun revisore clinico stabile                                                         | Prerequisito della fase 0                                                                                                         |
-| Pubblicazione a tuo nome senza società né assicurazione                                 | In linea solo la consultazione finché non ci sono; l'esito sul caso aspetta                                                       |
-| I testi ufficiali sono ambigui o si contraddicono                                       | Registro delle interpretazioni firmato e mostrato; dove la lettura resta incerta l'esito è «da valutare», non una scelta nascosta |
-| La verifica della rimborsabilità sul caso viene comunque considerata dispositivo medico | Parere scritto in fase 0; in caso negativo in pubblico resta la consultazione                                                     |
-| «Rimborsabile» viene letto come «appropriato»                                           | Dicitura esplicita sull'esito e testo della Nota su dosi e cautele sempre accanto                                                 |
-| AIFA abroga altre Note o pubblica un proprio strumento                                  | Prodotto costruito sulla prescrivibilità, con le Note come primo strato                                                           |
-| Il sito AIFA cambia struttura o blocca gli accessi automatici                           | Agente con browser come seconda via, Gazzetta come fonte alternativa, frequenza rispettosa                                        |
+| Rischio                                                                                 | Contromisura                                                                                                                         |
+|-----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| Una regola sbagliata arriva a un medico                                                 | Dieci controlli, doppia formalizzazione, firma clinica, segnalazione in un clic                                                      |
+| Un cambiamento sfugge, anche in un documento collegato                                  | Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale                                                |
+| Una dose mancante viene letta come dose piena                                           | Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi                                                              |
+| Un valore letto male da un documento cambia l'esito                                     | Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria                                                                 |
+| Il server di casa si ferma o resta isolato                                              | Il sito resta in linea perché è altrove; attestato di freschezza con scadenza; avviso al primo controllo mancato                     |
+| Qualcuno entra nel server di casa                                                       | La chiave che firma le regole non è sul server; registri sigillati ogni giorno in git; nessun dato di pazienti da sottrarre          |
+| Si perde il database                                                                    | Copie di sicurezza fuori casa, con prova di ripristino, prima della messa in esercizio; regole e documentazione sono comunque in git |
+| «Fuori dalla Nota» o «non coperto» vengono letti come «non rimborsabile»                | Sette esiti distinti, ciascuno con la sua dicitura                                                                                   |
+| Nessun revisore clinico stabile                                                         | Prerequisito della fase 0                                                                                                            |
+| Pubblicazione a tuo nome senza società né assicurazione                                 | In linea solo la consultazione finché non ci sono; l'esito sul caso aspetta                                                          |
+| I testi ufficiali sono ambigui o si contraddicono                                       | Registro delle interpretazioni firmato e mostrato; dove la lettura resta incerta l'esito è «da valutare», non una scelta nascosta    |
+| La verifica della rimborsabilità sul caso viene comunque considerata dispositivo medico | Parere scritto in fase 0; in caso negativo in pubblico resta la consultazione                                                        |
+| «Rimborsabile» viene letto come «appropriato»                                           | Dicitura esplicita sull'esito e testo della Nota su dosi e cautele sempre accanto                                                    |
+| AIFA abroga altre Note o pubblica un proprio strumento                                  | Prodotto costruito sulla prescrivibilità, con le Note come primo strato                                                              |
+| Il sito AIFA cambia struttura o blocca gli accessi automatici                           | Agente con browser come seconda via, Gazzetta come fonte alternativa, frequenza rispettosa                                           |

@@ -120,13 +120,48 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 - Database e ingestion non sono in esercizio: va deciso dove farli girare.
 - Nessuno esegue ancora i lavori in coda (analisi dei cambiamenti, lettura ottica, estrazione dei rimandi, ricostruzione del sito). Manca l'interfaccia di revisione.
 
+## 16 dicembre 2026 · Tracciabilità, server di casa e revisione del progetto
+
+**Richiesta dell'autore**: usare il server di casa, descritto nel suo repository privato; per ora solo lettura e progetto, senza eseguire nulla. Verificare a fondo l'impostazione rispetto alla tesi e all'obiettivo (verificare la rimborsabilità per un paziente e aiutare il medico). Rendere tutto osservabile e tracciabile: per ogni domanda e risposta si deve poter capire il perché.
+
+**Fatto**
+
+- Letta la descrizione del server di casa, in sola lettura. Nulla è stato eseguito o installato sul server; nel repository privato non è stato scritto nulla. I dettagli della rete di casa non sono riportati qui, perché questo repository è pubblico.
+- Riletti motore, modelli dei risultati e orchestratore della tesi per ciò che riguarda traccia e spiegazione.
+- Scritto [tracciabilita-e-osservabilita.md](tracciabilita-e-osservabilita.md): catena di sette anelli dalla fonte al verbale, identificatori, verbale di valutazione rieseguibile, registro delle chiamate ai modelli, due chiavi, sigillo giornaliero, errata, tre piani di osservabilità, prove di accettazione.
+- Scritto [infrastruttura.md](infrastruttura.md): fabbrica in casa e vetrina fuori, attestato di freschezza, risorse, sicurezza, copie di sicurezza, undici passi ciascuno con la sua verifica.
+- Scritto [revisione-del-progetto.md](revisione-del-progetto.md): le cinque domande del medico, che cosa resta della tesi, dove non basta, diciotto punti nuovi, assunzioni non verificate, indicatori, ordine di costruzione.
+- Piano portato alla revisione 10, con due capitoli nuovi: [17-tracciabilita](piano/17-tracciabilita.md) e [18-infrastruttura](piano/18-infrastruttura.md).
+
+**Emerso**
+
+- La tesi rispondeva a una sola delle cinque domande del medico (il paziente rientra in un'indicazione?). Mancavano la Nota per confezione, gli adempimenti, la durata con le norme transitorie, la validità a oggi.
+- Tre esiti non bastano: «fuori dalla Nota», «non coperto» e «ingresso non valido» oggi finiscono in «non rimborsabile» o «non determinabile».
+- La tesi aveva già i semi della tracciabilità (traccia delle regole, dati usati, ancora normativa, distinzione fra dati del paziente e dichiarazioni del medico). Mancavano identificatori stabili, versioni, conservazione e la possibilità di rieseguire.
+- Il server di casa non è raggiungibile da internet: non può ospitare il sito, ed è un vantaggio per la sicurezza. Serve però una regola per quando si ferma: l'attestato di freschezza.
+- Le copie di sicurezza fuori casa non sono ancora attive sul server: sono un prerequisito.
+- Il server usa una versione di PostgreSQL più recente di quella su cui lo schema è stato provato.
+
+**Deciso dall'autore**
+
+- Database e ingestion girano sul server di casa.
+- Tracciabilità e osservabilità sono un requisito del progetto.
+
+**Non fatto**
+
+- Nessuna installazione, nessuna prova sul server. Nessuna riga di codice nuovo: solo documenti di progetto.
+- Le assunzioni elencate in [revisione-del-progetto.md](revisione-del-progetto.md) restano da verificare.
+
 ## Prossimi passi
 
-1. Decidere dove far girare database e ingestion (un PostgreSQL, un processo sempre acceso, uno spazio per i file) e metterli in esercizio.
-2. Scrivere gli esecutori dei lavori in coda, a partire dalla ricostruzione del sito di consultazione dal database e dalla lettura ottica.
-3. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA (dati aperti o richiesta diretta); scaricare a mano i quattro regolamenti europei.
-4. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
-5. Riallineare la Nota 13 dopo l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio.
-6. Individuare il revisore clinico e avviare la decisione delle 245 voci del registro delle ambiguità, a partire dalle quattro Note del prototipo.
-7. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità e sul calcolo dei punteggi clinici.
-8. Scegliere nome e forma di pubblicazione del sito di consultazione.
+1. Decidere i cinque punti aperti di [infrastruttura.md](infrastruttura.md): durata dell'attestato di freschezza, servizio per le pagine statiche e dominio, custodia della chiave di pubblicazione, collegamento delle schede video alla coda, avviso a chi altro amministra il server.
+2. Quando l'autore dà il via: eseguire gli undici passi di [infrastruttura.md](infrastruttura.md), a partire dalle copie di sicurezza e dalla prova dello schema sulla versione di PostgreSQL del server.
+3. Estendere lo schema con le tabelle della catena del perché (frasi, regole, legami regola-frase, approvazioni, chiamate ai modelli, spiegazioni, sigilli, errata) e scriverne le prove.
+4. Scrivere gli esecutori dei lavori in coda, a partire dalla ricostruzione del sito di consultazione dal database, dalla pagina di stato e dalla lettura ottica.
+5. Scrivere la specifica del formato delle regole (indicazioni, adempimenti, norme transitorie, sette esiti) e i vettori di conformità per i due motori.
+6. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA (dati aperti o richiesta diretta); scaricare a mano i quattro regolamenti europei.
+7. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
+8. Riallineare la Nota 13 dopo l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio.
+9. Individuare il revisore clinico e avviare la decisione delle 245 voci del registro delle ambiguità, a partire dalle quattro Note del prototipo.
+10. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità, sugli adempimenti nell'esito e sul calcolo dei punteggi clinici.
+11. Scegliere nome e forma di pubblicazione del sito di consultazione.

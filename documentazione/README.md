@@ -25,6 +25,9 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | In che ordine procedere | [piano/14-roadmap.md](piano/14-roadmap.md) |
 | Come il sistema resta aggiornato quando le fonti cambiano | [aggiornamento-continuo.md](aggiornamento-continuo.md) |
 | Come sono fatti il database e l'ingestion, e che cosa è stato provato | [ingestione-e-database.md](ingestione-e-database.md) |
+| Come si ricostruisce il perché di ogni risposta | [tracciabilita-e-osservabilita.md](tracciabilita-e-osservabilita.md) |
+| Come si usa il server di casa, e in che ordine | [infrastruttura.md](infrastruttura.md) |
+| Che cosa cambia rispetto alla tesi, e che cosa non è ancora verificato | [revisione-del-progetto.md](revisione-del-progetto.md) |
 | Che cosa è stato fatto finora e che cosa viene dopo | [DIARIO.md](DIARIO.md) |
 
 ## Il piano, capitolo per capitolo
@@ -48,6 +51,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [Roadmap](piano/14-roadmap.md) | Fasi, criteri di uscita, rischi |
 | [Decisioni](piano/15-decisioni.md) | Decise e aperte |
 | [Fonti](piano/16-fonti.md) | Fonti e ciò che non è stato verificato |
+| [Tracciabilità](piano/17-tracciabilita.md) | Catena del perché, verbale di valutazione, tre piani di osservabilità |
+| [Server di casa](piano/18-infrastruttura.md) | Fabbrica in casa, vetrina fuori; attestato di freschezza |
 
 ## Le altre parti
 
@@ -59,6 +64,9 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [mappa-del-contesto.md](mappa-del-contesto.md) | Classi, regime di fornitura, piani terapeutici, registri, legge 648/96, liste di trasparenza, regole regionali, norme: fonte e stato di ciascuno |
 | [aggiornamento-continuo.md](aggiornamento-continuo.md) | Fonti sorvegliate, segnali di cambiamento, che cosa succede quando una fonte cambia, primo controllo eseguito |
 | [ingestione-e-database.md](ingestione-e-database.md) | Perché PostgreSQL, che cosa contiene, regole che fa rispettare, come lavora l'ingestion, prove eseguite, ciò che manca |
+| [tracciabilita-e-osservabilita.md](tracciabilita-e-osservabilita.md) | I sette anelli dalla fonte al verbale, identificatori, verbale rieseguibile, registro dei modelli, due chiavi, sigillo giornaliero, errata, indicatori e allarmi, prove di accettazione |
+| [infrastruttura.md](infrastruttura.md) | Che cosa gira in casa e che cosa fuori, comportamento a server fermo, risorse, sicurezza, copie, undici passi con verifica, limiti, decisioni aperte |
+| [revisione-del-progetto.md](revisione-del-progetto.md) | Le cinque domande del medico, che cosa la tesi ha impostato bene, dove non basta, diciotto punti nuovi, assunzioni da verificare, indicatori, ordine di costruzione |
 | [`../database/`](../database/README.md) | Schema PostgreSQL, primo carico del corpus, prove delle regole |
 | [`../ingestione/`](../ingestione/README.md) | Il processo di ingestion e gli adattatori per tipo di fonte |
 | [DIARIO.md](DIARIO.md) | Diario di lavoro: fatto, emerso, deciso, prossimi passi |
@@ -75,6 +83,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 - Le fonti devono essere sempre le più aggiornate, con controllo automatico dei cambiamenti.
 - Il repository tiene traccia di tutto il lavoro.
 - L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio, senza compiti pianificati su servizi esterni.
+- Database e ingestion girano sul server di casa dell'autore; il sito pubblico sta su un servizio esterno di pagine statiche.
+- Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.
 
 ## Avvertenze
 

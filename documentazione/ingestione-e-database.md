@@ -156,14 +156,17 @@ L'impronta ora considera solo i contenuti propri della pagina e, per gli elenchi
 
 ## Dove farlo girare
 
-È la decisione aperta. Servono tre cose: un PostgreSQL, un processo sempre acceso, uno spazio per i file. Il carico è minimo: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file.
+Deciso dall'autore il 16 dicembre 2026: sul suo server di casa. Database, ingestion, esecutori dei lavori e interfaccia di revisione girano lì, non esposti a internet; il sito pubblico resta fatto di pagine statiche su un servizio esterno.
 
-| Opzione | Pro | Contro |
-|---|---|---|
-| Un solo piccolo server nell'Unione europea, con database, ingestion e file | La più semplice e la meno cara; tutto in un posto | Copie di sicurezza e aggiornamenti sono a tuo carico |
-| PostgreSQL gestito, più un piccolo contenitore per l'ingestion, più archivio a oggetti | Copie di sicurezza e aggiornamenti del database fatti dal fornitore | Tre servizi da configurare; costa qualcosa in più |
+Il carico è minimo: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file. Nessun dato personale è coinvolto.
 
-Consiglio la seconda quando il sito avrà utenti, la prima per cominciare. In entrambi i casi l'ordine di grandezza è di poche decine di euro al mese: è una stima, non verificata sui listini. Nessun dato personale è coinvolto, quindi la scelta del fornitore non tocca la riservatezza dei pazienti; resta ragionevole tenere tutto nell'Unione europea.
+La scelta porta tre conseguenze, descritte in [infrastruttura.md](infrastruttura.md):
+
+- il sito non deve dipendere dal server per restare in linea, e un **attestato di freschezza** con scadenza spegne gli esiti sul caso se il server resta fermo troppo a lungo;
+- le copie di sicurezza fuori casa sono un prerequisito della messa in esercizio;
+- lo schema va riprovato sulla versione di PostgreSQL del server, più recente di quella usata per le prove.
+
+Per ora è solo progetto: sul server non è stato eseguito nulla.
 
 ## Come si prova in locale
 
