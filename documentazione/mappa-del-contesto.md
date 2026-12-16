@@ -61,7 +61,7 @@ Il comunicato del 2 dicembre 2026 annuncia la riclassificazione in fascia C dei 
 
 | Strumento | Che cosa decide | Fonte ufficiale | Stato |
 |---|---|---|---|
-| **Riassunto delle caratteristiche del prodotto** | Indicazioni autorizzate, dosi, controindicazioni. Diciannove Note vi rimandano | Banca dati dei farmaci di AIFA; per i medicinali centralizzati, Agenzia europea | **da acquisire**: la banca dati sta su un indirizzo non raggiungibile dall'ambiente di lavoro. Circa 200 principi attivi coinvolti dalle Note |
+| **Riassunto delle caratteristiche del prodotto** | Indicazioni autorizzate, dosi, controindicazioni. Diciannove Note vi rimandano | Banca dati dei farmaci di AIFA; per i medicinali centralizzati, Agenzia europea | **da acquisire**: la banca dati dei farmaci di AIFA non accetta lo scarico automatico (vedi in fondo). Circa 200 principi attivi coinvolti dalle Note |
 | **Foglio illustrativo** | Informazione al paziente | Stessa banca dati | fuori perimetro |
 | **Note informative importanti e comunicazioni di sicurezza** | Nuove avvertenze | aifa.gov.it | da acquisire per i principi attivi delle Note; nel sito pubblico solo come collegamento |
 
@@ -107,4 +107,17 @@ Le norme sono nel testo vigente alla data di scarico, come pubblicato da Normatt
 9. **Estremi di Gazzetta delle versioni vigenti.** Gli atti più recenti (Note modificate nel 2026) non sono citati per numero di Gazzetta in nessun documento delle pagine: vanno cercati uno per uno. Per la N01 è già stato fatto.
 10. **Atti in Gazzetta non ricondotti in automatico**: 29 numeri su 86 citati.
 
-Per i punti 1, 3 e 8 servono indirizzi che l'ambiente di lavoro di questa sessione non poteva raggiungere.
+## Fonti che non si lasciano scaricare da un programma
+
+Il 16 dicembre 2026 ho provato ad acquisire i punti 1, 3 e 8. La rete lo consentiva, ma i due siti no:
+
+- **Banca dati dei farmaci di AIFA** (`medicinali.aifa.gov.it`): chiude la connessione ai programmi.
+- **EUR-Lex**: risponde con un controllo riservato ai browser.
+
+Non li ho aggirati: sono protezioni volute dai gestori. Le vie corrette sono tre, da scegliere:
+
+1. i **dati aperti di AIFA**, in licenza CC BY 4.0, dal catalogo sul sito: vanno individuati gli insiemi con confezioni e Note e scaricati da lì;
+2. lo **scarico a mano** dal tuo computer dei pochi documenti che servono (i quattro regolamenti europei sono quattro file);
+3. una **richiesta ad AIFA** di accesso ai dati per un servizio rivolto ai medici, che serve comunque per il permesso d'uso.
+
+Per il sito in esercizio questo conta: schede tecniche e dati per confezione devono arrivare da un canale che AIFA ammette, altrimenti l'aggiornamento automatico di quello strato non è affidabile.

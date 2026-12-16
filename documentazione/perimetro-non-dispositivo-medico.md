@@ -89,4 +89,4 @@ Stare fuori dalla qualifica di dispositivo medico evita marcatura CE, organismo 
 | Riuso dei documenti pubblici | `corpus_ufficiale/norme/dlgs-36-2006.txt` |
 | Condizioni di riuso del sito AIFA | `corpus_ufficiale/collegati/pages/copyright.html` |
 
-I regolamenti europei (2017/745 sui dispositivi medici, 2016/679 sui dati personali, 2024/1689 sull'intelligenza artificiale, direttiva 2024/2853 sui prodotti difettosi) non sono nel corpus: il sito EUR-Lex non era raggiungibile dall'ambiente di lavoro. Vanno letti alla fonte.
+I regolamenti europei (2017/745 sui dispositivi medici, 2016/679 sui dati personali, 2024/1689 sull'intelligenza artificiale, direttiva 2024/2853 sui prodotti difettosi) non sono nel corpus: EUR-Lex non consente lo scarico automatico. Vanno letti alla fonte o scaricati a mano.
