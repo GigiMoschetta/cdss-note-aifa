@@ -89,7 +89,7 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 - Le fonti devono essere sempre le più aggiornate, con controllo automatico dei cambiamenti.
 - Il repository tiene traccia di tutto il lavoro.
 - L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio, senza compiti pianificati su servizi esterni.
-- Dove gira il servizio non è deciso: il 16 dicembre l'autore aveva scelto il server di casa, il 17 dicembre ha detto che forse comprerà un VPS. La raccomandazione è il VPS, con il server di casa come guardiano.
+- Sito, database e ingestion girano su un VPS in un centro dati italiano; il server di casa fa da guardiano esterno e tiene la seconda copia di sicurezza (deciso il 17 dicembre 2026; il 16 dicembre la scelta era il server di casa).
 - La logica deve essere verificata e corretta: nessuna regola va in linea senza i controlli automatici superati e senza la firma di un clinico.
 - Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.
 

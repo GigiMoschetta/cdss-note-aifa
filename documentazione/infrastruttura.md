@@ -1,6 +1,6 @@
 # Infrastruttura: un VPS in Italia, con il server di casa come guardiano
 
-Il 16 dicembre 2026 l'autore aveva deciso di usare il server di casa. Il 17 dicembre ha detto che preferirebbe comprare un VPS su Aruba. Questo documento confronta le due strade, raccomanda il VPS come macchina di esercizio e riassegna al server di casa un compito più adatto. È un piano: nulla è stato comprato, installato o eseguito.
+**Deciso dall'autore il 17 dicembre 2026: la macchina di esercizio è un VPS in un centro dati italiano.** Il 16 dicembre aveva scelto il server di casa; il giorno dopo ha proposto un VPS su Aruba e ha confermato la raccomandazione di questo documento. Il server di casa prende un compito più adatto: guardiano esterno e seconda copia di sicurezza. È un piano: nulla è stato comprato, installato o eseguito.
 
 La descrizione del server di casa sta in un repository privato dell'autore, letto in sola lettura. Qui non sono riportati nomi di macchine, indirizzi, chiavi o persone: questo repository è pubblico.
 
@@ -292,7 +292,7 @@ I passi 1–5 mettono in esercizio ciò che è già scritto. I passi 6–8 porta
 
 ## Decisioni aperte
 
-0. **VPS o server di casa.** Raccomandato il VPS, con il server di casa come guardiano.
+0. ~~VPS o server di casa.~~ **Deciso il 17 dicembre 2026: VPS**, con il server di casa come guardiano. Restano da scegliere il piano del fornitore e il sistema operativo.
 1. **Durata dell'attestato di freschezza.** Proposta: 72 ore.
 2. **Nome del dominio** (e, solo nella variante di casa, fornitore di pagine statiche).
 3. **Dove sta la chiave di pubblicazione**: su una chiave fisica o su un computer personale non collegato al server.

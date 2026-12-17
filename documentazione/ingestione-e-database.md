@@ -156,11 +156,11 @@ L'impronta ora considera solo i contenuti propri della pagina e, per gli elenchi
 
 ## Dove farlo girare
 
-Il 16 dicembre 2026 l'autore aveva scelto il suo server di casa. Il 17 dicembre ha detto che forse comprerà un VPS: non è ancora una decisione.
+Deciso dall'autore il 17 dicembre 2026: su un VPS in un datacenter italiano. Il 16 dicembre la scelta era il server di casa.
 
-[infrastruttura.md](infrastruttura.md) descrive entrambe le strade e raccomanda il VPS in un datacenter italiano come macchina di produzione: database e ingestion lì, non esposti a internet, accanto al sito. Il server di casa resta utile come guardiano esterno e come seconda copia di sicurezza.
+[infrastruttura.md](infrastruttura.md) descrive il progetto: database e ingestion sul VPS, non esposti a internet, accanto al sito. Il server di casa resta utile come guardiano esterno e come seconda copia di sicurezza.
 
-Il carico è minimo in entrambi i casi: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file. Nessun dato personale è coinvolto.
+Il carico è minimo: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file. Nessun dato personale è coinvolto.
 
 Tre cose valgono qualunque sia la macchina:
 

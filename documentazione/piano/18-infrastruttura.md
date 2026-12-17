@@ -1,6 +1,6 @@
 # Dove gira il servizio: un VPS in Italia, il server di casa come guardiano
 
-Hai detto che al posto del server di casa forse compreresti un VPS. È la scelta che raccomando. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in `documentazione/infrastruttura.md`, che conserva anche la variante «tutto in casa». Non è stato eseguito nulla su nessun server.
+Hai proposto un VPS al posto del server di casa e il 17 dicembre lo hai confermato. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in `documentazione/infrastruttura.md`, che conserva anche la variante «tutto in casa». Non è stato eseguito nulla su nessun server.
 
 | Domanda                                 | Server di casa                                   | VPS in un datacenter italiano                                        |
 |-----------------------------------------|--------------------------------------------------|----------------------------------------------------------------------|

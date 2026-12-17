@@ -203,7 +203,7 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 
 **Errori nostri fermati dai controlli.** Sette: sono elencati in `analisi-approfondita.md`. Uno era nel verificatore stesso.
 
-**Infrastruttura.** Raccomandato un VPS in un datacenter italiano come macchina di produzione, con rilascio per prelievo di un'etichetta firmata e il server di casa come guardiano esterno. L'autore ha detto «forse»: non è una decisione. I prezzi non sono stati verificati sul listino.
+**Infrastruttura.** Raccomandato un VPS in un datacenter italiano come macchina di produzione, con rilascio per prelievo di un'etichetta firmata e il server di casa come guardiano esterno. **L'autore ha confermato il VPS il 17 dicembre.** I prezzi non sono stati verificati sul listino; nulla è stato comprato.
 
 **Non verificato, non fatto**
 
@@ -220,8 +220,8 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 1. **Trovare il revisore clinico.** È il passo che sblocca tutto: senza firma nessun esito va in linea. Cominciare dai cinque punti della tabella in fondo ad `ARBITRATO.md`.
 2. **Omega-3, Nota 13**: leggere l'atto in Gazzetta appena esce e sostituirlo al comunicato come fonte, prima del 1° gennaio 2027.
 3. **Nota 66**: procurarsi l'atto del 2018 completo di articoli, o chiedere ad AIFA quale elenco vale.
-4. Decidere: VPS o server di casa, e il dominio; durata dell'attestato di freschezza (proposta: 72 ore); dove sta la chiave di firma.
-5. Quando la macchina è scelta: eseguire gli undici passi di [infrastruttura.md](infrastruttura.md), a partire dalle copie di sicurezza.
+4. Decidere: il dominio; durata dell'attestato di freschezza (proposta: 72 ore); dove sta la chiave di firma.
+5. Comprare il VPS (2 processori virtuali, 4 GB di memoria, 40 GB di disco, datacenter in Italia) e firmare con il fornitore il contratto di responsabile del trattamento. Poi eseguire gli undici passi di [infrastruttura.md](infrastruttura.md), a partire dalle copie di sicurezza.
 6. Pubblicare la sola consultazione (nessun esito sul caso), con nome proprio e la dichiarazione che il sito è indipendente da AIFA.
 7. Prova con cinque–otto medici di base sulla web app di anteprima.
 8. Estendere la verifica guidata alle altre 26 Note, una alla volta, con lo stesso metodo: scheletro, due letture, confronto, arbitrato, firma.
