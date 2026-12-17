@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Guida alle Note AIFA</title>
+<meta name="claude:search" content="Strumento di consultazione delle Note AIFA per il medico. Si cerca un farmaco o il numero di una Nota, si leggono condizioni di rimborsabilità, documenti ufficiali e novità, e si controlla un caso con una verifica guidata che produce un verbale. Pagina sobria con barra di ricerca, elenco delle Note e schede a linguette.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <a class="marchio" href="#home" aria-label="Guida alle Note AIFA, pagina iniziale">
+    <span class="caselle" aria-hidden="true"><i>N</i><i>O</i><i>T</i><i>A</i></span>
+    <span class="nome">Guida alle Note AIFA</span>
+  </a>
+  <nav aria-label="Sezioni">
+    <a href="#home">Cerca</a>
+    <a href="#verbale">Verifica un verbale</a>
+    <a href="#stato">Stato delle fonti</a>
+    <a href="#informazioni">Che cos'è</a>
+  </nav>
+</header>
+<div id="avvisi"></div>
+<main id="contenuto" tabindex="-1"><p class="attesa">Carico i dati…</p></main>
+<footer class="piede">
+  <p><strong>Sito indipendente, non affiliato ad AIFA.</strong> Informazione per medici sulle condizioni di rimborsabilità: non sostituisce il testo ufficiale delle Note né il giudizio clinico, non indica dosi e non valuta l'appropriatezza della terapia.</p>
+  <p>I dati che inserisci restano su questo dispositivo: la pagina non li invia e non li conserva. <span id="piede-fonti"></span></p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

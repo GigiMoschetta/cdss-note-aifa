@@ -1,0 +1,745 @@
+                                         NOTA 97
+
+Farmaci inclusi    La prescrizione della terapia an�coagulante orale è a carico del SSN
+nella Nota AIFA:   limitatamente alla FANV e al rispeto del percorso decisionale
+                   illustrato ai pun� A, B, C, D.
+AVK:               Il regime di fornitura delle altre indicazioni di AVK e NAO/NOAC
+                   rimane invariato.
+• Warfarin
+• Acenocumarolo    PERCORSO DECISIONALE
+                   A.
+                   La diagnosi di FANV deve essere sempre confermata da un
+NAO/DOAC:          eletrocardiogramma e dalla valutazione clinica del paziente.
+•   Dabigatran
+                   B.
+•   Apixaban
+                   La decisione di iniziare un tratamento an�coagulante per la
+•   Edoxaban
+                   prevenzione primaria o secondaria di ictus ed embolia sistemica in
+•   Rivaroxaban    pazien� adul� con FANV deve avvenire dopo una accurata
+                   valutazione del rischio trombo-embolico e del rischio emorragico
+                   del singolo paziente.
+
+                   RISCHIO TROMBOEMBOLICO
+                   Lo score validato per la definizione del rischio trombo-embolico
+                   attualmente più utilizzato e raccomandato dalla Società Europea di
+                   Cardiologia (ESC)1 è il CHA2DS2-VASc2,3. Le tab. 1 e 2 illustrano come
+                   calcolare lo score e qual è il rischio trombo-embolico associato.
+                    Tab. 1 Calcolo del punteggio                    Tab. 2 Rischio cardioemblico4 per
+                    CHA2DS2-VASc                                    punteggio CHA2DS2-VASc2 totale
+                    Scompenso cardiaco                                                      Even�
+                                                                  Punteggio
+                    conges�zio                                                         cardioembolici
+                                                                CHA2DS2VASc2
+                    Segni/sintomi di                                                       per 100
+                                                   +1               totale
+                    scompenso cardiaco o                                                pz./anno (IC)
+                    riscontro di ridota frazione                                             0.78
+                    di eiezione                                          0
+                                                                                         (0.58-1.04)
+                    Ipertensione arteriosa
+                    PA sist. >140 e/o PA diast.                                              2.01
+                                                                         1
+                    >90 mmHg a riposo in 2         +1                                    (1.70-2.36)
+                    misure successive o terapia                                              3.71
+                    an�pertensiva in corso                               2
+                                                                                         (3.36-4.09)
+                    Età ≥75 anni                   +2
+                                                                                             5.92
+                                                                         3
+                    Età 65-74 anni                 +1                                    (5.53-6.34)
+                    Diabete mellito                                                          9.27
+                    Glicemia a digiuno >126                              4
+                                                   +1                                    (8.71-9.86)
+                    mg/dl o tratamento con
+                    an�diabe�ci                                                             12.56
+                                                                         5
+                                                                                        (14.35-16.24)
+                    Pregresso ICTUS o TIA o
+                    tromboembolismo                +2                                       19.74
+                                                                         6
+                    arterioso                                                           (18.21-21.41)
+                                                                                            21.50
+                    Vasculopa�a                                          7
+                    Cardiopa�a ischemica,          +1                                   (18.75-24.64)
+                    Arteriopa�a periferica                                                  22.38
+                                                                         8
+                                                                                        (16.29-30.76)
+                    Sesso Femminile                +1
+                                                                                            23.64
+                    Nessuno dei preceden�           0                    9
+                                                                                        (10.62-52.61)
+
+                   Punteggio CHA2DS2VASc2
+                   ≤4: basso/moderato rischio tromboembolico (TE)
+                   >4: alto rischio TE.
+                                                                              NOTA 97
+
+
+                           Tab. 3 Fatori di rischio emorragico
+                                                                           Fatori di
+                     Parzialmente                                      rischio lega� a
+   Modiﬁcabili                               NON modiﬁcabili
+                      modiﬁcabili                                         biomarker
+
+   ipertensione
+                                                                       eleva� livelli di
+   arteriosa non                              età            cirrosi
+                        anemia                                          troponina ad
+    controllata                             > 65 aa          epa�ca
+                                                                       alta sensibilità
+
+
+                                          anamnesi                         growth
+  TTR<60% o INR
+                                              di             tumori    diﬀeren�a�on
+     instabile       insuﬀ. renale
+                                        sanguinamen�         maligni      factor 15
+  per paz. in AVK
+                                           maggiori                        elevato
+
+
+                                                                        ridoto VFG
+     uso di                                                               (s�mato
+                                                             fatori
+ an�aggregan� o      insuﬀ. epa�ca     pregresso stroke                   secondo
+                                                            gene�ci
+     FANS                                                              formula CKD-
+                                                                            EPI)
+
+
+                     Piastrinopenia         dialisi/
+    Alcolismo
+                     Piastriopa�a◦◦    trapianto renale
+
+
+
+◦◦Difeto funzionalità piastrinica
+
+
+
+RISCHIO EMORRAGICO
+Esistono vari strumen� valida� per deﬁnire il rischio emorragico
+individuale, ma nessuno di ques� è considerato realmente
+predi�vo in quanto il rischio complessivo dipende anche da fatori
+individuali non considera� da tali strumen�5,6,7,8,9.
+La Tab. 3 elenca i fatori, che correlano in modo indipendente con
+l’aumento del rischio emorragico, inclusi nei diversi strumen� e
+dis�n� in modiﬁcabili, potenzialmente modiﬁcabili, non
+modiﬁcabili e lega� a biomarker.
+
+C. LA TERAPIA ANTICOAGULANTE DOVRÀ ESSERE:
+
+     • in tu� i pazien� con punteggio CHA2DS2-VASc:
+              ≥2 (se maschi) e ≥3 (se femmine).
+     La scelta terapeu�ca ﬁnale dipenderà comunque dalla
+     valutazione clinica e dovrà considerare la presenza di
+     fatori di rischio emorragico anche in rapporto alle loro
+     carateris�che.
+
+D. LA SCELTA DELL’ANTICOAGULANTE DA UTILIZZARE
+   Gli an�coagulan� orali inibitori della vit. K (AVK) e inibitori
+   dire� della trombina o del fatore Xa (NAO/DOAC) sono gli
+   unici farmaci atualmente disponibili di provata eﬃcacia per la
+   prevenzione dell’ictus e dell’embolia arteriosa periferica nei
+   pazien� con FANV10.
+                                                           NOTA 97
+
+Numerosi studi hanno ampiamente dimostrato una
+comprovata eﬃcacia ed un proﬁlo di sicurezza favorevole sia
+degli AVK sia dei NAO/DOAC, se corretamente ges�� in termini
+di selezione dei pazien� ed atento follow-up11,12,13,14.
+In par�colare, i NAO/DOAC si sono dimostra� altretanto
+eﬃcaci, ed in alcuni casi più eﬃcaci, degli AVK nel ridurre il
+rischio di ictus/embolia arteriosa periferica nei pazien� con
+FANV, e più sicuri degli AVK rispeto al rischio di emorragia
+intracranica. Per alcuni NAO/DOAC è stato evidenziato un
+aumentato rischio di sanguinamento gastro - intes�nale
+rispeto agli AVK15.
+In considerazione delle evidenze scien�ﬁche disponibili,
+rela�vamente all’uso prevalente nell’indicazione terapeu�ca
+FANV, i quatro DOAC (dabigatran, rivaroxaban, apixaban,
+edoxaban) possono essere considera� globalmente
+sovrapponibili16,17.
+
+I criteri generali per la scelta dell’an�coagulante da u�lizzare in
+diverse �pologie di pazien� sono i seguen�:
+
+I NAO/DOAC sono generalmente preferibili:
+ • per i pazien� che sono già in tratamento con AVK con
+    scarsa qualità del controllo (Tempo nel Range Terapeu�co
+    (TTR) <70% o percentuale dei controlli in range < 60% negli
+    ul�mi 6 mesi) e/o ogge�ve diﬃcoltà ad accedere ad un
+    regolare monitoraggio dell’INR18;
+ • per i pazien� in AVK con pregressa emorragia intracranica,
+    o ad alto rischio di svilupparla.
+
+Gli AVK sono generalmente preferibili:
+• per i pazien� con grave riduzione della funzionalità renale
+     (VFG <15 mL/min)
+• per i pazien� che assumono farmaci che potrebbero
+     interferire con i NAO/DOAC
+
+Gli AVK sono l’unico tratamento an�coagulante indicato per
+i pazien� con protesi valvolari cardiache meccaniche e/o
+ﬁbrillazione atriale valvolare.
+I NAO/NOAC non si sono dimostra� né eﬃcaci né sicuri in tali
+pazien�.
+La diagnosi di ﬁbrillazione atriale valvolare comprende i
+portatori di valvulopa�a su base reuma�ca, sostanzialmente la
+stenosi mitralica moderata o grave. Non sembra esserci
+correlazione fra la scelta dell’an�coagulante e il rischio trombo
+embolico nella insuﬃcienza mitralica e nella valvulopa�a
+aor�ca.
+                                                            NOTA 97
+
+IN SINTESI:
+La terapia an�coagulante nella FANV deve essere personalizzata
+considerando innanzituto il rischio trombo-embolico ed
+emorragico individuale, ma anche le carateris�che di ciascun
+paziente tenendo conto in par�colare della presenza di fatori in
+grado di inﬂuenzare la scelta terapeu�ca (es. le terapie
+farmacologiche concomitan�, la storia clinica, le patologie
+concomitan� e la compliance al tratamento).
+In par�colare, la prescrizione di una terapia an�coagulante richiede
+una più accurata valutazione nei sogge� anziani/grandi anziani.
+Si trata infa� di una popolazione ad alto rischio sia embolico sia
+emorragico, a maggior rischio di repen�ne variazioni nella
+funzionalità renale anche di notevole en�tà sia per condizioni
+intercorren� (febbre, disidratazione, scompenso cardiaco, ecc.) sia
+per gli eﬀe� di tratamen� concomitan� (ACE inibitori, sartani,
+diure�ci, ecc.)
+In ques� sogge� è necessario uno streto monitoraggio clinico e di
+laboratorio per cogliere tempes�vamente variazioni che richiedano
+una rivalutazione del �po e/o del dosaggio del farmaco
+an�coagulante u�lizzato19.
+
+Si veda l’Allegato 1 per
+     • Carateris�che farmacologiche di AVK e NAO/DOAC;
+     • Controindicazioni/avvertenze d’uso;
+     • Dosaggi e modalità di somministrazione e follow-up;
+     • Passaggio da AVK a NAO/DOAC;
+     • Passaggio da NAO/DOAC ad AVK;
+     • Avvertenze par�colari;
+     • Domande frequen�.
+
+Si veda l’Allegato 2 per
+     • Raccomandazioni pra�che sulla ges�one in occasione di
+          procedure diagnos�che/chirurgiche:
+          - in pazien� in tratamento con AVK
+          - in pazien� in tratamento con NAO/DOAC
+                                                                                                    NOTA 97
+
+Bibliograﬁa
+
+1. Kirchhof P. et Al. 2016 ESC Guidelines for the management of atrial ﬁbrilla�on developed in
+    collabora�on with EACTS The Task Force for the management of atrial ﬁbrilla�on of the European
+    Society of Cardiology (ESC) Developed with the special contribu�on of the European Heart Rhythm
+    Associa�on (EHRA) of the ESC Endorsed by the European Stroke Organisa�on (ESO) European
+    Heart Journal (2016) 37, 2893–2962
+    htps://academic.oup.com/eurheartj/ar�cle/37/38/2893/2334964.
+2. Lip GY et Al. Reﬁning clinical riskstra�ﬁca�on for predic�ng stroke and thromboembolism in
+    atrialﬁbrilla�on using a novel risk factor-based approach: the euro heartsurvey on atrial
+    ﬁbrilla�on.Chest 2010;137:263-72.
+3. Larsen TB, Lip GY. Et Al. Compara�ve eﬀec�veness and safety of non-vitamin K antagonist oral
+    an�coagulants and warfarin in pa�ents with atrial ﬁbrilla�on: propensity weighted na�onwide
+    cohort study. BMJ. 2016;353:i3189 htps://www.bmj.com/content/353/bmj.i3189.long
+4. Olesen JB, Lip GY, Hansen ML, Hansen PR, Tolstrup JS, Lindhardsen J et al. Validation of risk stratification
+    schemes for predicting stroke and thromboembolism in patients with atrial fibrillation: nationwide cohort
+    study. BMJ 2011;342:d124 https://www.bmj.com/content/342/bmj.d124.long.
+5. Gage BF et Al. Clinical classiﬁca�on schemes for predic�ng hemorrhage: results from the Na�onal
+    Registry of Atrial Fibrilla�on (NRAF). Am Heart J 2006;151:713–19.
+6. Pisters R et Al A novel userfriendly score (HAS-BLED) to assess 1-year risk of major bleeding in
+    pa�ents with atrial ﬁbrilla�on: the Euro Heart Survey. Chest 2010;138:1093100.7.
+7. Fang MC et Al. A new risk scheme to predict warfarin-associated hemorrhage: The ATRIA
+    (An�coagula�on and Risk Factors in Atrial Fibrilla�on) Study. J Am Coll Cardiol 2011;58:395–401.
+    htps://www.sciencedirect.com/science/ar�cle/pii/S0735109711015713?via%3Dihub.
+8. O’Brien EC. Et Al. The ORBIT bleeding score: a simple bedside score to assess bleeding risk in atrial
+    fibrillation. Eur Heart J 2015;36:3258–64. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670965/.
+9. Hijazi Z. et Al. The novel biomarker-based ABC (age, biomarkers, clinical history)-bleeding risk score
+    for pa�ents with atrial ﬁbrilla�on: a deriva�on and valida�on study. Lancet 2016; 387:2302–11.
+10. The 2018 European Heart Rhythm Associa�on Prac�cal Guide on the use of non-vitamin K
+    Antagonist oral an�coagulants in pa�ents with atrial ﬁbrilla�on European Heart Journal 2018; 39,
+    1330–1393 htps://academic.oup.com/eurheartj/ar�cle/39/16/1330/4942493.
+11. Connolly SJ et al. Dabigatran versus warfarin in pa�ents with atrial ﬁbrilla�on. N Engl J Med
+    2009;361:1139-51. htps://www.nejm.org/doi/full/10.1056/NEJMoa0905561.
+12. Connolly SJ et al. Apixaban in pa�ents with atrial ﬁbrilla�on. NEngl J Med 2011;364:806–17.
+    htps://www.nejm.org/doi/full/10.1056/NEJMoa1007432.
+13. Giugliano RP et Al. Edoxaban versus Warfarin in Pa�ents with Atrial Fibrilla�on 2013; n engl j med
+    369;22: 2093-104. htps://www.nejm.org/doi/full/10.1056/NEJMoa1310907.
+14. Patel MR. et Al. Rivaroxaban versus warfarin in nonvalvular atrial ﬁbrilla�on. N Engl J Med
+    2011;365:883–91 htps://www.nejm.org/doi/full/10.1056/NEJMoa1009638.
+15. López-López JA. Et Al. Oral an�coagulants for preven�on of stroke in atrial ﬁbrilla�on: systema�c
+    review, network meta-analysis, and cost eﬀec�veness analysis. BMJ. 2017 Nov 28;359: j5058. doi:
+    10.1136/bmj.j5058.
+16. Almutairi et Al. Eﬀec�veness and Safety of Non–vitamin K Antagonist Oral An�coagulants for Atrial
+    Fibrilla�on and Venous Thromboembolism: A Systema�c Review and Meta-analyses Clinical
+    Therapeu�cs 2017; 39(7):1456-78.e36. doi: 10.1016/j.clinthera.2017.05.358.
+17. Lip G et Al. Rela�ve eﬃcacy and safety of non-Vitamin K oral an�coagulants for non-valvular atrial
+    ﬁbrilla�on: Network meta-analysis comparing apixaban, dabigatran, rivaroxaban and edoxaban in
+    three pa�ent subgroups. Int J Cardiol. 2016 Feb 1;204:88-94.
+18. Gallagher AM. Et Al. Risks of stroke and mortality associ-ated with subop�mal an�coagula�on in
+    atrial ﬁbril-la�on pa�ents. Thromb Haemost 2011;106:968-77.
+19. Bai Y. Et Al. Eﬀec�veness and safety of oral an�coagulants in older pa�ents with atrial ﬁbrilla�on:
+    a systema�c review and meta-regression analysis. Age Ageing 2018;47:9-17.
+    htps://academic.oup.com/ageing/ar�cle/47/1/9/4107850.
+                                                                                                      NOTA 97
+
+Allegato 1
+Guida alla prescrizione della terapia anticoagulante orale con AVK e NAO/DOAC nella FANV
+
+Inibitori della Vitamina K (AVK)
+      Warfarin (Coumadin®) cp da 5 mg
+      Acenocumarolo (Sintrom®) cp da 1 e da 4 mg
+
+Inibitori diretti della trombina o del fattore Xa (NAO/DOAC)
+      Dabigatran (Pradaxa®) cp da 110 mg e 150 mg
+      Apixaban (Eliquis®) cp da 2,5 mg e 5 mg
+      Edoxaban (Lixiana®) cp da 30 mg e 60 mg
+      Rivaroxaban (Xarelto®) cp da 20 mg e 15 mg
+
+
+Tabella 1 - Carateris�che farmacologiche a confronto di AVK e NAO 1,2,3
+
+     Principio a�vo              AVK            Dabigatran     Rivaroxaban       Apixaban         Edoxaban
+
+                              fat. K dip:         fat. IIa
+ Target                                                          fat. Xa          fat. Xa          fat. Xa
+                            ( VII, IX, X, II)   (trombina)
+ Profarmaco                        No                Sì             No              No                No
+
+                                                              66% a digiuno
+ Biodisponibilità              Elevata            3-7%         100% con i           50%              62%
+                                                                  pas�
+
+                               60-90%
+ Eliminazione renale                             80-85%            33%              27%              35%
+                               ina�vo
+ Dializzabilità                   -                 Sì           parziale           No                No
+ Metabolizzazione da
+                                   Sì              No            Sì (32%)         Sì (15%)        Sì (<10%)
+ CYP3A4
+                                                                 Presente
+ Eﬀeto del cibo
+                                Forte            Assente        (assumere         Assente          Assente
+ sull’eﬃcacia
+                                                                con i pas�)
+                               8-11 h                             5-9 ore
+                              (aceno-                            (giovane)
+ Emivita plasma�ca T
+                             cumarina)          12-17 ore                        8-15 ore         10-14 ore
+ 1/2
+                              20-60 h                           11-13 ore
+                             (warfarin)                         (anziano)
+ Dosi giornaliere                1                  2               1                2                1
+ Legame (%) alle
+                                 98%               35%             85%              90%              55%
+ proteine plasma�che
+                               ~ 72
+ Tmax (h)                                          ~2              2-4              1-4              1-2
+                             (warfarin)
+ Tempo medio alla
+ scomparsa dell’eﬀeto
+                              3-5 giorni          ~ 24 h          ~ 24 h           ~ 24 h           ~ 24 h
+ (funzione renale
+ conservata)
+
+
+1. Schede tecniche reperibili sul sito di AIFA: htps://www.aifa.gov.it/trova-farmaco.
+2. Heidbuchel H et Al. Updated European Heart Rhythm Associa�on Prac�cal Guide on the use of non-vitamin K
+   antagonist an�coagulants in pa�ents with non-valvular atrial ﬁbrilla�on. Europace. 2015 Oct;17(10):1467-507.
+   doi: 10.1093/europace/euv309.
+3. Di Minno A et Al: Old and new oral an�coagulants: Food, herbal medicines and drug interac�ons. Blood Rev. 2017
+   Jul;31(4):193-203. doi:10.1016/j.blre.2017.02.
+                                                                                        NOTA 97
+
+Principali controindicazioni/avvertenze al trattamento anticoagulante con AVK o NAO/DOAC
+
+Di seguito vengono elencate le principali condizioni che, dal punto di vista clinico:
+
+        sconsigliano fortemente l’inizio di una terapia an�coagulante con AVK o
+         NAO/DOAC:
+              una emorragia maggiore in ato
+              una diatesi emorragica congenita nota
+              la gravidanza
+              una ipersensibilità documentata al farmaco
+
+        impongono una par�colare atenzione nel deﬁnire il bilancio fra i beneﬁci e i rischi
+         del tratamento:
+               ulcera gastrointes�nale in corso o recente
+               presenza di neoplasie ad elevato rischio di sanguinamento
+               recente lesione cerebrale o spinale
+               intervento chirurgico maggiore recente, specie se a livello cerebrale,
+                  spinale od o�almico o trauma recente.
+               recente emorragia intracranica, intraoculare, spinale, retroperitoneale
+               varici esofagee accertate o sospete, malformazioni arterovenose,
+                  aneurismi vascolari o anomalie vascolari maggiori o intracerebrali
+               piastrinopenia/piastrinopa�a
+               ipertensione arteriosa grave/non controllata
+               altre condizioni ad elevato rischio di sanguinamento (es. pericardite,
+                  endocardite in ato, ecc)
+
+Per una tratazione completa si rimanda alle schede tecniche dei singoli farmaci:
+htps://www.aifa.gov.it/trova-farmaco
+
+Per la ges�one delle terapie an�coagulan� con AVK e NAO/DOAC in corso di procedure
+chirurgiche o manovre invasive si rimanda all’allegato 2.
+                                                                                       NOTA 97
+
+AVK (warfarin e acenocumarolo)
+
+Si trata di farmaci a basso indice terapeu�co la cui appropriata ges�one prevede che la
+posologia venga periodicamente rivalutata in funzione dell’esito della determinazione
+dell’a�vità an�coagulante (INR).
+Le dosi sono variabili e vengono aggiustate al ﬁne di mantenere l’INR nel range terapeu�co
+che nella FANV è tra 2 e 3. Ai ﬁni di garan�re un controllo o�male della terapia deve essere,
+quindi, atuata la determinazione periodica dell’a�vità an�coagulante. L’intervallo fra le
+determinazioni dell’INR dipende dalla stabilità dei valori stessi, dalle condizioni del paziente,
+dalla funzione epa�ca e renale, dalle terapie che vengono associate e dalla compliance
+nell’assunzione della terapia.
+È importante che i farmaci vengano assun� regolarmente allo stesso orario, eventualmente
+u�lizzando un sistema di controllo dell’assunzione.
+L’eﬀeto clinico si raggiunge dopo un numero variabile di giorni (mediamente 5) e, a seguito
+dell’interruzione del tratamento, scompare mediamente in 3-5 giorni.
+
+
+
+DOSAGGI, MODALITÀ DI SOMMINISTRAZIONE E FOLLOW-UP
+
+
+Dosaggi
+Le dosi sono personalizzate in rapporto al valore di INR, che nella FANV deve essere
+mantenuto in un range fra 2 e 3.
+
+Modalità di somministrazione
+Sia per warfarin che per acenocumarolo è prevista la monosomministrazione quo�diana,
+preferibilmente lontano dai pas�.
+
+Follow-up
+Essendo warfarin e acenocumarolo farmaci a basso indice terapeu�co ai ﬁni del
+mantenimento dell’a�vità farmacologica nel range in cui è presente il rapporto o�male fra
+eﬃcacia an�coagulante e rischio di sanguinamento la dose del farmaco deve essere
+rideﬁnita periodicamente sulla base della determinazione dell’INR.
+L’intervallo fra le determinazioni di INR dipenderà dalla stabilità dei valori stessi, dalle
+condizioni del paziente, della funzione epa�ca e renale, dalle terapie associate e dalla
+compliance nell’assunzione della terapia an�coagulante.
+In occasione del controllo periodico si dovrà anche veriﬁcare se si sono veriﬁca� episodi
+emorragici maggiori o minori o modiﬁche ai tratamen� associa�.
+Il momento di follow-up deve anche servire per mantenere la consapevolezza del paziente
+rispeto ai rischi della terapia e alla necessità di una assunzione correta del farmaco.
+                                                                                      NOTA 97
+
+AVVERTENZE PARTICOLARI
+
+
+Dieta
+Considerato il meccanismo d’azione e la elevata presenza della vitamina K in mol� alimen�,
+per un miglior controllo è opportuna una dieta regolare in modo che la dose del farmaco
+possa essere adatata alle abitudini alimentari.
+
+Interazioni farmacologiche
+Gli AVK interagiscono con numerose classi di farmaci e anche con prepara� erboris�ci,
+pertanto all’ato della prescrizione ed in corso della terapia, occorre valutare con molta
+atenzione farmaci ed eventuali integratori che il paziente assume in concomitanza,
+informandolo rispeto all’importanza di non assumere in autonomia farmaci, integratori
+alimentari/prepara� erboris�ci.
+Per la individuazione di tute le possibili interazioni farmacologiche di signiﬁcato clinico e il
+loro con�nuo aggiornamento si può fare riferimento al seguente link:
+htps://www.intercheckweb.it
+htps://www.drugs.com/drug_interac�ons.html
+
+
+
+
+DOMANDE FREQUENTI
+
+
+…è stata dimen�cata una dose?
+In caso di dimen�canza, la dose può essere assunta il giorno stesso appena il paziente si
+ricorda o eventualmente il giorno successivo. Va comunque ricordato al paziente che deve
+informare il medico del fato che ha saltato una o più somministrazioni in modo che poter
+valutare se an�cipare il controllo dell’INR.
+
+…vi è incertezza sull’assunzione della dose?
+Nel caso di incertezza nella assunzione della dose può eventualmente essere assunta la metà
+della dose stabilita e se del caso an�cipato il controllo di INR.
+
+…si sospeta un sovradosaggio?
+È consigliabile un controllo d’urgenza dell’INR. Nel caso di INR francamente alterato si dovrà
+agire di conseguenza anche in rapporto alla presenza o al sospeto di complicanze
+emorragiche.
+
+L’an�doto è rappresentato dalla vitamina K.
+                                                                                   NOTA 97
+
+NAO/DOAC
+
+Si trata di farmaci a basso indice terapeu�co che richiedono la somministrazione di dosi
+giornaliere costan� e non necessitano di controlli periodici dell’a�vità an�coagulante.
+È importante ricordare che INR e PTT non vanno u�lizza� per la ges�one della terapia e delle
+complicanze emorragiche dei NAO/DOAC.
+È comunque importante che i farmaci vengano assun� regolarmente allo stesso orario
+eventualmente u�lizzando un sistema di controllo dell’assunzione.
+L’eﬀeto clinico è presente da poche ore dopo l’assunzione e scompare mediamente in 24
+ore anche in rapporto alla funzione renale.
+
+
+DOSAGGI, MODALITÀ DI SOMMINISTRAZIONE E FOLLOW-UP
+Poiché l’eﬀeto clinico dei NAO /DOAC è indipendente da fatori quali l’alimentazione, la
+modalità di assunzione di ques� farmaci non necessita di con�nui aggiustamen� posologici
+e di controlli regolari dei parametri coagula�vi (INR).
+Le dosi e le modalità di somministrazione sono presentate in detaglio nella Tabella 2 e
+comprendono sia il dosaggio standard sia le riduzioni della dose previste in rapporto:
+
+       all’età,
+       al peso,
+       ai farmaci associa�,
+       alla funzione renale.
+
+Anche se esistono diﬀerenze nella eliminazione renale fra i vari NAO per tu� si rendono
+necessari periodici controlli della funzione renale per consen�re eventuali adeguamen�
+della dose o la sospensione del tratamento stesso.
+                                                                                   NOTA 97
+
+Tabella 2 - Dosaggi e modalità di somministrazione dei NAO/NOAC nella FANV
+
+
+
+
+Follow-up
+Anche se esistono diﬀerenze nella eliminazione renale fra i vari NAO per tu� si rendono
+necessari periodici controlli (almeno semestrali) della funzione renale per consen�re
+eventuali adeguamen� della dose o la sospensione del tratamento stesso.
+La somministrazione di una dose ﬁssa favorisce il rischio di accumulo in caso di ridota
+eliminazione del farmaco. Tale rischio è par�colarmente importante nei pazien� anziani in
+cui la funzione renale può essere ridota o ﬂutuante in rapporto alla presenza di copatologie
+(es. febbre, scompenso cardiaco, disidratazione, ecc.).
+In occasione del controllo periodico si dovrà anche veriﬁcare se si sono veriﬁca� episodi
+emorragici maggiori o minori o modiﬁche ai tratamen� associa�.
+                                                                                                  NOTA 97
+
+Il momento di follow-up deve anche servire per mantenere la consapevolezza del paziente
+rispeto ai rischi della terapia e alla necessità di una assunzione correta del farmaco.
+
+
+
+PASSAGGIO DA AVK A NAO/DOAC
+
+Secondo i suggerimen� della “prac�cal guide” della EHRA 2018 4, più conserva�vi rispeto
+alle schede tecniche (RCP) di alcuni singoli farmaci.
+Per passare da un AVK ad un NAO/DOAC debbono essere seguite le seguen� regole:
+         • Sospendere l’AVK, SENZA sos�tuirlo con eparina
+         • Dopo 2-3 giorni di sospensione fare il 1°controllo di INR
+               Se INR >2,5 con�nuare i controlli di INR dopo 1-3 giorni
+               Se INR è fra 2 e 2,5 iniziare il NAO dopo 24 ore
+               Se INR è <2 iniziare il NOA subito*
+*Per apixaban e dabigatran l’RCP raccomanda di passare al NAO/DOAC quando INR<2.
+Il farmaco dovrà essere u�lizzato alla dose standard o a dose ridota in base alle
+carateris�che del paziente senza alcuna dose di carico.
+
+
+PASSAGGIO DA NAO/DOAC AD AVK
+
+Per passare da un NAO/DOAC ad un AVK debbono essere seguite le seguen� regole:
+     Somministrare NAO/DOAC + AVK in associazione, u�lizzando il NAO/ DOAC alle
+         dosi indicate per le carateris�che cliniche del paziente (metà dose per Edoxaban)
+         e AVK alle dosi che si usano abitualmente quando si inizia un tratamento
+     Controllare INR dopo 3 giorni di associazione, (prima dell’assunzione del DOAC di
+         quella giornata)
+     Se INR >2:
+                  - sospendere il NAO/DOAC e proseguire con AVK
+                  - ricontrollare INR dopo 1-2 giorni per aggiustare il dosaggio dell’AVK
+     Se INR <2:
+                  - proseguire con AVK + DOAC (alle stesse dosi con cui si è iniziato)
+                  - ricontrollare INR dopo 1-2 giorni
+
+Dopo la sospensione del NAO/DOAC, prevedere controlli ravvicina� dell’INR
+(orienta�vamente, almeno 2-3 volte nelle prime 2 se�mane ﬁno a stabilità di INR).
+
+
+
+
+4 The 2018 European Heart Rhythm Associa�on Prac�cal Guide on the use of non-vitamin K Antagonist oral
+
+an�coagulants in pa�ents with atrial ﬁbrilla�on European Heart Journal 2018; 39, 1330–1393
+htps://academic.oup.com/eurheartj/ar�cle/39/16/1330/4942493
+                                                                                       NOTA 97
+
+AVVERTENZE PARTICOLARI
+
+Dieta
+Non sono segnalate par�colari atenzioni rispeto alla dieta.
+L’assorbimento dei NAO/DOAC è indipendente dal cibo, con l’esclusione di rivaroxaban che
+deve essere assunto a stomaco pieno.
+Per dabigatran l’assorbimento di una quan�tà costante di farmaco è legato all’integrità della
+compressa.
+
+Interazioni farmacologiche
+I NAO/DOAC possono interagire con alcuni farmaci e anche con alcuni prepara� erboris�ci,
+pertanto all’ato della prescrizione ed in corso della terapia, occorre valutare con molta
+atenzione farmaci ed eventuali integratori che il paziente assume in concomitanza,
+informandolo rispeto all’importanza di non assumere in autonomia farmaci, integratori
+alimentari/prepara� erboris�ci.
+Per la individuazione delle possibili interazioni farmacologiche di signiﬁcato clinico ed il loro
+con�nuo aggiornamento si può fare riferimento al seguente link:
+htps://www.intercheckweb.it
+htps://www.drugs.com/drug_interac�ons.html
+
+
+
+DOMANDE FREQUENTI
+
+…è stata dimen�cata una dose?
+La dose mancante può essere recuperata ﬁno a 6 ore dopo per i farmaci che si assumono
+ogni 12 ore e ﬁno a 12 ore dopo per i farmaci che si assumono ogni 24 ore; dopo tali orari la
+dose va saltata.
+
+…vi è incertezza sull’assunzione della dose?
+Farmaci che si assumono ogni 12 ore: nessuna dose aggiun�va; farmaci che si assumono
+ogni 24 ore, assumere una dose aggiun�va.
+…è stata assunta una dose doppia?
+Per i farmaci che si assumono ogni 12 ore saltare la dose successiva, per i farmaci che si
+assumono ogni 24 h con�nuare la terapia senza fare modiﬁche alla posologia.
+
+…si sospeta un’overdose? È consigliabile un periodo di osservazione, in ospedale se si
+sospeta l’assunzione di dosi elevate oppure un accumulo del farmaco per una improvvisa
+modiﬁcazione della funzione renale.
+                                                                                      NOTA 97
+
+
+
+Allegato 2 – Raccomandazioni pratiche sulla gestione della terapia anticoagulante orale
+con AVK e NAO/DOAC in occasione di procedure diagnostiche e interventi chirurgici nei
+pazienti con FANV
+
+Se un paziente in tratamento con un an�coagulante orale deve sotoporsi a procedure
+diagnos�che invasive o chirurgiche, la decisione di come ges�re il tratamento
+an�coagulante richiede un accurato bilanciamento fra il rischio emorragico della procedura
+diagnos�ca/chirurgica ed il rischio trombo�co conseguente alla eventuale sospensione
+dell’an�coagulante. La deﬁnizione del bilancio fra i beneﬁci ed i rischi dovrà, essere fata
+caso per caso.
+La Tabella 1 riporta una classiﬁcazione delle principali procedure diagnos�che/chirurgiche
+sulla base del rischio emorragico associato. Il rischio trombo embolico è deﬁnito dal
+punteggio CHA2DS2-VASc.
+
+
+Tabella 1 - Classiﬁcazione delle principali manovre diagnos�che/chirurgiche rispeto al rischio
+emorragico
+
+              Rischio emorragico Basso                      Rischio emorragico Alto
+
+           Estrazione dentaria (fino a 3               Anestesia lombare, epidurale
+            denti)*                                     Puntura lombare, neurochirurgia
+           Chirurgia parodontale*                      Legatura varici esofagee
+           Impianti odontoiatrici*                     Polipectomia endoscopica
+           Interventi per cataratta o                  Sfinterotomia e dilatazione stenosi
+            glaucoma*                                   Chirurgia toracica, addominale
+           Chirurgia cutanea minore*                   Chirurgia ortopedica maggiore
+           Endoscopie senza biopsia o                  Biopsie epatiche, renali
+            resezione*                                  Resezione prostatica trans-uretrale
+           Endoscopie con biopsia                      Litotrissia extracorporea con
+           Biopsie prostatiche o vescicali             ultrasuoni
+           Studi elettrofisiologici, ablazione
+            con
+           radiofrequenze, angiografie
+           Impianto di pacemaker
+
+ * In questi casi il rischio è considerato molto
+ basso, se è possibile una buona emostasi locale
+                                                                                    NOTA 97
+
+Pazienti in trattamento con AVK
+Gli AVK, a causa della lunga durata d’azione, possono richiedere, a seconda del �po di
+intervento e del rischio di sanguinamento associato, una modiﬁca temporanea della
+posologia, la sospensione o il passaggio transitorio alle eparine a basso peso molecolare
+(“bridging”), sfrutando la breve durata d’azione di queste ul�me. Questa modalità (anche
+se non sostenuta da studi randomizza�) è da anni prassi comune e si è dimostrata sicura ed
+eﬃcace quando applicata in modo appropriato. Le Eparine a Basso peso molecolare sono
+autorizzate per tale indicazione secondo la L. 648, di cui dovranno essere seguite le modalità
+prescri�ve.
+In par�colare, secondo le raccomandazioni dell’American College of Chest Physicians (ACCP;
+Chest 2012):
+
+         - se il paziente in AVK viene sotoposto a procedure diagnos�che/chirurgiche a
+         rischio di sanguinamento basso o molto basso la terapia an�coagulante può
+         essere proseguita, avendo cura di veriﬁcare che INR sia in range o leggermente
+         soto range (un valore tra 1,5 e 2 è considerato accetabile nella maggior parte dei
+         casi);
+         - se il paziente viene sotoposto a procedure diagnos�che/chirurgiche ad elevato
+         rischio di sanguinamento e presenta un rischio tromboembolico basso (CHA2DS2-
+         VASc orienta�vamente < 4), l’an�coagulante deve essere interroto 5 giorni prima
+         della procedura. Non è necessario eﬀetuare il bridging, fata eccezione per gli
+         interven� che richiedono la somministrazione di eparina nel perioperatorio per la
+         proﬁlassi del tromboembolismo venoso;
+         - se il paziente viene sotoposto a procedure diagnos�che/chirurgiche ad elevato
+         rischio di sanguinamento e presenta un rischio trombo embolico elevato
+         (CHA2DS2- VASc orienta�vamente > 4), deve essere eﬀetuato il passaggio
+         transitorio alle eparine a basso peso molecolare (“bridging”), secondo un
+         protocollo deﬁnito a livello locale e nel rispeto di quanto stabilito dalla L. 648/96
+         per questa indicazione delle eparine a basso peso molecolare.
+
+Se non è stato eﬀetuato il bridging con eparina riprendere l’AVK la ma�na del giorno dopo
+la procedura, salvo diversa indicazione dell’operatore o del chirurgo.
+Nel caso sia stato eﬀetuato un bridging seguire i protocolli concorda� localmente.
+
+Pazienti in trattamento con NAO/DOAC
+Le raccomandazioni della “prac�cal guide” EHRA 2018, basate sul parere di esper� e
+indirizzate ai pazien� aﬀe� da ﬁbrillazione atriale non valvolare in proﬁlassi an�coagulante
+suggeriscono di valutare:
+     -    le carateris�che del paziente (funzione renale, età, terapie concomitan�, storia di
+          complicanze emorragiche);
+     -    il NAO in uso;
+     -    il rischio emorragico legato alla procedura/intervento chirurgico (Tabella 1).
+Nei pazien� in tratamento con NAO/DOAC il bridging con l’eparina non è mai necessario,
+nel caso si debba passare all’eparina o viceversa si può passare da un farmaco all’altro alla
+ﬁne del rispe�vo eﬀeto.
+                                                                                  NOTA 97
+
+Criteri di sospensione dei NAO/DOAC in caso di rischio emorragico basso
+Nei pazien� con normale funzione renale gli esper� suggeriscono di programmare la
+procedura a rischio emorragico basso almeno 24 ore dopo l’assunzione del NAO.
+Nei pazien� con funzione renale ridota la procedura andrebbe programmata tenendo
+conto della funzione renale e del farmaco in corso:
+     pazien� in tratamento con dabigatran:
+                  - se VFG <80 ml/min almeno 36 h dopo l’ul�ma dose
+                  - se VFG tra 50 e 30 ml/min almeno 48 h dopo l’ul�ma dose
+
+        pazien� in cura con apixaban, rivaroxaban e edoxaban:
+                 - per VFG 30-80 ml/min almeno 24 h dopo l’ul�ma dose
+                 - per VFG tra 15 e 30 ml/min almeno 36 h dopo l’ul�ma dose
+
+Riprendere il NAO/DOAC non prima di 24 dopo la procedura/intervento salvo diversa
+indicazione dell’operatore o del chirurgo.
+
+Nei pazien� sotopos� ad interven� a basso rischio emorragico in cui è possibile una
+buona emostasi locale (la Tabella 1 ne presenta alcuni esempi), le linee guida della EHRA
+2018 suggerisce di non interrompere il NAO, ma di sfrutare la fase temporale di minima
+azione del farmaco che corrisponde al momento che precede la somministrazione della dose
+successiva.
+I pazien� dovrebbero essere tenu� in osservazione ﬁnché le perdite ema�che legate alla
+procedura si sono risolte.
+La ripresa del NAO è consigliata 6-8 ore dopo il termine della procedura. In pra�ca si può
+programmare l’intervento dopo 18-24 ore dall’ul�ma assunzione di farmaco. In questo
+modo in pra�ca si salterà l’assunzione di una dose per i NAO/DOAC ad assunzione
+bigiornaliera (dabigatran e apixaban), e nessuna dose per quelli a monosomministrazione.
+
+
+Criteri di sospensione dei NAO/DOAC in caso di rischio emorragico alto
+Per i pazien� a rischio elevato di emorragia è di fondamentale importanza che ogni realtà
+locale operi in streta collaborazione con gli esper� dei centri prescritori per condividere
+percorsi comuni e consen�re che si atuino le procedure o�mali di sospensione e ripresa
+dei NAO.
+Per tale scenario le linee guida della EHRA riportano i seguen� criteri di sospensione:
+Nei pazien� con normale funzione renale programmare la procedura a rischio emorragico
+alto almeno 48 ore dopo l’ul�ma dose di NAO.
+Nei pazien� con funzione renale ridota la procedura andrebbe programmata:
+      pazien� in tratamento con dabigatran:
+                   - se VFG tra 50 e 79 ml/min almeno 72 h dopo l’ul�ma dose
+                   - se VFG tra 30 e 49 ml/min almeno 96 h dopo l’ul�ma dose
+
+        pazien� in cura con apixaban, rivaroxaban e edoxaban:
+                 - per VFG tra 15 e 80 ml/min almeno 48 h dopo l’ul�ma dose
+
+Riprendere il NAO/DOAC non prima di 48 dopo la procedura/intervento salvo diversa
+indicazione dell’operatore o del chirurgo.
+

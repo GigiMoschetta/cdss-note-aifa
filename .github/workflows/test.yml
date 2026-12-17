@@ -28,6 +28,10 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e "aifa_rule_engine[dev]"
+          # Versione fissata: e' l'ultima uscita alla data dell'ultimo passaggio
+          # riuscito su main (16 luglio 2026). Le serie successive attivano
+          # regole nuove dove non c'e' una configurazione (rag_pipeline/).
+          pip install "ruff==0.15.22"
 
       - name: Ruff lint (rule engine + orchestrator)
         run: |
@@ -68,7 +72,9 @@ jobs:
           pip install ollama openai
           # test_retriever_anchor.py usa un PersistentClient effimero (tmp_path):
           # serve chromadb reale, pinnato alla versione del requirements.lock.
-          pip install chromadb==1.5.1
+          # tokenizers fissato alla versione del requirements.lock: la 1.0.0
+          # toglie Tokenizer.enable_truncation, usato da chromadb 1.5.1.
+          pip install chromadb==1.5.1 tokenizers==0.22.2
 
       - name: Run pytest (rule engine + orchestrator + integration) with coverage
         env:

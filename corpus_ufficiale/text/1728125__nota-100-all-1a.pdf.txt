@@ -1,0 +1,115 @@
+Nota AIFA 100_Scheda di prima prescrizione (versione del 15 dicembre 2025)
+
+
+                            SCHEDA DI VALUTAZIONE E PRESCRIZIONE
+           DI AGONISTI RECETTORIALI DEL GLP1 E DOPPI AGONISTI RECETTORIALI GIP/GLP1
+                         NEL TRATTAMENTO DEL DIABETE MELLITO TIPO 2
+
+Da compilare a cura del prescrittore che seguirà il paziente nella gestione del trattamento e del follow-up periodico
+(Specialista SSN, Medico di Medicina Generale).
+
+
+
+
+                                          Scheda di prima prescrizione
+Medico prescrittore __________________________________      Tel __________________________
+Specificare se: Medico di Medicina Generale  Specialista in _____________________________
+U.O. _______________________________ Az. Sanitaria ____________________________________
+
+Paziente (nome e cognome) ___________________________________________________________
+Sesso: M F Data di Nascita_____________ Codice Fiscale ______________________________
+Residenza __________________________________________________________________________
+
+Valutazione
+Paziente in trattamento con metformina:        Si           No, per controindicazione o intolleranza
+Mancato raggiungimento/mantenimento degli obiettivi glicemici individuali prefissati o necessità di
+modificare la terapia in corso anche nel caso di HbA1c a target:    Si
+Indicare le principali motivazioni della strategia terapeutica che si propone di prescrivere:
+   prevenzione CV secondaria*
+   rischio CV elevato**
+   mancato raggiungimento/mantenimento degli obiettivi glicemici individuali prefissati
+   controindicazione o intolleranza a SGLT2i (nel paziente a rischio CV elevato o con malattia CV, malattia
+renale cronica o scompenso cardiaco)
+  altra motivazione (specificare) _________________________________________________________
+*per prevenzione CV secondaria si intende la presenza di malattia cardiovascolare (cardiopatia ischemica, IMA, bypass
+aortocoronarico, angioplastica, procedura di rivascolarizzazione coronarica, coronaropatia), malattia cerebrovascolare (pregresso
+ictus o TIA, rivascolarizzazione carotidea) o arteriopatia periferica sintomatica.
+**per rischio CV elevato, nel paziente senza malattia CV conclamata, si intende: presenza di danno vascolare aterosclerotico
+documentato (es. malattia coronarica multivasale o stenosi carotidea >50%); presenza di danno in un organo target; presenza di
+almeno tre fattori di rischio CV (tra età >50 anni, ipertensione, dislipidemia, obesità, fumo di sigaretta).
+
+
+
+
+Peso corporeo (kg)___________ Altezza (m) __________ BMI (kg/m2) __________
+HbA1c recente (mmol/mol) _________ Obiettivo individuale di HbA1c (mmol/mol) _________
+eGFR secondo formula CKD-EPI (mL/min) ________________
+Albuminuria: non valutata     assente microalbuminuria       macroalbuminuria/proteinuria
+
+
+
+
+                                                               1
+        Nota AIFA 100_Scheda di prima prescrizione (versione del 15 dicembre 2025)
+
+
+
+
+        Strategia terapeutica (selezionare farmaco e posologia)
+  Categoria             Farmaco                        Posologia                Categoria                   Farmaco                                Posologia
+                                                      0,75 mg una volta/sett                                                             dosi unitarie una volta/die
+                                                       1,5 mg una volta/sett                        insulina degludec/liraglutide         ________________________
+                              dulaglutide                                                                                                    (da 10 a 50U di degludec e
+                                                       3,0 mg una volta/sett                                               penna            da 0,36 a 1,8 mg di liraglutide)
+                                                       4,5 mg una volta/sett
+                                                                                 GLP1-RA/                                                dosi unitarie una volta/die
+                                                          5 mcg per 2 vv/die                        insulina glargine/lixisenatide
+                                exenatide                                        insulina                                                   ________________________
+                                                         10 mcg per 2 vv/die                                         penna 10-40              (da 10 a 40U di glargine e
+                                                                                                                                             da 5 a 20 mcg di lixisenatide)
+                           exenatide LAR                 2 mg una volta/sett
+                                                        0,6 mg una volta/die                                                             dosi unitarie una volta/die
+                                                                                                    insulina glargine/lixisenatide          ________________________
+                               liraglutide              1,2 mg una volta/die
+                                                                                                                     penna 30-60              (da 30 a 60U di glargine e
+                                                        1,8 mg una volta/die                                                                 da 10 a 20 mcg di lixisenatide)
+   GLP1-RA
+                                                       10 mcg una volta/die                                                                 2,5 mg una volta/sett
+                              lixisenatide
+                                                       20 mcg una volta/die                                                                  5 mg una volta/sett
+                                                                                 GIP/GLP1-
+                                                                                                                                            7,5 mg una volta/sett
+                                                                                    RA                                tirzepatide
+                                                      1,5 mg una volta/die*                                                                  10 mg una volta/sett
+                                                         3 mg una volta/die                                                                 12,5 mg una volta/sett
+                                                        4 mg una volta/die*                                                                  15 mg una volta/sett
+                       semaglutide orale
+                                                         7 mg una volta/die
+                                                        9 mg una volta/die*
+                                                        14 mg una volta/die
+                                                      0,25 mg una volta/sett
+                         semaglutide s.c.             0,50 mg una volta/sett
+                                                       1,0 mg una volta/sett
+La prescrizione delle associazioni SGLT2i+GLP1-RA o SGLT2i+GIP/GLP1-RA può avvenire sia da parte di specialisti di strutture individuate dalle Regioni sia da parte del
+MMG. La prescrizione delle associazioni SGLT2i+GLP1-RA deve avvenire utilizzando esclusivamente le associazioni tra molecole autorizzate in RCP.
+*Nuove posologie in sostituzione delle precedenti .
+
+
+        Indicare l’eventuale altra terapia antidiabetica associata: _____________________________________
+
+
+
+        Data prevista per il Follow up: ____________________                             la validità della prima prescrizione è al massimo di 6 mesi
+
+        Data di valutazione ________________
+
+
+
+
+                                                                                                                      Timbro e Firma del Medico
+
+
+
+
+                                                                                 2
+

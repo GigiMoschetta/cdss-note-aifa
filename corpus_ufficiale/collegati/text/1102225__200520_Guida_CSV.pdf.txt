@@ -1,0 +1,112 @@
+Dati in formato aperto:
+breve guida all’utilizzo
+           CSV
+Dati in formato aperto:
+breve guida all’utilizzo CSV
+
+
+PREMESSA
+L’approccio aperto dell’amministrazione pubblica si basa su tre fondamentali pilastri:
+
+     -    Trasparenza, fornire cioè ai cittadini i dati e le informazioni sulle decisioni e le attività
+          amministrative. Le informazioni devono essere fruibili, di facile accesso, comprensibili e utilizzabili
+     -    Partecipazione, con la finalità di migliorare la qualità delle scelte amministrative, sulla base dei
+          processi decisionali aperti al contributo dei cittadini
+     -    Collaborazione, con l’Istituzione vista come un nodo di una rete collaborativa estesa in cui sono
+          utilizzati strumenti innovativi
+
+La distribuzione dei dati in formato aperto va nella direzione di questo approccio, fornendo al
+cittadino uno strumento conoscitivo indispensabile e di dialogo collaborativo con le istituzioni.
+
+
+
+
+COS’È UN CSV
+Per facilitare la consultazione, il riutilizzo e la distribuzione dei dati, l’AIFA utilizza formati “aperti”
+quali, tra gli altri, xml e csv. La licenza di distribuzione dei dati utilizzata dall’AIFA è la CC-BY
+(attribuzione) nella versione 4.0. Questa licenza permette a terzi di distribuire, modificare,
+ottimizzare e utilizzare i dati, anche commercialmente, con l’obbligo di citare la fonte.
+In particolare, i CSV (Comma Separated Values, “valori separati da virgola”) sono file di testo
+semplici che contengono elenchi di dati. Questo formato consente di esportare facilmente i dati e
+importarli in altri programmi, per poterli visualizzare e riutilizzare in base all’utilità o alla necessità.
+Nel CSV i valori di ciascuna cella sono separati da virgole (o punti e virgola). Ogni riga di testo
+corrisponde a una riga della tabella, mentre ogni virgola corrisponde a una separazione tra le
+colonne.
+
+
+
+
+COME APRIRE UN CSV
+Un file CSV può essere aperto con un qualsiasi editor di testo (ad esempio Blocco Note, TextEdit,
+gEdit, Notepad e altri) o con un gestore di fogli di calcolo (Microsoft Excel, LibreOffice Calc, Open
+Office Calc, Google Sheets). Può anche essere utilizzato come sorgente di dati in un database.
+
+
+
+
+                                                        2
+Dati in formato aperto:
+breve guida all’utilizzo CSV
+
+
+IMPORTARE DATI CSV IN UN FOGLIO DI CALCOLO (ES. EXCEL)
+Le voci di menu possono differire a seconda delle diverse versioni del pacchetto utilizzate.
+Una volta aperto Microsoft Excel (cartella di lavoro vuota), aprire il menu Dati e selezionare Da
+testo dal sottomenu Carica dati esterni.
+
+
+
+
+Dalla successiva finestra scegliere il file che si vuole importare (in questo caso sperimentazioni
+covid-19) e selezionare Importa.
+
+
+
+
+                                                   3
+Dati in formato aperto:
+breve guida all’utilizzo CSV
+
+Nella nuova finestra che Excel mostra, indicare che i dati sono delimitati e specificare se essi
+includono una intestazione (nel caso del csv sperimentazioni covid va attivata l’opzione). Premere
+Avanti
+
+
+
+
+Nella schermata successiva possiamo specificare il delimitatore (nel caso del file sperimentazioni
+covid-19 va indicata la virgola). Nella parte in basso della finestra viene mostrata una anteprima
+semplice di come i dati verranno strutturati dopo l’importazione.
+
+
+
+
+                                                4
+Dati in formato aperto:
+breve guida all’utilizzo CSV
+
+Nella schermata successiva possiamo confermare semplicemente che tutte le colonne abbiano
+come formato “generale”, oppure possiamo impostare un formato per una singola colonna (ad
+esempio nella colonna Data autorizzazione è possibile impostare il formato Data, selezionando
+una delle alternative proposte)
+
+
+
+
+Nell’ultima finestra va specificata la destinazione dei dati importati:
+
+
+
+
+                                                   5
+Dati in formato aperto:
+breve guida all’utilizzo CSV
+
+Il risultato finale sarà un foglio di lavoro Excel su cui, eventualmente, operare tutte le
+formattazioni desiderate.
+
+
+
+
+                                            6
+

@@ -1,0 +1,1119 @@
+                                                                                                                                            Sezione 5
+                                                                                                           Analisi di dettaglio della spesa
+                                                                                                               e del consumo dei farmaci
+
+Biosimilari
+Tabella 5.3.5 Biosimilari, erogazione attraverso le strutture pubbliche e prescrizione
+territoriale SSN 2018
+
+    Gruppo                                           Spesa                                 Δ%           DDD/1000                              Δ%
+                                                                          Inc %                                               Inc %
+       Sottogruppo                                 pro capite                             18-17          ab die                              18-17
+    Epoetina                                          3,41                                 -8,6           3,3                                 3,8
+                   1
+       Originator                                       0,71               20,9            -20,1              0,5              16,0           -19,5
+                   2
+       Biosimilare                                      1,23               36,0             13,9              2,1              61,6            24,4
+       Altre epoetine3                                  1,47               43,0            -16,5              0,8              22,4           -17,0
+    Fattori della crescita                              0,85                              -12,7              0,1                               -2,8
+       Originator4                                      0,04                4,9            -28,9              0,0              1,5            -31,4
+                    5
+       Biosimilare                                      0,14               17,0             -6,6              0,0              44,8            12,7
+                                    6
+       Altri fattori della crescita                     0,66               78,0            -12,7              0,1              53,6           -11,8
+    Somatropina                                         1,50                                1,0              0,3                               2,3
+       Originator7                                      0,26               17,2            -8,9               0,0              15,0            -4,0
+                   8
+       Biosimilare                                      0,24               16,2            23,7               0,1              21,6            22,3
+       Altra somatropina9                               1,00               66,6            -0,7               0,2              63,4            -1,6
+    Insulina long acting                                2,84                               -0,8              6,3                               1,0
+       Originator insulina glargine10                   1,16               40,9            -16,0              2,9              46,5           -15,0
+       Biosimilare insulina glargine 11                 0,25                8,6              2,8              0,7              11,1             7,1
+                               12
+       Altra insulina glargine                          0,37               13,1            >100               1,0              15,2           >100
+       Altra insulina long acting13                     1,06               37,3             -2,7              1,7              27,2            -3,7
+    Follitropina alfa                                   1,06                               -5,9              0,1                               -2,3
+                   14
+       Originator                                       0,38               36,2            -20,8              0,1              33,7           -14,5
+       Biosimilare15                                    0,09                8,1             59,7              0,0              8,6             55,2
+       Altra follitropina16                             0,59               55,6             0,4               0,1              57,7            0,5
+    Anti-TNF alfa                                      10,51                               -4,1              1,2                               5,8
+       Originator etanercept17                          1,91               18,2            -29,9              0,2              15,0           -27,0
+       Biosimilari etanercept18                         0,77                7,4            >100               0,1              8,9            >100
+       Originator infliximab19                          0,55                5,2            -36,6              0,1              7,0            -37,1
+                              20
+       Biosimilari infliximab                           0,70                6,7             9,7               0,2              19,3            38,4
+       Originator adalimumab21                          4,74               45,1             0,5               0,4              34,8            6,9
+       Biosimilari adalimumab22                         0,04                0,4              .                0,0              0,7               .
+                          23
+       Altri AntiTNFalfa                                1,80               17,1             5,1               0,2              14,4            6,5
+    Rituximab                                           2,17                              -29,4              0,5                               -8,5
+       Originator SC24                                  0,61               28,1            -16,2              0,2              41,8            -5,3
+                     25
+       Originator EV                                    0,83               38,2            -63,4              0,1              24,9           -59,8
+                      26
+       Biosimilare EV                                   0,73               33,6            >100               0,2              33,3           >100
+    Eparine a basso peso mol.                           4,51                              -12,8              9,4                               -3,9
+                   27
+       Originator                                       2,83               62,8            -20,4              5,9              63,1           -19,3
+       Biosimilare28                                    0,26                5,8              .                1,3              13,5              .
+       Altre eparine basso peso mol.29                  1,42               31,4            -12,1              2,2              23,4            -9,4
+    Trastuzumab                                         4,05                              -12,5              0,2                               0,3
+       Originator SC30                                  1,94               47,8            -12,8              0,1              61,4            -0,7
+       Originator EV31                                  2,03               50,0            -15,9              0,1              35,0            -7,6
+       Biosimilare EV32                                 0,09                2,2              .                0,0              3,6               .
+    Insulina fast acting                                4,00                               -2,3              8,6                               -0,3
+       Originator insulina lispro33                     1,75               43,9             -4,4              3,8              43,8            -0,6
+       Biosimilare insulina lispro34                    0,03                0,7               .               0,1              1,2               .
+       Altre insuline fast acting35                     2,21               55,4             -1,9              4,7              54,9            -2,3
+1
+  Eprex®; 2 Binocrit®; Retacrit®; 3 Aranesp®, Eporatio®, Mircera®, Neorecormon®; 4 Granulokine®; 5Accofil®, Ratiograstim®, Nivestim®, Tevagrastim®,
+Zarzio®; 6 Neulasta®, Myelostim®, Lonquex®, Granocyte®; 7 Genotropin®; 8 Omnitrope®; 9 Humatrope®, Norditropin®, Nutropinaq®, Saizen®, Zomacton®; 10
+Lantus®; Abasaglar®; Toujeo®; Tresiba®, Levemir®; Gonal-F®; Ovaleap®, Bemfola®; Meriofert®, Puregon®, Elonva®, Pergoveris®, Fostimon®, Rekovelle®,
+        11           12         13                 14        15                  16
+
+
+Meropur®; 17 Enbrel®; 18Benepali®, Erelzi®; 19 Remicade®; 20 Inflectra®, Remsina®; 21 Humira®, 22 Amgevita®, Imraldi®; 23 Cimzia®, Simponi®; 24
+Mabthera SC®; 25 Mabthera EV®; 26 Truxima®; 27 Clexane®; 28 Inhixa®, Enoxaparina Rovi®; 29 Fragmin®, Fraxiparina®, Seledie®, Seleparina®, Fluxum®,
+Clivarina®, Ivor®, Arixtra®; 30 Herceptin SC®; 31 Herceptin EV®; 32 Ontruzant®, Herzuma®, Kanjinti®; 33 Humalog®,34 Insulina Lispro Sanofi®; 35 Humulin®,
+Insuman®, Novarapid®, Actrapid®, Apidra®, Fiasp®
+I biosimilari dell’adalimumab, dell’enoxaparina, del trastuzumab e dell’insulina lispro sono stati commercializzati
+in Italia a partire dal 2018.
+
+
+
+                                                                          311
+L’uso dei Farmaci in Italia
+Rapporto Nazionale. Anno 2018
+
+
+Figura 5.3.6. Incidenza (%) dei farmaci biosimilari sulla spesa dei farmaci biosimilari e del
+farmaco originator: 2014-2018
+                 80,0
+                                                                                                                                                2014     2015         2016       2017        2018
+
+                 70,0                                           68
+                                                              65 6565
+                                     63
+
+                 60,0
+                                                             56                                                     56
+                                   55
+
+
+                 50,0                                   49
+
+                               44
+                                                                                                               43
+Incidenza %
+
+
+
+
+                                                   41
+                 40,0     39
+
+                                                  33                                                                                                             34
+
+                 30,0                                                                                                              29                                                            29
+                         27                  26                                                               27
+                                                                                                                                                                                                      25
+                                                                                                                                                                                                           22
+                 20,0                     18                                         18                                                                                                                     19
+                                                                                                    17                                                                                               17
+                                                                                                  15
+
+                                                                                    10                                         10
+                 10,0                                                                                     8                                          8
+                                                                                              6
+
+                                                                                2                                                                            3               2              2
+                                                                            0                                              0                1
+                  0,0
+
+
+
+
+Figura 5.3.7. Incidenza (%) dei farmaci biosimilari sui consumi dei farmaci biosimilari e del
+farmaco originator: 2014-2018
+                 100,0
+
+                                                                    91                                                                          2014     2015         2016       2017        2018
+                  90,0                                            88
+
+                                                             81
+                                        79                           78
+                  80,0
+                                                                       75
+                                                                                                                   73
+                                    71
+                  70,0
+
+                                                        59
+                  60,0          56                                                                             56
+   Incidenza %
+
+
+
+
+                                                       53
+                              51
+                  50,0
+
+
+                  40,0    37                   37
+                                                                                                          36                   37                                                           38
+                                                 35
+                                             33                                                                                                              33                                       34
+
+                  30,0
+                                                                                                                                                                                                 24 25
+                                                                                     20             19
+                  20,0                                                                            16
+                                                                                                                                                18
+                                                                                                                                                                                                16
+                                                                                    12                                        12
+                                                                                                         11
+                  10,0                                                                        8
+                                                                                3                                                                        3               4              3
+                                                                                                                                        2
+                                                                            0             0                               1
+                   0,0
+
+
+
+
+                                                                                                                         312
+                                                                                                                      Sezione 5
+                                                                                           Analisi di dettaglio della spesa
+                                                                                               e del consumo dei farmaci
+
+Tabella 5.3.6 Biosimilari, erogazione attraverso le strutture pubbliche e prescrizione
+territoriale SSN 2018: confronto biosimilare versus il farmaco originator
+
+ Gruppo                               Spesa                              Δ%         DDD/1000                         Δ%
+                                                         Inc %                                         Inc %
+    Sottogruppo                     pro capite                          18-17        ab die                         18-17
+ Epoetina                              1,94                              -1,4         2,6                            12,1
+                1
+     Originator                         0,71              36,8           -20,0           0,5            20,6         -19,4
+                 2
+     Biosimilare                        1,23              63,2            14,1           2,1            79,4          24,7
+ Fattori della crescita                 0,19                             -12,6           0,0                         10,5
+                3
+     Originator                         0,04              22,4           -28,7           0,0             3,3         -31,3
+                 4
+     Biosimilare                        0,12              65,2           -12,7           0,0            74,9          6,0
+ Somatropina                            0,50                              4,7            0,1                         10,1
+                5
+     Originator                         0,26              51,4           -8,7            0,0            41,0         -3,8
+     Biosimilare6                       0,24              48,6           23,9            0,1            59,0         22,6
+ Follitropina alfa                      0,47                             -12,6           0,1                         -5,8
+                7
+     Originator                         0,38              81,7           -20,7           0,1            79,7         -14,4
+     Biosimilare8                       0,09              18,3            60,0           0,0            20,3          55,5
+ Insulina glargine                      1,41                             -13,1           3,6                         -11,3
+     Originator9                        1,16              82,6           -15,9           2,9            80,7         -14,8
+     Biosimilare10                      0,25              17,4            3,0            0,7            19,3          7,3
+ Etanercept                             2,68                             -11,2           0,3                          2,2
+                11
+     Originator                         1,91              71,2           -29,8           0,2            62,7         -26,9
+     Biosimilare12                      0,77              28,8           156,1           0,1            37,3         206,6
+ Infliximab                             1,25                             -16,7           0,3                          5,1
+                13
+     Originator                         0,55              43,7           -36,5           0,1            26,6         -37,0
+                 14
+     Biosimilare                        0,70              56,3            9,9            0,2            73,4          38,7
+ Adalimumab                             4,77                              1,5            0,4                          9,3
+     Originator15                       4,74              99,2            0,7            0,4            98,0          7,0
+     Biosimilare16                      0,04               0,8             .             0,0             2,0           .
+ Rituximab                              2,17                             -29,3           0,5                         -8,3
+     Originator SC17                    0,61              28,1           -16,0           0,2            41,8          -5,1
+                   18
+     Originator EV                      0,83              38,2           -63,3           0,1            24,9         -59,7
+     Biosimilare EV19                   0,73              33,6           >100            0,2            33,3         >100
+ Eparine a basso peso mol               3,09                             -12,9           7,2                         -1,8
+     Originator20                       2,83              91,6           -20,3           5,9            82,4         -19,2
+                 21
+     Biosimilare                        0,26               8,4             .             1,3            17,6           .
+ Trastuzumab                            4,05                             -12,3           0,2                          0,4
+     Originator SC22                    1,94              47,8           -12,6           0,1            61,4          -0,5
+     Originator EV23                    2,03              50,0           -15,8           0,1            35,0          -7,4
+     Biosimilare EV45                   0,09               2,2             .             0,0             3,6            .
+ Insulina lispro                        1,78                             -2,6            3,9                          2,4
+     Originator25                       1,75              98,4            -4,2           3,8            97,3          -0,4
+     Biosimilare26                      0,03               1,6              .            0,1             2,7            .
+1
+  Eprex®; 2 Binocrit®; Retacrit®; 3 Granulokine®; 4Accofil®, Ratiograstim®, Nivestim®, Tevagrastim®, Zarzio®; 5 Genotropin®; 6
+               7           8                       9          10           11         12                  13            14
+Omnitrope®; Gonal-F ®; Ovaleap®, Bemfola®; Lantus®; Abaglasar®; Enbrel®; Benepali®, Erelzi®; Remicade®;
+Inflectra®, Remsina®; 15 Humira®, 16 Amgevita®, Imraldi®; 17 Mabthera SC®; 18 Mabthera EV®; 19 Truxima®; 20 Clexane®; 21 Inhixa®,
+Enoxaparina Rovi®; 22 Herceptin SC®; 23 Herceptin EV®; 24 Ontruzant®, Herzuma®, Kanjinti®; 25 Humalog®,26 Insulina Lispro Sanofi®.
+
+I biosimilari dell’adalimumab, dell’enoxaparina, del trastuzumab e dell’insulina lispro sono stati commercializzati
+in Italia a partire dal 2018.
+
+
+
+
+                                                                 313
+L’uso dei Farmaci in Italia
+Rapporto Nazionale. Anno 2018
+
+
+Figura 5.3.8 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+dell’epoetina: anno 2018
+
+    100%
+     90%                                                                      Originator
+     80%
+     70%
+     60%                                                                      Biosimilari
+     50%
+     40%
+                                                                              Altra epoetina
+     30%
+     20%
+     10%
+      0%
+
+
+
+
+                   Sicilia
+                 Marche
+
+
+
+
+                   Puglia
+           Valle d'Aosta
+
+
+
+
+                 Umbria
+                  Liguria
+
+
+
+
+               Sardegna
+                Emilia R.
+
+
+
+
+              Campania
+
+
+
+                Calabria
+                  Molise
+                Friuli VG
+
+
+
+                Toscana
+                 Veneto
+              PA Trento
+             Lombardia
+
+
+
+
+               Basilicata
+                Abruzzo
+              Piemonte
+
+
+
+
+                    Lazio
+
+
+
+
+                    Italia
+            PA Bolzano
+
+
+
+
+Figura 5.3.9 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari dei
+fattori della crescita: anno 2018
+
+   100%                                                                       Originator
+    90%
+    80%                                                                       Biosimilari
+    70%
+    60%                                                                       Altro fattore
+    50%                                                                       della crescita
+    40%
+    30%
+    20%
+    10%
+     0%
+                 Umbria
+                 Marche
+
+
+
+
+                   Sicilia
+                   Puglia
+                Friuli VG
+
+
+
+
+               Sardegna
+           Valle d'Aosta
+
+
+
+
+                  Liguria
+
+
+
+
+                  Molise
+                Emilia R.
+
+
+
+
+                Calabria
+                Toscana
+
+
+
+
+              Campania
+
+               Basilicata
+              Piemonte
+
+
+
+
+                 Veneto
+            PA Bolzano
+              PA Trento
+             Lombardia
+
+
+
+
+                Abruzzo
+                    Lazio
+
+
+
+
+                    Italia
+
+
+
+
+                                            314
+                                                                                   Sezione 5
+                                                              Analisi di dettaglio della spesa
+                                                                  e del consumo dei farmaci
+
+Figura 5.3.10 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+della somatropina: anno 2018
+
+   100%
+                                                                             Originator
+    90%
+    80%
+                                                                             Biosmiliari
+    70%
+    60%                                                                      Altra
+    50%                                                                      somatropina
+    40%
+    30%
+    20%
+    10%
+     0%
+                Marche
+
+
+
+
+                  Sicilia
+          Valle d'Aosta
+
+
+
+
+                  Puglia
+                Umbria
+                 Liguria
+
+
+
+
+              Sardegna
+               Emilia R.
+
+
+
+
+             Campania
+
+
+
+               Calabria
+                 Molise
+               Friuli VG
+
+
+
+               Toscana
+             PA Trento
+                Veneto
+
+
+
+
+              Basilicata
+             Piemonte
+
+            Lombardia
+
+
+
+
+               Abruzzo
+                   Lazio
+
+
+
+
+                   Italia
+           PA Bolzano
+
+
+
+
+Figura 5.3.11 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+della follitropina alfa: anno 2018
+
+   100%
+    90%
+    80%
+                                                                           O
+
+
+                                                                              o
+                                                                            in
+                                                                           rg
+
+                                                                              r
+                                                                             at
+
+
+    70%
+    60%
+                                                                             m
+                                                                           B
+                                                                           io
+
+                                                                             ila
+                                                                            si
+
+                                                                               ri
+
+
+
+
+    50%
+    40%
+                                                                           fo A
+                                                                              tr a
+                                                                            lli ltr
+
+
+
+
+    30%
+                                                                               o
+                                                                               p
+                                                                               in
+                                                                                a
+
+
+
+
+    20%
+    10%
+     0%
+                Umbria
+                Marche
+
+
+
+
+                  Sicilia
+                  Puglia
+               Friuli VG
+
+
+
+
+              Sardegna
+          Valle d'Aosta
+
+
+
+
+                 Liguria
+               Emilia R.
+
+
+
+
+                 Molise
+
+
+
+
+               Calabria
+               Toscana
+
+
+
+
+             Campania
+
+              Basilicata
+             Piemonte
+
+
+
+
+                Veneto
+           PA Bolzano
+
+
+
+
+                   Lazio
+             PA Trento
+            Lombardia
+
+
+
+
+               Abruzzo
+
+
+
+
+                   Italia
+
+
+
+
+                                           315
+L’uso dei Farmaci in Italia
+Rapporto Nazionale. Anno 2018
+
+
+Figura 5.3.12 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+dell’insulina glargine: anno 2018
+
+    100%
+     90%
+     80%
+     70%
+                                                                              Originator
+     60%
+     50%                                                                      Biosimilari
+     40%
+     30%                                                                      Altra insulina
+                                                                              glargine
+     20%
+                                                                              Altre insuline
+     10%                                                                      long acting
+      0%
+                 Umbria
+                 Marche
+
+
+
+
+                   Puglia
+
+
+
+                   Sicilia
+                  Liguria
+
+
+
+
+                  Molise
+              Campania
+
+
+
+
+               Sardegna
+                Friuli VG
+
+                Emilia R.
+           Valle d'Aosta
+
+
+
+
+                Calabria
+                 Veneto
+
+
+
+
+                Toscana
+              Piemonte
+
+
+
+
+               Basilicata
+                Abruzzo
+            PA Bolzano
+              PA Trento
+
+
+
+
+                    Lazio
+
+
+
+
+                    Italia
+             Lombardia
+
+
+
+
+Figura 5.3.13 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari di
+infliximab, etanercept e adalimumab: anno 2018
+
+    100%
+                                                                             Originator
+     90%                                                                     Infliximab
+     80%                                                                     Originator
+                                                                             Etanercept
+     70%
+                                                                             Originator
+     60%                                                                     Adalimumab
+     50%                                                                     Biosimilari
+                                                                             Infliximab
+     40%
+                                                                             Biosimilari
+     30%                                                                     Etanercept
+     20%                                                                     Biosimilari
+     10%                                                                     Adalimumab
+                                                                             Altri anti TNF alfa
+      0%
+                 Umbria
+
+
+
+
+                   Sicilia
+                 Marche
+
+
+
+
+                   Puglia
+
+
+
+
+               Sardegna
+           Valle d'Aosta
+
+
+
+
+                  Liguria
+
+
+
+
+                  Molise
+                Emilia R.
+
+
+
+
+                Calabria
+                Friuli VG
+
+
+
+                Toscana
+
+
+
+
+              Campania
+             Lombardia
+            PA Bolzano
+              PA Trento
+                 Veneto
+
+
+
+
+               Basilicata
+              Piemonte
+
+
+
+
+                Abruzzo
+                    Lazio
+
+
+
+
+                    Italia
+
+
+
+
+                                            316
+                                                                                       Sezione 5
+                                                                 Analisi di dettaglio della spesa
+                                                                     e del consumo dei farmaci
+
+Figura 5.3.14 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari del
+rituximab: anno 2018
+    100%
+     90%
+                                                                                  Originator
+     80%                                                                          sottocute
+     70%
+     60%
+     50%                                                                          Originator
+                                                                                  endovena
+     40%
+     30%
+     20%                                                                          Biosimilari
+     10%                                                                          endovena
+
+      0%
+                 Umbria
+                  Liguria
+                Emilia R.
+
+
+
+                 Marche
+
+
+
+
+                   Sicilia
+                   Puglia
+                  Molise
+
+
+
+
+               Sardegna
+              Campania
+           Valle d'Aosta
+
+
+
+
+                Friuli VG
+
+
+
+
+                Calabria
+                 Veneto
+              Piemonte
+
+
+
+
+                Toscana
+              PA Trento
+             Lombardia
+
+
+
+
+                Abruzzo
+
+
+
+
+               Basilicata
+                    Lazio
+
+
+
+
+                    Italia
+            PA Bolzano
+
+
+
+
+Figura 5.3.15 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari del
+trastuzumab: anno 2018
+
+    100%
+     90%
+     80%                                                                          Originator
+     70%                                                                          sottocute
+
+     60%
+     50%
+                                                                                  Originator
+     40%
+                                                                                  endovena
+     30%
+     20%
+     10%                                                                          Biosimilari
+      0%                                                                          endovena
+                 Umbria
+                 Marche
+
+
+
+
+                   Sicilia
+                   Puglia
+                  Liguria
+                Emilia R.
+
+
+
+
+                  Molise
+              Campania
+
+
+
+
+               Sardegna
+           Valle d'Aosta
+
+
+
+
+                Friuli VG
+
+
+
+
+                Calabria
+                 Veneto
+
+
+
+
+                Toscana
+
+
+
+
+               Basilicata
+              Piemonte
+
+
+
+            PA Bolzano
+
+
+
+
+                    Lazio
+
+
+
+
+                    Italia
+              PA Trento
+
+
+
+
+                Abruzzo
+             Lombardia
+
+
+
+
+                                             317
+L’uso dei Farmaci in Italia
+Rapporto Nazionale. Anno 2018
+
+
+Figura 5.3.16 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+delle eparine a basso peso molecolare: anno 2018
+    100%
+     90%
+     80%
+     70%
+                                                                           Originator
+     60%
+     50%
+     40%                                                                   Biosimilari
+     30%
+     20%
+                                                                           Altre eparine a
+     10%                                                                   basso PM
+      0%
+           Valle d'Aosta
+
+
+
+
+                  Liguria
+                Emilia R.
+
+                 Umbria
+                 Marche
+
+
+
+
+                   Sicilia
+               Sardegna
+                   Puglia
+              Campania
+                  Molise
+                Friuli VG
+
+
+
+
+                Calabria
+                 Veneto
+
+
+
+
+                Toscana
+              PA Trento
+
+
+
+
+                Abruzzo
+
+
+
+
+               Basilicata
+             Lombardia
+              Piemonte
+
+
+
+
+                    Lazio
+
+
+
+
+                    Italia
+            PA Bolzano
+
+
+
+
+Figura 5.3.17 Variabilità regionale nell’incidenza (%) della spesa dei farmaci biosimilari
+dell’insulina lispro: anno 2018
+    100%
+     90%
+     80%                                                                    Originator
+     70%
+     60%                                                                    Biosimilari
+     50%
+     40%                                                                    Altre insuline
+     30%                                                                    fast acting
+
+     20%
+     10%
+      0%
+                 Umbria
+                 Marche
+
+
+
+
+                   Sicilia
+                   Puglia
+                  Liguria
+
+
+
+
+              Campania
+                Friuli VG
+
+                Emilia R.
+
+
+
+
+                  Molise
+
+
+
+
+               Sardegna
+           Valle d'Aosta
+
+
+
+
+                Calabria
+                 Veneto
+
+
+
+
+               Basilicata
+                Toscana
+              Piemonte
+
+
+
+
+                    Italia
+            PA Bolzano
+
+
+
+
+                    Lazio
+              PA Trento
+
+
+
+
+                Abruzzo
+             Lombardia
+
+
+
+
+                                           318
+

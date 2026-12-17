@@ -1,0 +1,75 @@
+{
+  "nota": "31",
+  "area_terapeutica": "Respiratorio / cure palliative: sedativi della tosse (oppioidi antitussivi)",
+  "fonte_testo_vigente": "docs/1728035__nota-31.pdf (1 pagina; testo in text/1728035__nota-31.pdf.txt). Coincide con l'allegato della Determina Pres. 20-10-2026.",
+  "ultimo_atto": {
+    "descrizione": "Determina Pres. n. 1404/2026 «Aggiornamento della Nota AIFA 31»: elimina la levodropropizina (riclassificata in fascia C) dai principi attivi in Nota",
+    "data": "2026-10-20",
+    "gazzetta": null
+  },
+  "in_vigore_dal": null,
+  "in_vigore_dal_nota": "L'atto è pubblicato sul portale TrovaNormeFarmaco e «acquista efficacia a decorrere dal giorno successivo alla pubblicazione del suddetto avviso nella Gazzetta Ufficiale»; l'avviso non è nel corpus. La pagina web indica «aggiornamento del 2 novembre 2026».",
+  "farmaci": [
+    "diidrocodeina",
+    "diidrocodeina + acido benzoico"
+  ],
+  "farmaci_n": 2,
+  "indicazioni": [
+    "tosse persistente non produttiva nelle gravi pneumopatie croniche",
+    "tosse persistente non produttiva nelle neoplasie polmonari primitive o secondarie"
+  ],
+  "indicazioni_n": 2,
+  "indicazioni_nota": "Nel testo è un'unica «condizione» con due contesti clinici.",
+  "tipi_condizione": [
+    "diagnosi",
+    "giudizio clinico non definito"
+  ],
+  "soglie_numeriche": [],
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "non specificato nel testo della Nota (nessuna riserva specialistica: MMG incluso)",
+    "frase": "Solo nelle premesse dell'atto: le Note AIFA definiscono le condizioni di impiego «in seguito alla prescrizione in ambito territoriale da parte dei medici di medicina generale e i pediatri di libera scelta»"
+  },
+  "piano_terapeutico": {
+    "valore": false,
+    "nota": "non previsto"
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": null
+  },
+  "durata_trattamento_nel_testo": false,
+  "durata_nota": "Citata solo la durata di uno studio (7 giorni), non una durata di trattamento.",
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [],
+    "altre_note": [],
+    "rcp": "indiretto: «La prescrizione di sedativi per la tosse non è rimborsata dal SSN per altre indicazioni autorizzate»",
+    "norme": [],
+    "regioni": null,
+    "esterni": [
+      "CHEST Guideline and Expert Panel Report sulla tosse nel tumore polmonare (in bibliografia)",
+      "Luporini et al., Eur Respir J 1998"
+    ]
+  },
+  "termini_di_giudizio": [
+    "«tosse persistente»",
+    "«non produttiva»",
+    "«gravi pneumopatie croniche»"
+  ],
+  "incoerenze_o_ambiguita": [
+    "«persistente» e «gravi pneumopatie croniche» non sono definiti (nessuna durata della tosse, nessun elenco di patologie o criterio di gravità).",
+    "Le Evidenze disponibili descrivono ancora il confronto con levodropropizina, che l'atto ha appena tolto dalla Nota: testo di contesto, non criterio.",
+    "L'art. 1 dell'atto dichiara di sostituire il testo annesso alla determinazione 29 ottobre 2004 (non a quella del 4 gennaio 2007): dato formale da tenere presente nella catena degli atti."
+  ],
+  "variabili_paziente_stimate": 3,
+  "variabili_nota": "tosse persistente non produttiva; pneumopatia cronica grave; neoplasia polmonare primitiva o secondaria",
+  "complessita": "S",
+  "motivo_complessita": "Due specialità dello stesso principio attivo e una condizione diagnostica senza soglie.",
+  "adatta_a_mmg": "alta: prescrizione territoriale senza piano terapeutico; il MMG decide in base a diagnosi che conosce (BPCO grave, fibrosi, tumore polmonare).",
+  "non_verificato": [
+    "Estremi dell'avviso in Gazzetta Ufficiale e data esatta di efficacia della Determina 1404/2026.",
+    "Atti precedenti della Nota 31 (la pagina collega solo l'ultimo)."
+  ]
+}

@@ -1,0 +1,32 @@
+                                                                                                         Data Scadenza   Data Scadenza
+Nome medicinale          Principio attivo                     Titolare AIC               Data inizio
+                                                                                                           Brevetto           CCP
+                                                                                        Data efficacia
+   FETCROJA                Cefiderocol                 SHIONOGI BV/SHIONOGI srl                           27/10/2029      27/10/2034
+                                                                                       provvedimento
+                                                          PFIZER IRELAND                Data efficacia
+  ZAVICEFTA           Ceftazidima/avibactam                                                               27/01/2023      27/01/2028
+                                                   PHARMACEUTICALS/PFIZER ITALIA srl   provvedimento
+
+                                                                                        Data efficacia
+   ZERBAXA           Ceftolozano/tazobactam        MERK SHARP & DOHME BV/MSD ITALIA                       27/10/2023      27/04/2029
+                                                                                       provvedimento
+
+                                                   PAION PHARMA GMBH/VIATRIS ITALIA     Data efficacia
+    XERAVA                 Eravaciclina                                                                   07/08/2029      24/09/2033
+                                                                 srl                   provvedimento
+
+                                                                                        Data efficacia
+  RECARBRIO       Imipenem/cilastatin/relebactam   MERK SHARP & DOHME BV/MSD ITALIA                       15/01/2029      15/01/2034
+                                                                                       provvedimento
+
+                                                     MENARINI INTERNAT. O.L.S.A./A.
+                                                                                        Data efficacia
+   VABOREM          Meropenem/vaborbactam          MENARINI INDUSTRIE FARMACEUTICHE                       08/08/2031      22/11/2033
+                                                                                       provvedimento
+                                                               RIUNITE srl
+
+                                                                                        Data efficacia
+   SIVEXTRO                 Tedizolid              MERK SHARP & DOHME BV/MSD ITALIA                       17/12/2024      17/12/2029
+                                                                                       provvedimento
+

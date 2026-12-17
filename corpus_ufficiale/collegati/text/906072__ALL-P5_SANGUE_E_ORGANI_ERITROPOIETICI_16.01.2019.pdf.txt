@@ -1,0 +1,560 @@
+                                                                                                                                                     ALLEGATO P5 – GENNAIO 2019
+
+                                                FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                                   PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+ATC = B (sangue e organi eritropoietici)
+Principio attivo   Indicazione    Posologia       Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico           Presenza     di BNF Children
+                   pediatrica     pediatrica      autorizzare                                                                                 almeno 1 RCT SI Guida Farmaci
+                   autorizzata    autorizzata                                                                                                 /NO
+ALTEPLASI          nessuna        nessuna         Come agente fibrinolitico per il      Blaney M, Shen V, Kerner JA, Jacobs BR, Gray          NO              Riportata nel BNF 2009: non è
+(ACTILYSE®)                                       dissolvimento di trombi               S, Armfield J, Semba CP. Alteplase for the                            autorizzato l'uso nei bambini.
+                                                  intravascolari, nelle embolie         treatment of central venous catheter occlusion in                     Indicazioni riportate: A) agente
+                                                  polmonari massive e per il            children: results of a prospective, open-label,                       fibrinolitico   per          trombosi
+                                                  ripristino della pervietà delle vie   single-arm study (The Cathflo Activase Pediatric                      intravascolari      in      infusione
+                                                  venose per via sistemica o            Study). J Vasc Interv.Radiol. 2006 Nov;17(11 Pt                       endovenosa; dosaggi: Neonato
+                                                  locale.                               1):1745-51.                                                           100-500 mcg/kg/ora per 3/6 ore;
+                                                                                        De KJ, Intravenous alteplase for stroke: beyond                       Bambino 1 mese-18 anni: 100-500
+                                                                                        the guidelines and in particular clinical situations.                 mcg/kg/ora per 3/6 ore (dose
+                                                                                        Stroke 2007 Sep;38(9):2612-8.                                         massima giornaliera 100 mg). B)
+                                                                                        Fisher AA, The use of alteplase for restoring                         In caso di schunt arterovenosi
+                                                                                        patency to occluded central venous access                             occlusi, cateteri e linee centrali a
+                                                                                        devices in infants and children. J Infus.Nurs. 2004                   permanenza per iniezione diretta
+                                                                                        May;27(3):171-4.                                                      nel catetere o nella linea centrale;
+                                                                                        Haase R, Kunze C, Nagel F, Merkel N, Burdach                          dosaggi: Bambino 1 mese-18
+                                                                                        S, Schobess R. [Thrombosis of the iliac artery in a                   anni: 1 mg/ml fino a 2 ml, in
+                                                                                        premature neonate: thrombolytic therapy using rt-                     relazione al tipo di catetere o linea
+                                                                                        PA]. Z.Geburtshilfe Neonatol. 2004                                    centrale.
+                                                                                        Feb;208(1):36-41.
+                                                                                        Lee EK. Alteplase use for prevention of central
+                                                                                        line occlusion in a preterm infant. Ann
+                                                                                        Pharmacother. 2002 Feb;36(2):272-4.
+
+                                                                                        mlie-Lefond C, deVeber G, Chan AK, Benedict S,
+                                                                                        Bernard T, Carpenter J, Dowling MM, Fullerton H,
+                                                                                        Hovinga C, Kirton A, et al. Use of alteplase in
+                                                                                        childhood arterial ischaemic stroke: a multicentre,
+                                                                                        observational, cohort study. Lancet Neurol 2009
+                                                                                        Jun;8(6):530-6.
+
+                                                                                        Ruud E, Holmstrom H, Aagenaes I, Hafsahl G,
+                                                                                        Handeland M, Kyte A, Brosstad F. Successful
+                                                                                        thrombolysis by prolonged low-dose alteplase in
+                                                                                        catheter-directed infusion. Acta Paediatr 2003
+                                                                                        Aug;92(8):973-6.
+
+                                                                                        Shen V, Li X, Murdock M, Resnansky L,
+                                                                                        McCluskey ER, Semba CP. Recombinant tissue
+
+                                                                                                                                                                                          1
+                                                                                                                                       ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia     Uso off-label che si vuole   Evidenze a sostegno del bisogno terapeutico         Presenza     di BNF Children
+                   pediatrica    pediatrica    autorizzare                                                                      almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                    /NO
+                                                                            plasminogen activator (alteplase) for restoration
+                                                                            of function to occluded central venous catheters
+                                                                            in pediatric patients. J Pediatr Hematol Oncol
+                                                                            2003 Jan;25(1):38-45.
+
+                                                                            Wang M, Hays T, Balasa V, Bagatell R, Gruppo
+                                                                            R, Grabowski EF, Valentino LA, Tsao-Wu G,
+                                                                            Manco-Johnson MJ. Low-dose tissue
+                                                                            plasminogen activator thrombolysis in children.
+                                                                            J.Pediatr.Hematol.Oncol. 2003 May;25(5):379-86.
+
+                                                                            Soylu H, Brandao LR, Lee KS. Efficacy of local
+                                                                            instillation of recombinant tissue plasminogen
+                                                                            activator for restoring occluded central venous
+                                                                            catheters in neonates. J Pediatr 2010
+                                                                            Feb;156(2):197-201.
+
+                                                                            Anderson B, Urs P, Tudehope D, Ward C. The
+                                                                            use of recombinant tissue plasminogen activator
+                                                                            in the management of infective intracardiac
+                                                                            thrombi in pre-term infants with
+                                                                            thrombocytopaenia. J Paediatr Child Health 2009
+                                                                            Oct;45(10):598-601.
+
+                                                                            Dunn AL, Abshire TC. Recombinant tissue
+                                                                            plasminogen activator may reduce frequency of
+                                                                            central venous access device infection in
+                                                                            hemophilia patients undergoing immune tolerance
+                                                                            therapy. Pediatr Blood Cancer 2008
+                                                                            Mar;50(3):627-9.
+
+                                                                            Cannizzaro V, Berger F, Kretschmar O,
+                                                                            Saurenmann R, Knirsch W, Albisetti M.
+                                                                            Thrombolysis of venous and arterial thrombosis
+                                                                            by catheter-directed low-dose infusion of tissue
+                                                                            plasminogen activator in children. J Pediatr
+                                                                            Hematol Oncol 2005 Dec;27(12):688-91.
+
+                                                                            Tan H, Kizilkaya M, Alper F, Becit N, Kursat H.
+                                                                            Thrombolytic therapy with tissue plasminogen
+                                                                            activator for superior vena cava thrombosis in an
+                                                                            infant with sepsis. Acta Paediatr 2005
+
+                                                                                                                                                                2
+                                                                                                                                                  ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia     Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico           Presenza     di BNF Children
+                   pediatrica    pediatrica    autorizzare                                                                                 almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                               /NO
+                                                                                     Feb;94(2):239-41.
+
+                                                                                     Leary SE, Harrod VL, de Alarcon PA, Reiss UM.
+                                                                                     Low-dose systemic thrombolytic therapy for deep
+                                                                                     vein thrombosis in pediatric patients. J Pediatr
+                                                                                     Hematol Oncol 2010 Mar;32(2):97-102.
+
+                                                                                     Williams MD. Thrombolysis in children. Br J
+                                                                                     Haematol 2010 Jan;148(1):26-36.
+
+
+                                                                                     LA BIBLIOGRAFIA NON PRESENTA RCT -
+                                                                                     L'ematologo lo riterrebbe prioritario come
+                                                                                     necessità terapeutica . Servirebbe la fiala da 2 mg
+                                                                                     disponibile negli USA (catflow)1) Antithrombotic
+                                                                                     Therapy in Children* The Seventh ACCP
+                                                                                     Conference on Antithrombotic and Thrombolytic
+                                                                                     Therapy september 2004 insufficienti
+ENOXAPARINA        nessuna       nessuna       Profilassi e terapia delle                                                                  NESSUN RCT      Riportata nel BNF 2009, non è
+                                               trombosi venose profonde e            DeVerber G et al, " Anticoagulation therapy in                        registrato l'uso nei bambini.
+(originatore o                                 della embolia polmonare, anche        pediatric patients with sinovenous thrombosis: a                      Indicazioni    terapeutiche:     A)
+biosimilare)                                   correlate a catetere venoso           cohort study" Arch Neurol. 1998 Dec;55(12):1533-                      trattamento di episodi trombotici,
+                                               centrale anche con                    7.                                                                    per via sottocutanea; dosaggi:
+                                               somministrazione endovenosa.                                                                                Neonato:     1,5-2    mg/kg     due
+                                               trattamento della trombosi            Bauman ME, Belletrutti MJ, Bajzar L, Black KL,                        volte/die; Bambino 1-2 mesi:1,5
+                                               arteriosa. Profilassi della           Kuhle S, Bauman ML, Patricia MM. Evaluation of                        mg/kg due volte/die; Bambino 2
+                                               coagulazione extracorporea            enoxaparin dosing requirements in infants and                         mesi-18 anni 1 mg/kg due
+                                               nell'emodialisi e                     children. Better dosing to achieve therapeutic                        volte/die. B) Profilassi di episodi
+                                               nell'emofiltrazione fino alle 4 ore   levels. Thromb Haemost 2009 Jan;101(1):86-92.                         trombotici, per via sottocutanea;
+                                               di durata.                                                                                                  dosaggi : Neonato 750 mcg/kg
+                                                                                     Bontadelli J, Moeller A, Schmugge M, Schraner T,                      due volte/die; Bambino 1-2 mesi
+                                                                                     Kretschmar O, Bauersfeld U, Bernet-Buettiker V,                       750     mcg/kg     due    volte/die;
+                                                                                     Albisetti M. Enoxaparin therapy for arterial                          Bambino 2 mesi-18 anni 500
+                                                                                     thrombosis in infants with congenital heart                           mcg/kg due volte/die (massimo 40
+                                                                                     disease. Intensive Care Med 2007                                      mg)
+                                                                                     Nov;33(11):1978-84.
+
+                                                                                     Burak CR, Bowen MD, Barron TF. The use of
+                                                                                     enoxaparin in children with acute,
+                                                                                     nonhemorrhagic ischemic stroke. Pediatr Neurol
+                                                                                     2003 Oct;29(4):295-8.
+                                                                                     Crary SE, Van OH, Journeycake JM. Experience
+                                                                                                                                                                                     3
+                                                                                                                                           ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia     Uso off-label che si vuole   Evidenze a sostegno del bisogno terapeutico             Presenza     di BNF Children
+                   pediatrica    pediatrica    autorizzare                                                                          almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                        /NO
+                                                                            with intravenous enoxaparin in critically ill infants
+                                                                            and children. Pediatr Crit Care Med 2008
+                                                                            Nov;9(6):647-9.
+
+                                                                            Elhasid R, Lanir N, Sharon R, Weyl Ben AM,
+                                                                            Levin C, Postovsky S, Ben BA, Brenner B.
+                                                                            Prophylactic therapy with enoxaparin during L-
+                                                                            asparaginase treatment in children with acute
+                                                                            lymphoblastic leukemia. Blood Coagul.Fibrinolysis
+                                                                            2001 Jul;12(5):367-70.
+
+                                                                            Malowany JI, Knoppert DC, Chan AK, Pepelassis
+                                                                            D, Lee DS. Enoxaparin use in the neonatal
+                                                                            intensive care unit: experience over 8 years.
+                                                                            Pharmacotherapy 2007 Sep;27(9):1263-71.
+
+                                                                            Meister B, Kropshofer G, Klein-Franke A, Strasak
+                                                                            AM, Hager J, Streif W. Comparison of low-
+                                                                            molecular-weight heparin and antithrombin versus
+                                                                            antithrombin alone for the prevention of
+                                                                            symptomatic venous thromboembolism in children
+                                                                            with acute lymphoblastic leukemia. Pediatr Blood
+                                                                            Cancer 2008 Feb;50(2):298-303.
+
+                                                                            Merkel N, Gunther G, Schobess R. Long-term
+                                                                            treatment of thrombosis with enoxaparin in
+                                                                            pediatric and adolescent patients. Acta Haematol
+                                                                            2006;115(3-4):230-6.
+
+                                                                            Schobess R, During C, Bidlingmaier C, Heinecke
+                                                                            A, Merkel N, Nowak-Gottl U. Long-term safety
+                                                                            and efficacy data on childhood venous thrombosis
+                                                                            treated with a low
+                                                                            molecular weight heparin: an open-label pilot
+                                                                            study of once-daily versus twice-daily enoxaparin
+                                                                            administration. Haematologica 2006
+                                                                            Dec;91(12):1701-4.
+
+                                                                            Streif W, Goebel G, Chan AK, Massicotte MP.
+                                                                            Use of low molecular mass heparin (enoxaparin)
+                                                                            in newborn infants: a prospective cohort study of
+                                                                            62 patients. Arch Dis Child Fetal Neonatal Ed
+
+                                                                                                                                                                    4
+                                                                                                                                                  ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia     Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico           Presenza     di BNF Children
+                   pediatrica    pediatrica    autorizzare                                                                                 almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                               /NO
+                                                                                     2003 Sep;8
+
+                                                                                     Monagle P, Antithrombotic therapy in neonates
+                                                                                     and children: American College of Chest
+                                                                                     Physicians Evidence-Based Clinical Practice
+                                                                                     Guidelines (8th Edition). Chest 2008 Jun;133(6
+                                                                                     Suppl):887S-968S
+EPARINA            nessuna       nessuna       Profilassi e terapia della malattia                                                         1          RCT   Riportata      nel    BNF        2009,
+SODICA                                         tromboembolica venosa e               Andrew M, S Use of heparin in newborn infants.        PEDIATRICO       autorizzato l'uso solo per alcune
+                                               arteriosa. Prevenzione delle          Semin Thromb Hemost 1988 Jan;14(1):28-32.             NELLA            specialità medicinali. Indicazioni
+                                               occlusioni dei cateteri venosi        Ignjatovic V,Therapeutic range for unfractionated     BIBLIOGRAFIA     terapeutiche:       A)Mantenimento
+                                               centrali e periferici e delle         heparin therapy: age-related differences in           DELLE    LINEE   pervità       catetere       arterioso
+                                               trombosi ad essi correlate            response in children. J.Thromb.Haemost. 2006          GUIDA            ombelicale nei neonati:infusione
+                                                                                     Oct;4(10):2280-2                                                       endovenosa              0,5Unità/ora;
+                                                                                      Young G. Heparin use in children. Pediatr.Res.                        B)Trattamento         di       episodi
+                                                                                     2007 Feb;61(2):139-40.                                                 trombotici per somm. EV; dosaggi:
+                                                                                     Chan AK, Utility of aPTT in monitoring                                 Neonato e Bambino 1 mese-1
+                                                                                     unfractionated heparin in children. Thromb.Res.                        anno inizialmente 75 Unità/kg per
+                                                                                     2008;122(1):135-6.                                                     EV; poi infusione EV continua 25
+                                                                                     Monagle P, Antithrombotic therapy in neonates                          Unità/kg/ora; Bambino 1-18 anni
+                                                                                     and children: American College of Chest                                inizialmente 75 Unità/kg per
+                                                                                     Physicians Evidence-Based Clinical Practice                            infusione EV; poi infusione EV
+                                                                                     Guidelines (8th Edition). Chest 2008 Jun;133(6                         continua        20       Unità/kg/ora;
+                                                                                     Suppl):887S-968S.                                                      sottocutanea: Bambino 1 mese-18
+                                                                                     Cesaro S, Tridello G, Cavaliere M, Magagna L,                          anni 250 Unità/kg due volte/die ;
+                                                                                     Gavin P, Cusinato R, Zadra N, Franco ZG,                               C) Profilassi di episodi trombotici
+                                                                                     Zanesco L, Carli M. Prospective, randomized trial                      per     iniezione    SC,     dosaggi:
+                                                                                     of two different modalities of flushing central                        Bambino 1 mese-18 anni 100
+                                                                                     venous catheters in pediatric patients with cancer.                    Unità/kg due volte/die (massimo
+                                                                                     J.Clin.Oncol. 2009 Apr 20;27(12):2059-65.                              5.000 Unità); D) Prevenzione della
+                                                                                      Newall F, Unfractionated heparin therapy in                           coagulazione         nel       circuito
+                                                                                     infants and children. Pediatrics 2009                                  extracorporeo:secondo                la
+                                                                                     Mar;123(3):e510-e518.                                                  documentazione           dei singoli
+                                                                                     Newall F, In vivo age dependency of                                    prodotti.
+                                                                                     unfractionated heparin in infants and children.
+                                                                                     Thromb.Res. 2009 Mar;123(5):710-4.
+
+                                                                                     Jordan LC, Antithrombotic treatment in neonatal
+                                                                                     cerebral sinovenous thrombosis: results of the
+                                                                                     International Pediatric Stroke Study. J.Pediatr.
+                                                                                     2010 May;156(5):704-10, 710.
+
+
+                                                                                                                                                                                         5
+                                                                                                                                                   ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo     Indicazione     Posologia         Uso off-label che si vuole    Evidenze a sostegno del bisogno terapeutico          Presenza     di BNF Children
+                     pediatrica      pediatrica        autorizzare                                                                        almeno 1 RCT SI Guida Farmaci
+                     autorizzata     autorizzata                                                                                          /NO
+                                                                                     Newall F, . Age is a determinant factor for
+                                                                                     measures of concentration and effect in children
+                                                                                     requiring unfractionated heparin.
+                                                                                     Thromb.Haemost. 2010 May 3;103(5):1085-90.
+
+                                                                                     Sutor AH, Massicotte P, Leaker M, Andrew M.
+                                                                                     Heparin therapy in pediatric patients. Semin
+                                                                                     Thromb Hemost 1997;23(3):303-19.
+
+                                                                                     Andrew M, . Heparin therapy in pediatric patients:
+                                                                                     a prospective cohort study. Pediatr Res 1994
+                                                                                     Jan;35(1):78-83.
+
+
+
+
+Ferroso solfato per si (oltre i 10   Adulti e          Per la terapia marziale delle                                                      NO RCT          Riportato nel BNF 2009.La
+os                  anni)            ragazzi oltre i   anemie da carenza di ferro.                                                                        somministrazione orale di sali
+                                     10 anni : 1       Nelle anemie dovute a perdite                                                                      ferrosi deve essere scelta a meno
+                                     compressa al      ematiche acute o croniche, a                                                                       che non ci siano valide ragioni per
+                                     giorno da         deficiente apporto od                                                                              scegliere        altre     vie     di
+                                     ingerire          assorbimento di ferro, ad                                                                          somministrazione. L'efficacia dell'
+                                     senza             aumento del fabbisogno di ferro                                                                    assorbimento         del   ferro   è
+                                     masticare.( F     nell'accrescimento. Nelle anemie                                                                   marginalmente influenzato dalle
+                                     ERROGRAD          dovute a malattie infettive.                                                                       differenti salificazioni. Indicazioni
+                                     ® 105 mg          Carenza su territorio nazionale                                                                    riportate: A) Trattamento dell'
+                                     cpr)              di una specialità contenente                                                                       anemia da carenza di ferro: 3-6
+                                                       ferro bivalente modulabile per                                                                     mg /kg (massimo 200 mg)
+                                                       dosaggi pediatrici (disponibili                                                                    giornalieri divisi in 2-3 dosi; Nei
+                                                       solo integratori).               NON REPERITI STUDI SPECIFICI in                                   neonati con basso peso alla
+                                                                                        somministrazione x OS                                             nascita alimentati esclusivamente
+                                                                                                                                                          al seno può essere somministrato
+                                                                                                                                                                                     6
+                                                                                                                                                   ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia        Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico        Presenza     di BNF Children
+                   pediatrica    pediatrica       autorizzare                                                                              almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                               /NO
+                                                                                                                                                           un trattamento profilattico di 5 mg
+                                                                                                                                                           di ferro elementare.
+MANNITOLO 18%      nessuna                        In Pediatria: nella prevenzione                                                          NO RCT          Riportata          nell         BNF
+                                                  e/o trattamento della fase                                                                               2009 .Autorizzato nei bambini di
+                                                  oligurica nell’insufficienza renale                                                                      età > 12 anni - Indicazioni
+                                                  acuta, prima che diventi                                                                                 riportate:    Edema       cerebrale,
+                                                  irreversibile e stabilizzata; nel                                                                        elevata pressione intraoculare,
+                                                  trattamento dell’ipertensione                                                                            edemi periferici e asciti.        A)
+                                                  endocranica e spinale e delle                                                                            Edema        cerebrale,      elevata
+                                                  masse cerebrali; per ridurre la                                                                          pressione intraoculare, infusione
+                                                  pressione endooculare; per                                                                               EV oltre 30 minuti ; dosaggi:
+                                                  incrementare l’escrezione renale                                                                         Bambini 1 mese-12 anni 0,25-1,5
+                                                  di sostanze tossiche; per la                                                                             g/kg da ripetere 1 - 2 volte se
+                                                  misurazione del filtrato                                                                                 necessario dopo 4-8 ore - Bambini
+                                                  glomerulare                                                                                              12 anni - 18 anni 0,25-2 g/kg da
+                                                                                                                                                           ripetere 1 - 2 volte se necessario
+                                                                                                                                                           dopo 4-8 ore              B) Edema
+                                                                                        uso consolidato come "osmolar therapy", non                        periferico e ascite, infusione EV
+                                                                                        rintracciati studi ad hoc.                                         oltre le 2-6 ore; dosaggi: Bambino
+                                                                                                                                                           1 mese-18 anni, 1-2 g/kg.
+PROTEINA C DEL deficit           Nei bambini      sepsi grave                           Arul GS, Sacks L, Wolf A, Gargan M, Spicer RD.     SI RCT          NON PRESENTE in BNF 2009
+PLASMA UMANO congenito di        con un peso                                            Protein-C concentrate for meningococcal purpura    PEDIATRICO,     NON PRESENTE in "Guida uso
+(CEPROTIN®)    proteina C        corporeo <                                             fulminans. Lancet 1998 Mar 28;351(9107):988-9.     MA SOLO PER     farmaci      bambini"      (edizione
+                                 10 kg la                                                                                                  L'INDICAZIONE   stampata nel 2003)
+                                 velocità di                                            de Kleijn ED, de GR, Hack CE, Mulder PG, Engl      SEPSI
+                                 iniezione non                                          W, Moritz B, Joosten KF, Hazelzet JA. Activation   MENINGOCOCCI
+                                 deve                                                   of protein C following infusion of protein C       CA E PORPORA
+                                 eccedere 0,2                                           concentrate in children with severe                FULMINANTE
+                                 ml/kg/min.Il                                           meningococcal sepsis and purpura fulminans: a
+                                 dosaggio                                               randomized, double-blinded, placebo-controlled,
+                                 deve essere                                            dose-finding study. Crit Care Med 2003
+                                 determinato                                            Jun;31(6):1839-47.
+                                 in base alle
+                                 valutazioni                                            Fischer D, Schloesser RL, Nold-Petry CA, Nold
+                                 laboratoristic                                         MF, Veldman A. Protein C concentrate in preterm
+                                 he per ogni                                            neonates with sepsis. Acta Paediatr 2009
+                                 singolo                                                Sep;98(9):1526-9.
+                                 caso.Deve
+                                 essere                                                 Kreuz W, Veldman A, Escuriola-Ettingshausen C,
+                                 inizialmente                                           Schneider W, Beeg T. Protein-C concentrate for
+                                 raggiunta                                              meningococcal purpura fulminans. Lancet 1998
+                                 un’attività                                            Mar 28;351(9107):986-7.
+                                                                                                                                                                                      7
+                                                                                                                                                   ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia       Uso off-label che si vuole         Evidenze a sostegno del bisogno terapeutico             Presenza     di BNF Children
+                   pediatrica    pediatrica      autorizzare                                                                                almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                                /NO
+                                 della proteina
+                                 C del 100%,                                        Leclerc F, Cremer R, Leteurtre S, Martinot A,
+                                 e tale attività                                    Fourier C. Protein C concentrate and recombinant
+                                 deve essere                                        tissue plasminogen activator in meningococcal
+                                 mantenuta al                                       septic shock. Crit Care Med 2000
+                                 di sopra del                                       May;28(5):1694-7.
+                                 25% per tutta
+                                 la durata del                                      Ramos GR, Lopez Castilla JD, Atienza FM,
+                                 trattamento.S                                      Bautista PJ, Ramos Guerrero AJ, Munoz SM,
+                                 i raccomanda                                       Carranza CM, Soult Rubio JA. Protein C
+                                 una dose                                           concentrate in the treatment of severe sepsis in
+                                 iniziale di 60-                                    the pediatric setting. Farm.Hosp. 2003
+                                 80 Ul/kg per                                       Nov;27(6):391-5.
+                                 la
+                                 determinazio                                       Silvani P, Camporesi A, Licari E, Wolfler A. Use of
+                                 ne del                                             protein C concentrate in pediatric patients with
+                                 recupero e                                         sepsis. Minerva Anestesiol. 2005 Jun;71(6):373-
+                                 dell’emivita.                                      8.
+
+UROCHINASI         nessuna                      L’Urochinasi trova indicazione in   Lubian LS,Resolution of intracardiac thrombi with        1 RCT          Riportata nel BNF 2009 non è
+                                                tutte le forme di tromboembolia e   local low dose urokinase in an extremely low birth      PEDIATRICO MA   autorizzato l'uso nei bambini.
+                                                di trombosi di vene e arterie di    weight premature infant]. An.Pediatr (Barc.) 2007       SOLO PER L'     lndicazioni riportate: A) Trombosi
+                                                recente formazione e comunque       Dec;67(6):605-7.                                        INDICAZIONE     intravascolare: per infusione e
+                                                prima che si siano manifestate                                                              PARAPNEUMON     somministrazione EV; dosaggi:
+                                                lesioni ischemiche irreversibili    Castagnola E et al, "Correlation between                IC PLEURAL      neonati e bambini da 1 mese a 18
+                                                                                    "malfunctioning events" and catheter-related            DISEASE         anni: 4.400 Unità/kg come singola
+                                                                                    infections in pediatric cancer patients bearing                         infusione EV diluite in 15 ml
+                                                                                    tunneled indwelling central venous catheter:                            seguite da 4.400 Unità/kg/ora in
+                                                                                    results of a prospective observational study"                           infusione continua per 6 -12 ore
+                                                                                    Support Care Cancer. 2005 Sep;13(9):757-9.                              aggiustando il dosaggio secondo
+                                                                                    Epub 2005 Mar 31;NO RCT OSSERVAZ.                                       la risposta . B) Schunt
+                                                                                                                                                            arterovenosi occlusi, cateteri, linee
+                                                                                    Fratino G et al , "Central venous catheter-related                      centrali a permanenza, da
+                                                                                    complications in children with                                          iniettare direttamente nel catetere
+                                                                                    oncological/hematological diseases: an                                  o nella linea centrale; dosaggi:
+                                                                                    observational study of 418 devices." Ann Oncol.                         neonati e bambini da 1 mese a 18
+                                                                                    2005 Apr;16(4):648-54. Epub 2005 Jan 27.;                               anni 5.000-10.000 Unità in NaCl
+                                                                                                                                                            0,9% in modo da riempire solo lo
+                                                                                    Fratino g et al , "A single institution observational                   spazio morto; lasciare per 2 -4 ore
+                                                                                    study of early mechanical complications in central                      e poi aspirare il lisato:sciacquare
+                                                                                    venous catheters (valved and open-ended) in                             con una soluzione eparinata.
+                                                                                    children with cancer." Pediatr Surg Int. 2004
+                                                                                                                                                                                       8
+                                                                                                                                                      ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo    Indicazione       Posologia        Uso off-label che si vuole        Evidenze a sostegno del bisogno terapeutico           Presenza     di BNF Children
+                    pediatrica        pediatrica       autorizzare                                                                             almeno 1 RCT SI Guida Farmaci
+                    autorizzata       autorizzata                                                                                              /NO
+                                                                                         Sep;20(9):704-7.;NO RCT OSSERVAZ
+
+                                                                                         Molinari AC, et al .Urokinase for restoring patency
+                                                                                         of malfunctioning or blocked central venous
+                                                                                         catheters in children with hemato-oncological
+                                                                                         diseases.Support Care Cancer. 2004
+                                                                                         Dec;12(12):840-3.NO RCT
+
+                                                                                         Monagle P et al Antithrombotic therapy in
+                                                                                         neonates and children: American College of
+                                                                                         Chest Physicians Evidence-Based Clinical
+                                                                                         Practice Guidelines (8th Edition). Chest 2008
+                                                                                         Jun;133(6 Suppl):887S-968S.
+
+
+WARFARINA           Non sono                           Profilassi secondaria della       1) Tait RC et al "Oral anticoagulation in pediatric NO RCT            Riportata nel BNF 2009, non
+(COUMADIN® mg       disponibili                        trombosi venosa e della embolia   patients: dose requirements and complications" (PRESENZA DI           autorizzato l'uso nel bambino.
+5)                  informazioni                       polmonare                         Arch Dis Child. 1996 Mar;74(3): 228-31              MOLTI STUDI       Indicazioni              riportate:A)
+                    sufficienti                                                                                                              PEDIATRICI,       Trattamento e profilassi di episodi
+                    provenienti da                                                       2) Bonduel MM. Oral anticoagulation therapy in ANCHE                  trombotici, per os; dosaggi:
+                    studi clinici                                                        children. Thromb Res 2006;118(1):85-94.NO RCT RANDOMIZZATI,           Neonato,        sotto          stretto
+                    controllati                                                          3) Monagle P,         Antithrombotic therapy in MA NESSUNO            monitoraggio dello specialista, 200
+                    sull’uso nei                                                         neonates and children: American College of CONTROLLATO)               mcg/kg come dose singola il 1°
+                    bambini.                                                             Chest Physicians Evidence-Based Clinical                              giorno, diminuire a 100 mcg/kg
+                                                                                         Practice Guidelines (8th Edition). Chest 2008                         una volta/die per i 3 giorni
+                                                                                         Jun;133(6 Suppl):887S-968S                                            seguenti, poi valutare i paramentri
+                                                                                                                                                               INR. Bambino 1 mese-18 anni,
+                                                                                                                                                               200 mcg/kg come dose singola il
+                                                                                                                                                               1° giorno (max 10 mg), diminuire a
+                                                                                                                                                               100 mcg/kg una volta/die per i 3
+                                                                                                                                                               giorni seguenti (max 5 mg), poi
+                                                                                                                                                               valutare i parametri INR.
+ACIDO               CARDIOASPI        Non              Prevenzione della trombosi                                                         RCT       NON        Riportata nel BNF 2009:non
+ACETILSALICILIC     RIN® 100 mg       espressamen      durante circolazione              Schror K. Aspirin and Reye syndrome: a review of ESPLICITAMENT        autorizzata per bambini< 16 anni.
+O                   non va            te indicato      extracorporea, nei pazienti in    the evidence. Paediatr.Drugs 2007;9(3):195-204. E    PEDIATRICI       Indicazioni       riportate        A)
+(CARDIOASPIRIN      utilizzato nei    per la           emodialisi e nella sindrome di                                                     ANCHE SE LE          antiaggregante piastrinico per la
+® unico in fascia   bambini e nei     pediatria        Kawasaki, nella pericardite       Strater R, Kurnik K, Heller C, Schobess R, Luigs LINEE    GUIDA       prevenzione della formazione di
+A)                  ragazzi di età    (nelle           acuta.                            P, Nowak-Gottl U. Aspirin versus low-dose low-   PEDIATRICHE          trombi dopo chirurgia cardiaca;
+                    inferiore a 16    controindicazi                                     molecular-weight heparin: antithrombotic therapy FANNO                dosaggi: per os :neonato:1- 5
+                    anni, in corso    oni se ne                                          in pediatric ischemic stroke patients: a         RIFERIMENTO          mg/kg una volta/die; bambini 1
+                    di affezioni      sconsiglia                                         prospective follow-up study. Stroke 2001         PROPRIO      A       mese-12 anni :1-5 mg/kg (max 75
+                    virali, come ad   l'uso in pz                                        Nov;32(11):2554-8.                               QUESTI STUDI         mg) una volta/die; bambini 12-18
+                                                                                                                                                                                           9
+                                                                                                                                      ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione    Posologia      Uso off-label che si vuole   Evidenze a sostegno del bisogno terapeutico      Presenza     di BNF Children
+                   pediatrica     pediatrica     autorizzare                                                                   almeno 1 RCT SI Guida Farmaci
+                   autorizzata    autorizzata                                                                                  /NO
+                   esempio        <16 anni con                                                                                                 anni: 75 mg una volta al giorno B)
+                   varicella o    affezioni                                   DeVeber G, Chan A. Aspirin versus low-                           Sindrome di Kawasaki;dosaggi:
+                   influenza, a   virali)                                     molecular-weight heparin for ischemic stroke in                  neonati     inizialmente    8mg/kg
+                   causa del                                                  children: an unanswered question. Stroke 2002                    quattro volte/die per 2 settimaneo
+                   rischio di                                                 Aug;33(8):1947-8.                                                sino a quando è sfebbrato, seguìti
+                   sindrome di                                                                                                                 da 5mg/kg una volta/die per 6/8
+                   Reye                                                       Li JS, et al, "Clinical Outcomes of Palliative                   settimane. Bambino 1 mese-12
+                                                                              Surgery Including a Systemic-to-Pulmonary Artery                 anni: inizialmente 7,5-12,5 mg/kg
+                                                                              Shunt in Infants With Cyanotic Congenital Heart                  per quattro volte/die per 2
+                                                                              Disease. Does Aspirin Make a Difference?"                        settimane o sino a quando è
+                                                                              Circulation. 2007 Jun 25; STUDIO                                 sfebbrato, seguìti da 2-5mg/kg
+                                                                              MULTICENTRICO PROSPETTICO:                                       una volta/die per 6/8 settimane
+
+                                                                              Cerrato P et al: Ictus Pediatrico, Giovanile e da
+                                                                              Cause rare. In Stroke Prevention and Educational
+                                                                              awareness diffusion, V ediz Milano 2007 LA
+                                                                              BIBLIOGRAFIA FA RIFERIMENTO A RCT NON
+                                                                              PEDIATRICI:
+
+                                                                              Roach ES, Golomb MR, Adams R, Biller J,
+                                                                              Daniels S, deVeber G, Ferriero D, Jones BV,
+                                                                              Kirkham FJ, Scott RM, et al. Management of
+                                                                              stroke in infants and children: a scientific
+                                                                              statement from a Special Writing Group of the
+                                                                              American Heart Association Stroke Council and
+                                                                              the Council on Cardiovascular Disease in the
+                                                                              Young. Stroke 2008 Sep;39(9):2644-91.
+
+                                                                              Stroke in childhood- Clinical guidelines for
+                                                                              diagnosis, management and rehabilitation - Royal
+                                                                              college of physicians - 2004
+
+                                                                              Satou GM, Giamelli J, Gewitz MH. Kawasaki
+                                                                              disease: diagnosis, management, and long-term
+                                                                              implications. Cardiol Rev 2007 Jul;15(4):163-9.
+
+                                                                              Wood L, Tulloh R. Kawasaki disease: diagnosis,
+                                                                              management and cardiac sequelae. Expert.Rev
+                                                                              Cardiovasc Ther. 2007 May;5(3):553-61.
+
+                                                                              Newburger JW, Takahashi M, Gerber MA, Gewitz
+                                                                              MH, Tani LY, Burns JC, Shulman ST, Bolger AF,
+
+                                                                                                                                                                       10
+                                                                                                                                                    ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia        Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico        Presenza     di BNF Children
+                   pediatrica    pediatrica       autorizzare                                                                              almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                               /NO
+                                                                                        Ferrieri P, Baltimore RS, et al. Diagnosis,
+                                                                                        treatment, and long-term management of
+                                                                                        Kawasaki disease: a statement for health
+                                                                                        professionals from the Committee on Rheumatic
+                                                                                        Fever, Endocarditis and Kawasaki Disease,
+                                                                                        Council on Cardiovascular Disease in the Young,
+                                                                                        American Heart Association. Circulation 2004 Oct
+                                                                                        26;110(17):2747-71. LA BIBLIOGRAFIA FA
+                                                                                        RIFERIMENTO A STUDI CON EVIDENZA DI
+                                                                                        LIVELLO B (RCT/NON RCT)
+
+DALTEPARINA        nessuna                        Profilassi e terapia delle            Nohe N, The low molecular weight heparin NO RCT                    Riportata nel BNF 2009, non è
+(FRAGMIN®)                                        trombosi venose profonde e            dalteparin for prophylaxis and therapy of                          registrato l'uso nei bambini.
+                                                  della embolia polmonare, anche        thrombosis in childhood: a report on 48 cases.                     Indicazioni     terapeutiche:      A)
+                                                  correlate a catetere venoso           Eur J Pediatr 1999 Dec;158 Suppl 3:S134-S139                       Trattamento di episodi trombotici,
+                                                  centrale anche con                    NO RCT                                                             per via sottocutanea; dosaggi:
+                                                  somministrazione endovenosa.                                                                             neonato: 100 Unità/kg due
+                                                  trattamento della trombosi                                                                               volte/die;    bambini 1 mese-12
+                                                  arteriosa. Profilassi della                                                                              anni :100 Unità/kg due volte/die;
+                                                  coagulazione extracorporea                                                                               bambini 12-18 anni 200 Unità/kg
+                                                  nell'emodialisi e                                                                                        una volta/die (massimo 18.000
+                                                  nell'emofiltrazione fino alle 4 ore                                                                      Unità)se aumenta il rischio di
+                                                  di durata.                                                                                               sanguinamento ridurre a 100
+                                                                                                                                                           Unità /kg due volte/die. B)
+                                                                                                                                                           Profilassi di episodi trombotici, per
+                                                                                                                                                           via sottocutanea; dosaggi :
+                                                                                                                                                           neonati     100     Unità/kg     una
+                                                                                                                                                           volta/die; bambini 1mese-12 anni
+                                                                                                                                                           100 Unità/kg una volta/die;
+                                                                                                                                                           bambini 12-18 anni 2.500-5.000
+                                                                                                                                                           Unità una volta/die
+ILOPROST           nessuna       Attualmente      Trattamento di pazienti pediatrici                                                       NO RCT          Riportato nel BNF 2009 per uso
+(VENTAVIS® per                   non sono         con ipertensione polmonare            Ehlen M et al. Iloprost in persistent pulmonary                    areosol; non autorizzato l'uso in
+aereosol)                        disponibili      primaria classificata come III        hypertension of the newborn. Cardiol Young.                        pediatria. Indicazioni riportate:
+                                 dati per l'uso   classe funzionale NYHA, per il        2003 Aug;13(4):361-3                                               A)       Ipertensione      arteriosa
+                                 del prodotto     miglioramento della capacità          Hallioglu O et al. Comparison of acute                             polmonare idiopatica o familiare
+                                 in bambini e     fisica e dei sintomi.                 hemodynamic effects of aerosolized and                             per inalazione in soluzione
+                                 adolescenti.     Escludere i neonati                   intravenous iloprost in secondary pulmonary                        nebulizzata; dosaggi: bambini 8-
+                                 Nessun trial e   dall'autorizzazione.                  hypertension in children with congenital heart                     18 anni : dose iniaziale 2,5 mcg
+                                 nessuna                                                disease. Am J Cardiol. 2003 Oct 15;92(8):1007-9,                   aumentando sino a 5 mcg come
+                                 revisione                                              NO RCT                                                             seconda dose e mantenerla ,se
+                                 sistematica                                                                                                               tollerata, per 6- 9 volte/die a
+                                                                                                                                                                                    11
+                                                                                                                                                     ALLEGATO P5 – GENNAIO 2019
+
+Principio attivo   Indicazione   Posologia        Uso off-label che si vuole            Evidenze a sostegno del bisogno terapeutico          Presenza     di BNF Children
+                   pediatrica    pediatrica       autorizzare                                                                                almeno 1 RCT SI Guida Farmaci
+                   autorizzata   autorizzata                                                                                                 /NO
+                                 per i neonati.                                                                                                              secondo della risposta; ridurre il
+                                                                                                                                                             dosaggio a 2,5 mcg 6-9 volte/die
+                                                                                                                                                             se il dosaggio superiore non è
+                                                                                                                                                             tollerato.
+LEPIRUDINA         nessuna                        Terapia anticoagulante in             NO RCT - due revisioni: 1) Risch,L., Huber,A.R.,     NO RCT          NON PRESENTE in BNF 2006
+                                                  pazienti pediatrici con               Schmugge,M. Diagnosis and Treatment of                               NON PRESENTE in "Guida uso
+                                                  trombocitopenia indotta da            Heparin-Induced Thrombocytopenia in Neonates                         farmaci    bambini"     (edizione
+                                                  eparina e malattia                    and Children. Thromb Res 2006;118:123-135                            stampata nel 2003)
+                                                  tromboembolica (Heparin                2) Chan VH, Monagle P, Massicotte P, Chan
+                                                  Induced Thrombocytopenia, HIT         AK. Novel paediatric anticoagulants: a review of
+                                                  tipo 2) che richieda                  the current literature. Blood Coagul.Fibrinolysis
+                                                  trattamento.ica parenterale. La       2010                            Mar;21(2):144-51.
+                                                  diagnosi di HIT dovrà basarsi          3 case reports : 1. Deitcher SR, Topoulos AP,
+                                                  essenzialmente sul sospetto           Bartholomew JR, Kichuk-Chrisant MR. Lepirudin
+                                                  clinico in quanto la                  anticoagulation         for       heparin-induced
+                                                  dimostrazione degli anticorpi,        thrombocytopenia.         J     Pediatr      2002
+                                                  essenziale per la conferma, è         Feb;140(2):264-6.
+                                                  raramente disponibile nei             2)     Iannoli ED, Eaton MP, Shapiro JR.
+                                                  laboratori. Per l’adulto è stato      Bidirectional glenn shunt surgery using lepirudin
+                                                  proposto uno score clinico delle      anticoagulation in an infant with heparin-induced
+                                                  4T che non è stato validato in        thrombocytopenia with thrombosis. Anesth Analg
+                                                  età pediatrica. Per attuare il        2005             Jul;101(1):74-6,           table.
+                                                  trattamento dovrebbe essere           3) Nguyen TN, Gal P, Ransom JL, Carlos R.
+                                                  disponibile il test di coagulazione   Lepirudin use in a neonate with heparin-induced
+                                                  all'Ecarina (ECT) per il              thrombocytopenia. Ann Pharmacother. 2003
+                                                  monitoraggio dell'attività del        Feb;37(2):229-33.
+                                                  farmaco.
+
+
+
+
+                                                                                                                                                                                     12
+

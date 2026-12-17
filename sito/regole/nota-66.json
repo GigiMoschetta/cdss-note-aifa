@@ -1,0 +1,947 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "66",
+ "titolo": "Farmaci antinfiammatori non steroidei (FANS)",
+ "stato": "bozza",
+ "fonte": {
+  "file": "pages/nota-66.html",
+  "sha256": "217e6df345ce1feb2e9d572fa6982214e7e705797a2c4ead68ac03552c55a272",
+  "url": "https://www.aifa.gov.it/nota-66",
+  "etichetta": "Nota 66 (pagina AIFA)",
+  "in_vigore_dal": null,
+  "atto": "Determinazione AIFA pubblicata nella G.U. n. 197 del 24 agosto 2012; Modifica alla Nota 66 pubblicata nella G.U. Serie generale n. 246 del 22 ottobre 2018"
+ },
+ "citazioni": {
+  "c1": {
+   "file": "pages/nota-66.html",
+   "testo": "La prescrizione dei farmaci antinfiammatori non steroidei a carico del SSN è limitata alle seguenti condizioni patologiche"
+  },
+  "c2": {
+   "file": "pages/nota-66.html",
+   "testo": "Limitatamente alle seguenti indicazioni Limitatamente ai seguenti principi attivi - Artropatie su base connettivitica; - Osteoartrosi in fase algica o infiammatoria; - Dolore neoplastico; - Attacco acuto di gotta. aceclofenac; acemetacina; acido mefenamico; acido tiaprofenico; amtolmetina guacile; celecoxib; cinnoxicam; dexibuprofene; diclofenac; diclofenac + misoprostolo; etoricoxib; fentiazac; flurbiprofene; furprofene; ibuprofene; indometacina; ketoprofene; Lornoxicam; meloxicam; nabumetone; naprossene; oxaprozina; piroxicam; proglumetacina; sulindac; tenoxicam."
+  },
+  "c3": {
+   "file": "pages/nota-66.html",
+   "testo": "- Artropatie su base connettivitica;"
+  },
+  "c4": {
+   "file": "pages/nota-66.html",
+   "testo": "- Osteoartrosi in fase algica o infiammatoria;"
+  },
+  "c5": {
+   "file": "pages/nota-66.html",
+   "testo": "- Dolore neoplastico;"
+  },
+  "c6": {
+   "file": "pages/nota-66.html",
+   "testo": "- Attacco acuto di gotta."
+  },
+  "c7": {
+   "file": "pages/nota-66.html",
+   "testo": "- Trattamento di breve durata del dolore acuto nell’ambito delle patologie sopra descritte Nimesulide"
+  },
+  "c8": {
+   "file": "pages/nota-66.html",
+   "testo": "FANS IN ASSOCIAZIONE FISSA CON ALTRI ANALGESICI"
+  },
+  "c9": {
+   "file": "pages/nota-66.html",
+   "testo": "Trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente. Ibuprofene/Codeina"
+  },
+  "c10": {
+   "file": "pages/nota-66.html",
+   "testo": "Farmaco in nota: Tenoxicam, Sulindac, Proglumetacina, Piroxicam, Oxaprozina, Nimesulide, Naprossene, Nabumetone, Meloxicam, Lornoxicam, Ketoprofene, Indometacina, Ibuprofene, Furprofene, Flurbiprofene, Fentiazac, Etoricoxib, Diclofenac + Misoprostolo, Diclofenac, Dexibuprofene, Codeina e ibuprofene, Cinnoxicam, Celecoxib, Amtolmetina, Acido tiaprofenico, Acido mefenamico, Acetametacina, Aceclofenac"
+  },
+  "c11": {
+   "file": "pages/nota-66.html",
+   "testo": "aceclofenac; acemetacina; acido mefenamico; acido tiaprofenico; amtolmetina guacile; celecoxib; cinnoxicam; dexibuprofene; diclofenac; diclofenac + misoprostolo; etoricoxib; fentiazac; flurbiprofene; furprofene; ibuprofene; indometacina; ketoprofene; Lornoxicam; meloxicam; nabumetone; naprossene; oxaprozina; piroxicam; proglumetacina; sulindac; tenoxicam."
+  },
+  "c12": {
+   "file": "pages/nota-66.html",
+   "testo": "La combinazione a dose fissa a base di ibuprofene/codeina viene ammessa alla rimborsabilità limitatamente al trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente."
+  },
+  "c13": {
+   "file": "pages/nota-66.html",
+   "testo": "La combinazione ibuprofene/codeina è indicata nel trattamento sintomatico del dolore da lieve a moderato negli adulti se non adeguatamente alleviato dagli altri antidolorifici quali paracetamolo o ibuprofene."
+  },
+  "c14": {
+   "file": "pages/nota-66.html",
+   "testo": "Dolore lieve (valutazione del dolore secondo scala visuo-analogica (VAS) da 1-4): è suggerito trattamento con FANS o paracetamolo ± adiuvanti; Dolore di grado lieve-moderato (VAS 5-6): è suggerito trattamento con oppioidi deboli ± FANS o paracetamolo ± adiuvanti; Dolore grave o da moderato a grave (VAS 7-10): è suggerito trattamento con oppioidi forti ± FANS o paracetamolo ± adiuvanti."
+  },
+  "c15": {
+   "file": "pages/nota-66.html",
+   "testo": "In sintesi nimesulide va prescritta esclusivamente per il trattamento di seconda linea ed è indicata soltanto nel trattamento del dolore acuto."
+  },
+  "c16": {
+   "file": "pages/nota-66.html",
+   "testo": "Il CHMP ha concluso che i benefici delle formulazioni sistemiche di nimesulide sono ancora superiori ai rischi, purché l’uso sia circoscritto alle condizioni in acuto e che nimesulide per uso sistemico non sia più impiegato nel trattamento dell’osteoartrosi dolorosa che, essendo una condizione cronica, accresce il rischio che sia assunto a lungo termine, con un conseguente aumento del rischio di danno epatico."
+  },
+  "c17": {
+   "file": "pages/nota-66.html",
+   "testo": "In particolare nimesulide ha un rischio epatotossico maggiore degli altri FANS ed è controindicata nei pazienti epatopatici, in quelli con una storia di abuso di alcool e negli assuntori di altri farmaci epatotossici."
+  },
+  "c18": {
+   "file": "pages/nota-66.html",
+   "testo": "I FANS devono essere utilizzati con cautela negli anziani (rischi di gravi effetti collaterali anche mortali), nelle patologie allergiche (sono controindicati nei soggetti con anamnesi positiva per allergia ad aspirina o a un altro FANS, inclusi coloro in cui un episodio di asma, angioedema, orticaria o rinite sia stato scatenato dall’assunzione di aspirina o di un altro FANS), durante la gravidanza, l’allattamento e nei difetti della coagulazione."
+  },
+  "c19": {
+   "file": "pages/nota-66.html",
+   "testo": "Nei soggetti con insufficienza renale, i FANS devono essere utilizzati con cautela, in quanto possono peggiorare la funzionalità renale; è necessario somministrare la dose minima possibile e controllare la funzionalità renale."
+  },
+  "c20": {
+   "file": "pages/nota-66.html",
+   "testo": "Tutti i FANS sono controindicati nello scompenso cardiaco grave. Gli inibitori selettivi della ciclossigenasi 2 sono controindicati nella cardiopatia ischemica, nelle patologie cerebrovascolari, nelle patologie arteriose periferiche e nello scompenso cardiaco moderato e grave."
+  },
+  "c21": {
+   "file": "pages/nota-66.html",
+   "testo": "Gli inibitori selettivi della ciclossigenasi 2 devono essere usati con cautela nei pazienti con storia di insufficienza cardiaca, disfunzioni del ventricolo sinistro o ipertensione, così come in caso di edema per cause diverse e quando vi sono fattori di rischio cardiovascolare."
+  },
+  "c22": {
+   "file": "pages/nota-66.html",
+   "testo": "Il Committee on Safety of Medicines britannico avverte che i FANS non devono essere somministrati a soggetti con ulcera peptica attiva o pregressa e che gli inibitori selettivi della ciclossigenasi 2 sono controindicati in caso di ulcera peptica attiva."
+  },
+  "c23": {
+   "file": "pages/nota-66.html",
+   "testo": "Anche se è preferibile astenersi dalla prescrizione di FANS in soggetti con un’ulcera gastrointestinale o un sanguinamento in atto o pregresso, e sospenderli nel caso in cui si verifichino queste condizioni, non si deve trascurare il fatto che molti pazienti affetti da gravi malattie reumatologiche (come l’artrite reumatoide) possano trarre beneficio dall’uso dei FANS per il controllo della sintomatologia dolorosa."
+  },
+  "c24": {
+   "file": "pages/nota-66.html",
+   "testo": "Nel caso delle coformulazioni in associazione fissa con altri analgesici, come con tutti i FANS e gli oppioidi, gli effetti indesiderati possono essere minimizzati con l’uso della più bassa dose efficace per la più breve durata possibile di trattamento che occorre per controllare i sintomi."
+  },
+  "c25": {
+   "file": "pages/nota-66.html",
+   "testo": "gli inibitori selettivi della ciclossigenasi 2 dovrebbero essere preferiti ai FANS non selettivi solo se vi è un’indicazione specifica (per esempio in caso di rischio molto elevato di ulcera, perforazione o sanguinamento gastrointestinale) e comunque soltanto dopo un’attenta valutazione del rischio cardiovascolare."
+  },
+  "c26": {
+   "file": "pages/nota-66.html",
+   "testo": "raccomandazione generale di utilizzare i FANS o gli inibitori selettivi della ciclossigenasi 2, nel trattamento sintomatico, alla dose minima efficace e per il periodo più breve possibile; si raccomanda, inoltre, nel caso di trattamento a lungo termine, di considerarne periodicamente la necessità."
+  },
+  "c27": {
+   "file": "pages/nota-66.html",
+   "testo": "La combinazione di FANS e acido acetilsalicilico a basso dosaggio aumenta il rischio di effetti gastrointestinali; tale associazione deve essere utilizzata solo se è assolutamente necessaria e il paziente è monitorato."
+  },
+  "c28": {
+   "file": "pages/nota-66.html",
+   "testo": "Piroxicam e ketorolac hanno dimostrato un maggior rischio gastrolesivo, per cui l’EMA ne ha limitato l’uso (v. RCP dei due prodotti)."
+  },
+  "c29": {
+   "file": "pages/nota-66.html",
+   "testo": "Possono svilupparsi tolleranza e dipendenza, in particolare in connessione con l'impiego prolungato di quantitativi elevati di codeina."
+  },
+  "c30": {
+   "file": "pages/nota-66.html",
+   "testo": "Nel caso delle terapie di combinazione a dose fissa devono essere presi in considerazione i profili di sicurezza specifici del medicinale associato."
+  },
+  "c31": {
+   "file": "pages/nota-66.html",
+   "testo": "Documenti correlati Determina AIFA (G.U. n°197 del 24 agosto 2012 [0.33 Mb] [PDF] > Modifica alla Nota 66 - G.U. n° 246 del 22 ottobre 2018 [4.32 Mb] [PDF] >"
+  },
+  "c32": {
+   "file": "docs/241076__determinazione_nota_66.pdf",
+   "pagina": 4,
+   "testo": "La prescrizione dei farmaci antinfiammatori non steroidei a carico del SSN è limitata alle seguenti condizioni patologiche: Classe A:"
+  },
+  "c33": {
+   "file": "docs/241076__determinazione_nota_66.pdf",
+   "pagina": 3,
+   "testo": "Ritenuto di dover aggiornare il testo della Nota 66, relativamente alla modifica delle indicazioni per il principio attivo Nimesulide"
+  },
+  "c34": {
+   "file": "docs/241076__determinazione_nota_66.pdf",
+   "pagina": 3,
+   "testo": "La presente determinazione è pubblicata nella Gazzetta Ufficiale della Repubblica Italiana – Serie Generale ed entra in vigore il giorno successivo a quello della pubblicazione."
+  }
+ },
+ "variabili": {
+  "artropatia_connettivitica": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Artropatia su base connettivitica",
+   "domanda": "Il paziente ha un'artropatia su base connettivitica?",
+   "aiuto": "«Artropatie su base connettivitica» sono parole della Nota, che non elenca le malattie comprese: la valutazione è del medico.",
+   "citazione": "c3"
+  },
+  "osteoartrosi": {
+   "tipo": "booleano",
+   "etichetta": "Osteoartrosi",
+   "domanda": "Il paziente ha un'osteoartrosi?",
+   "citazione": "c4"
+  },
+  "fase_algica": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Osteoartrosi in fase algica",
+   "domanda": "L'osteoartrosi è in fase algica?",
+   "aiuto": "«Fase algica»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico.",
+   "citazione": "c4"
+  },
+  "fase_infiammatoria": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Osteoartrosi in fase infiammatoria",
+   "domanda": "L'osteoartrosi è in fase infiammatoria?",
+   "aiuto": "«Fase infiammatoria»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico.",
+   "citazione": "c4"
+  },
+  "dolore_neoplastico": {
+   "tipo": "booleano",
+   "etichetta": "Dolore neoplastico",
+   "domanda": "Il paziente ha un dolore neoplastico?",
+   "citazione": "c5"
+  },
+  "attacco_acuto_gotta": {
+   "tipo": "booleano",
+   "etichetta": "Attacco acuto di gotta",
+   "domanda": "Il paziente ha un attacco acuto di gotta?",
+   "citazione": "c6"
+  },
+  "dolore_acuto": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Dolore acuto",
+   "domanda": "Il farmaco è prescritto per trattare un dolore acuto?",
+   "aiuto": "«Dolore acuto»: Sono parole della Nota, che non ne dà una definizione: la valutazione è del medico. La stessa espressione è usata per nimesulide e per ibuprofene/codeina.",
+   "citazione": "c7"
+  },
+  "trattamento_breve_durata": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Trattamento di breve durata",
+   "domanda": "Il trattamento prescritto è di breve durata?",
+   "aiuto": "«Breve durata»: la Nota non indica un numero di giorni; la valutazione è del medico. La stessa espressione è usata per nimesulide e per ibuprofene/codeina.",
+   "citazione": "c7"
+  },
+  "dolore_entita_moderata": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Dolore di entità moderata",
+   "domanda": "Il dolore è di entità moderata?",
+   "aiuto": "«Entità moderata»: il riquadro della Nota non dà una soglia. Il testo di accompagnamento (Background) riporta la scala analgesica dell'OMS con la scala visuo-analogica (VAS da 0 a 10): dolore lieve VAS 1-4, lieve-moderato VAS 5-6, grave o da moderato a grave VAS 7-10; nessuna di queste classi è chiamata «moderata». La valutazione è del medico.",
+   "citazione": "c9"
+  },
+  "dolore_non_controllato_altri_antidolorifici": {
+   "tipo": "booleano",
+   "giudizio": true,
+   "etichetta": "Dolore non adeguatamente controllato con altri antidolorifici assunti singolarmente",
+   "domanda": "Con altri antidolorifici assunti singolarmente il dolore resta non adeguatamente controllato?",
+   "aiuto": "Rispondere «sì» se il dolore non è adeguatamente controllato. La Nota non precisa quali antidolorifici, né per quanto tempo, né che cosa sia un controllo «adeguato»: la valutazione è del medico.",
+   "citazione": "c9"
+  }
+ },
+ "farmaci": [
+  {
+   "id": "aceclofenac",
+   "nome": "Aceclofenac",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "acemetacina",
+   "nome": "Acemetacina",
+   "gruppo": "FANS in monoterapia",
+   "sospeso": {
+    "motivo": "Le fonti ufficiali non concordano su questo principio attivo: è nell'elenco della pagina AIFA della Nota 66 e nell'allegato del 2012, ma non compare nell'elenco «FANS in monoterapia» dell'allegato pubblicato nella Gazzetta Ufficiale n. 246 del 22 ottobre 2018, che è l'atto più recente. Finché il punto non è chiarito, per questo farmaco non viene dato alcun esito.",
+    "citazione": "c11"
+   }
+  },
+  {
+   "id": "acidomefenamico",
+   "nome": "Acido mefenamico",
+   "gruppo": "FANS in monoterapia",
+   "sospeso": {
+    "motivo": "Le fonti ufficiali non concordano su questo principio attivo: è nell'elenco della pagina AIFA della Nota 66 e nell'allegato del 2012, ma non compare nell'elenco «FANS in monoterapia» dell'allegato pubblicato nella Gazzetta Ufficiale n. 246 del 22 ottobre 2018, che è l'atto più recente. Finché il punto non è chiarito, per questo farmaco non viene dato alcun esito.",
+    "citazione": "c11"
+   }
+  },
+  {
+   "id": "acidotiaprofenico",
+   "nome": "Acido tiaprofenico",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "amtolmetinaguacile",
+   "nome": "Amtolmetina guacile",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "celecoxib",
+   "nome": "Celecoxib",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "cinnoxicam",
+   "nome": "Cinnoxicam",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "dexibuprofene",
+   "nome": "Dexibuprofene",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "diclofenac",
+   "nome": "Diclofenac",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "diclofenacmisoprostolo",
+   "nome": "Diclofenac + misoprostolo",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "etoricoxib",
+   "nome": "Etoricoxib",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "fentiazac",
+   "nome": "Fentiazac",
+   "gruppo": "FANS in monoterapia",
+   "sospeso": {
+    "motivo": "Le fonti ufficiali non concordano su questo principio attivo: è nell'elenco della pagina AIFA della Nota 66 e nell'allegato del 2012, ma non compare nell'elenco «FANS in monoterapia» dell'allegato pubblicato nella Gazzetta Ufficiale n. 246 del 22 ottobre 2018, che è l'atto più recente. Finché il punto non è chiarito, per questo farmaco non viene dato alcun esito.",
+    "citazione": "c11"
+   }
+  },
+  {
+   "id": "flurbiprofene",
+   "nome": "Flurbiprofene",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "furprofene",
+   "nome": "Furprofene",
+   "gruppo": "FANS in monoterapia",
+   "sospeso": {
+    "motivo": "Le fonti ufficiali non concordano su questo principio attivo: è nell'elenco della pagina AIFA della Nota 66 e nell'allegato del 2012, ma non compare nell'elenco «FANS in monoterapia» dell'allegato pubblicato nella Gazzetta Ufficiale n. 246 del 22 ottobre 2018, che è l'atto più recente. Finché il punto non è chiarito, per questo farmaco non viene dato alcun esito.",
+    "citazione": "c11"
+   }
+  },
+  {
+   "id": "ibuprofene",
+   "nome": "Ibuprofene",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "indometacina",
+   "nome": "Indometacina",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "ketoprofene",
+   "nome": "Ketoprofene",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "lornoxicam",
+   "nome": "Lornoxicam",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "meloxicam",
+   "nome": "Meloxicam",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "nabumetone",
+   "nome": "Nabumetone",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "naprossene",
+   "nome": "Naprossene",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "oxaprozina",
+   "nome": "Oxaprozina",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "piroxicam",
+   "nome": "Piroxicam",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "proglumetacina",
+   "nome": "Proglumetacina",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "sulindac",
+   "nome": "Sulindac",
+   "gruppo": "FANS in monoterapia",
+   "sospeso": {
+    "motivo": "Le fonti ufficiali non concordano su questo principio attivo: è nell'elenco della pagina AIFA della Nota 66 e nell'allegato del 2012, ma non compare nell'elenco «FANS in monoterapia» dell'allegato pubblicato nella Gazzetta Ufficiale n. 246 del 22 ottobre 2018, che è l'atto più recente. Finché il punto non è chiarito, per questo farmaco non viene dato alcun esito.",
+    "citazione": "c11"
+   }
+  },
+  {
+   "id": "tenoxicam",
+   "nome": "Tenoxicam",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "nimesulide",
+   "nome": "Nimesulide",
+   "gruppo": "FANS in monoterapia"
+  },
+  {
+   "id": "ibuprofenecodeina",
+   "nome": "Ibuprofene/Codeina",
+   "gruppo": "FANS in associazione fissa con altri analgesici"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "titolo": "Artropatie su base connettivitica",
+   "descrizione": "FANS in monoterapia elencati nel riquadro della Nota (esclusa nimesulide), nelle artropatie su base connettivitica.",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "citazione": "c2",
+   "criteri": [
+    {
+     "id": "I1.C1",
+     "testo": "Il paziente ha un'artropatia su base connettivitica.",
+     "condizione": {
+      "vero": "artropatia_connettivitica"
+     },
+     "citazione": "c3"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "titolo": "Osteoartrosi in fase algica o infiammatoria",
+   "descrizione": "FANS in monoterapia elencati nel riquadro della Nota (esclusa nimesulide), nell'osteoartrosi in fase algica o infiammatoria.",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "citazione": "c2",
+   "criteri": [
+    {
+     "id": "I2.C1",
+     "testo": "Il paziente ha un'osteoartrosi.",
+     "condizione": {
+      "vero": "osteoartrosi"
+     },
+     "citazione": "c4"
+    },
+    {
+     "id": "I2.C2",
+     "testo": "L'osteoartrosi è in fase algica o in fase infiammatoria.",
+     "condizione": {
+      "o": [
+       {
+        "vero": "fase_algica"
+       },
+       {
+        "vero": "fase_infiammatoria"
+       }
+      ]
+     },
+     "citazione": "c4"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "titolo": "Dolore neoplastico",
+   "descrizione": "FANS in monoterapia elencati nel riquadro della Nota (esclusa nimesulide), nel dolore neoplastico.",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "citazione": "c2",
+   "criteri": [
+    {
+     "id": "I3.C1",
+     "testo": "Il paziente ha un dolore neoplastico.",
+     "condizione": {
+      "vero": "dolore_neoplastico"
+     },
+     "citazione": "c5"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "titolo": "Attacco acuto di gotta",
+   "descrizione": "FANS in monoterapia elencati nel riquadro della Nota (esclusa nimesulide), nell'attacco acuto di gotta.",
+   "farmaci": [
+    "aceclofenac",
+    "acemetacina",
+    "acidomefenamico",
+    "acidotiaprofenico",
+    "amtolmetinaguacile",
+    "celecoxib",
+    "cinnoxicam",
+    "dexibuprofene",
+    "diclofenac",
+    "diclofenacmisoprostolo",
+    "etoricoxib",
+    "fentiazac",
+    "flurbiprofene",
+    "furprofene",
+    "ibuprofene",
+    "indometacina",
+    "ketoprofene",
+    "lornoxicam",
+    "meloxicam",
+    "nabumetone",
+    "naprossene",
+    "oxaprozina",
+    "piroxicam",
+    "proglumetacina",
+    "sulindac",
+    "tenoxicam"
+   ],
+   "citazione": "c2",
+   "criteri": [
+    {
+     "id": "I4.C1",
+     "testo": "Il paziente ha un attacco acuto di gotta.",
+     "condizione": {
+      "vero": "attacco_acuto_gotta"
+     },
+     "citazione": "c6"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    }
+   ]
+  },
+  {
+   "id": "I5",
+   "titolo": "Nimesulide: trattamento di breve durata del dolore acuto nell'ambito delle patologie della Nota",
+   "descrizione": "Nimesulide è a carico del SSN solo per il trattamento di breve durata del dolore acuto nell'ambito di artropatie su base connettivitica, osteoartrosi in fase algica o infiammatoria, dolore neoplastico, attacco acuto di gotta.",
+   "farmaci": [
+    "nimesulide"
+   ],
+   "citazione": "c7",
+   "criteri": [
+    {
+     "id": "I5.C1",
+     "testo": "Il paziente ha almeno una delle patologie elencate nel riquadro: artropatia su base connettivitica; osteoartrosi in fase algica o infiammatoria; dolore neoplastico; attacco acuto di gotta.",
+     "condizione": {
+      "o": [
+       {
+        "vero": "artropatia_connettivitica"
+       },
+       {
+        "e": [
+         {
+          "vero": "osteoartrosi"
+         },
+         {
+          "o": [
+           {
+            "vero": "fase_algica"
+           },
+           {
+            "vero": "fase_infiammatoria"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "vero": "dolore_neoplastico"
+       },
+       {
+        "vero": "attacco_acuto_gotta"
+       }
+      ]
+     },
+     "citazione": "c2"
+    },
+    {
+     "id": "I5.C2",
+     "testo": "Il farmaco è prescritto per un dolore acuto.",
+     "condizione": {
+      "vero": "dolore_acuto"
+     },
+     "citazione": "c7"
+    },
+    {
+     "id": "I5.C3",
+     "testo": "Il trattamento è di breve durata.",
+     "condizione": {
+      "vero": "trattamento_breve_durata"
+     },
+     "citazione": "c7"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    },
+    {
+     "tipo": "durata",
+     "testo": "La rimborsabilità riguarda solo il trattamento di breve durata; il testo della Nota non indica un numero di giorni.",
+     "citazione": "c7"
+    }
+   ]
+  },
+  {
+   "id": "I6",
+   "titolo": "Ibuprofene/codeina: trattamento di breve durata del dolore acuto di entità moderata non adeguatamente controllato con altri antidolorifici assunti singolarmente",
+   "descrizione": "L'associazione fissa ibuprofene/codeina è a carico del SSN solo per il trattamento di breve durata del dolore acuto di entità moderata nei soggetti in cui il sintomo non sia adeguatamente controllato con altri antidolorifici assunti singolarmente.",
+   "farmaci": [
+    "ibuprofenecodeina"
+   ],
+   "citazione": "c9",
+   "criteri": [
+    {
+     "id": "I6.C1",
+     "testo": "Il farmaco è prescritto per un dolore acuto.",
+     "condizione": {
+      "vero": "dolore_acuto"
+     },
+     "citazione": "c9"
+    },
+    {
+     "id": "I6.C2",
+     "testo": "Il dolore è di entità moderata.",
+     "condizione": {
+      "vero": "dolore_entita_moderata"
+     },
+     "citazione": "c9"
+    },
+    {
+     "id": "I6.C3",
+     "testo": "Il dolore non è adeguatamente controllato con altri antidolorifici assunti singolarmente.",
+     "condizione": {
+      "vero": "dolore_non_controllato_altri_antidolorifici"
+     },
+     "citazione": "c9"
+    },
+    {
+     "id": "I6.C4",
+     "testo": "Il trattamento è di breve durata.",
+     "condizione": {
+      "vero": "trattamento_breve_durata"
+     },
+     "citazione": "c9"
+    }
+   ],
+   "adempimenti": [
+    {
+     "tipo": "prescrittore",
+     "testo": "Il testo della Nota non indica limiti di prescrittore."
+    },
+    {
+     "tipo": "durata",
+     "testo": "La rimborsabilità riguarda solo il trattamento di breve durata; il testo della Nota non indica un numero di giorni.",
+     "citazione": "c9"
+    }
+   ]
+  }
+ ],
+ "fuori_nota": [
+  {
+   "testo": "Condizioni diverse da quelle elencate nel riquadro: la prescrizione dei FANS a carico del SSN è limitata alle condizioni patologiche e ai principi attivi elencati.",
+   "citazione": "c1"
+  }
+ ],
+ "avvertenze": [
+  {
+   "testo": "Nimesulide: «va prescritta esclusivamente per il trattamento di seconda linea ed è indicata soltanto nel trattamento del dolore acuto» (Particolari avvertenze).",
+   "citazione": "c15"
+  },
+  {
+   "testo": "Nimesulide: secondo il CHMP l'uso va circoscritto alle condizioni in acuto e nimesulide per uso sistemico non va più impiegata nel trattamento dell'osteoartrosi dolorosa, condizione cronica che accresce il rischio di assunzione a lungo termine e di danno epatico.",
+   "citazione": "c16"
+  },
+  {
+   "testo": "Nimesulide ha un rischio epatotossico maggiore degli altri FANS ed è controindicata nei pazienti epatopatici, in quelli con una storia di abuso di alcool e negli assuntori di altri farmaci epatotossici.",
+   "citazione": "c17"
+  },
+  {
+   "testo": "I FANS devono essere utilizzati con cautela negli anziani (rischi di gravi effetti collaterali anche mortali), nelle patologie allergiche (sono controindicati nei soggetti con anamnesi positiva per allergia ad aspirina o a un altro FANS), durante la gravidanza, l'allattamento e nei difetti della coagulazione.",
+   "citazione": "c18"
+  },
+  {
+   "testo": "Nei soggetti con insufficienza renale i FANS devono essere utilizzati con cautela, perché possono peggiorare la funzionalità renale; è necessario somministrare la dose minima possibile e controllare la funzionalità renale.",
+   "citazione": "c19"
+  },
+  {
+   "testo": "Tutti i FANS sono controindicati nello scompenso cardiaco grave. Gli inibitori selettivi della ciclossigenasi 2 sono controindicati nella cardiopatia ischemica, nelle patologie cerebrovascolari, nelle patologie arteriose periferiche e nello scompenso cardiaco moderato e grave.",
+   "citazione": "c20"
+  },
+  {
+   "testo": "Gli inibitori selettivi della ciclossigenasi 2 devono essere usati con cautela nei pazienti con storia di insufficienza cardiaca, disfunzioni del ventricolo sinistro o ipertensione, in caso di edema per cause diverse e quando vi sono fattori di rischio cardiovascolare.",
+   "citazione": "c21"
+  },
+  {
+   "testo": "Gli inibitori selettivi della ciclossigenasi 2 dovrebbero essere preferiti ai FANS non selettivi solo se vi è un'indicazione specifica (per esempio rischio molto elevato di ulcera, perforazione o sanguinamento gastrointestinale) e comunque soltanto dopo un'attenta valutazione del rischio cardiovascolare.",
+   "citazione": "c25"
+  },
+  {
+   "testo": "Il Committee on Safety of Medicines britannico avverte che i FANS non devono essere somministrati a soggetti con ulcera peptica attiva o pregressa e che gli inibitori selettivi della ciclossigenasi 2 sono controindicati in caso di ulcera peptica attiva.",
+   "citazione": "c22"
+  },
+  {
+   "testo": "È preferibile astenersi dalla prescrizione di FANS in soggetti con un'ulcera gastrointestinale o un sanguinamento in atto o pregresso, e sospenderli se si verificano queste condizioni; la Nota ricorda tuttavia che molti pazienti con gravi malattie reumatologiche (come l'artrite reumatoide) possono trarre beneficio dai FANS per il controllo del dolore.",
+   "citazione": "c23"
+  },
+  {
+   "testo": "Piroxicam e ketorolac hanno dimostrato un maggior rischio gastrolesivo, per cui l'EMA ne ha limitato l'uso (v. RCP dei due prodotti).",
+   "citazione": "c28"
+  },
+  {
+   "testo": "La combinazione di FANS e acido acetilsalicilico a basso dosaggio aumenta il rischio di effetti gastrointestinali; va utilizzata solo se è assolutamente necessaria e il paziente è monitorato.",
+   "citazione": "c27"
+  },
+  {
+   "testo": "Raccomandazione generale: utilizzare i FANS o gli inibitori selettivi della ciclossigenasi 2, nel trattamento sintomatico, alla dose minima efficace e per il periodo più breve possibile; nel trattamento a lungo termine, considerarne periodicamente la necessità.",
+   "citazione": "c26"
+  },
+  {
+   "testo": "Ibuprofene/codeina: secondo il testo di accompagnamento la combinazione è indicata nel trattamento sintomatico del dolore da lieve a moderato negli adulti, se non adeguatamente alleviato dagli altri antidolorifici quali paracetamolo o ibuprofene.",
+   "citazione": "c13"
+  },
+  {
+   "testo": "Associazioni fisse con altri analgesici: devono essere presi in considerazione i profili di sicurezza specifici del medicinale associato.",
+   "citazione": "c30"
+  },
+  {
+   "testo": "Codeina: possono svilupparsi tolleranza e dipendenza, in particolare con l'impiego prolungato di quantitativi elevati.",
+   "citazione": "c29"
+  },
+  {
+   "testo": "Associazioni fisse con altri analgesici: come con tutti i FANS e gli oppioidi, gli effetti indesiderati possono essere minimizzati con l'uso della più bassa dose efficace per la più breve durata possibile di trattamento.",
+   "citazione": "c24"
+  }
+ ],
+ "interpretazioni": [
+  {
+   "id": "int-1",
+   "punto": "Elenco dei principi attivi: la pagina web e l'atto del 2018 non coincidono. La pagina web (come l'allegato del 2012) elenca 26 principi attivi nella prima tabella. Nell'allegato pubblicato nella G.U. n. 246 del 22 ottobre 2018 (PDF di sole immagini, letto a vista, pagina 1 del file, pag. 21 della Gazzetta) la tabella «FANS IN MONOTERAPIA» ne elenca 21: mancano acemetacina, acido mefenamico, fentiazac, furprofene e sulindac. Nimesulide e ibuprofene/codeina coincidono nelle due fonti.",
+   "lettura": "Nessuna delle due letture è applicata: i cinque principi attivi contesi (acemetacina, acido mefenamico, fentiazac, furprofene, sulindac) sono segnati come sospesi e per essi non viene dato alcun esito. La differenza è stata vista da entrambe le formalizzazioni indipendenti e ricontrollata sull'immagine della pagina 1 dell'atto del 2018 e con una lettura ottica dell'intero atto, in cui i cinque nomi non compaiono mai. Gli altri 21 principi attivi, nimesulide e ibuprofene/codeina coincidono in tutte le fonti.",
+   "alternativa": "(a) Vale la pagina web: i cinque sono in Nota, con le stesse indicazioni degli altri. (b) Vale l'atto del 2018, che è la fonte normativa più recente: i cinque non sono fra i principi attivi della Nota. Il PDF dell'atto nel corpus contiene solo l'allegato, senza gli articoli: non si legge se l'allegato sostituisce per intero il precedente. Da decidere da una persona, se serve chiedendo ad AIFA.",
+   "citazione": "c11"
+  },
+  {
+   "id": "int-2",
+   "punto": "Frase d'apertura e intestazioni: la pagina web dice «limitata alle seguenti condizioni patologiche» (come l'atto del 2012); l'atto del 2018, letto a vista, dice «limitata alle seguenti condizioni» e intitola la prima tabella «FANS IN MONOTERAPIA», intestazione che nel riquadro della pagina web manca.",
+   "lettura": "La differenza non cambia né le condizioni né i farmaci. «FANS in monoterapia» è usato solo come nome del gruppo dei farmaci della prima tabella.",
+   "alternativa": "Nessuna lettura alternativa con effetti sui criteri.",
+   "citazione": "c1"
+  },
+  {
+   "id": "int-3",
+   "punto": "L'elenco «Farmaco in nota» in testa alla pagina web usa nomi diversi dalla tabella: «Acetametacina» (tabella: «acemetacina»), «Amtolmetina» (tabella: «amtolmetina guacile»), «Codeina e ibuprofene» (tabella: «Ibuprofene/Codeina»).",
+   "lettura": "Valgono i nomi della tabella prescrittiva. L'elenco di testa ha 28 voci, tante quante la tabella (26 + nimesulide + ibuprofene/codeina): è letto come lo stesso elenco con grafie diverse, non come farmaci in più.",
+   "alternativa": "«Acetametacina» è un principio attivo diverso da «acemetacina»: lettura scartata, perché nessuna tabella lo nomina.",
+   "citazione": "c10"
+  },
+  {
+   "id": "int-4",
+   "punto": "Nimesulide e «seconda linea». La frase «va prescritta esclusivamente per il trattamento di seconda linea» sta nelle «Particolari avvertenze», non nel riquadro prescrittivo; l'atto del 2012 dichiara di modificare le indicazioni di nimesulide, ma il riquadro riporta solo «Trattamento di breve durata del dolore acuto nell'ambito delle patologie sopra descritte». Il testo non definisce «seconda linea».",
+   "lettura": "La seconda linea non è un criterio di rimborsabilità: è riportata fra le avvertenze. I criteri di nimesulide sono solo quelli del riquadro.",
+   "alternativa": "La seconda linea è una condizione di rimborsabilità: servirebbe un criterio in più («il farmaco è prescritto come trattamento di seconda linea», termine di giudizio).",
+   "citazione": "c15"
+  },
+  {
+   "id": "int-5",
+   "punto": "Nimesulide: «nell'ambito delle patologie sopra descritte».",
+   "lettura": "Le patologie sono le quattro voci della riga precedente, così come sono scritte: per l'osteoartrosi vale anche la precisazione «in fase algica o infiammatoria». Basta una delle quattro.",
+   "alternativa": "Per nimesulide basta l'osteoartrosi in qualunque fase, perché il dolore acuto è già chiesto a parte. Il pacchetto non lo deduce: chiede la fase come per gli altri FANS.",
+   "citazione": "c7"
+  },
+  {
+   "id": "int-6",
+   "punto": "Nimesulide e osteoartrosi. Il riquadro ammette nimesulide per il dolore acuto «nell'ambito delle patologie sopra descritte», fra cui l'osteoartrosi in fase algica o infiammatoria; le «Particolari avvertenze» riportano che nimesulide per uso sistemico non va più impiegata nel trattamento dell'osteoartrosi dolorosa.",
+   "lettura": "Vale il riquadro: il trattamento di breve durata del dolore acuto nell'ambito dell'osteoartrosi in fase algica o infiammatoria resta fra le condizioni di rimborsabilità di nimesulide. La frase sul CHMP è riportata fra le avvertenze.",
+   "alternativa": "L'osteoartrosi è esclusa dalle patologie ammesse per nimesulide.",
+   "citazione": "c16"
+  },
+  {
+   "id": "int-7",
+   "punto": "«Breve durata» (nimesulide e ibuprofene/codeina) non è definita: il testo non indica un numero di giorni.",
+   "lettura": "Domanda sì/no di giudizio del medico, con le parole della Nota. Nessuna soglia.",
+   "alternativa": "Una soglia in giorni: il testo non la dà.",
+   "citazione": "c7"
+  },
+  {
+   "id": "int-8",
+   "punto": "«Dolore acuto» (nimesulide e ibuprofene/codeina) non è definito.",
+   "lettura": "Domanda sì/no di giudizio del medico, con le parole della Nota.",
+   "alternativa": "Una definizione per durata dei sintomi: il testo non la dà.",
+   "citazione": "c9"
+  },
+  {
+   "id": "int-9",
+   "punto": "«Dolore acuto di entità moderata» (ibuprofene/codeina). Il riquadro non dà una soglia. Il Background riporta la scala analgesica dell'OMS con la VAS, in tre classi: lieve (VAS 1-4), lieve-moderato (VAS 5-6), grave o da moderato a grave (VAS 7-10). Nessuna classe si chiama «moderata» e il riquadro non rinvia alla VAS.",
+   "lettura": "Domanda sì/no di giudizio del medico; la scala è riportata nell'aiuto. Nessuna soglia sulla VAS.",
+   "alternativa": "Chiedere il punteggio VAS e fissare un intervallo (per esempio 5-6): il testo non lo stabilisce.",
+   "citazione": "c14"
+  },
+  {
+   "id": "int-10",
+   "punto": "«Non sia adeguatamente controllato con altri antidolorifici assunti singolarmente» (ibuprofene/codeina). Il riquadro non dice quali antidolorifici, quanti, per quanto tempo, né che cosa sia un controllo «adeguato». Il Background, parlando dell'indicazione del medicinale, nomina «paracetamolo o ibuprofene» come esempi («quali»).",
+   "lettura": "Una sola domanda sì/no di giudizio del medico, con le parole della Nota. Nessun elenco di antidolorifici obbligati.",
+   "alternativa": "Richiedere che siano stati provati specificamente paracetamolo o ibuprofene, o più di un antidolorifico (il plurale «altri antidolorifici»).",
+   "citazione": "c13"
+  },
+  {
+   "id": "int-11",
+   "punto": "Ibuprofene/codeina: la seconda tabella non richiama le patologie della prima, ma la frase d'apertura della Nota parla di «condizioni patologiche».",
+   "lettura": "L'indicazione di ibuprofene/codeina è quella scritta nella sua tabella, senza limite alle quattro patologie della prima; il Background ripete la stessa condizione senza nominarle.",
+   "alternativa": "Anche per ibuprofene/codeina il dolore deve rientrare nelle quattro patologie della prima tabella.",
+   "citazione": "c12"
+  },
+  {
+   "id": "int-12",
+   "punto": "Ibuprofene/codeina e adulti. Il Background dice che la combinazione «è indicata ... negli adulti»; il riquadro parla di «soggetti» senza limiti di età.",
+   "lettura": "L'età non è un criterio di rimborsabilità: la frase descrive l'indicazione autorizzata del medicinale ed è riportata fra le avvertenze.",
+   "alternativa": "Aggiungere il criterio «età di almeno 18 anni».",
+   "citazione": "c13"
+  },
+  {
+   "id": "int-13",
+   "punto": "«Artropatie su base connettivitica»: la Nota non elenca le malattie comprese. L'unico esempio nel testo («gravi malattie reumatologiche (come l'artrite reumatoide)») sta nelle avvertenze e non definisce la categoria.",
+   "lettura": "Domanda sì/no di giudizio del medico, con le parole della Nota. Nessun elenco di diagnosi.",
+   "alternativa": "Un elenco chiuso di diagnosi: il testo non lo dà.",
+   "citazione": "c3"
+  },
+  {
+   "id": "int-14",
+   "punto": "«Osteoartrosi in fase algica o infiammatoria»: «fase algica» e «fase infiammatoria» non sono definite; «o» fra le due.",
+   "lettura": "«O» inclusivo: basta una delle due fasi. Due domande sì/no di giudizio del medico, più la domanda sulla diagnosi di osteoartrosi.",
+   "alternativa": "Nessuna lettura alternativa ragionevole dell'«o»; resterebbe da definire come si accerta la fase, che il testo non dice.",
+   "citazione": "c4"
+  },
+  {
+   "id": "int-15",
+   "punto": "Data di entrata in vigore del testo vigente. La pagina web non la riporta; il PDF del 2018 contiene solo l'allegato (pagine 21-28 della Gazzetta), senza gli articoli della determina; l'atto del 2012 entra in vigore il giorno successivo alla pubblicazione.",
+   "lettura": "«in_vigore_dal» è lasciato vuoto.",
+   "alternativa": "Ricavare la data dal testo della determina del 2018 in Gazzetta Ufficiale, che non è nel corpus.",
+   "citazione": "c31"
+  }
+ ],
+ "non_formalizzato": [
+  {
+   "testo": "«Classe A:» prima della tabella, nel riquadro dell'atto del 2012.",
+   "motivo": "La dicitura non compare nella pagina web vigente né nell'allegato del 2018. Il pacchetto non verifica la classe di rimborsabilità della singola confezione.",
+   "citazione": "c32"
+  },
+  {
+   "testo": "Intestazione «FANS IN ASSOCIAZIONE FISSA CON ALTRI ANALGESICI» della seconda tabella.",
+   "motivo": "Non pone condizioni: è usata solo come nome del gruppo di ibuprofene/codeina.",
+   "citazione": "c8"
+  },
+  {
+   "testo": "Elenco «Farmaco in nota» in testa alla pagina web.",
+   "motivo": "Non pone condizioni: ripete i principi attivi della tabella con grafie in parte diverse (vedi interpretazione int-3).",
+   "citazione": "c10"
+  },
+  {
+   "testo": "Considerazione dell'atto del 2012 sulla modifica delle indicazioni di nimesulide.",
+   "motivo": "È una premessa dell'atto, non una condizione: le condizioni di nimesulide sono prese dal riquadro (vedi interpretazione int-4).",
+   "citazione": "c33"
+  },
+  {
+   "testo": "Entrata in vigore dell'atto del 2012.",
+   "motivo": "Riguarda il testo del 2012, poi modificato nel 2018: non è usata come data di entrata in vigore del testo vigente (vedi interpretazione int-15).",
+   "citazione": "c34"
+  }
+ ]
+}

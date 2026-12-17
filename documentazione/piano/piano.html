@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano per il servizio Note AIFA</title>
+<meta name="claude:search" content="Documento di piano in italiano per trasformare un prototipo di tesi sulle Note AIFA in un servizio online per i medici. Contiene il confronto con le fonti ufficiali, i difetti verificati del prototipo, dieci controlli che definiscono la base pronta, il piano di lavoro, la catena dei documenti con agente browser, la lettura e l'oscuramento locale dei documenti del paziente, la responsabilità, il costo per utente, la roadmap e le decisioni aperte. Pagina di sola lettura con indice laterale, tabelle e uno schema.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* Layout: indice fisso a sinistra, colonna di lettura ~68ch, tabelle che scorrono da sole. */
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --ink: #16202b;
+  --muted: #566475;
+  --line: #d6dde5;
+  --accent: #1d4f91;
+  --accent-soft: #e6eef8;
+  --ok: #1c7a4d;
+  --ok-soft: #e3f3ea;
+  --warn: #8a5a00;
+  --warn-soft: #fbf0d6;
+  --crit: #a4262c;
+  --crit-soft: #fbe6e6;
+  --font-display: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #10161d;
+    --surface: #18212b;
+    --ink: #e6ecf2;
+    --muted: #9aa8b8;
+    --line: #2c3947;
+    --accent: #8ab4ee;
+    --accent-soft: #1c2c42;
+    --ok: #6fcf9c;
+    --ok-soft: #153325;
+    --warn: #e8bd5a;
+    --warn-soft: #3a2e10;
+    --crit: #f08a8f;
+    --crit-soft: #3d1a1c;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10161d;
+  --surface: #18212b;
+  --ink: #e6ecf2;
+  --muted: #9aa8b8;
+  --line: #2c3947;
+  --accent: #8ab4ee;
+  --accent-soft: #1c2c42;
+  --ok: #6fcf9c;
+  --ok-soft: #153325;
+  --warn: #e8bd5a;
+  --warn-soft: #3a2e10;
+  --crit: #f08a8f;
+  --crit-soft: #3d1a1c;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+a { color: var(--accent); }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.page {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 40px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px 80px;
+}
+nav.toc {
+  position: sticky;
+  top: 24px;
+  align-self: start;
+  font-size: 14px;
+  max-height: calc(100vh - 48px);
+  overflow-y: auto;
+}
+nav.toc p { margin: 0 0 8px; font-weight: 600; color: var(--muted); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; border-left: 1px solid var(--line); }
+nav.toc a { display: block; padding: 4px 12px; color: var(--muted); text-decoration: none; border-left: 2px solid transparent; margin-left: -1px; }
+nav.toc a:hover { color: var(--ink); border-left-color: var(--accent); }
+main { min-width: 0; }
+header.doc { margin-bottom: 28px; }
+header.doc .kicker { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); }
+h1 { font-family: var(--font-display); font-size: 38px; line-height: 1.15; margin: 6px 0 12px; text-wrap: balance; }
+h2 { font-family: var(--font-display); font-size: 26px; line-height: 1.2; margin: 56px 0 12px; padding-top: 8px; text-wrap: balance; }
+h3 { font-size: 17px; font-weight: 600; margin: 28px 0 6px; text-wrap: balance; }
+p, ul, ol { max-width: 68ch; }
+p { margin: 0 0 14px; }
+ul, ol { padding-left: 22px; margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+.lead { font-size: 18px; color: var(--muted); max-width: 62ch; }
+code, .mono { font-family: var(--font-mono); font-size: .88em; }
+code { background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; }
+.nota {
+  display: inline-block; font-family: var(--font-mono); font-size: .82em; font-weight: 500;
+  border: 1.5px solid currentColor; border-radius: 4px; padding: 0 6px; line-height: 1.5; white-space: nowrap;
+}
+.summary {
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent);
+  border-radius: 8px; padding: 20px 24px; margin: 20px 0;
+}
+.summary ol { margin: 0; max-width: 70ch; }
+.summary li { margin-bottom: 10px; }
+.findings { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 18px 0; }
+.finding { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; border-top: 3px solid var(--line); }
+.finding.crit { border-top-color: var(--crit); }
+.finding.warn { border-top-color: var(--warn); }
+.finding h3 { margin: 0 0 6px; font-size: 16px; }
+.finding p { margin: 0 0 8px; font-size: 14.5px; }
+.finding p:last-child { margin-bottom: 0; }
+.pill { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 9px; border-radius: 999px; white-space: nowrap; }
+.pill.ok { background: var(--ok-soft); color: var(--ok); }
+.pill.warn { background: var(--warn-soft); color: var(--warn); }
+.pill.crit { background: var(--crit-soft); color: var(--crit); }
+.pill.info { background: var(--accent-soft); color: var(--accent); }
+.table-wrap { overflow-x: auto; margin: 16px 0 20px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 14.5px; min-width: 640px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+th { font-size: 12px; letter-spacing: .05em; text-transform: uppercase; color: var(--muted); font-weight: 600; background: var(--bg); }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+figure { margin: 22px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; overflow-x: auto; }
+figure svg { display: block; width: 100%; min-width: 720px; height: auto; color: var(--ink); }
+figcaption { font-size: 14px; color: var(--muted); margin-top: 12px; max-width: 70ch; }
+.phase { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 16px 20px; margin: 12px 0; }
+.phase h3 { margin: 0 0 2px; }
+.phase .when { font-family: var(--font-mono); font-size: 12.5px; color: var(--muted); margin-bottom: 8px; }
+.phase ul { margin-bottom: 8px; }
+.phase .exit { font-size: 14.5px; margin: 0; padding-top: 8px; border-top: 1px dashed var(--line); }
+.callout { background: var(--warn-soft); border-radius: 8px; padding: 14px 18px; margin: 16px 0; max-width: 72ch; }
+.callout p { margin: 0; }
+.sources { font-size: 14px; }
+.sources li { margin-bottom: 4px; }
+footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+@media (max-width: 860px) {
+  .page { grid-template-columns: minmax(0, 1fr); gap: 16px; padding: 20px 16px 60px; }
+  nav.toc { position: static; max-height: none; }
+  nav.toc ol { flex-direction: row; flex-wrap: wrap; border-left: 0; gap: 4px 4px; }
+  nav.toc a { border: 1px solid var(--line); border-radius: 999px; margin: 0; padding: 2px 10px; }
+  h1 { font-size: 30px; }
+  h2 { font-size: 23px; margin-top: 44px; }
+  .findings { grid-template-columns: minmax(0, 1fr); }
+}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="toc" aria-label="Indice">
+  <p>Indice</p>
+  <ol>
+    <li><a href="#sintesi">In sintesi</a></li>
+    <li><a href="#fonti-ufficiali">Fonti ufficiali oggi</a></li>
+    <li><a href="#corpus">Corpus completo</a></li>
+    <li><a href="#difetti">Difetti verificati</a></li>
+    <li><a href="#perfetta">Cosa vuol dire «perfetta»</a></li>
+    <li><a href="#lavoro">Lavoro sulla base</a></li>
+    <li><a href="#funzioni">Le funzioni della tesi</a></li>
+    <li><a href="#catena">Catena dei documenti</a></li>
+    <li><a href="#documenti">Documenti del paziente</a></li>
+    <li><a href="#responsabilita">Responsabilità</a></li>
+    <li><a href="#costi">Costo per utente</a></li>
+    <li><a href="#architettura">Architettura</a></li>
+    <li><a href="#tracciabilita">Tracciabilità</a></li>
+    <li><a href="#infrastruttura">Dove gira il servizio</a></li>
+    <li><a href="#ux">Interfaccia</a></li>
+    <li><a href="#webapp">Web app e verifica</a></li>
+    <li><a href="#tutte">Tutte le Note</a></li>
+    <li><a href="#roadmap">Roadmap</a></li>
+    <li><a href="#decisioni">Decisioni tue</a></li>
+    <li><a href="#fonti">Fonti</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="doc">
+  <div class="kicker">cdss-note-aifa · 17 dicembre 2026 · rev. 11: web app costruita e provata, quattro Note verificate con due motori e due letture indipendenti, VPS in Italia al posto del server di casa · nulla è in linea, nessun clinico ha ancora firmato · codice della tesi non modificato</div>
+  <h1>Piano per il servizio Note AIFA</h1>
+  <p class="lead">Prima rendere inattaccabile il sistema sulle quattro Note, poi estenderlo a tutte. Per questa revisione ho fatto controllare ogni regola contro il suo PDF, ho eseguito il motore su migliaia di casi limite e ho scaricato dal sito AIFA l'intero corpus ufficiale: le pagine di tutte le Note e i 133 documenti collegati, letti uno per uno.</p>
+</header>
+
+<section id="sintesi">
+<div class="summary">
+<ol>
+  <li><strong>La base attuale non è ancora una base.</strong> Il motore dà esiti sbagliati in entrambe le direzioni su tutte e quattro le Note, e i 122 casi di prova non se ne accorgono perché contengono gli stessi errori. L'impianto (logica a tre valori, regole dichiarative, citazioni) resta giusto: vanno rifatti il contenuto e i controlli.</li>
+  <li><strong>Due Note su quattro vanno riscritte comunque.</strong> Verificato oggi su aifa.gov.it: la Nota 1 è abolita e sostituita dalla N01, che è un testo completamente diverso; la Nota 97 ha un nuovo testo in vigore dal 9 luglio 2026. La Nota 13 del progetto coincide byte per byte con quella ufficiale.</li>
+  <li><strong>«Perfetta» diventa una lista di dieci controlli misurabili</strong>, non un'impressione. Finché non sono tutti verdi sulle quattro Note non si aggiunge la quinta.</li>
+  <li><strong>Restano entrambe le funzioni della tesi</strong>: decisione deterministica e spiegazione generata. La spiegazione si genera e si verifica una volta per ogni combinazione di esiti delle regole, così costa zero a ogni uso e non vede mai dati di pazienti.</li>
+  <li><strong>L'agente con browser ricostruisce la catena dei documenti</strong>: ogni Nota rimanda a determine, allegati, schede tecniche, chiarimenti ufficiali. Il sistema segue i rimandi vincolanti fino in fondo, li sorveglia tutti e mostra al medico la catena dietro ogni citazione.</li>
+  <li><strong>I documenti del paziente si leggono e si oscurano nel browser del medico</strong> e non partono mai. Il medico vede cosa è stato oscurato e conferma ogni valore prima che il motore lo usi.</li>
+  <li><strong>Un disclaimer serve, ma da solo non toglie la responsabilità.</strong> Non vale verso il paziente, non copre il difetto del prodotto né la colpa grave, e non cambia la qualifica di dispositivo medico. Hai scelto di pubblicare tu: la consultazione può uscire subito, mentre società e assicurazione servono prima di accendere l'esito sul caso.</li>
+  <li><strong>Hai deciso: dosi e sicurezza calcolate sul paziente restano fuori dalla versione pubblica.</strong> Il servizio pubblico risponde sulla rimborsabilità e mostra dosi e avvertenze come testo ufficiale della Nota, uguale per tutti. Il calcolo sul paziente resta nell'ambiente di ricerca. Cade così il percorso da dispositivo medico per ciò che va in linea: niente marcatura CE, niente organismo notificato, tempi e costi molto più bassi.</li>
+  <li><strong>«Corretto sempre» si traduce in una regola verificabile: mai un esito su qualcosa di non verificato.</strong> Il sistema copre tutte le 30 Note e i documenti collegati per strati dichiarati; quando una fonte cambia o non è verificabile, per quella Nota l'esito si sospende e la pagina lo dice.</li>
+  <li><strong>Il corpus completo ora c'è.</strong> Tutte le 41 pagine delle Note (30 in vigore, 11 abolite) e i 133 documenti collegati, 1.065 pagine, sono scaricati, impronta per impronta, insieme a 82 atti in Gazzetta, 21 norme e 22 pagine AIFA sul contesto. Ogni Nota in vigore ha una scheda di lettura. Tutto è nel repository. Dentro i testi ufficiali ci sono 245 punti ambigui o in contraddizione: è il lavoro vero dell'estensione, e nessun automatismo lo risolve da solo.</li>
+  <li><strong>L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio</strong>, come hai chiesto: nessun compito pianificato su servizi esterni. Un processo sempre acceso chiede al database che cosa va ricontrollato e registra l'esito; la sospensione degli esiti quando una fonte cambia è una regola scritta nel database. Schema e processo sono nel repository e sono stati provati sulle fonti vere.</li>
+  <li><strong>Ogni risposta si può ricostruire fino alla frase della fonte.</strong> Una catena di sette anelli, ciascuno con un identificatore stabile: documento, frase, interpretazione, regola, pacchetto, valutazione, verbale. Il verbale nasce nel browser del medico, non contiene l'identità del paziente e chiunque può rieseguirlo per ottenere lo stesso esito. Niente di ciò che riguarda un caso viene registrato dal sito.</li>
+  <li><strong>La web app esiste e funziona in locale.</strong> Consultazione di tutte le 41 Note, ricerca per farmaco, verifica guidata su quattro Note (97, 66, N01, 13) con verbale rieseguibile. Tutto il calcolo avviene nel browser e una regola tecnica vieta alla pagina di contattare altri siti. Non è in linea.</li>
+  <li><strong>La logica è verificata in sette strati, e il confine è dichiarato.</strong> Due motori scritti in modo indipendente danno lo stesso esito su oltre 800.000 casi; ogni frase citata è ritrovata alla lettera nel testo ufficiale; ogni Nota è stata tradotta in regole due volte da lettori che non si sono visti, e le differenze sono state decise sul testo. Manca il settimo strato, che nessun programma sostituisce: la firma di un clinico. Senza quella firma il sito pubblico non accende nessun esito.</li>
+  <li><strong>Un VPS in un datacenter italiano al posto del server di casa</strong>, come hai proposto e poi confermato il 17 dicembre. Il VPS ospita sito, database e ingestion; il server di casa diventa il guardiano che controlla da fuori che i file serviti siano quelli pubblicati. Per ora è solo progetto: non è stato eseguito nulla su nessun server.</li>
+  <li><strong>La domanda del medico sono cinque domande.</strong> Quale Nota riguarda questa confezione, se il paziente rientra, chi può prescrivere e con quali adempimenti, per quanto vale, se vale ancora oggi. La tesi rispondeva alla seconda. Il piano aggiunge un canale per gli adempimenti, le norme transitorie come regole con scadenza e sette esiti distinti al posto di tre.</li>
+  <li><strong>Il costo per ogni medico in più è vicino a zero</strong>, perché calcolo, lettura dei documenti e spiegazioni avvengono sul suo dispositivo o sono preparati prima. I costi veri sono fissi: revisione clinica, soggetto responsabile, assicurazione.</li>
+</ol>
+</div>
+</section>
+
+<section id="fonti-ufficiali">
+<h2>Fonti ufficiali oggi</h2>
+<p>In questa sessione aifa.gov.it è raggiungibile. Ho scaricato l'elenco delle Note, le pagine delle quattro Note e i PDF collegati, e li ho confrontati con i file del progetto. Il 16 dicembre ho esteso lo scarico a tutte le Note e alla Gazzetta Ufficiale: il risultato è nella sezione successiva.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Nota</th><th>File nel progetto</th><th>Fonte ufficiale al 15.12.2026</th><th>Conseguenza</th></tr></thead>
+<tbody>
+<tr><td><span class="nota">01</span></td><td>Stampa da browser della pagina web della vecchia Nota 1, creata il 20.2.2026</td><td>«Nota 01 – abolita» con Determina Pres. 238/2026. La <span class="nota">N01</span> ha 7 pagine, cinque inibitori di pompa (entra il rabeprazolo, esce il misoprostolo) e cinque indicazioni: reflusso, profilassi con FANS, anticoagulanti, doppia antiaggregazione o cortisonici, ulcera, eradicazione di H. pylori, condizioni ipersecretorie. AIFA ha pubblicato anche un documento di domande e risposte (giugno 2026)</td><td><span class="pill crit">da riscrivere</span> Le quattro regole attuali non descrivono più nulla di vigente</td></tr>
+<tr><td><span class="nota">13</span></td><td><code>nota-13.pdf</code></td><td>Stessa impronta SHA-256 del file ufficiale. Ultima determina elencata: 19.1.2023</td><td><span class="pill ok">fonte valida</span> Le regole però coprono una sola delle quattro indicazioni</td></tr>
+<tr><td><span class="nota">66</span></td><td>Stampa da browser della pagina web, senza data</td><td>La pagina rimanda agli atti: determina in GU n. 197 del 24.8.2012 e modifica in GU n. 246 del 22.10.2018</td><td><span class="pill warn">fonte da sostituire</span> con gli atti; contenuto invariato per quanto visibile</td></tr>
+<tr><td><span class="nota">97</span></td><td><code>nota-97.pdf</code> e tre allegati (2020–2022)</td><td>Nuovo testo di 16 pagine «in vigore dal 9 luglio 2026» (Determina Pres. 17.6.2026): due allegati invece di tre, scheda di valutazione e prescrizione abrogata, soglie «≥2 (se maschi) e ≥3 (se femmine)» scritte nel testo</td><td><span class="pill crit">da riallineare</span> File diverso, struttura diversa</td></tr>
+</tbody>
+</table>
+</div>
+<p>L'elenco ufficiale riporta oggi <strong>30 Note in vigore</strong> (13, 15, 28, 31, 36, 39, 42, 51, 55, 56, 65, 66, 74, 75, 79, 82, 83, 85, 87, 88, 89, 90, 91, 95, 96, 97, 98, 99, 100, N01) e 11 marcate «abolita».</p>
+<p>Tre osservazioni fatte sui file ufficiali, utili per il resto del piano:</p>
+<ul>
+  <li><strong>La tabella delle dosi della nuova Nota 97 è un'immagine.</strong> Nel PDF non ha testo estraibile. Per leggerla serve un riconoscimento ottico, e un controllo umano sugli operatori.</li>
+  <li><strong>Il testo estraibile della nuova Nota 97 è danneggiato</strong>: le legature «ti», «tt», «ff» escono come caratteri mancanti («an·coagulante», «rispeto»). Un confronto letterale fra citazione e PDF va fatto su testo normalizzato o riletto otticamente.</li>
+  <li><strong>I PDF delle Note non dichiarano data, determina o versione al loro interno.</strong> L'identità di un documento si ricava solo dalla pagina che lo collega e dalla determina. È il motivo per cui serve la catena dei documenti descritta più avanti.</li>
+</ul>
+</section>
+
+<section id="corpus">
+<h2>Il corpus completo delle Note</h2>
+<p>Il 16 dicembre 2026 ho scaricato da aifa.gov.it l'elenco, la pagina di ogni Nota e ogni documento che quelle pagine collegano, con una pausa fra una richiesta e l'altra. Di ogni file ho calcolato l'impronta SHA-256, estratto il testo e contato le pagine prive di testo. Cinque lettori hanno poi letto per intero i documenti di ciascuna Nota in vigore, guardando l'immagine della pagina dove il testo mancava, e hanno compilato una scheda per Nota.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Cosa</th><th>Quanto</th></tr></thead>
+<tbody>
+<tr><td>Pagine delle Note</td><td>41: 30 in vigore, 11 abolite</td></tr>
+<tr><td>Documenti collegati, tutti scaricati</td><td>133, per 1.065 pagine e 97 MB: 95 atti, 23 testi di Nota, 8 allegati, 5 chiarimenti o comunicati, 2 piani terapeutici</td></tr>
+<tr><td>Pagine senza testo estraibile</td><td>73, fra scansioni e tabelle inserite come immagine</td></tr>
+<tr><td>Note in vigore senza alcun documento</td><td>9, pubblicate solo come pagina web: 15, 28, 42, 55, 56, 82, 88, 89, 91</td></tr>
+<tr><td>Numeri di Gazzetta Ufficiale citati</td><td>86. Gli indici sono stati scaricati tutti; in 57 il programma ha trovato da solo un atto sulle Note, gli altri 29 sono leggi generali o richiedono lettura</td></tr>
+<tr><td>Contenuto delle 30 schede</td><td>200 farmaci, 115 indicazioni, circa 277 dati del paziente, 195 soglie numeriche, 245 ambiguità o incoerenze annotate</td></tr>
+<tr><td>Grafo dei documenti</td><td>260 nodi e 605 archi fra pagine, documenti, Gazzette e Note</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Le 30 Note in vigore, una per riga</h3>
+<p>La complessità (S, M, L, XL) stima il lavoro di formalizzazione: numero di farmaci, indicazioni, dati del paziente, tabelle e incoerenze. «Uso in medicina generale» è il giudizio del lettore sul testo, da far correggere a un medico di base.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Nota</th><th>Area</th><th>Complessità</th><th>Farmaci</th><th>Indicazioni</th><th>Dati paziente</th><th>Piano terap.</th><th>Uso in medicina generale</th></tr></thead>
+<tbody>
+<tr><td><span class="nota">13</span></td><td>Ipolipemizzanti</td><td><span class="pill crit">XL</span></td><td class="num">11</td><td class="num">6</td><td class="num">30</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">15</span></td><td>Albumina umana</td><td><span class="pill ok">S</span></td><td class="num">1</td><td class="num">2</td><td class="num">8</td><td>sì</td><td>media-bassa</td></tr>
+<tr><td><span class="nota">28</span></td><td>Megestrolo e medrossiprogesterone</td><td><span class="pill ok">S</span></td><td class="num">2</td><td class="num">4</td><td class="num">6</td><td>no</td><td>media</td></tr>
+<tr><td><span class="nota">31</span></td><td>Sedativi della tosse</td><td><span class="pill ok">S</span></td><td class="num">2</td><td class="num">2</td><td class="num">3</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">36</span></td><td>Testosterone</td><td><span class="pill ok">S</span></td><td class="num">1</td><td class="num">1</td><td class="num">5</td><td>sì</td><td>media</td></tr>
+<tr><td><span class="nota">39</span></td><td>Ormone della crescita</td><td><span class="pill crit">XL</span></td><td class="num">2</td><td class="num">15</td><td class="num">35</td><td>sì</td><td>bassa</td></tr>
+<tr><td><span class="nota">42</span></td><td>Bifosfonati (Paget, lesioni osteolitiche)</td><td><span class="pill ok">S</span></td><td class="num">2</td><td class="num">3</td><td class="num">2</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">51</span></td><td>Analoghi e antagonisti del GnRH</td><td><span class="pill warn">L</span></td><td class="num">7</td><td class="num">7</td><td class="num">12</td><td>sì</td><td>media</td></tr>
+<tr><td><span class="nota">55</span></td><td>Antibiotici iniettabili</td><td><span class="pill ok">S</span></td><td class="num">10</td><td class="num">2</td><td class="num">5</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">56</span></td><td>Antibiotici di riserva</td><td><span class="pill ok">S</span></td><td class="num">4</td><td class="num">2</td><td class="num">4</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">65</span></td><td>Sclerosi multipla</td><td><span class="pill info">M</span></td><td class="num">6</td><td class="num">2</td><td class="num">4</td><td>no</td><td>bassa</td></tr>
+<tr><td><span class="nota">66</span></td><td>FANS</td><td><span class="pill info">M</span></td><td class="num">23</td><td class="num">6</td><td class="num">5</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">74</span></td><td>Gonadotropine, infertilità</td><td><span class="pill info">M</span></td><td class="num">9</td><td class="num">3</td><td class="num">8</td><td>sì</td><td>bassa</td></tr>
+<tr><td><span class="nota">75</span></td><td>Disfunzione erettile neurogena</td><td><span class="pill ok">S</span></td><td class="num">5</td><td class="num">3</td><td class="num">6</td><td>sì</td><td>bassa</td></tr>
+<tr><td><span class="nota">79</span></td><td>Osteoporosi</td><td><span class="pill crit">XL</span></td><td class="num">10</td><td class="num">13</td><td class="num">22</td><td>sì</td><td>alta</td></tr>
+<tr><td><span class="nota">82</span></td><td>Antileucotrienici, asma</td><td><span class="pill ok">S</span></td><td class="num">2</td><td class="num">2</td><td class="num">5</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">83</span></td><td>Occhio secco nella sindrome di Sjögren</td><td><span class="pill ok">S</span></td><td class="num">2</td><td class="num">2</td><td class="num">5</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">85</span></td><td>Alzheimer</td><td><span class="pill info">M</span></td><td class="num">5</td><td class="num">4</td><td class="num">7</td><td>sì</td><td>media</td></tr>
+<tr><td><span class="nota">87</span></td><td>Incontinenza urinaria neurologica</td><td><span class="pill ok">S</span></td><td class="num">4</td><td class="num">1</td><td class="num">2</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">88</span></td><td>Cortisonici topici</td><td><span class="pill ok">S</span></td><td class="num">1</td><td class="num">1</td><td class="num">4</td><td>no</td><td>media</td></tr>
+<tr><td><span class="nota">89</span></td><td>Antistaminici</td><td><span class="pill ok">S</span></td><td class="num">12</td><td class="num">2</td><td class="num">4</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">90</span></td><td>Stipsi da oppiacei</td><td><span class="pill info">M</span></td><td class="num">3</td><td class="num">1</td><td class="num">6</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">91</span></td><td>Febuxostat, gotta</td><td><span class="pill ok">S</span></td><td class="num">1</td><td class="num">1</td><td class="num">5</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">95</span></td><td>Cheratosi attinica</td><td><span class="pill info">M</span></td><td class="num">5</td><td class="num">6</td><td class="num">7</td><td>no</td><td>media</td></tr>
+<tr><td><span class="nota">96</span></td><td>Vitamina D</td><td><span class="pill info">M</span></td><td class="num">3</td><td class="num">10</td><td class="num">12</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">97</span></td><td>Anticoagulanti orali nella FANV</td><td><span class="pill warn">L</span></td><td class="num">6</td><td class="num">1</td><td class="num">17</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">98</span></td><td>Anti-VEGF intravitreali</td><td><span class="pill info">M</span></td><td class="num">5</td><td class="num">2</td><td class="num">4</td><td>no</td><td>bassa</td></tr>
+<tr><td><span class="nota">99</span></td><td>BPCO</td><td><span class="pill warn">L</span></td><td class="num">20</td><td class="num">1</td><td class="num">10</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">100</span></td><td>Diabete di tipo 2</td><td><span class="pill warn">L</span></td><td class="num">31</td><td class="num">3</td><td class="num">18</td><td>no</td><td>alta</td></tr>
+<tr><td><span class="nota">N01</span></td><td>Inibitori di pompa protonica</td><td><span class="pill info">M</span></td><td class="num">5</td><td class="num">7</td><td class="num">16</td><td>no</td><td>alta</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Quattordici Note sono brevi, nove medie, quattro lunghe e tre molto lunghe (13, 39, 79). Le quattro del prototipo non sono le più facili: la 13 è fra le tre più complesse dell'intero catalogo.</p>
+
+<h3>Cosa emerge leggendo tutto</h3>
+<p><strong>I testi ufficiali si contraddicono al loro interno.</strong> È il dato più importante. Alcuni esempi dalle schede; i primi tre sono stati verificati sull'immagine della pagina:</p>
+<ul>
+  <li><span class="nota">N01</span> scrive «età ≥65 anni» nel testo e «età &gt;65 anni» nella tabella dei dosaggi.</li>
+  <li><span class="nota">97</span> usa «≤4 / &gt;4» a pagina 1 e «&lt;4 / &gt;4» nell'Allegato 2; il tempo in intervallo terapeutico è «&lt;70%» in un punto e «&lt;60%» in una tabella. La frase chiave del punto C è priva di verbo.</li>
+  <li><span class="nota">96</span> scrive «&lt;12» e «&lt;20 ng/mL» nella Nota, «0-12» e «13-20» nell'allegato, che riporta anche la funzione renale con un'unità di misura sbagliata.</li>
+  <li><span class="nota">79</span> chiede per lo stesso farmaco «≥2» fratture in un punto e «&gt;2» in un altro, e rimanda a un «calcolatore validato» senza dire quale.</li>
+  <li><span class="nota">13</span> ha soglie di rischio che non combaciano fra testo e tabelle.</li>
+  <li><span class="nota">100</span> mette come ingresso «HbA1c superiore a 53 mmol/mol» ma poi parla di obiettivi individuali e ammette la sostituzione «anche con HbA1c a target».</li>
+</ul>
+<p>Un sistema che dà esiti deve scegliere una lettura per ognuno di questi punti. La scelta spetta al revisore clinico, va scritta nel registro delle interpretazioni e mostrata al medico. Le 245 annotazioni delle schede sono la prima stesura di quel registro per l'intero catalogo.</p>
+<p><strong>Gli operatori si perdono nell'estrazione del testo.</strong> In almeno due atti (determina del 19.1.2023 della Nota 13, Nota 95) il segno «≥» è stampato come «&gt;» sottolineato, e il testo estratto restituisce «&gt;». Nella Nota 97 e nella 100 le tabelle delle dosi e dell'uso per funzione renale sono immagini; nella 100 l'informazione sta solo nel colore delle celle. Ogni soglia va quindi confermata sull'immagine della pagina, non sul testo estratto.</p>
+<p><strong>Pagina web e atto non sempre coincidono.</strong></p>
+<ul>
+  <li><span class="nota">66</span>: l'allegato in Gazzetta del 2018 elenca 21 antinfiammatori in monoterapia, la pagina web 26.</li>
+  <li><span class="nota">99</span>: il PDF elenca cinque associazioni di due broncodilatatori, la pagina web quattro.</li>
+  <li><span class="nota">28</span>: la pagina web differisce dall'atto del 2007.</li>
+  <li><span class="nota">55</span>: la pagina annuncia sei gruppi e ne elenca cinque.</li>
+</ul>
+<p>La regola del piano resta: fa fede l'atto in Gazzetta; la differenza con la pagina si segnala e si mostra.</p>
+<p><strong>Sulle pagine restano documenti superati.</strong> Le domande e risposte del 2022 sulla Nota 99 e il comunicato del 2020 sulla Nota 97 descrivono piani terapeutici e schede che le determine del 2026 hanno abrogato. Il foglio informativo allegato alla Nota 98 non cita un farmaco che la Nota include. Ogni documento del grafo deve quindi avere uno stato (vigente, superato, storico), e solo i vigenti possono sostenere una regola.</p>
+<p><strong>Nove Note esistono solo come pagina web.</strong> Per loro la pagina non riporta né l'atto né la data. Prima di formalizzarle va trovato l'atto in Gazzetta che le ha istituite o modificate per ultimo: è un compito per l'agente con browser, con conferma umana.</p>
+<p><strong>In dodici Note la risposta dipende dalla Regione</strong> (36, 39, 51, 65, 74, 85, 88, 97, 98, 99, 100, N01): centri autorizzati, modelli di piano terapeutico, registri, abilitazione dei prescrittori. Nella Nota 39 l'iscrizione al registro nazionale è una condizione del rimborso. Lo strato regionale non è quindi un'estensione lontana: va dichiarato nell'esito di queste dodici Note dal primo giorno.</p>
+<p><strong>In tre Note conta la confezione, non il principio attivo</strong> (83, 87, 88). L'elenco AIFA dei farmaci di classe A, nella versione del 31.7.2026 con 10.767 confezioni, non ha una colonna con la Nota. L'abbinamento fra confezione e Nota va costruito da altre fonti ufficiali, ancora da individuare e verificare.</p>
+<p><strong>Diciannove Note rimandano alle schede tecniche</strong> dei farmaci per dosi, limiti d'uso o controindicazioni. Sette Note (51, 66, 90, 96, 97, 100, N01) riportano dosi nel proprio testo: nella versione pubblica si mostrano come testo ufficiale, senza calcolo sul paziente.</p>
+<p><strong>Le Note sono quasi indipendenti fra loro.</strong> Gli unici rimandi da una Nota all'altra sono 96 → 79 e N01 → 1 e 48 abolite. Diversi atti sono però condivisi: una determina del 2007 è collegata da sette Note. Una modifica a un atto condiviso deve sospendere tutte le Note che ne dipendono.</p>
+<p><strong>Il catalogo si muove.</strong> Solo nel 2026 risultano modificate o sostituite le Note 1 e 48 (N01), 31, 39, 51, 74, 85, 97, 99. La sorveglianza quotidiana non è un accessorio.</p>
+
+<h3>Cosa cambia nel piano</h3>
+<ul>
+  <li><strong>Il registro delle interpretazioni diventa il prodotto principale della revisione clinica</strong>, più delle regole: 245 punti già individuati, da decidere e firmare.</li>
+  <li><strong>Ogni soglia si conferma sull'immagine della pagina.</strong> Il confronto solo testuale non basta.</li>
+  <li><strong>Lo stato dei documenti (vigente, superato) entra nel grafo</strong> come dato obbligatorio.</li>
+  <li><strong>L'ordine di estensione si decide su complessità e uso</strong>, non sul numero della Nota: è descritto in «Tutte le Note».</li>
+  <li><strong>La consultazione può uscire subito</strong>: il materiale per una pagina affidabile per ciascuna delle 30 Note è già raccolto e verificato per impronta.</li>
+</ul>
+
+<h3>Oltre le Note: atti, norme, pagine collegate</h3>
+<p>Su tua richiesta il corpus è stato esteso a ciò che circonda le Note, sempre dalle fonti ufficiali.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Cosa</th><th>Fonte</th><th>Quanto</th></tr></thead>
+<tbody>
+<tr><td>Testo integrale degli atti sulle Note</td><td>Gazzetta Ufficiale</td><td>82 atti, 78 con testo estraibile; fra questi atti sulle Note 42 e 55, che sul sito AIFA esistono solo come pagina web</td></tr>
+<tr><td>Norme generali nel testo vigente</td><td>Normattiva</td><td>21 norme: classi di rimborso, obbligo di rispettare le Note, legge 648/96, uso fuori indicazione, codice dei medicinali, responsabilità sanitaria, prodotti difettosi, dati personali, dispositivi medici, diritto d'autore</td></tr>
+<tr><td>Pagine AIFA sul contesto e loro documenti</td><td>aifa.gov.it</td><td>22 pagine e 121 documenti, 107 copiati: registri e piani terapeutici, elenchi di classe A e H, liste di trasparenza, legge 648/96, fondo 5%, innovativi, carenti, biosimilari, note legali</td></tr>
+</tbody>
+</table>
+</div>
+<p>Tre cose trovate in queste pagine contano per il piano:</p>
+<ul>
+  <li><strong>Il Prontuario viene rivisto ogni anno.</strong> Il comunicato AIFA del 2 dicembre 2026 annuncia, in base alla legge di bilancio 2026, l'uscita dalla rimborsabilità dei medicinali a base di omega-3 dal 1° gennaio. Gli omega-3 sono fra i farmaci della Nota 13: la base va riallineata subito.</li>
+  <li><strong>I piani terapeutici sono molti più delle Note.</strong> In un comunicato sul tavolo tecnico di revisione AIFA ne contava 144; Note e piani insieme riguardano circa 350 principi attivi. L'elenco AIFA scaricato ne riporta 19 gestiti sulla sua piattaforma, su 399 voci attive fra registri e piani; gli altri stanno nelle singole determine.</li>
+  <li><strong>Gli atti più recenti non sono citati per numero di Gazzetta</strong> in nessun documento delle pagine. Il controllo sulla Gazzetta del 2026 ha trovato quelli delle Note N01, 39, 74, 97 e 99; mancano ancora quelli delle Note 31, 51 e 85.</li>
+</ul>
+
+<h3>Fonti sempre aggiornate</h3>
+<p>Hai chiesto che il sistema segua da solo i cambiamenti di documenti e norme. Il corpus ha ora un controllo eseguibile, <code>verifica_aggiornamenti.py</code>, che confronta con la copia: l'elenco delle Note, il testo di ogni pagina e i documenti che collega, dimensione e data di ogni documento (o l'impronta, nel controllo completo), il testo vigente delle norme e i numeri nuovi della Gazzetta Ufficiale alla ricerca di atti sulle Note.</p>
+<p>Primo controllo, eseguito oggi: 615 fonti verificate, nessun cambiamento su pagine, documenti e norme; letti i 291 numeri della Gazzetta del 2026 e trovati otto atti sulle Note, fra cui quelli vigenti delle Note 39, 74, 97 e 99 e le abrogazioni delle Note 11 e 84. Il primo tentativo aveva dato un falso allarme su ogni pagina, per il riquadro delle notizie che AIFA aggiorna ogni giorno: ora il confronto lo ignora. Restano da trovare a mano gli atti del 2026 delle Note 31, 51 e 85, che la regola sul titolo non ha visto.</p>
+<p><strong>Ingestion e database.</strong> Hai chiesto che il controllo non passi da compiti pianificati su un servizio esterno, ma da un'ingestion automatica con un database nostro, e hai proposto PostgreSQL. È la scelta giusta e l'ho messa in pratica. Il database tiene fonti, versioni, controlli, rimandi, Note con le loro versioni nel tempo, cambiamenti, interpretazioni e pacchetti pubblicati; non contiene dati di pazienti. Un processo sempre acceso chiede al database quali fonti sono in scadenza, le scarica e registra l'esito.</p>
+<p>Che cosa ho provato su un PostgreSQL vero: caricato l'intero corpus (514 fonti, 493 versioni, 41 Note, 766 rimandi, 245 voci del registro); quattordici prove delle regole, tutte superate, fra cui la sospensione dell'esito quando cambia il testo di una Nota e il collegamento di sette Note quando cambia una determina condivisa; due passate sulle fonti reali, la seconda con 64 pagine AIFA invariate su 64 e un atto della Gazzetta, reso sconosciuto apposta, ritrovato e collegato alla Nota 97. Provando sono emersi altri due falsi allarmi, corretti: il riquadro di Instagram e gli elenchi di notizie che il sito riordina a ogni richiesta. Dettagli e ciò che manca in <code>documentazione/ingestione-e-database.md</code>.</p>
+<p>La regola è a due velocità. La consultazione si aggiorna da sola, lo stesso giorno. Gli esiti sul caso si sospendono per le Note toccate e si riaccendono solo dopo revisione e firma. Il progetto completo, con ciò che resta da costruire, è nel documento <code>documentazione/aggiornamento-continuo.md</code>.</p>
+<p>Due fonti non si lasciano scaricare da un programma: la banca dati dei farmaci di AIFA chiude la connessione ed EUR-Lex chiede un controllo riservato ai browser. Non le ho aggirate. Per schede tecniche e dati per confezione serve un canale che AIFA ammette: i dati aperti del suo catalogo o una richiesta diretta.</p>
+
+<h3>Dove sta il corpus</h3>
+<p>Tutto è nel repository del progetto, ramo <code>claude/elegant-carson-ep7nz6</code>:</p>
+<ul>
+  <li><code>corpus_ufficiale/</code>: pagine e documenti delle Note, testo estratto, indici della Gazzetta e testi degli atti, norme, pagine collegate, con manifesti, impronte, grafo e i programmi che riscaricano tutto;</li>
+  <li><code>corpus_ufficiale/aggiornamenti/</code>: esito e registro dei controlli sulle fonti;</li>
+  <li><code>database/</code>: schema PostgreSQL, primo carico del corpus e prove delle regole;</li>
+  <li><code>ingestione/</code>: il processo che tiene il database allineato alle fonti, con un adattatore per tipo di fonte;</li>
+  <li><code>documentazione/DIARIO.md</code>: il diario di lavoro, aggiornato a ogni sessione insieme ai commit;</li>
+  <li><code>documentazione/</code>: questo piano in capitoli, una scheda per ciascuna delle 30 Note, il registro delle ambiguità, il perimetro che tiene il sito fuori dalla qualifica di dispositivo medico, la mappa del contesto normativo con ciò che manca.</li>
+</ul>
+<p>I documenti sono copie senza modifiche, con la fonte citata, per studio e senza fini di lucro: è l'uso che le note legali di AIFA ammettono. Prima di qualunque ricavo va chiesto ad AIFA il permesso scritto. Il sito pubblico dovrà comunque collegare al documento originale.</p>
+<div class="callout"><p>Limiti di questa lettura. Le schede sono una prima lettura fatta da modelli, non una revisione clinica: servono a misurare il lavoro e a preparare il registro, non a dare esiti. Gli atti in Gazzetta e le norme sono stati scaricati ma non riletti per intero. Schede tecniche dei medicinali, regole regionali, schede dei registri e regolamenti europei non sono nel corpus: le prime e gli ultimi stanno su siti che rifiutano lo scarico automatico.</p></div>
+</section>
+
+<section id="difetti">
+<h2>Difetti verificati nella base attuale</h2>
+<p>Tre letture indipendenti hanno confrontato ogni regola con le pagine dei PDF, anche come immagini, e hanno eseguito il motore reale su casi costruiti apposta. Io ho aggiunto due prove automatiche: 3.552 valutazioni in cui tolgo un dato alla volta ai 122 casi, e una serie di ingressi anomali. Tutto ciò che segue è stato eseguito, non dedotto. Nessun file del progetto è stato toccato.</p>
+
+<h3>Motore</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Difetto</th><th>Prova eseguita</th><th>Gravità</th></tr></thead>
+<tbody>
+<tr><td><strong>Il farmaco non viene confrontato con la Nota.</strong> Solo la Nota 66 ha un elenco chiuso</td><td>Apixaban valutato con la Nota 13 → rimborsabile. Atorvastatina o ibuprofene con la Nota 01 → rimborsabile. Aspirina con la Nota 97 → rimborsabile</td><td><span class="pill crit">critico</span></td></tr>
+<tr><td><strong>Un dato mancante può diventare un rifiuto definitivo.</strong> È la proprietà che la tesi indica come garanzia centrale</td><td>5 violazioni su 3.552, tutte nella Nota 13: togliendo LDL o un altro dato decisivo l'esito passa da rimborsabile a non rimborsabile invece che a non determinabile. Causa: un'eccezione rimasta ignota non sospende l'inclusione che avrebbe scavalcato</td><td><span class="pill crit">critico</span></td></tr>
+<tr><td><strong>Dato assente e dato «non so» sono trattati in modo diverso</strong> nel calcolo del rischio cardiovascolare</td><td>Nota 13, fattori di rischio assenti → rimborsabile; uno solo indicato come ignoto → non determinabile</td><td><span class="pill warn">alto</span></td></tr>
+<tr><td><strong>Nessun controllo su tipo, unità e plausibilità</strong></td><td>Età come testo «82» → errore interno. Età 820 e peso −5 accettati, con dose ridotta emessa. «si» al posto di vero → trattato come falso → non rimborsabile. Creatinina 133 (µmol/L) letta come mg/dl</td><td><span class="pill crit">critico</span></td></tr>
+<tr><td><strong>Le fasce numeriche hanno buchi sui decimali</strong></td><td>VFG 29,5 non cade né in 15–29 né in 30–49: nessuna indicazione per rivaroxaban e apixaban</td><td><span class="pill crit">critico</span></td></tr>
+<tr><td><strong>Un valore di testo non previsto è un rifiuto</strong></td><td>Indicazione «Osteoartrosi_Algica» o «artrite_reumatoide» → non rimborsabile definitivo invece di errore di compilazione</td><td><span class="pill warn">alto</span></td></tr>
+<tr><td><strong>La guida clinica tace quando manca un dato</strong> e non dice mai «dose standard»</td><td>Apixaban, 82 anni, peso e creatinina ignoti → nessuna indicazione di dose. Paziente senza criteri di riduzione → nessuna indicazione. I due casi sono indistinguibili</td><td><span class="pill crit">critico</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Fedeltà alle Note</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Nota</th><th>Cosa non corrisponde al testo</th><th>Esempi eseguiti</th></tr></thead>
+<tbody>
+<tr><td><span class="nota">13</span></td><td>Sette regole coprono una delle quattro indicazioni rimborsate. Mancano i livelli di trattamento per farmaco, i sei mesi per il rischio medio, le dislipidemie familiari, l'insufficienza renale, le iperlipidemie da farmaci, fibrati e omega-3, il limite degli 80 anni. Una regola introduce una deroga alla dieta che il testo non prevede</td><td>Ezetimibe da sola senza intolleranza alle statine → rimborsabile (la Nota dice no). Diabetico senza altri fattori, LDL 125 → non rimborsabile (per la Nota è alto rischio: sì). Paziente con HIV in terapia, LDL 190 → non rimborsabile (la Nota rimborsa a prescindere dal punteggio)</td></tr>
+<tr><td><span class="nota">97</span></td><td>Le soglie di riduzione della dose nel motore sono ≥80 anni, ≤60 kg, ≥1,5 mg/dl; la tabella della Nota, vecchia e nuova, riporta &gt;80, &lt;60, &gt;1,5. Il commento «operatori confermati visivamente» non regge al confronto con la pagina. Manca «pazienti adulti». Quattro condizioni che l'allegato «sconsiglia fortemente» sul piano clinico diventano rifiuto di rimborso</td><td>Apixaban, 80 anni, 60 kg → il motore indica 2,5 mg; il testo letterale della Nota dà 5 mg. Apixaban con VFG 10 e due criteri → propone una dose per un farmaco «non raccomandato». Paziente di 16 anni → rimborsabile. Warfarin con protesi valvolare meccanica → rimborsabile «secondo Nota 97», che riguarda solo la fibrillazione non valvolare</td></tr>
+<tr><td><span class="nota">66</span></td><td>Le cinque esclusioni rigide vengono dal paragrafo sulla sicurezza, non dal riquadro prescrittivo: sono controindicazioni cliniche trasformate in rifiuti di rimborso. Per l'ulcera pregressa il testo dice anzi che molti pazienti reumatologici gravi possono trarre beneficio dai FANS. Ibuprofene con codeina è costretto dentro le quattro patologie, mentre ha una tabella propria</td><td>Artrite reumatoide, ulcera pregressa guarita, naprossene → non rimborsabile. Ibuprofene con codeina per dolore post-operatorio → non rimborsabile. «Fastum» (gel) e «Moment» (da banco) → rimborsabili, perché il nome è ricondotto al principio attivo senza guardare confezione e via di somministrazione</td></tr>
+<tr><td><span class="nota">01</span></td><td>Nessuna regola sull'elenco dei farmaci; un avviso sulla «triplice terapia» citato dal PDF non esiste nel PDF. Il tutto riferito a una Nota abolita</td><td>Rabeprazolo → rimborsabile con la vecchia Nota, che non lo includeva</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Controlli e misure</h3>
+<ul>
+  <li><strong>Il 100% dei casi superati è circolare.</strong> Almeno una ventina dei 122 casi attesi fissano come corretto un esito che il testo della Nota non sostiene (per esempio N01-023, N66-002, N13-007, N13-027, N97-012). Regole e casi vengono dalla stessa lettura.</li>
+  <li><strong>Le citazioni dei casi di prova sono in gran parte parafrasi</strong>: 22 su 32 per la Nota 13 e 36 su 40 per la Nota 97 non si trovano nel PDF alla pagina indicata.</li>
+  <li><strong>Le citazioni delle regole sono migliori ma non pulite</strong>: frammenti cuciti da celle diverse, una regola sul rivaroxaban che cita la cella dell'edoxaban, nomi di sezione inventati, una pagina sbagliata.</li>
+  <li><strong>I metadati dei cataloghi non hanno riscontro</strong>: versione «2024-11», data di scarico «2026-01-XX», impronte troncate.</li>
+  <li><strong>Sulla parte neurale valgono i numeri della tesi</strong>: recupero dei passaggi 0,75 a cinque risultati, conseguenza logica verificata nell'8–30% delle frasi, un quarto delle spiegazioni identico, 14,5 secondi di attesa media.</li>
+  <li><strong>Riproducibilità</strong>: mancano la cartella con le impronte dei PDF, il file principale della demo Streamlit e alcuni file di stato; il percorso Docker indicizza una versione delle collezioni e ne interroga un'altra.</li>
+</ul>
+<div class="callout"><p><strong>Lettura complessiva.</strong> Non sono sviste isolate. Hanno tre cause comuni: un modello delle regole troppo povero per come sono scritte le Note, l'assenza di una seconda lettura indipendente, e nessun controllo automatico fra soglie della regola e testo. Il piano agisce su queste tre cause.</p></div>
+</section>
+
+<section id="perfetta">
+<h2>Cosa vuol dire «perfetta»</h2>
+<p>Una norma con termini come «dieta eseguita in modo corretto» o «età avanzata» non si lascia tradurre in codice in modo dimostrabilmente perfetto. Si può però dimostrare che il sistema è <strong>fedele, completo e prudente</strong> rispetto a un testo identificato, e che ogni punto in cui serve giudizio è stato deciso da un clinico e scritto. Propongo dieci controlli; la base è pronta quando sono tutti verdi sulle quattro Note.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>Controllo</th><th>Misura</th><th>Oggi</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td><strong>Fonte identificata</strong></td><td>Ogni Nota è legata all'atto vigente e a tutti i documenti a cui rimanda in modo vincolante, con impronta completa, data di scarico e data di efficacia</td><td><span class="pill crit">1 su 4</span></td></tr>
+<tr><td class="num">2</td><td><strong>Copertura dichiarata</strong></td><td>Ogni frase prescrittiva è collegata a una regola, oppure marcata «mostrata come testo» con motivo. 100% delle frasi classificate</td><td><span class="pill crit">assente</span></td></tr>
+<tr><td class="num">3</td><td><strong>Citazione letterale</strong></td><td>100% degli estratti presenti nel documento alla pagina indicata; per tabelle e immagini, ritaglio dell'immagine allegato alla regola</td><td><span class="pill warn">parziale</span></td></tr>
+<tr><td class="num">4</td><td><strong>Soglie uguali al testo</strong></td><td>Ogni operatore e ogni numero della regola è confrontato con il testo citato da un controllo automatico e da una persona. Zero differenze non motivate</td><td><span class="pill crit">assente</span></td></tr>
+<tr><td class="num">5</td><td><strong>Registro delle interpretazioni</strong></td><td>Ogni ambiguità ha una decisione firmata da un clinico o farmacista: valore 5% del punteggio di rischio, «&gt;80» o «≥80», età avanzata, seconda linea</td><td><span class="pill crit">assente</span></td></tr>
+<tr><td class="num">6</td><td><strong>Prudenza dimostrata</strong></td><td>Zero casi in cui togliere un dato trasforma un esito definitivo in un altro esito definitivo, su prove generate in automatico a ogni modifica</td><td><span class="pill warn">5 violazioni</span></td></tr>
+<tr><td class="num">7</td><td><strong>Ingressi blindati</strong></td><td>Tipo, unità, intervallo plausibile, valori ammessi, farmaco appartenente alla Nota: un ingresso non valido è un errore esplicito, mai un esito</td><td><span class="pill crit">assente</span></td></tr>
+<tr><td class="num">8</td><td><strong>Casi indipendenti</strong></td><td>Casi attesi scritti da clinici che non hanno visto le regole, più una seconda formalizzazione indipendente confrontata su migliaia di pazienti generati. Ogni disaccordo chiuso</td><td><span class="pill crit">assente</span></td></tr>
+<tr><td class="num">9</td><td><strong>Test che mordono</strong></td><td>Alterando una soglia o un operatore alla volta, almeno il 95% delle alterazioni fa fallire un test; casi generati esattamente sul confine di ogni soglia</td><td><span class="pill crit">non misurato</span></td></tr>
+<tr><td class="num">10</td><td><strong>Guida clinica completa</strong></td><td>Per ogni farmaco con dosi nella Nota: dose standard, ridotta, non raccomandata o non valutabile, sempre uno dei quattro e mai il silenzio. Vale per l'ambiente di ricerca; nella versione pubblica il controllo è che la tabella della Nota sia riportata identica, con il ritaglio dell'originale</td><td><span class="pill crit">assente</span></td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="lavoro">
+<h2>Lavoro sulla base</h2>
+<h3>1 · Separare tre risposte che oggi sono mescolate</h3>
+<p>È la correzione concettuale più importante emersa dalla verifica. Una Nota contiene un riquadro che fissa le condizioni di rimborso e un testo di accompagnamento con controindicazioni, avvertenze e dosi. Oggi il motore usa le controindicazioni per negare il rimborso. Il nuovo esito ha tre canali indipendenti, ciascuno con le proprie citazioni:</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Canale</th><th>Domanda</th><th>Da dove viene</th><th>Valori</th></tr></thead>
+<tbody>
+<tr><td><strong>Rimborsabilità</strong></td><td>Il SSN paga questo farmaco per questo paziente?</td><td>Solo riquadro prescrittivo e atto</td><td>Rimborsabile per l'indicazione X · non rimborsabile · non determinabile · fuori dalla Nota</td></tr>
+<tr><td><strong>Sicurezza</strong></td><td>La Nota segnala controindicazioni o cautele per questo paziente?</td><td>Testo di accompagnamento e, dove la Nota rimanda, scheda tecnica</td><td>Controindicato secondo la Nota · cautela · nulla da segnalare · non valutabile</td></tr>
+<tr><td><strong>Dose</strong></td><td>Quale dose indica la Nota?</td><td>Tabelle e allegati</td><td>Standard · ridotta · non raccomandato · non valutabile per dato mancante</td></tr>
+</tbody>
+</table>
+</div>
+<p>Nella versione pubblica si calcola sul paziente solo il primo canale. Sicurezza e dose compaiono come testo della Nota, non applicato ai dati inseriti; il loro calcolo resta nell'ambiente di ricerca.</p>
+<p>«Fuori dalla Nota» è un quarto esito necessario: un anticoagulante per una trombosi venosa non è «non rimborsabile», è regolato altrove. Oggi il motore lo nega.</p>
+
+<h3>2 · Un modello delle regole all'altezza del testo</h3>
+<ul>
+  <li><strong>Indicazioni alternative.</strong> La N01 ne ha cinque, la 13 quattro, la 66 due tabelle distinte. Ogni indicazione ha i propri farmaci, criteri, durata e rivalutazioni; l'esito dice quale è soddisfatta.</li>
+  <li><strong>Farmaco legato alla Nota per confezione.</strong> Si parte dalle liste AIFA dei farmaci di classe A con codice AIC, via di somministrazione e Nota associata. Spariscono l'elenco scritto a mano e gli errori sui nomi commerciali.</li>
+  <li><strong>Durate, tempi e rivalutazioni.</strong> «4–8 settimane», «almeno tre mesi di dieta», «rivalutare ogni 6–12 mesi» sono condizioni di prima classe.</li>
+  <li><strong>Intervalli senza buchi.</strong> Fasce definite come semiaperte sui numeri reali, con un controllo che verifica che ogni valore possibile cada in una fascia sola.</li>
+  <li><strong>Punteggi dichiarati.</strong> CHA₂DS₂-VASc, categoria di rischio cardiovascolare e clearance di Cockcroft-Gault diventano definizioni nel pacchetto di regole, con unità e intervalli.</li>
+  <li><strong>Un solo significato per «non so».</strong> Dato assente e dato dichiarato ignoto valgono entrambi ignoto. Falso si ottiene solo con una risposta.</li>
+  <li><strong>Dichiarazioni del medico.</strong> I termini di giudizio diventano domande esplicite con il testo della Nota accanto, registrate come dichiarazione di chi prescrive.</li>
+  <li><strong>Tempo.</strong> Ogni pacchetto ha «valido dal» e «valido fino al»; si può valutare a una data passata.</li>
+</ul>
+
+<h3>3 · Riscrivere le quattro Note con il metodo nuovo</h3>
+<ol>
+  <li><strong>Congelare le fonti</strong>: atti vigenti e documenti collegati, con impronta e data (controllo 1).</li>
+  <li><strong>Segmentare</strong> ogni documento in frasi prescrittive numerate, tabelle comprese (controllo 2).</li>
+  <li><strong>Compilare il registro delle interpretazioni</strong> con il revisore clinico prima di scrivere regole. Le prime voci sono già note: soglie dell'apixaban, punteggio 5%, lettura della casella del dabigatran fra 75 e 80 anni, VFG sotto 15 con inibitori del fattore Xa, «età avanzata», nimesulide in seconda linea.</li>
+  <li><strong>Prima formalizzazione</strong>, poi <strong>seconda formalizzazione indipendente</strong> fatta da un'altra persona o da un modello diverso che non vede la prima.</li>
+  <li><strong>Confronto automatico</strong> su pazienti generati, compresi quelli costruiti sul confine di ogni soglia. Ogni disaccordo va al clinico.</li>
+  <li><strong>Casi attesi scritti da clinici</strong>, almeno due per Nota, a partire da situazioni reali di ambulatorio.</li>
+  <li><strong>Firma</strong> regola per regola, con PDF a sinistra e regola in italiano a destra.</li>
+</ol>
+
+<h3>4 · Motore</h3>
+<ul>
+  <li>Correzione della sospensione: un'eccezione ignota rende ignota anche l'inclusione che dipende da essa.</li>
+  <li>Validazione degli ingressi con errori espliciti (controllo 7).</li>
+  <li>Proprietà di prudenza verificata a ogni modifica con prove generate (controllo 6).</li>
+  <li>Test di alterazione sulle regole (controllo 9).</li>
+  <li>I test attuali diventano vettori di conformità in JSON, indipendenti dal linguaggio, pronti per la versione che gira nel browser.</li>
+</ul>
+
+<h3>5 · Pulizia del progetto</h3>
+<ul>
+  <li>Un solo elenco delle Note, letto dai pacchetti; oggi è ripetuto in una trentina di file.</li>
+  <li>File mancanti ripristinati o riferimenti rimossi; percorso Docker coerente; integrazione continua che esegue tutti i controlli a ogni modifica.</li>
+  <li>Tesi e documentazione allineate ai numeri reali.</li>
+</ul>
+</section>
+
+<section id="funzioni">
+<h2>Le funzioni della tesi restano tutte</h2>
+<p>Hai confermato che vuoi mantenere tutto ciò che la tesi aveva impostato: decisione simbolica, spiegazione neurale con recupero dei passaggi, guida clinica su dosi, preferenze e avvertenze, tracciabilità di ogni regola, scenari «e se». Nessuna viene tolta. Cambia dove e quando ciascuna lavora, e in quale contesto può essere accesa per il pubblico.</p>
+<h3>Decisione</h3>
+<p>Resta deterministica, ripetibile e citata. È la parte che regge a una contestazione, perché ogni esito si può ricostruire passo per passo.</p>
+<h3>Spiegazione generata, ma una volta sola</h3>
+<p>Nel prototipo un modello da 8 miliardi di parametri scrive la spiegazione a ogni richiesta, in 14 secondi, con errori che vengono poi ripuliti. Il dato utile della tesi è che un quarto delle spiegazioni è identico: la spiegazione dipende da <em>quali regole sono scattate e con quale esito</em>, non dal paziente. Questo si può sfruttare fino in fondo.</p>
+<ul>
+  <li><strong>Firma della traccia.</strong> Per ogni versione di Nota, farmaco e combinazione di esiti delle regole c'è una firma. Le combinazioni raggiungibili sono finite e si possono elencare in automatico: per quattro Note, alcune centinaia o poche migliaia.</li>
+  <li><strong>Generazione alla costruzione.</strong> Per ogni firma un modello di frontiera scrive la spiegazione avendo davanti regole, citazioni letterali e testo della Nota. Si può usare il recupero semantico della tesi per portare nel contesto i passaggi di supporto.</li>
+  <li><strong>Verifica prima della pubblicazione.</strong> I numeri e i nomi di farmaco della spiegazione devono coincidere con quelli della traccia (controllo esatto). Ogni frase deve essere sostenuta da una citazione, giudicata da un secondo modello diverso. Un campione è letto da un clinico. Ciò che non passa non si pubblica.</li>
+  <li><strong>A ogni uso.</strong> Il browser cerca la firma e mostra il testo approvato, inserendo i valori del paziente in punti prefissati. Nessuna attesa, nessun costo, nessun dato inviato.</li>
+  <li><strong>Riserva.</strong> Se una firma non ha un testo approvato, il sistema compone la spiegazione dalle descrizioni delle regole e lo dichiara.</li>
+</ul>
+<p>Così la parte neurale resta, misurabile con gli stessi indicatori della tesi, e il suo punto debole (fedeltà non garantita al momento della risposta) viene spostato dove c'è tempo per controllare.</p>
+<h3>Altri lavori per i modelli</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Lavoro</th><th>Quando</th><th>Controllo</th></tr></thead>
+<tbody>
+<tr><td><strong>Formalizzatore</strong>: propone regole, variabili e casi dal documento</td><td>Alla costruzione</td><td>Citazioni verificate dal programma, seconda formalizzazione, firma clinica</td></tr>
+<tr><td><strong>Lettore di tabelle e immagini</strong>: trascrive tabelle come quella delle dosi</td><td>Alla costruzione</td><td>Due letture con strumenti diversi, confronto, ritaglio dell'immagine allegato alla regola</td></tr>
+<tr><td><strong>Agente dei documenti</strong>: trova e segue i rimandi</td><td>Periodico</td><td>Ogni rimando verificato in modo deterministico (sezione successiva)</td></tr>
+<tr><td><strong>Analista delle modifiche</strong>: distingue un refuso da un cambio di criterio</td><td>A ogni cambiamento</td><td>Non pubblica: apre una richiesta di revisione</td></tr>
+<tr><td><strong>Consultazione</strong>: risponde a domande sul testo delle Note</td><td>A richiesta, senza dati del paziente</td><td>Solo citazioni con collegamento; risposte frequenti conservate</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="catena">
+<h2>Catena dei documenti e agente con browser</h2>
+<p>Hai ragione sul problema: una Nota non è un documento, è il nodo di una rete. La verifica di oggi lo mostra bene. Il PDF della Nota 97 non contiene la propria data; la data sta nella pagina web e nella determina; la determina sostituisce l'allegato di un'altra determina del 2020; le dosi rimandano alle schede tecniche dei singoli farmaci; e le domande e risposte ufficiali sulla N01 definiscono «terapia con anticoagulanti» citando proprio i farmaci della Nota 97.</p>
+<figure>
+<svg viewBox="0 0 890 372" role="img" aria-label="Rete dei documenti della Nota 97: la pagina AIFA collega il testo in vigore e la determina; il testo rimanda agli allegati, alle schede tecniche e a fonti scientifiche; le domande e risposte sulla Nota N01 rimandano ai farmaci della Nota 97.">
+  <defs>
+    <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <g fill="none" stroke="currentColor" stroke-width="1.3">
+    <rect x="20" y="146" width="170" height="60" rx="6"/>
+    <rect x="270" y="40" width="200" height="60" rx="6" stroke="#1d7fd6" stroke-width="2.2"/>
+    <rect x="270" y="146" width="200" height="60" rx="6"/>
+    <rect x="270" y="252" width="200" height="60" rx="6"/>
+    <rect x="560" y="20" width="310" height="44" rx="6"/>
+    <rect x="560" y="76" width="310" height="44" rx="6"/>
+    <rect x="560" y="132" width="310" height="44" rx="6" stroke-dasharray="5 4"/>
+    <rect x="560" y="194" width="310" height="44" rx="6"/>
+    <rect x="560" y="250" width="310" height="44" rx="6"/>
+    <rect x="560" y="312" width="310" height="44" rx="6"/>
+    <line x1="190" y1="166" x2="268" y2="80" marker-end="url(#arr2)"/>
+    <line x1="190" y1="176" x2="268" y2="176" marker-end="url(#arr2)"/>
+    <line x1="470" y1="60" x2="558" y2="44" marker-end="url(#arr2)"/>
+    <line x1="470" y1="74" x2="558" y2="96" marker-end="url(#arr2)"/>
+    <line x1="470" y1="88" x2="558" y2="150" stroke-dasharray="5 4" marker-end="url(#arr2)"/>
+    <line x1="470" y1="170" x2="558" y2="212" marker-end="url(#arr2)"/>
+    <line x1="470" y1="186" x2="558" y2="268" marker-end="url(#arr2)"/>
+    <line x1="470" y1="290" x2="558" y2="330" marker-end="url(#arr2)"/>
+  </g>
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+    <text x="105" y="172" font-weight="600">Pagina AIFA</text>
+    <text x="105" y="190" font-size="11.5">«Nota 97»</text>
+    <text x="370" y="66" font-weight="600">Testo in vigore dal 9.7.2026</text>
+    <text x="370" y="84" font-size="11.5">16 pagine, senza data interna</text>
+    <text x="370" y="172" font-weight="600">Determina Pres. 17.6.2026</text>
+    <text x="370" y="190" font-size="11.5">dà data ed efficacia al testo</text>
+    <text x="370" y="278" font-weight="600">Pagina «Nota N01»</text>
+    <text x="370" y="296" font-size="11.5">testo e domande e risposte</text>
+  </g>
+  <g font-size="12.5" fill="currentColor">
+    <text x="574" y="39" font-weight="600">Allegati 1 e 2</text>
+    <text x="574" y="55" font-size="11">dosi, controindicazioni, procedure · tabella come immagine</text>
+    <text x="574" y="95" font-weight="600">Schede tecniche dei quattro DOAC</text>
+    <text x="574" y="111" font-size="11">«per una trattazione completa» · soglie di dose</text>
+    <text x="574" y="151" font-weight="600">Guida EHRA 2018, linee guida ESC, studi</text>
+    <text x="574" y="167" font-size="11">evidenza: registrata, non espansa</text>
+    <text x="574" y="213" font-weight="600">Determine 653/2020 e 1034/2020</text>
+    <text x="574" y="229" font-size="11">testo sostituito · storico delle versioni</text>
+    <text x="574" y="269" font-weight="600">Delibere del CdA 75/2025 e 44/2026</text>
+    <text x="574" y="285" font-size="11">abrogazione della scheda di prescrizione</text>
+    <text x="574" y="331" font-weight="600">«Anticoagulanti» = AVK e DOAC</text>
+    <text x="574" y="347" font-size="11">la N01 dipende dai farmaci della Nota 97</text>
+  </g>
+</svg>
+<figcaption>Rimandi osservati oggi sui documenti ufficiali. Linea continua: rimando che cambia ciò che il medico deve fare. Linea tratteggiata: evidenza scientifica. In blu il documento che il prototipo tratta come unica fonte. In basso, un rimando che arriva da un'altra Nota.</figcaption>
+</figure>
+
+<h3>Il modello: un grafo di documenti</h3>
+<ul>
+  <li><strong>Nodo.</strong> Ogni documento con indirizzo, data di scarico, impronta SHA-256, tipo (atto, testo consolidato, allegato, chiarimento ufficiale, scheda tecnica, elenco di farmaci, fonte scientifica), data di efficacia e stato (vigente, sostituito, abrogato).</li>
+  <li><strong>Arco.</strong> Ogni rimando con il passaggio esatto che lo contiene e il suo tipo: <em>è allegato di</em>, <em>sostituisce</em>, <em>abroga</em>, <em>rimanda per l'applicazione</em>, <em>definisce un termine</em>, <em>cita come evidenza</em>.</li>
+  <li><strong>Chiusura normativa.</strong> Si seguono fino in fondo tutti gli archi dei primi cinque tipi. Le citazioni scientifiche si registrano come riferimento e non si espandono: la bibliografia della Nota 13 ha 23 voci, e nessuna cambia ciò che il medico deve fare.</li>
+  <li><strong>Provenienza a catena.</strong> Ogni regola punta a un passaggio; se quel passaggio rimanda altrove, la regola porta anche il passaggio di destinazione. Il medico che apre una citazione vede il percorso: riquadro della Nota, allegato, scheda tecnica.</li>
+</ul>
+
+<h3>Cosa fa l'agente e cosa non fa</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Passo</th><th>Chi</th><th>Come</th></tr></thead>
+<tbody>
+<tr><td><strong>Scoperta</strong></td><td>Agente con browser</td><td>Apre la pagina della Nota come una persona, supera avvisi e menu, raccoglie i collegamenti; legge ogni documento e ne estrae i rimandi, anche quelli scritti a parole («si veda l'Allegato 2», «determinazione n. 653/2020»)</td></tr>
+<tr><td><strong>Risoluzione</strong></td><td>Agente con browser</td><td>Cerca il documento citato su AIFA, Gazzetta Ufficiale, Normattiva, banca dati dei farmaci; usa i moduli di ricerca dove non c'è un collegamento diretto</td></tr>
+<tr><td><strong>Verifica</strong></td><td>Programma, senza modello</td><td>Il passaggio che cita deve esistere alla lettera nel documento di partenza. Il documento trovato deve contenere numero, data o titolo citati. Provenienza solo da domini ammessi. Se una verifica fallisce il rimando resta «non risolto» e va a una persona</td></tr>
+<tr><td><strong>Lettura</strong></td><td>Estrattore di testo, più lettura ottica per immagini e tabelle</td><td>Testo con pagina e posizione; per le tabelle due letture indipendenti e ritaglio dell'immagine conservato</td></tr>
+<tr><td><strong>Sorveglianza</strong></td><td>Programma, ogni giorno</td><td>Riscarica tutti i nodi della chiusura e confronta le impronte; controlla l'elenco delle Note e i provvedimenti del CdA come preavviso</td></tr>
+<tr><td><strong>Seconda via</strong></td><td>Agente con browser, ogni settimana e a ogni anomalia</td><td>Rifà la scoperta da zero e confronta il grafo ottenuto con quello in uso: segnala nodi nuovi, spariti o cambiati</td></tr>
+<tr><td><strong>Impatto</strong></td><td>Programma, poi modello</td><td>Per ogni nodo cambiato elenca le regole le cui citazioni non coincidono più; il modello classifica il cambiamento e prepara la bozza</td></tr>
+<tr><td><strong>Decisione</strong></td><td>Revisore clinico</td><td>Approva o respinge. Fino ad allora l'esito per quella Nota è sospeso e la pagina lo dice</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Perché questa divisione.</strong> Un agente con browser è insostituibile per trovare e navigare, ma legge contenuti non fidati e può sbagliare o essere ingannato da ciò che legge. Per questo non ha alcun potere di scrittura: restituisce solo coppie «indirizzo e prova», ogni prova è ricontrollata da un programma, e nulla arriva al medico senza una firma. La sorveglianza quotidiana è un programma semplice, perché deve essere ripetibile e costare quasi nulla.</p>
+<h3>Il caso che giustifica tutto: le soglie dell'apixaban</h3>
+<p>La tabella della Nota 97 scrive età &gt;80, peso &lt;60 kg, creatinina &gt;1,5. La scheda tecnica europea, per quanto ricordo e da rileggere alla fonte, scrive ≥80, ≤60, ≥1,5. Il prototipo ha scelto la seconda lettura annotandola come correzione della prima. Con la catena dei documenti le due fonti sono entrambe presenti, la differenza è visibile, un clinico decide quale si applica e a un paziente di 80 anni esatti il medico vede la decisione e il suo motivo.</p>
+<h3>Confine</h3>
+<p>Seguire le schede tecniche allarga il perimetro: sono centinaia di documenti che cambiano spesso. Propongo di <strong>sorvegliarle tutte ma formalizzarne solo i paragrafi a cui la Nota rimanda espressamente</strong> (posologia e controindicazioni dei farmaci citati). Il resto è collegato e datato, non tradotto in regole.</p>
+</section>
+
+<section id="documenti">
+<h2>Documenti del paziente, letti e oscurati in locale</h2>
+<p>Per «OCR di Baidu» ho inteso PaddleOCR, il motore open source di Baidu, che ha una versione ufficiale per browser. Se pensavi a un altro prodotto dimmelo: l'impianto non cambia.</p>
+<h3>La scelta che risolve il problema giuridico</h3>
+<p>Rendere davvero anonimo un documento clinico è difficile: tolti nome e codice fiscale, restano età, sesso, date, diagnosi rare e nomi di strutture, che insieme possono ricondurre a una persona. Chi promette «anonimizzato» e poi riceve quei dati si assume un rischio. La posizione solida è un'altra: <strong>il servizio non riceve nulla</strong>. Documento, lettura, oscuramento e calcolo restano nel browser del medico, che tratta i dati del proprio paziente come già fa con la cartella clinica. Chi gestisce il sito non tratta dati sanitari perché non gli arrivano.</p>
+<p>L'oscuramento conserva comunque due funzioni: dà al medico una prova visibile di cosa il sistema ha riconosciuto come identificativo, e produce una copia pulita se vuole conservarla o allegarla a una segnalazione.</p>
+<h3>Il percorso</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>#</th><th>Passo</th><th>Cosa succede sul dispositivo</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td><strong>Caricamento</strong></td><td>Il medico trascina PDF, foto o file strutturati. I file sono letti in memoria; nessuna richiesta di rete parte</td></tr>
+<tr><td class="num">2</td><td><strong>Dati strutturati per primi</strong></td><td>Se il file contiene dati codificati (per esempio il profilo sanitario sintetico o un referto del Fascicolo Sanitario Elettronico con il documento strutturato incorporato), i valori si leggono dai codici, senza riconoscimento ottico. Da verificare sui documenti reali</td></tr>
+<tr><td class="num">3</td><td><strong>Testo</strong></td><td>PDF con testo: estrazione diretta. Scansioni e foto: PaddleOCR nel browser, con accelerazione grafica dove disponibile. I modelli si scaricano una volta e restano nella memoria del browser</td></tr>
+<tr><td class="num">4</td><td><strong>Riconoscimento degli identificativi</strong></td><td>Codice fiscale (con controllo del carattere finale), tessera sanitaria, nomi, date di nascita, indirizzi, telefoni, email, numeri di cartella, codici a barre, intestazioni delle strutture, nomi dei medici</td></tr>
+<tr><td class="num">5</td><td><strong>Prima conferma</strong></td><td>Il medico vede il documento con gli identificativi evidenziati, aggiunge o toglie riquadri, conferma</td></tr>
+<tr><td class="num">6</td><td><strong>Oscuramento vero</strong></td><td>Le pagine sono ridisegnate come immagini con i riquadri pieni; testo nascosto e metadati eliminati. Un rettangolo nero sopra un testo ancora presente non è un oscuramento</td></tr>
+<tr><td class="num">7</td><td><strong>Seconda conferma</strong></td><td>Il medico vede il risultato affiancato all'originale e un riepilogo di cosa è stato tolto</td></tr>
+<tr><td class="num">8</td><td><strong>Estrazione dei valori clinici</strong></td><td>Per ogni variabile che serve alla Nota scelta: valore, unità, data dell'esame e ritaglio dell'immagine da cui proviene</td></tr>
+<tr><td class="num">9</td><td><strong>Conferma dei valori</strong></td><td>Il medico conferma o corregge ogni valore decisivo. Solo i valori confermati entrano nel motore, come dichiarazione del medico</td></tr>
+<tr><td class="num">10</td><td><strong>Chiusura</strong></td><td>Alla chiusura della scheda tutto viene cancellato. Nessun salvataggio se il medico non lo chiede</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Come il medico verifica che nulla esca</h3>
+<ul>
+  <li><strong>Blocco tecnico.</strong> Dopo il caricamento della pagina, le regole di sicurezza del sito vietano al browser qualunque connessione in uscita dall'area documenti.</li>
+  <li><strong>Prova a portata di mano.</strong> La funzione lavora anche senza rete: il medico può attivare la modalità aereo e vedere che tutto funziona.</li>
+  <li><strong>Indicatore.</strong> Un contatore visibile delle richieste di rete partite durante la sessione: deve restare a zero.</li>
+  <li><strong>Codice pubblico</strong> della parte che gira nel browser, con verifica indipendente periodica.</li>
+</ul>
+<h3>Punti da trattare da specialista</h3>
+<ul>
+  <li><strong>Un errore di lettura su un numero è un rischio clinico.</strong> «1,5» letto «15» cambia una dose. Contromisure: ritaglio dell'immagine accanto a ogni valore, unità obbligatoria, intervalli plausibili, data dell'esame in evidenza, conferma manuale, e nessun valore letto in automatico che arrivi alla dose senza conferma.</li>
+  <li><strong>Diagnosi e storia clinica sono testo libero.</strong> Si propongono candidati da dizionari e codici, con il passaggio evidenziato; decide il medico. Un modello linguistico in locale per interpretare la prosa è una ricerca successiva: oggi nel browser sarebbe lento e poco affidabile.</li>
+  <li><strong>Se un giorno qualcosa dovrà partire</strong> (una segnalazione con il caso allegato), partono solo le variabili confermate, con età in fasce, senza testo libero, con consenso esplicito; e vanno comunque trattate come dati personali.</li>
+  <li><strong>Sicurezza del dispositivo.</strong> Il rischio residuo è il computer dello studio. Nulla viene scritto su disco per impostazione predefinita.</li>
+  <li><strong>Effetto regolatorio.</strong> Con le dosi fuori dal pubblico, la lettura dei documenti alimenta solo la verifica della rimborsabilità. Il riconoscimento ottico resta un modello appreso: se un giorno alimentasse una funzione clinica pubblica, il prodotto potrebbe rientrare nelle regole europee sui sistemi di intelligenza artificiale ad alto rischio. Oggi quel problema non si pone.</li>
+  <li><strong>Valutazione d'impatto sulla protezione dei dati</strong> da redigere comunque, per documentare che il servizio non riceve dati.</li>
+</ul>
+</section>
+
+<section id="responsabilita">
+<h2>Responsabilità</h2>
+<div class="callout"><p><strong>Inquadramento, non parere legale.</strong> Serve un avvocato esperto di sanità digitale prima di qualunque pubblicazione. Qui trovi le domande giuste da portargli.</p></div>
+<p>Te lo dico in modo diretto: <strong>chi mette a disposizione di medici uno strumento che indica dosi su dati di un paziente non può dichiararsi privo di responsabilità</strong>. Un'avvertenza «solo a scopo informativo» aiuta a delimitare l'uso previsto, ma non esclude la responsabilità per colpa grave né quella per prodotto difettoso, e non sostituisce la marcatura richiesta per un dispositivo medico. Si può però fare in modo che la responsabilità non ricada su di te come persona.</p>
+<h3>Cosa fa e cosa non fa un disclaimer</h3>
+<p>Su questo punto non sono d'accordo con te, e preferisco dirtelo ora che dopo la pubblicazione. Un'avvertenza ben scritta è necessaria e va messa su ogni esito. Ma copre meno di quanto sembra.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Tema</th><th>Il disclaimer basta?</th><th>Perché</th></tr></thead>
+<tbody>
+<tr><td>Chiarire che decide il medico e a cosa serve lo strumento</td><td><span class="pill ok">sì</span></td><td>Delimita l'uso previsto e pesa nel valutare un uso improprio</td></tr>
+<tr><td>Danno al paziente da un errore del software</td><td><span class="pill crit">no</span></td><td>Il paziente non ha accettato nulla. Per i prodotti difettosi la legge italiana dichiara nullo il patto che esclude o limita in anticipo la responsabilità verso il danneggiato (Codice del consumo, art. 124), e la nuova direttiva europea, che considera prodotto anche il software, conferma il divieto</td></tr>
+<tr><td>Errore grave di chi ha scritto le regole</td><td><span class="pill crit">no</span></td><td>Le clausole che escludono la responsabilità per dolo o colpa grave sono nulle (codice civile, art. 1229)</td></tr>
+<tr><td>Qualifica di dispositivo medico</td><td><span class="pill crit">no</span></td><td>Conta ciò che il software fa e come è presentato. Scrivere «non è un dispositivo medico» sopra una funzione che calcola la dose per un paziente non ne cambia la natura, e offrirla senza marcatura espone a sanzioni</td></tr>
+<tr><td>Protezione dei dati</td><td><span class="pill crit">no</span></td><td>Gli obblighi non si derogano con un avviso. Qui il problema è risolto dal progetto: al servizio non arriva alcun dato</td></tr>
+<tr><td>Sola consultazione delle Note e verifica della rimborsabilità</td><td><span class="pill warn">quasi</span></td><td>È informazione sulle regole di rimborso. Con testi accurati, fonti citate, soggetto che pubblica e assicurazione, il rischio residuo è basso</td></tr>
+</tbody>
+</table>
+</div>
+<p>Gli articoli sono citati a memoria e vanno confermati dall'avvocato. La sostanza però è stabile: <strong>la responsabilità si riduce progettando bene e scegliendo chi pubblica, non scrivendo che non c'è</strong>.</p>
+<h3>Come tenere tutte le funzioni restando in regola</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Funzione</th><th>Dove può essere accesa</th><th>Condizione</th></tr></thead>
+<tbody>
+<tr><td>Consultazione delle Note, storico, avvisi</td><td>Pubblico, subito</td><td>Fonti citate, avvertenza, soggetto che pubblica</td></tr>
+<tr><td>Esito di rimborsabilità sul caso, con spiegazione</td><td>Pubblico, dopo la base perfetta</td><td>Parere scritto che, isolata, non è un dispositivo medico</td></tr>
+<tr><td>Caricamento e oscuramento dei documenti in locale</td><td>Pubblico, per la rimborsabilità</td><td>Zero dati in uscita verificato da terzi; valutazione d'impatto redatta</td></tr>
+<tr><td>Dosi e avvertenze come testo della Nota, uguale per tutti</td><td>Pubblico</td><td>Riportate identiche all'originale, con citazione e ritaglio della tabella</td></tr>
+<tr><td>Dosi, controindicazioni e avvertenze calcolate sul paziente</td><td>Solo ambiente di ricerca: tesi e studio universitario con medici arruolati</td><td>Protocollo approvato. Non fa parte della versione pubblica</td></tr>
+</tbody>
+</table>
+</div>
+<p>Tutte si costruiscono sullo stesso motore, quindi nessuna funzione della tesi va persa.</p>
+<h3>Cosa comporta tenere le dosi fuori dal pubblico</h3>
+<ul>
+  <li><strong>Esclusione nel pacchetto, non solo a schermo.</strong> Il pacchetto di regole pubblicato non contiene le regole di dose e di sicurezza sul paziente. Una funzione soltanto nascosta resterebbe raggiungibile e conterebbe come offerta.</li>
+  <li><strong>Vale anche per le controindicazioni.</strong> «Controindicato per questo paziente» è una valutazione clinica quanto una dose. In pubblico le avvertenze sono testo della Nota.</li>
+  <li><strong>«Rimborsabile» non vuol dire «appropriato».</strong> L'esito pubblico lo dice in chiaro e mostra accanto, come testo, ciò che la Nota prevede su dosi e cautele, con rimando alla scheda tecnica.</li>
+  <li><strong>Resta un punto da far confermare per iscritto</strong>: che la verifica della rimborsabilità sui dati di un paziente, da sola, non sia un dispositivo medico. Se il parere fosse negativo, in pubblico resta la consultazione e l'esito sul caso passa anch'esso alla ricerca.</li>
+  <li><strong>Cosa non serve più per andare in linea</strong>: fabbricante di dispositivi, sistema qualità certificato, valutazione clinica formale, organismo notificato. Restano utili come buone pratiche la tracciabilità, la gestione del rischio e le prove d'uso.</li>
+  <li><strong>La strada resta aperta.</strong> Il motore conserva i tre canali; se in futuro un soggetto strutturato volesse certificare il modulo clinico, il lavoro è già fatto.</li>
+</ul>
+<h3>Chi risponde di cosa</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Soggetto</th><th>Di cosa risponde</th></tr></thead>
+<tbody>
+<tr><td><strong>Medico</strong></td><td>Della prescrizione, sempre. Lo strumento lo assiste, non decide. Va detto chiaramente e va reso vero nel progetto: ogni dato decisivo è una sua dichiarazione</td></tr>
+<tr><td><strong>Fabbricante</strong> (chi immette un dispositivo medico sul mercato a proprio nome; nella versione pubblica senza dosi questo ruolo non dovrebbe esserci)</td><td>Conformità, sicurezza, sorveglianza, incidenti. Vale anche se il servizio è gratuito</td></tr>
+<tr><td><strong>Produttore del software</strong></td><td>Danni da difetto. La nuova disciplina europea sui prodotti difettosi considera prodotto anche il software e, dalle fonti consultate, si applica in Italia ai prodotti immessi dal 9 dicembre 2026; non si esclude per contratto. Ne resta fuori il software libero sviluppato e fornito fuori da un'attività commerciale</td></tr>
+<tr><td><strong>Responsabile clinico</strong></td><td>Delle decisioni interpretative che firma, nei limiti del suo incarico</td></tr>
+<tr><td><strong>Autore della tecnologia</strong> (tu, se non sei nessuno dei precedenti)</td><td>Di ciò che prevede il contratto di licenza con chi pubblica, che può includere una manleva</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Le configurazioni possibili</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Configurazione</th><th>Tua esposizione personale</th><th>Cosa comporta</th></tr></thead>
+<tbody>
+<tr><td><strong>A · Licenza a un soggetto già strutturato</strong> (produttore di gestionali per medici, azienda di software sanitario, società scientifica con braccio operativo) <span class="pill ok">consigliata</span></td><td>Minima: sei autore e licenziante, con manleva nel contratto</td><td>Chi pubblica porta struttura, assicurazione e distribuzione. Tu cedi parte del controllo e dei ricavi</td></tr>
+<tr><td><strong>B · Società di capitali dedicata</strong> (anche spin-off universitario)</td><td>Limitata al capitale, salvo responsabilità di chi amministra per colpa propria</td><td>Servono soci, assicurazione, una persona responsabile del rispetto della normativa, sistema qualità. Controllo pieno, costi fissi tuoi</td></tr>
+<tr><td><strong>C · Progetto di ricerca dell'università</strong></td><td>Bassa: risponde l'ente, entro un protocollo approvato</td><td>Uso solo con medici arruolati e comitato etico. Ottimo per la valutazione clinica, non è un servizio pubblico</td></tr>
+<tr><td><strong>D · Solo codice aperto, nessun servizio in linea</strong></td><td>Bassa per il codice; nulla cambia per chi lo mette in esercizio</td><td>Pubblichi motore e regole come progetto libero. Chi lo offre ai medici ne risponde lui. Non raggiunge l'obiettivo di essere il servizio più usato</td></tr>
+<tr><td><strong>E · Pubblicazione a tuo nome</strong> <span class="pill crit">da evitare</span></td><td>Piena e personale</td><td>Incompatibile con ciò che chiedi</td></tr>
+</tbody>
+</table>
+</div>
+<p>Hai scelto di pubblicare tu. È una scelta legittima e, con le dosi fuori dal pubblico, praticabile. Tiene però insieme due cose che tirano in direzioni opposte: «pubblico io» e «nessuna responsabilità personale». Chi pubblica risponde di ciò che pubblica. Quello che segue riduce l'esposizione al minimo ragionevole; non la azzera.</p>
+<h3>Se pubblichi tu: come farlo bene</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Scelta</th><th>Raccomandazione</th><th>Perché</th></tr></thead>
+<tbody>
+<tr><td><strong>Forma</strong></td><td>Sito di consultazione gratuito: anche come persona. Prima di accendere l'esito sul caso: una società a responsabilità limitata, anche semplificata, intestataria del sito</td><td>Come persona rispondi con il tuo patrimonio. La società lo separa, salvo colpa propria di chi amministra. È la forma B della tabella, in piccolo</td></tr>
+<tr><td><strong>Assicurazione</strong></td><td>Responsabilità civile intestata a chi pubblica, prima dell'esito sul caso</td><td>È ciò che rende sostenibile un errore</td></tr>
+<tr><td><strong>Perimetro</strong></td><td>Consultazione e rimborsabilità. Nessuna dose né controindicazione calcolata sul paziente</td><td>Già deciso; tiene il sito fuori dal percorso da dispositivo medico</td></tr>
+<tr><td><strong>Parere scritto</strong></td><td>Di un avvocato, sulla qualifica dell'esito di rimborsabilità sul caso</td><td>È l'unico punto regolatorio rimasto aperto</td></tr>
+<tr><td><strong>Destinatari</strong></td><td>Esito sul caso riservato a professionisti sanitari, con dichiarazione all'ingresso. Consultazione aperta</td><td>Delimita l'uso previsto. Le pagine pubbliche restano informazione neutra sulle regole, senza promozione di medicinali</td></tr>
+<tr><td><strong>Documenti del sito</strong></td><td>Condizioni d'uso, avvertenza su ogni esito, informativa sul trattamento dei dati (accessi al server, email per gli avvisi), identità e contatti di chi gestisce</td><td>Obblighi informativi di chi offre un servizio in rete</td></tr>
+<tr><td><strong>Contenuti AIFA</strong></td><td>Citare sempre la fonte; collegare in modo trasparente ai documenti originali; basare i testi sugli atti in Gazzetta Ufficiale; chiedere ad AIFA un'autorizzazione scritta prima di qualunque uso a pagamento</td><td>Le note legali del sito AIFA, lette oggi, proteggono i contenuti, ammettono l'uso a fini di lucro solo con permesso scritto, chiedono sempre la citazione della fonte e vietano l'uso non trasparente di parti del sito. I dati aperti sono in licenza CC BY 4.0</td></tr>
+<tr><td><strong>Identità</strong></td><td>Nome e grafica propri; dichiarazione visibile che non è un servizio di AIFA</td><td>Evita confusione con la fonte ufficiale</td></tr>
+<tr><td><strong>Firma clinica</strong></td><td>Un medico o farmacista che approva regole e interpretazioni, con incarico scritto</td><td>Senza, l'esito sul caso non va acceso</td></tr>
+<tr><td><strong>Soglia di accensione</strong></td><td>Esito sul caso solo per le Note con i dieci controlli verdi</td><td>Oggi il motore dà esiti sbagliati verificati: metterlo in linea così com'è sarebbe l'errore da non fare</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Andare in linea presto senza aspettare il motore</h3>
+<p>Per essere usato il sito deve esistere. La consultazione non dipende dal motore e può uscire per prima, in poche settimane:</p>
+<ul>
+  <li>tutte le Note in vigore, con testo ufficiale, documenti collegati, data dell'ultima verifica e impronta di ogni documento;</li>
+  <li>ricerca per farmaco e per Nota;</li>
+  <li>storico delle modifiche e avvisi via email;</li>
+  <li>per ogni Nota lo stato dichiarato: «solo consultazione» finché i controlli non sono verdi.</li>
+</ul>
+<p>Questo è già più di ciò che offre oggi una ricerca sul sito ufficiale, costruisce pubblico e segnalazioni, e non mette in linea alcun esito non verificato. L'esito sul caso si accende poi una Nota alla volta.</p>
+<h3>Ciò che riduce il rischio qualunque sia il soggetto</h3>
+<ul>
+  <li><strong>Destinazione d'uso stretta</strong>: supporto alla verifica delle condizioni previste dalle Note AIFA, per medici, sulla base di dati inseriti e confermati dal medico.</li>
+  <li><strong>Tracciabilità completa</strong>: ogni esito porta versione delle regole, documenti e firma clinica; lo storico permette di ricostruire cosa il sistema avrebbe detto in una certa data.</li>
+  <li><strong>Sospensione automatica</strong> quando una fonte cambia e regole scadute che non danno dosi.</li>
+  <li><strong>Perimetro pubblico limitato alla rimborsabilità.</strong> È informazione amministrativa sulle condizioni di rimborso e con buona probabilità non è un dispositivo medico; dosi e avvertenze calcolate sul paziente lo sarebbero (regola 11, almeno classe IIa) e per questo restano fuori. Da confermare per iscritto.</li>
+  <li><strong>Assicurazione</strong> per responsabilità civile da prodotto e professionale in capo al soggetto che pubblica.</li>
+  <li><strong>Riuso dei contenuti AIFA</strong>: verificare le condizioni del sito e collegare sempre alla fonte.</li>
+</ul>
+</section>
+
+<section id="costi">
+<h2>Costo per utente</h2>
+<p>La qualità si paga una volta, alla costruzione; l'uso non costa quasi nulla. È una conseguenza diretta dell'architettura, non un risparmio fatto togliendo qualcosa.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Voce</th><th>Dove gira</th><th>Costo per ogni medico in più</th><th>Costo fisso</th></tr></thead>
+<tbody>
+<tr><td>Decisione, sicurezza, dose</td><td>Browser del medico</td><td>Zero</td><td>Nessuno</td></tr>
+<tr><td>Spiegazione</td><td>Generata e verificata alla costruzione, letta dal browser</td><td>Zero</td><td>Pochi euro a ogni nuova versione di una Nota</td></tr>
+<tr><td>Lettura e oscuramento dei documenti</td><td>Browser del medico</td><td>Zero. Uno scarico di modelli di qualche decina di megabyte, una volta, solo per chi usa la funzione</td><td>Nessuno</td></tr>
+<tr><td>Pagine del sito e pacchetti di regole</td><td>Rete di distribuzione di contenuti statici</td><td>Trascurabile: pochi megabyte, poi copia locale</td><td>Da zero a poche decine di euro al mese</td></tr>
+<tr><td>Sito, ingestion e database delle fonti</td><td>VPS in un datacenter italiano (raccomandato); database non esposto a internet</td><td>Zero</td><td>Canone di pochi euro al mese, da verificare sul listino del fornitore. Seconda copia di sicurezza sul server di casa</td></tr>
+<tr><td>Lettura ottica e prima scrematura dei documenti ufficiali</td><td>Schede video di casa, a chiamata</td><td>Zero</td><td>Corrente</td></tr>
+<tr><td>Agente con browser e analisi delle modifiche</td><td>Modello via API, settimanale e a ogni cambiamento</td><td>Zero</td><td>Alcune decine di euro al mese</td></tr>
+<tr><td>Consultazione a domande libere</td><td>Unico servizio con costo per uso</td><td>Frazioni di centesimo, ridotte conservando le risposte frequenti; limite per utente</td><td>Variabile; può restare spenta senza toccare il resto</td></tr>
+<tr><td>Avvisi via email e segnalazioni</td><td>Piccolo servizio</td><td>Trascurabile</td><td>Poche decine di euro al mese</td></tr>
+</tbody>
+</table>
+</div>
+<p>I medici di medicina generale in Italia sono qualche decina di migliaia: anche se lo usassero tutti ogni giorno, il traffico resterebbe modesto per un sito statico. <strong>Con un VPS piccolo l'infrastruttura resta a poche decine di euro al mese</strong>, quasi tutte per i modelli di frontiera usati alla costruzione, e non dipende dal numero di utenti. È una stima da confermare con i listini. Il confronto con il server di casa è nella sezione <a href="#infrastruttura">Dove gira il servizio</a>.</p>
+<p>I costi che contano sono altri, e sono fissi:</p>
+<ul>
+  <li><strong>Revisione clinica</strong>: ore di medico o farmacista per ogni Nota e per ogni modifica. È la voce che determina la qualità e non va compressa. La doppia formalizzazione automatica serve proprio a portare al clinico solo i punti di disaccordo.</li>
+  <li><strong>Soggetto responsabile</strong>: assicurazione, consulenza legale e regolatoria.</li>
+  <li><strong>Certificazione</strong>: non più necessaria per la versione pubblica, dopo la tua decisione sulle dosi. Era la voce più pesante, indicativamente da alcune decine a oltre centomila euro e uno o due anni.</li>
+</ul>
+<p>Per questo il costo per utente scende soprattutto in due modi: crescendo di utenti e appoggiandosi a un soggetto che ha già struttura e assicurazione (configurazione A).</p>
+</section>
+<section id="architettura">
+<h2>Architettura</h2>
+<figure>
+<svg viewBox="0 0 890 360" role="img" aria-label="Gli LLM lavorano fuori linea per produrre pacchetti di regole approvati da un clinico. Nel browser del medico gira solo il motore deterministico e nessun dato del paziente viene inviato.">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="currentColor"/>
+    </marker>
+  </defs>
+  <text x="20" y="24" font-size="12" font-weight="600" fill="currentColor" opacity=".7">ALLA COSTRUZIONE · qui lavorano i modelli, mai sui dati di un paziente</text>
+  <g fill="none" stroke="currentColor" stroke-width="1.3">
+    <rect x="20" y="44" width="190" height="60" rx="6"/>
+    <rect x="240" y="44" width="190" height="60" rx="6"/>
+    <rect x="460" y="44" width="190" height="60" rx="6"/>
+    <rect x="680" y="44" width="190" height="60" rx="6" stroke="#1d7fd6" stroke-width="2.2"/>
+    <rect x="20" y="254" width="190" height="60" rx="6"/>
+    <rect x="240" y="254" width="190" height="60" rx="6"/>
+    <rect x="460" y="254" width="190" height="60" rx="6" stroke="#1d7fd6" stroke-width="2.2"/>
+    <rect x="680" y="254" width="190" height="60" rx="6"/>
+    <line x1="210" y1="74" x2="238" y2="74" marker-end="url(#arr)"/>
+    <line x1="430" y1="74" x2="458" y2="74" marker-end="url(#arr)"/>
+    <line x1="650" y1="74" x2="678" y2="74" marker-end="url(#arr)"/>
+    <polyline points="775,104 775,216 555,216 555,252" marker-end="url(#arr)"/>
+    <line x1="210" y1="284" x2="238" y2="284" marker-end="url(#arr)"/>
+    <line x1="430" y1="272" x2="458" y2="272" marker-end="url(#arr)"/>
+    <line x1="460" y1="298" x2="432" y2="298" marker-end="url(#arr)"/>
+    <line x1="650" y1="284" x2="678" y2="284" marker-end="url(#arr)"/>
+    <line x1="20" y1="180" x2="740" y2="180" stroke-dasharray="5 5" opacity=".55"/>
+  </g>
+  <g font-size="13" fill="currentColor" text-anchor="middle">
+    <text x="115" y="70" font-weight="600">Fonti ufficiali</text>
+    <text x="115" y="88" font-size="11.5">AIFA, Gazzetta, delibere CdA</text>
+    <text x="335" y="70" font-weight="600">Ingestion e database</text>
+    <text x="335" y="88" font-size="11.5">PostgreSQL, grafo, agente</text>
+    <text x="555" y="70" font-weight="600">Fabbrica delle Note</text>
+    <text x="555" y="88" font-size="11.5">modelli propongono, clinico firma</text>
+    <text x="775" y="70" font-weight="600">Pacchetti di regole</text>
+    <text x="775" y="88" font-size="11.5">versionati in git, con date</text>
+    <text x="115" y="280" font-weight="600">Medico</text>
+    <text x="115" y="298" font-size="11.5">cerca il farmaco, carica documenti</text>
+    <text x="335" y="280" font-weight="600">Domande adattive</text>
+    <text x="335" y="298" font-size="11.5">solo i dati decisivi</text>
+    <text x="555" y="280" font-weight="600">Motore a tre valori</text>
+    <text x="555" y="298" font-size="11.5">gira nel browser</text>
+    <text x="775" y="280" font-weight="600">Verdetto e citazioni</text>
+    <text x="775" y="298" font-size="11.5">spiegazione verificata, citazioni</text>
+  </g>
+  <g font-size="11" fill="currentColor" opacity=".8">
+    <text x="783" y="140">scarica la versione</text>
+    <text x="783" y="154">in vigore oggi</text>
+    <text x="445" y="246" text-anchor="middle">risposte ↑ · cosa manca ↓</text>
+    <text x="665" y="246" text-anchor="middle">esito</text>
+  </g>
+  <text x="20" y="206" font-size="12" font-weight="600" fill="currentColor" opacity=".7">NEL BROWSER DEL MEDICO · nessun dato inviato al server</text>
+</svg>
+<figcaption>L'unica cosa che attraversa il confine è il pacchetto firmato: regole, citazioni, spiegazioni verificate. Sopra la linea c'è tempo per controllare; sotto la linea c'è solo calcolo deterministico. I due riquadri in blu sono ciò che il prototipo ha già in forma embrionale.</figcaption>
+</figure>
+<p>Rispetto al prototipo spariscono GPU, modello linguistico in linea, base vettoriale in linea, attese di decine di secondi, ripulitura con espressioni regolari e qualunque dato sanitario sul server. Il sito è in gran parte statico e funziona anche senza rete in ambulatorio.</p>
+<ul>
+  <li><strong>Il database delle fonti è PostgreSQL</strong> ed è il registro di tutto ciò che sta sopra la linea: fonti, versioni, controlli, rimandi, stato di ogni Nota, cambiamenti, interpretazioni, pacchetti pubblicati. I file originali stanno in un archivio a oggetti, indirizzati per impronta; le regole restano in git, dove si rivedono e si firmano. Nessun dato di pazienti entra nel database.</li>
+  <li><strong>Il sito non interroga il database.</strong> Le pagine di consultazione vengono ricostruite dal database a ogni cambiamento e servite come pagine statiche: il costo per utente resta vicino a zero e il database non è esposto.</li>
+  <li><strong>Sopra la linea</strong> si aggiungono, rispetto allo schema: il grafo dei documenti, la lettura di tabelle e immagini, la generazione e verifica delle spiegazioni per firma.</li>
+  <li><strong>Sotto la linea</strong> si aggiunge l'area documenti: lettura, oscuramento e conferma, tutta sul dispositivo.</li>
+  <li><strong>I motori sono due e si controllano a vicenda.</strong> Quello in Python della tesi diventa il motore di riferimento e gira in casa, alla costruzione; quello nel browser è una seconda scrittura in TypeScript. Gli stessi casi passano per entrambi a ogni modifica e un disaccordo blocca la pubblicazione.</li>
+  <li><strong>Le regole si controllano anche senza casi di prova.</strong> Un programma elenca i confini di tutte le soglie di un'indicazione e verifica che ogni combinazione abbia un esito e uno solo, e che aggiungere un dato non trasformi mai un sì in un no senza passare da «non determinabile».</li>
+  <li><strong>I pacchetti di regole sono firmati</strong>; la pagina mostra versione, impronta e data dell'ultima verifica con AIFA.</li>
+</ul>
+</section>
+
+<section id="tracciabilita">
+<h2>Tracciabilità e osservabilità</h2>
+<p>Di ogni risposta si deve poter dire perché è stata data, mesi dopo, da parte di chi non l'ha prodotta. Il principio: <strong>si traccia tutto ciò che il sistema sa e fa; di ciò che il medico inserisce non si traccia nulla, e la prova resta a lui</strong>. La specifica completa è in <code>documentazione/tracciabilita-e-osservabilita.md</code>.</p>
+<h3>La catena del perché</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Anello</th><th>Che cosa fissa</th><th>Dove vive</th><th>Nella tesi</th></tr></thead>
+<tbody>
+<tr><td>1. Documento</td><td>Il file ufficiale, con impronta, indirizzo e data di scarico</td><td>Database e archivio dei file</td><td>Nome del PDF, senza impronta</td></tr>
+<tr><td>2. Frase</td><td>La frase numerata dentro quella versione del documento</td><td>Database</td><td>Pagina, sezione ed estratto</td></tr>
+<tr><td>3. Interpretazione</td><td>Come è stata letta una frase ambigua, da chi, quando</td><td>Registro firmato</td><td>Nei commenti del codice</td></tr>
+<tr><td>4. Regola</td><td>La condizione eseguibile, con le frasi da cui deriva</td><td>Git, con numero di versione</td><td>Regola con ancora normativa</td></tr>
+<tr><td>5. Pacchetto</td><td>L'insieme di regole pubblicato, immutabile e firmato</td><td>Sito, indirizzato per impronta</td><td>Versione del catalogo</td></tr>
+<tr><td>6. Valutazione</td><td>Dati usati con la loro origine, regole scattate, esito</td><td>Solo nel browser del medico</td><td>Traccia nella risposta, non conservata</td></tr>
+<tr><td>7. Verbale</td><td>Tutto il precedente in un file che il medico conserva</td><td>Presso il medico</td><td>Assente</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Il verbale di valutazione</h3>
+<ul>
+  <li><strong>Nasce nel browser</strong> e non viene inviato. Il medico lo copia come testo per la cartella o lo salva come file.</li>
+  <li><strong>Non contiene l'identità del paziente</strong>: solo i valori usati, ciascuno con la sua origine (scritto dal medico, letto da un documento e confermato, dichiarato su un termine di giudizio, dichiarato non noto).</li>
+  <li><strong>Basta a se stesso</strong>: versione del pacchetto, regole con versione, frasi citate con l'impronta del documento, data della valutazione e data dell'ultima verifica delle fonti.</li>
+  <li><strong>Si può rieseguire.</strong> Una pagina «verifica un verbale» ricarica il pacchetto di allora, ripete il calcolo e dice se l'esito coincide e se nel frattempo una regola coinvolta è stata corretta.</li>
+</ul>
+<h3>Ciò che si aggiunge intorno</h3>
+<ul>
+  <li><strong>Ogni domanda ha il suo perché</strong>: accanto a ogni dato richiesto, la frase della Nota che lo rende necessario.</li>
+  <li><strong>Ogni uso di un modello è registrato</strong>: modello, versione, istruzioni, ingressi, uscita e chi ha accettato il risultato. Chi genera e chi giudica non sono mai lo stesso modello.</li>
+  <li><strong>Due chiavi.</strong> Quella che firma i pacchetti di regole sta presso una persona; quella sul server firma soltanto l'attestato di freschezza. Chi entrasse nel server non potrebbe pubblicare una regola.</li>
+  <li><strong>Sigillo giornaliero</strong> dei registri, pubblicato in git: un'alterazione successiva diventa evidente.</li>
+  <li><strong>Errata e richiamo.</strong> Una regola corretta dopo la pubblicazione resta in archivio, marcata; chi ha un verbale può verificare se era coinvolto.</li>
+  <li><strong>La consultazione a domande libere parte come ricerca</strong> nei testi ufficiali, deterministica, senza risposta generata.</li>
+</ul>
+<h3>Tre piani di osservabilità</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Piano</th><th>Che cosa si osserva</th><th>Che cosa non si osserva</th></tr></thead>
+<tbody>
+<tr><td>Fabbrica</td><td>Tutto: controlli delle fonti, cambiamenti, lavori in coda, chiamate ai modelli, revisioni, pubblicazioni, allarmi</td><td>Nulla di escluso: non contiene dati di pazienti</td></tr>
+<tr><td>Sito</td><td>Conteggi aggregati delle pagine, errori del programma, versione del pacchetto servita</td><td>Indirizzi, identificatori, percorsi dei singoli visitatori</td></tr>
+<tr><td>Valutazioni</td><td>Nulla, per scelta</td><td>Farmaco cercato, risposte, esito: restano sul dispositivo</td></tr>
+</tbody>
+</table>
+</div>
+<p>Una <strong>pagina pubblica di stato</strong> mostra quando ogni fonte è stata verificata l'ultima volta, quali Note sono in revisione e la validità dell'attestato di freschezza.</p>
+</section>
+
+<section id="infrastruttura">
+<h2>Dove gira il servizio: un VPS in Italia, il server di casa come guardiano</h2>
+<p>Hai proposto un VPS al posto del server di casa e il 17 dicembre lo hai confermato. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in <code>documentazione/infrastruttura.md</code>, che conserva anche la variante «tutto in casa». Non è stato eseguito nulla su nessun server.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Domanda</th><th>Server di casa</th><th>VPS in un datacenter italiano</th></tr></thead>
+<tbody>
+<tr><td>Può servire il sito pubblico</td><td>No: non è esposto a internet, e non deve esserlo</td><td>Sì, con indirizzo fisso e certificato</td></tr>
+<tr><td>Continuità</td><td>Corrente e linea di casa</td><td>Alimentazione e rete del datacenter</td></tr>
+<tr><td>Intestazioni di sicurezza scelte da noi</td><td>Dipende dal servizio esterno di pagine statiche</td><td>Sì: è la garanzia tecnica che i dati inseriti non lascino il browser</td></tr>
+<tr><td>Contratto sul trattamento dei dati</td><td>Con il servizio esterno</td><td>Con un solo fornitore, in Italia</td></tr>
+<tr><td>Costo</td><td>Già pagato</td><td>Pochi euro al mese; prezzi da verificare sul sito del fornitore</td></tr>
+<tr><td>Superficie d'attacco</td><td>Nessuna porta aperta</td><td>Una macchina esposta, da tenere aggiornata</td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Dove</th><th>Che cosa fa</th></tr></thead>
+<tbody>
+<tr><td>VPS</td><td>Serve il sito con le intestazioni di sicurezza; PostgreSQL e ingestion in ascolto solo all'interno; lettura ottica su processore</td></tr>
+<tr><td>Tuo computer</td><td>Firma i pacchetti di regole e l'etichetta di rilascio. La chiave non sta mai sul VPS</td></tr>
+<tr><td>Server di casa</td><td>Guardiano: scarica il sito da fuori e confronta le impronte dei file con quelle pubblicate; controlla freschezza e certificato; tiene la seconda copia di sicurezza cifrata</td></tr>
+<tr><td>Browser del medico</td><td>Motore, domande, verbale. Non invia nulla</td></tr>
+</tbody>
+</table>
+</div>
+<div class="callout"><strong>Il rilascio è un prelievo, non una spinta.</strong> Il VPS scarica dal repository l'etichetta firmata, ne controlla la firma e solo allora pubblica. Sul VPS non c'è nessuna credenziale che permetta di scrivere altrove, e nessuna macchina esterna ha una credenziale per scrivere sul VPS.</div>
+<ul>
+  <li><strong>Dimensione</strong>: 2 processori virtuali, 4 GB di memoria, 40 GB di disco bastano per sito, database e ingestion.</li>
+  <li><strong>Riservatezza</strong>: l'indirizzo IP nei registri di accesso è un dato personale. Non lo registriamo, oppure lo tronchiamo. Nessun cookie, nessuna statistica di terzi. Contratto di responsabile del trattamento con il fornitore.</li>
+  <li><strong>Limite dichiarato</strong>: chi prendesse il controllo del VPS potrebbe servire un programma modificato. Il guardiano se ne accorge e avvisa; non lo impedisce. È il motivo per cui il guardiano sta su un'altra macchina e in un'altra rete.</li>
+  <li><strong>Attestato di freschezza</strong>: resta. A ogni passata riuscita dell'ingestion si pubblica «fonti verificate fino a questo momento»; se è più vecchio della durata stabilita (proposta: 72 ore) il sito mostra solo la consultazione e dice perché. Non è ancora costruito.</li>
+</ul>
+</section>
+
+<section id="ux">
+<h2>Interfaccia: dal dimostratore allo strumento da ambulatorio</h2>
+<p>La demo mostra a una commissione di laurea come ragiona il sistema: pazienti precaricati, identificativi di regola, fasi, valori di verità. Un medico in visita ha un paziente davanti, due minuti e spesso un altro programma aperto. Non esiste oggi un modo per inserire un caso vero, dosi e avvertenze non compaiono mai a schermo e su telefono l'intestazione si rompe. Il progetto riparte da quattro gesti.</p>
+<h3>1 · «Posso prescriverlo?»</h3>
+<ul>
+  <li>Una sola casella: nome commerciale, principio attivo o numero di Nota, tollerante agli errori di battitura. Il sistema ricava la confezione e le Note che la riguardano.</li>
+  <li>Una domanda alla volta, partendo da quella che più sposta l'esito. Appena il motore può decidere, si ferma. È l'elenco dei dati mancanti decisivi, che il motore già calcola, usato per guidare il colloquio.</li>
+  <li>«Non so» è sempre una risposta valida.</li>
+  <li>Esito in una schermata: rimborsabilità con l'indicazione soddisfatta, gli obblighi, il motivo in una frase e la citazione letterale, che si apre sulla pagina del documento ufficiale e sulla catena dei rimandi.</li>
+  <li>Sotto, separato e intitolato «Cosa dice la Nota su dosi e avvertenze»: il testo e le tabelle ufficiali, uguali per ogni paziente, con rimando alla scheda tecnica. Nell'ambiente di ricerca lo stesso spazio ospita i riquadri di sicurezza e dose calcolati sul caso.</li>
+  <li>Copia la motivazione per la cartella; cambia una risposta e l'esito si aggiorna; apri il ragionamento completo.</li>
+</ul>
+<h3>2 · «Ho già i documenti»</h3>
+<ul>
+  <li>Area di caricamento con il percorso descritto sopra: identificativi evidenziati, anteprima oscurata, valori proposti con il ritaglio accanto, conferma.</li>
+  <li>I valori confermati compilano le domande; il medico vede quali risposte vengono da un documento e quali ha dato lui.</li>
+</ul>
+<h3>3 · «Cosa dice la Nota?»</h3>
+<ul>
+  <li>Una pagina per Nota, più leggibile del PDF: indicazioni, farmaci, obblighi, cosa è cambiato e quando, documenti ufficiali collegati.</li>
+  <li>Una pagina per farmaco. Sono le pagine che un medico trova da un motore di ricerca: la crescita passa da qui.</li>
+</ul>
+<h3>4 · «Cosa è cambiato?»</h3>
+<ul>
+  <li>Storico pubblico delle modifiche e avviso via email per le Note seguite. È il motivo per tornare.</li>
+</ul>
+<h3>Regole di progetto</h3>
+<ul>
+  <li>Nessun accesso per l'uso principale. Un profilo serve solo per avvisi e preferiti.</li>
+  <li>Prima il telefono; utilizzabile da tastiera; installabile; funzionante senza rete.</li>
+  <li>Linguaggio del medico. Identificativi e valori di verità stanno nel dettaglio.</li>
+  <li>«Segnala un errore» su ogni regola e ogni esito.</li>
+  <li>Sempre visibili: versione della norma, data dell'ultima verifica, natura di supporto dello strumento.</li>
+  <li>Prototipo provato con cinque–otto medici di base prima di scrivere il codice; prove d'uso registrate, che servono anche al fascicolo tecnico.</li>
+</ul>
+</section>
+
+<section id="webapp">
+<h2>Web app e verifica: che cosa esiste oggi</h2>
+<p>Questa sezione non è progetto: descrive ciò che è stato costruito e provato. Sta nella cartella <code>sito/</code> del repository. Il resoconto completo è in <code>documentazione/analisi-approfondita.md</code>.</p>
+<h3>Che cosa vede il medico</h3>
+<ul>
+  <li><strong>Una casella di ricerca</strong>: nome del farmaco o numero di Nota. 205 principi attivi, 30 Note in vigore e 11 abolite.</li>
+  <li><strong>Una pagina per Nota</strong>: farmaci, condizioni, chi prescrive, documenti ufficiali con il collegamento alla fonte.</li>
+  <li><strong>Verifica guidata</strong> su quattro Note: farmaco, indicazione, poche domande con la risposta «non so» sempre disponibile. L'esito arriva appena i dati bastano, con ogni condizione accanto alla frase ufficiale che la fonda.</li>
+  <li><strong>Verbale</strong> da copiare in cartella: non contiene l'identità del paziente, porta l'impronta delle regole usate e chiunque può rieseguirlo.</li>
+  <li><strong>Quando il sistema non sa, lo dice</strong>: «non determinabile» con l'elenco dei dati mancanti, oppure «nessun esito» con il motivo quando le fonti non concordano.</li>
+</ul>
+<h3>I sette strati di verifica</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Strato</th><th>Che cosa garantisce</th><th>Stato</th></tr></thead>
+<tbody>
+<tr><td>1 · Specifica scritta prima del codice</td><td>Si sa che cosa il motore deve fare, compresa la precedenza fra tredici esiti</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>2 · Due motori indipendenti</td><td>Un errore di programmazione dovrebbe essere identico in due linguaggi per passare</td><td><span class="pill ok">0 esiti diversi</span></td></tr>
+<tr><td>3 · Griglia completa dei valori di confine</td><td>Ogni soglia è provata un passo sotto, sopra e sul valore, con «non so» per ogni dato</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>4 · Citazioni alla lettera</td><td>Ogni frase citata esiste nel documento ufficiale, alla pagina indicata, e il documento è quello scaricato</td><td><span class="pill ok">200 su 200</span></td></tr>
+<tr><td>5 · Doppia formalizzazione</td><td>Due lettori traducono la stessa Nota senza vedersi</td><td><span class="pill ok">quattro Note</span></td></tr>
+<tr><td>6 · Arbitrato sul testo</td><td>Ogni differenza è decisa sulla frase ufficiale e messa a registro</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>7 · Firma clinica legata all'impronta del file</td><td>Un clinico risponde della lettura</td><td><span class="pill crit">manca</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Nota</th><th>Casi provati sui due motori</th><th>Citazioni</th><th>Seconda lettura</th></tr></thead>
+<tbody>
+<tr><td><span class="nota">97</span></td><td>91.884</td><td>35</td><td>Nessuna differenza di sostanza</td></tr>
+<tr><td><span class="nota">66</span></td><td>6.854</td><td>34</td><td>Nessuna differenza</td></tr>
+<tr><td><span class="nota">N01</span></td><td>158.399</td><td>64</td><td>Una differenza, decisa per la prima lettura</td></tr>
+<tr><td><span class="nota">13</span></td><td>558.316</td><td>67</td><td>Tre punti: due decisi per la seconda lettura, uno per la prima</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Che cosa hanno trovato i controlli</h3>
+<ul>
+  <li><span class="nota">97</span> Nel testo vigente il punto C è una frase monca: «la terapia anticoagulante dovrà essere:» senza il verbo. La versione precedente diceva «iniziata». Il sistema applica la soglia e scrive l'alternativa accanto.</li>
+  <li><span class="nota">66</span> La pagina di AIFA elenca 26 principi attivi, l'atto in Gazzetta del 2018 ne elenca 21. Per i cinque contesi il sistema non dà alcun esito e mostra il perché.</li>
+  <li><span class="nota">13</span> Un comunicato AIFA annuncia l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio 2027. Il sistema dà l'esito fino al 31 dicembre con l'avviso, e dal 1° gennaio non lo dà più. Manca l'atto in Gazzetta.</li>
+  <li><span class="nota">13</span> La seconda lettura ha corretto la prima in due punti: il target del colesterolo LDL vale per tutte le categorie di rischio, e i fibrati non sono ammessi nel rischio basso.</li>
+  <li>Un limite del metodo, visto sul campo: nessuno dei due lettori della Nota 97 aveva la condizione sulla protesi valvolare meccanica. Due letture uguali non sono una prova.</li>
+</ul>
+<div class="callout"><strong>Che cosa vuol dire «corretto al 100%».</strong> Un programma può garantire che il calcolo segua le regole e che le regole citino il testo: questo è verificato. Non può garantire che la lettura di una frase ambigua sia quella che AIFA intendeva. Lì il sistema non indovina: mostra il dubbio con la sua alternativa, oppure non dà esito. E nessuna regola va in linea senza la firma di un clinico: nella costruzione pubblica, oggi, la verifica guidata è spenta per tutte le Note.</div>
+<h3>Che cosa non c'è ancora</h3>
+<ul>
+  <li>Firma clinica, parere legale, prova con medici veri.</li>
+  <li>Le altre 26 Note in verifica guidata.</li>
+  <li>Lettura e oscuramento dei documenti del paziente, spiegazioni generate, quale Nota riguarda una confezione.</li>
+  <li>Attestato di freschezza firmato e guardiano.</li>
+</ul>
+</section>
+
+<section id="tutte">
+<h2>Estensione a tutte le Note</h2>
+<p>Solo dopo i dieci controlli verdi sulle quattro Note. A quel punto il metodo usato per rifarle è già la linea di produzione: fonti congelate, grafo dei documenti, segmentazione, registro delle interpretazioni, doppia formalizzazione, casi dei clinici, firma.</p>
+<ul>
+  <li><strong>Sono 30 Note in vigore</strong>, 26 da aggiungere: 14 brevi, 7 medie, 3 lunghe, 2 molto lunghe. Con un revisore disponibile qualche ora a settimana stimo qualche giorno per una Nota breve, una o due settimane per una media, tre o quattro per una lunga e fino a due mesi per la 39 o la 79. In tutto è circa un anno di lavoro di una persona, riducibile lavorando in parallelo su Note indipendenti.</li>
+  <li><strong>Ordine in quattro gruppi</strong>, deciso su complessità e uso in medicina generale e da far confermare a un medico di base:
+    <ol>
+      <li>brevi e di uso quotidiano: <span class="nota">31</span> <span class="nota">42</span> <span class="nota">55</span> <span class="nota">56</span> <span class="nota">82</span> <span class="nota">89</span> <span class="nota">91</span> <span class="nota">90</span> <span class="nota">83</span> <span class="nota">87</span>. Risultato rapido; per sei di queste va prima trovato l'atto in Gazzetta;</li>
+      <li>le grandi della medicina generale: <span class="nota">96</span> vitamina D, <span class="nota">100</span> diabete, <span class="nota">99</span> BPCO, <span class="nota">79</span> osteoporosi. È dove il servizio serve di più e dove il testo è più difficile;</li>
+      <li>uso intermedio: <span class="nota">28</span> <span class="nota">36</span> <span class="nota">88</span> <span class="nota">85</span> <span class="nota">95</span> <span class="nota">15</span> <span class="nota">51</span>;</li>
+      <li>specialistiche: <span class="nota">39</span> <span class="nota">65</span> <span class="nota">74</span> <span class="nota">75</span> <span class="nota">98</span>. Al medico di base serve soprattutto sapere che la prescrizione parte dal centro o dallo specialista: questa informazione può stare nella pagina di consultazione da subito.</li>
+    </ol>
+  </li>
+  <li><strong>Copertura completa dal primo giorno in consultazione</strong>: ogni Nota in vigore ha la sua pagina con testo ufficiale, catena dei documenti e data di verifica. Il sistema dichiara dove l'esito automatico c'è e dove non ancora.</li>
+  <li><strong>Oltre le Note.</strong> AIFA ne ha abolite undici e ne sta trasformando alcune in piani terapeutici. Il modello a indicazioni e obblighi regge anche quelli: il prodotto risponde a «posso prescriverlo a carico del SSN?», e le Note sono il primo strato.</li>
+</ul>
+<h3>Cosa vuol dire «tutto quello collegato»</h3>
+<p>Il materiale intorno alle Note ha dimensioni molto diverse a seconda di dove ci si ferma. Conviene dichiarare gli strati e il trattamento di ciascuno, così «tutto» ha un significato controllabile.</p>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Strato</th><th>Contenuto</th><th>Ordine di grandezza</th><th>Trattamento</th></tr></thead>
+<tbody>
+<tr><td class="num">1</td><td><strong>Note in vigore</strong></td><td>30</td><td>Formalizzate per intero, esito automatico</td></tr>
+<tr><td class="num">2</td><td><strong>Atti, allegati, chiarimenti ufficiali</strong>: determine, Gazzetta, domande e risposte, comunicati</td><td>133 documenti collegati dalle pagine, da 0 a 13 per Nota, più 86 numeri di Gazzetta citati al loro interno</td><td>Chiusura completa; sorvegliati ogni giorno; formalizzati dove prescrivono qualcosa</td></tr>
+<tr><td class="num">3</td><td><strong>Elenchi AIFA dei farmaci di classe A</strong> con la Nota associata, per confezione</td><td>10.767 confezioni nell'elenco di classe A, che però non riporta la Nota</td><td>Importati come dati; l'abbinamento fra confezione e Nota va costruito da altre fonti ufficiali e verificato</td></tr>
+<tr><td class="num">4</td><td><strong>Piani terapeutici e schede di prescrizione</strong>, comprese le ex Note trasformate in piani</td><td>Decine</td><td>Stesso modello a indicazioni e obblighi; subito dopo le Note</td></tr>
+<tr><td class="num">5</td><td><strong>Schede tecniche dei medicinali</strong></td><td>Migliaia, aggiornate spesso</td><td>Sorvegliate; formalizzati solo i paragrafi a cui una Nota rimanda</td></tr>
+<tr><td class="num">6</td><td><strong>Norme generali</strong>: leggi e decreti su rimborso, uso fuori indicazione, regime di fornitura</td><td>Poche decine</td><td>Collegate e sorvegliate; formalizzate solo se cambiano l'esito</td></tr>
+<tr><td class="num">7</td><td><strong>Regole regionali</strong>: delibere, centri prescrittori, modalità di distribuzione</td><td>21 fra regioni e province autonome</td><td>Dichiarato a schermo nelle dodici Note in cui incide; estensione una regione alla volta</td></tr>
+<tr><td class="num">8</td><td><strong>Letteratura scientifica citata</strong></td><td>Decine di voci per Nota</td><td>Solo riferimento, non espansa</td></tr>
+</tbody>
+</table>
+</div>
+<p>Lo strato 7 è il limite da conoscere e riguarda dodici Note su trenta: a parità di Nota, chi può prescrivere e come si ritira il farmaco può cambiare da una regione all'altra. Un servizio nazionale deve dirlo in ogni esito finché non lo copre.</p>
+<h3>«Verificato e corretto sempre»: cosa si può garantire</h3>
+<p>Nessuno può garantire che un sistema non sbagli mai. Si può invece garantire, e far controllare da chiunque, che <strong>il sistema non risponda mai su qualcosa che non è stato verificato</strong>. Sono quattro impegni.</p>
+<ul>
+  <li><strong>Nessun esito senza firma.</strong> Un esito automatico esiste solo se regole, citazioni e spiegazioni di quella Nota hanno superato i dieci controlli sulla versione vigente dei documenti. Altrimenti la Nota è in sola consultazione.</li>
+  <li><strong>Nessun esito su fonti cambiate.</strong> Tutti i documenti degli strati 1–6 da cui una Nota dipende sono riscaricati ogni giorno. Se uno cambia, l'esito di quella Nota si sospende in automatico fino alla nuova firma.</li>
+  <li><strong>Nessun esito su fonti non verificabili a lungo.</strong> Un sito irraggiungibile non è un documento cambiato: oggi stesso aifa.gov.it ha risposto con errori per alcuni minuti. Il sistema continua con l'ultima versione verificata e ne mostra la data; oltre una soglia di giorni senza verifica l'esito si sospende.</li>
+  <li><strong>Stato sempre visibile.</strong> Ogni Nota mostra uno di tre stati (esito automatico, sola consultazione, sospesa), la data dell'ultima verifica, la copertura e il rapporto dei controlli. Gli errori segnalati e corretti restano in uno storico pubblico.</li>
+</ul>
+<p>Con questa regola l'errore possibile cambia natura: non «il sistema ha detto una cosa falsa perché era vecchio», ma «il sistema per qualche giorno non ha risposto su una Nota». Per un medico e per chi ne risponde è la differenza che conta.</p>
+<h3>Arrivare a essere il riferimento</h3>
+<ul>
+  <li><strong>L'aggiornamento come prova</strong>: essere i primi e i più precisi a ogni modifica, con lo storico pubblico a dimostrarlo.</li>
+  <li><strong>Società scientifiche e sindacati</strong> della medicina generale, ordini provinciali, corsi di formazione specifica: come revisori e come canale.</li>
+  <li><strong>Dove il medico già lavora</strong>: collegamento o integrazione nei gestionali di studio.</li>
+  <li><strong>Indipendenza</strong>: gratuito per i medici e senza pubblicità farmaceutica; sostenuto da enti e da licenze a produttori di software e aziende sanitarie.</li>
+</ul>
+</section>
+
+<section id="roadmap">
+<h2>Roadmap</h2>
+<p>Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore clinico qualche ora a settimana. Ogni fase ha un criterio di uscita: finché non è raggiunto non si passa oltre.</p>
+<div class="callout"><strong>Ordine di costruzione, aggiornato il 17 dicembre.</strong> Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sulla macchina scelta (VPS raccomandato), con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica, già costruiti e provati sulle quattro Note; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in <code>documentazione/revisione-del-progetto.md</code>.</div>
+
+<div class="phase">
+  <h3>Fase 0 · Decisioni e fonti</h3>
+  <div class="when">2–3 settimane</div>
+  <ul>
+    <li>Avvocato e consulente regolatorio: configurazione del soggetto che pubblica, conferma scritta che la verifica della rimborsabilità sul caso non è un dispositivo medico, condizioni d'uso e avvertenze, valutazione d'impatto sui dati.</li>
+    <li>Un medico o farmacista che accetta il ruolo di revisore clinico.</li>
+    <li>Fonti delle quattro Note congelate dagli atti ufficiali, Gazzetta compresa.</li>
+    <li>Specifica del nuovo modello delle regole, scritta provando a esprimere a mano N01, 13 e 97.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> configurazione di responsabilità scelta per iscritto; revisore individuato; modello capace di esprimere le tre Note senza eccezioni nel codice.</p>
+</div>
+<div class="phase">
+  <h3>Subito · Sito di consultazione in linea</h3>
+  <div class="when">3–5 settimane, in parallelo alle fasi 0 e 1</div>
+  <ul>
+    <li>Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica. <span class="pill ok">costruito</span> Funziona in locale; non è in linea.</li>
+    <li>Ricerca per farmaco e per Nota; storico delle modifiche; avvisi via email.</li>
+    <li>Database e ingestion in esercizio: sorveglianza di pagine, documenti, Gazzetta e norme con il processo già scritto.</li>
+    <li>Nome e grafica propri, condizioni d'uso, informativa sui dati, dichiarazione che non è un servizio di AIFA. Nessun esito sul caso.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> sito pubblico con tutte le Note in stato «solo consultazione»; una modifica reale di AIFA rilevata e pubblicata entro un giorno.</p>
+</div>
+<div class="phase">
+  <h3>Fase 1 · Base perfetta sulle quattro Note</h3>
+  <div class="when">8–12 settimane</div>
+  <ul>
+    <li>Motore v2: tre canali, indicazioni, validazione degli ingressi, intervalli senza buchi, proprietà di prudenza, vettori di conformità.</li>
+    <li>Registro delle interpretazioni compilato e firmato.</li>
+    <li>N01 nuova, 97 nuova, 13 completa, 66 corretta, con doppia formalizzazione. <span class="pill ok">fatto in bozza</span> Due motori, griglia dei confini, citazioni alla lettera e arbitrato sono superati; manca la firma clinica.</li>
+    <li>Casi dei clinici, casi di confine generati, test di alterazione.</li>
+    <li>Spiegazioni per firma generate e verificate.</li>
+    <li>Pulizia del progetto e integrazione continua.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> i dieci controlli sono verdi e pubblicati in un rapporto per Nota.</p>
+</div>
+<div class="phase">
+  <h3>Fase 2 · Catena dei documenti</h3>
+  <div class="when">4–6 settimane, in parte in parallelo alla fase 1</div>
+  <ul>
+    <li>Grafo dei documenti per le quattro Note, costruito dall'agente e verificato dal programma.</li>
+    <li>Sorveglianza quotidiana della chiusura; seconda via settimanale; rapporto d'impatto.</li>
+    <li>Sospensione automatica dell'esito quando un nodo cambia.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> ogni rimando vincolante delle quattro Note è risolto o dichiarato non risolto; una modifica simulata di un documento a due passi dalla Nota viene rilevata e ricondotta alle regole toccate.</p>
+</div>
+<div class="phase">
+  <h3>Fase 3 · Interfaccia e documenti in locale</h3>
+  <div class="when">6–8 settimane</div>
+  <ul>
+    <li>Prototipo provato con medici, poi realizzazione: ricerca per farmaco, domande adattive, esito di rimborsabilità con il testo della Nota su dosi e avvertenze.</li>
+    <li>Area documenti: lettura, oscuramento, conferma, con documenti sintetici e poi reali dentro lo studio universitario.</li>
+    <li>Misura degli errori di lettura sui valori numerici prima di collegare l'area documenti all'esito.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> i medici della prova completano una verifica in meno di un minuto; zero richieste di rete dall'area documenti, verificato da terzi; tasso di errore sui valori letti misurato e accettato dal revisore.</p>
+</div>
+<div class="phase">
+  <h3>Fase 4 · Prova chiusa e prima pubblicazione</h3>
+  <div class="when">4–6 settimane</div>
+  <ul>
+    <li>Prova con 10–20 medici di base entro il progetto di ricerca.</li>
+    <li>Accensione dell'esito di rimborsabilità sulle quattro Note nel sito già in linea, da parte della società costituita e assicurata.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> nessun esito contestato senza che la segnalazione sia chiusa; parere scritto sulla qualifica del modulo pubblicato.</p>
+</div>
+<div class="phase">
+  <h3>Fase 5 · Tutte le Note</h3>
+  <div class="when">9–12 mesi, una Nota alla volta</div>
+  <ul>
+    <li>Le altre 26 Note con lo stesso metodo, nei quattro gruppi descritti in «Tutte le Note». Ogni Nota si accende quando i suoi dieci controlli sono verdi.</li>
+    <li>Registro delle interpretazioni per l'intero catalogo, a partire dalle 245 annotazioni delle schede.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> ogni Nota in vigore ha esito automatico e rapporto dei dieci controlli; un aggiornamento reale di AIFA è stato gestito dall'avviso alla pubblicazione entro i quindici giorni fra Gazzetta ed efficacia.</p>
+</div>
+<div class="phase">
+  <h3>Fase 6 · Tutto ciò che è collegato</h3>
+  <div class="when">continua, dopo la fase 5</div>
+  <ul>
+    <li>Elenchi dei farmaci per confezione e piani terapeutici (strati 3 e 4).</li>
+    <li>Schede tecniche e norme generali sorvegliate; formalizzati i paragrafi richiamati (strati 5 e 6).</li>
+    <li>Regole regionali, una regione alla volta, a partire da quella dello studio universitario.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> per ogni strato, elenco pubblico di cosa è coperto, cosa è solo collegato e cosa è fuori.</p>
+</div>
+<div class="phase">
+  <h3>In parallelo · Ambiente di ricerca per dosi e sicurezza</h3>
+  <div class="when">dalla fase 1, senza scadenza</div>
+  <ul>
+    <li>Dosi e sicurezza calcolate sul paziente, con i quattro stati espliciti, attive solo nella tesi e nello studio universitario con medici arruolati.</li>
+    <li>Pacchetto pubblico costruito senza queste regole, con un controllo automatico che lo verifica a ogni rilascio.</li>
+    <li>Valutazione con clinici indipendenti: serve alla ricerca e resta pronta se un giorno qualcuno vorrà certificare.</li>
+  </ul>
+  <p class="exit"><strong>Uscita:</strong> risultati pubblicabili sulla fedeltà alla Nota; nessuna regola di dose o sicurezza nel pacchetto pubblico.</p>
+</div>
+
+<h3>Rischi principali</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Rischio</th><th>Contromisura</th></tr></thead>
+<tbody>
+<tr><td>Una regola sbagliata arriva a un medico</td><td>Dieci controlli, doppia formalizzazione, firma clinica, segnalazione in un clic</td></tr>
+<tr><td>Un cambiamento sfugge, anche in un documento collegato</td><td>Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale</td></tr>
+<tr><td>Una dose mancante viene letta come dose piena</td><td>Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi</td></tr>
+<tr><td>Un valore letto male da un documento cambia l'esito</td><td>Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria</td></tr>
+<tr><td>Il VPS si ferma</td><td>Il sito non risponde: nessun esito sbagliato, solo servizio assente. Il guardiano avvisa; ripristino da copia su un'altra macchina, provato prima di andare in linea</td></tr>
+<tr><td>L'ingestion si ferma e il sito resta in linea</td><td>Attestato di freschezza con scadenza: oltre la durata stabilita il sito mostra solo la consultazione</td></tr>
+<tr><td>Qualcuno entra nel VPS</td><td>La chiave che firma le regole non è sul VPS; il guardiano confronta da fuori i file serviti con quelli pubblicati e avvisa; nessun dato di pazienti da sottrarre. Limite: il guardiano rileva, non impedisce</td></tr>
+<tr><td>Si perde il database</td><td>Copie di sicurezza fuori casa, con prova di ripristino, prima della messa in esercizio; regole e documentazione sono comunque in git</td></tr>
+<tr><td>«Fuori dalla Nota» o «non coperto» vengono letti come «non rimborsabile»</td><td>Sette esiti distinti, ciascuno con la sua dicitura</td></tr>
+<tr><td>Nessun revisore clinico stabile</td><td>Prerequisito della fase 0</td></tr>
+<tr><td>Pubblicazione a tuo nome senza società né assicurazione</td><td>In linea solo la consultazione finché non ci sono; l'esito sul caso aspetta</td></tr>
+<tr><td>I testi ufficiali sono ambigui o si contraddicono</td><td>Registro delle interpretazioni firmato e mostrato; dove la lettura resta incerta l'esito è «da valutare», non una scelta nascosta</td></tr>
+<tr><td>La verifica della rimborsabilità sul caso viene comunque considerata dispositivo medico</td><td>Parere scritto in fase 0; in caso negativo in pubblico resta la consultazione</td></tr>
+<tr><td>«Rimborsabile» viene letto come «appropriato»</td><td>Dicitura esplicita sull'esito e testo della Nota su dosi e cautele sempre accanto</td></tr>
+<tr><td>AIFA abroga altre Note o pubblica un proprio strumento</td><td>Prodotto costruito sulla prescrivibilità, con le Note come primo strato</td></tr>
+<tr><td>Il sito AIFA cambia struttura o blocca gli accessi automatici</td><td>Agente con browser come seconda via, Gazzetta come fonte alternativa, frequenza rispettosa</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section id="decisioni">
+<h2>Decisioni che spettano a te</h2>
+<p><span class="pill ok">deciso</span> Tutte le funzioni della tesi. <span class="pill ok">deciso</span> Prima la base sulle quattro Note. <span class="pill ok">deciso</span> Poi tutte le Note e i documenti collegati. <span class="pill ok">deciso</span> Documenti letti e oscurati in locale. <span class="pill ok">deciso</span> Tutto in regola e nessuna responsabilità personale. <span class="pill ok">deciso</span> Dosi e sicurezza sul paziente fuori dalla versione pubblica. <span class="pill ok">deciso</span> Pubblichi tu il sito. <span class="pill ok">deciso</span> Corpus e documentazione completi nel repository, documenti ufficiali compresi. <span class="pill ok">deciso</span> Fonti sempre aggiornate in automatico. <span class="pill ok">deciso</span> Il repository tiene traccia di tutto il lavoro. <span class="pill ok">deciso</span> Ingestion automatica con database PostgreSQL proprio, senza compiti pianificati su servizi esterni. <span class="pill ok">deciso</span> Sito, database e ingestion su un VPS in un datacenter italiano, con il server di casa come guardiano. <span class="pill ok">deciso</span> La logica deve essere verificata e corretta in ogni strato. <span class="pill ok">deciso</span> Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.</p>
+<p>Restano aperte:</p>
+<ol>
+  <li><strong>Con quale forma pubblichi.</strong> Hai deciso di pubblicare tu. Resta da scegliere se come persona o con una società: consiglio la consultazione subito, e la società prima di accendere l'esito sul caso.</li>
+  <li><strong>Chi è il revisore clinico</strong> che firma regole e interpretazioni. Senza di lui la fase 1 non può chiudersi.</li>
+  <li><strong>Per quanto vale l'attestato di freschezza.</strong> Propongo 72 ore: copre un fine settimana di guasto senza lasciare esiti vecchi di una settimana.</li>
+  <li><strong>Quale piano di VPS e quale dominio.</strong> Bastano 2 processori virtuali, 4 GB di memoria e 40 GB di disco, in un datacenter italiano. Prima di comprare: verificare il prezzo sul listino e che il fornitore firmi il contratto di responsabile del trattamento.</li>
+  <li><strong>Dove sta la chiave che firma i pacchetti di regole.</strong> Propongo una chiave fisica presso di te, mai sul VPS.</li>
+  <li><strong>Tre punti dei testi ufficiali che aspettano una persona.</strong> Nota 97, punto C: la soglia è condizione di rimborso o solo obbligo di trattare. Nota 66: i cinque principi attivi presenti sulla pagina e assenti dall'atto del 2018. Nota 13: nel rischio molto alto con colesterolo LDL sotto 70, se conta la riduzione del 50%. Sono nel registro dell'arbitrato.</li>
+  <li><strong>Il quarto canale, gli adempimenti</strong> (chi prescrive, piano terapeutico, scheda, durata, rinnovo): lo propongo dentro l'esito pubblico, perché è informazione procedurale presa dal testo della Nota. Va confermato insieme al parere legale.</li>
+  <li><strong>Chi altro amministra il server di casa va informato</strong>, e l'intervento annotato nel registro del server, prima di installarvi il guardiano.</li>
+  <li><strong>Come ottenere schede tecniche e dati per confezione.</strong> Dati aperti di AIFA o richiesta diretta: la banca dati non accetta programmi.</li>
+  <li><strong>Regole regionali.</strong> Dichiararle fuori perimetro all'inizio (consigliato) oppure partire da una regione. Incidono su dodici Note.</li>
+  <li><strong>Fino a dove seguire le schede tecniche.</strong> Consiglio: sorvegliarle tutte, formalizzare solo i paragrafi a cui la Nota rimanda.</li>
+</ol>
+</section>
+
+<section id="fonti">
+<h2>Fonti</h2>
+<p>Documenti ufficiali scaricati da aifa.gov.it il 15 e 16 dicembre 2026. L'elenco completo dei 133 documenti, con indirizzo e impronta, è nel file <code>corpus/manifest.json</code>; qui i principali:</p>
+<ul class="sources">
+  <li><a href="https://www.aifa.gov.it/elenco-note-aifa">AIFA, Elenco Note AIFA</a>, da cui si raggiungono le 41 pagine delle Note</li>
+  <li><a href="https://www.aifa.gov.it/copyright">AIFA, note legali e condizioni di riuso</a></li>
+  <li><a href="https://www.aifa.gov.it/liste-farmaci-a-h">AIFA, liste dei farmaci di classe A e H</a></li>
+  <li><a href="https://www.gazzettaufficiale.it/">Gazzetta Ufficiale</a>: indici degli 86 numeri citati e testo di 82 atti</li>
+  <li><a href="https://www.normattiva.it/">Normattiva</a>: 21 norme nel testo vigente</li>
+  <li><a href="https://www.aifa.gov.it/-/esiti-cda-30-novembre-2026">AIFA, esiti del CdA del 30 novembre 2026</a>: revisione del Prontuario</li>
+  <li><a href="https://www.aifa.gov.it/registri-e-piani-terapeutici1">AIFA, elenco dei registri e dei piani terapeutici</a></li>
+  <li><a href="https://www.aifa.gov.it/nota-n01">AIFA, Nota N01</a> · <a href="https://www.aifa.gov.it/documents/20142/3471001/nota-N01.pdf">testo</a> · <a href="https://www.aifa.gov.it/documents/20142/3471001/Determina-Pres_04-03-2026_notaN01_abrogazione_1-48.pdf">Determina Pres. 238/2026</a> · <a href="https://www.aifa.gov.it/documents/20142/3471001/Q&amp;A_NOTA_N01.pdf">domande e risposte</a></li>
+  <li><a href="https://www.aifa.gov.it/nota-01">AIFA, Nota 01 (abolita)</a></li>
+  <li><a href="https://www.aifa.gov.it/nota-13">AIFA, Nota 13</a> · <a href="https://www.aifa.gov.it/documents/20142/1728026/nota-13.pdf">testo</a></li>
+  <li><a href="https://www.aifa.gov.it/nota-66">AIFA, Nota 66</a></li>
+  <li><a href="https://www.aifa.gov.it/nota-97">AIFA, Nota 97</a> · <a href="https://www.aifa.gov.it/documents/20142/1728116/nota-97.pdf">testo in vigore dal 9.7.2026</a> · <a href="https://www.aifa.gov.it/documents/20142/1728116/Determina_Pres_17-06-2026_nota97.pdf">Determina Pres. 17.6.2026</a></li>
+</ul>
+<p>Altre fonti:</p>
+<ul class="sources">
+  <li><a href="https://eur-lex.europa.eu/eli/dir/2024/2853/oj">Direttiva (UE) 2024/2853 sulla responsabilità per danno da prodotti difettosi</a>. Il recepimento italiano va riletto su Normattiva</li>
+  <li><a href="https://eur-lex.europa.eu/eli/reg/2017/745/oj">Regolamento (UE) 2017/745 sui dispositivi medici</a></li>
+  <li><a href="https://github.com/PaddlePaddle/PaddleOCR">PaddleOCR</a>, motore di riconoscimento ottico open source di Baidu</li>
+  <li><a href="https://www.aifa.gov.it/-/aifa-convoca-tavolo-tecnico-revisione-note-pt">AIFA, tavolo tecnico per la revisione di Note e piani terapeutici</a></li>
+</ul>
+<p>Non verificato in questa sessione: il contenuto degli atti in Gazzetta Ufficiale e delle norme (scaricati, non riletti), gli estremi di Gazzetta degli atti del 2026 delle Note 31, 51 e 85, gli atti delle nove Note pubblicate solo come pagina web, la fonte ufficiale che abbina confezioni e Note, le versioni precedenti delle Note 97 e 99, le schede tecniche dei farmaci, le regole regionali, i registri e le schede AIFA di prescrizione, la struttura reale dei documenti del Fascicolo Sanitario Elettronico, i prezzi dei servizi. I punti di diritto sono un inquadramento e vanno confermati da professionisti.</p>
+</section>
+
+<footer>Numeri del prototipo tratti da repository, tesi e prove eseguite in questa sessione. Nessun file del progetto è stato modificato.</footer>
+</main>
+</div>
+</body>
+</html>

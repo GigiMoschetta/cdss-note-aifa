@@ -1,0 +1,93 @@
+{
+  "nota": "55",
+  "area_terapeutica": "Antibiotici iniettabili per uso comunitario (extra-ospedaliero)",
+  "fonte_testo_vigente": "pagina web (text/page_nota-55.txt; struttura verificata su pages/nota-55.html). Nessun PDF collegato.",
+  "ultimo_atto": {
+    "descrizione": null,
+    "data": null,
+    "gazzetta": null,
+    "nota": "La pagina non cita né collega alcun atto."
+  },
+  "in_vigore_dal": null,
+  "farmaci": [
+    "Tobramicina",
+    "Piperacillina + Tazobactam",
+    "Piperacillina",
+    "Netilmicina",
+    "Mezlocillina",
+    "Gentamicina",
+    "Ceftazidima",
+    "Cefepime",
+    "Ampicillina + Sulbactam",
+    "Amikacina"
+  ],
+  "farmaci_n": 10,
+  "indicazioni": [
+    "trattamento iniettivo di infezioni gravi delle vie respiratorie, delle vie urinarie, dei tessuti molli, intra-addominali, ostetrico-ginecologiche, ossee e articolari",
+    "trattamento iniettivo delle infezioni causate da microrganismi resistenti ai più comuni antibiotici, particolarmente nei pazienti immunocompromessi"
+  ],
+  "indicazioni_n": 2,
+  "tipi_condizione": [
+    "diagnosi",
+    "giudizio clinico non definito"
+  ],
+  "soglie_numeriche": [],
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "non specificato; la Nota riguarda l'uso comunitario/extra-ospedaliero (di fatto MMG)",
+    "frase_del_testo": "La prescrizione a carico del SSN degli antibiotici iniettabili per l'uso comunitario è limitata alle seguenti condizioni:"
+  },
+  "piano_terapeutico": {
+    "valore": false,
+    "nota": "Non menzionato nel testo."
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": "Nessuna dose; rinvio: 'utilizzando precisamente, secondo le indicazioni della scheda tecnica, dosi e numero di somministrazioni adeguate'."
+  },
+  "durata_trattamento_nel_testo": false,
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [],
+    "altre_note": [],
+    "rcp": "Rinvio alla scheda tecnica per dosi e numero di somministrazioni (Background).",
+    "norme": [],
+    "regioni": null,
+    "esterni": [
+      "'linee guida locali, nazionali o internazionali' (generico, senza titolo)"
+    ]
+  },
+  "termini_di_giudizio": [
+    "\"infezioni gravi\"",
+    "\"microrganismi resistenti ai più comuni antibiotici\"",
+    "\"particolarmente nei pazienti immunocompromessi\"",
+    "\"non dovrebbero rappresentare, di norma, la prima scelta terapeutica, ma vanno riservati a casi selezionati\"",
+    "\"ove possibile, va ricercata la diagnosi microbiologica\""
+  ],
+  "incoerenze_o_ambiguita": [
+    "Evidenze disponibili: 'possiamo suddividere i farmaci presenti nella nota in 6 gruppi', ma l'elenco ne riporta 5.",
+    "'La maggior parte di queste molecole, identificabili con un asterisco, sono efficaci nei confronti di Pseudomonas aeruginosa': nella pagina non compare alcun asterisco (perso nella versione web).",
+    "Seconda indicazione: non è detto se la resistenza debba essere documentata (antibiogramma) o possa essere presunta; il testo ammette che 'la scelta terapeutica è quasi sempre su base empirica'.",
+    "'particolarmente nei pazienti immunocompromessi' è un'enfasi, non una condizione necessaria: l'immunocompromissione non è definita.",
+    "La seconda indicazione non è limitata alle sedi elencate nella prima né alla gravità: i due criteri sono alternativi (OR).",
+    "'Gravi' non è definito da alcun criterio; 'prima scelta'/'casi selezionati' compaiono solo nelle avvertenze ('di norma'), non nel riquadro delle condizioni.",
+    "Nella pagina la prima indicazione è in grassetto e la seconda no: differenza solo tipografica, senza significato dichiarato."
+  ],
+  "variabili_paziente_stimate": 5,
+  "variabili_dettaglio": [
+    "principio attivo e via iniettiva",
+    "sede dell'infezione",
+    "gravità dell'infezione (giudizio)",
+    "resistenza del microrganismo ai comuni antibiotici (documentata o presunta)",
+    "stato di immunocompromissione (aggravante, non necessario)"
+  ],
+  "complessita": "S",
+  "motivo_complessita": "Elenco di 10 principi attivi e 2 condizioni alternative; nessuna soglia, ma le condizioni poggiano su termini non definiti ('gravi', 'resistenti').",
+  "adatta_a_mmg": "alta: la Nota è scritta per la prescrizione territoriale; la decisione dipende però da giudizio clinico non formalizzabile senza chiedere conferma al medico.",
+  "non_verificato": [
+    "Atto di riferimento, Gazzetta e data di efficacia (non presenti nel corpus).",
+    "Quali molecole portassero l'asterisco anti-Pseudomonas nel testo originale.",
+    "Coerenza fra pagina web e testo in Gazzetta (nessun atto collegato)."
+  ]
+}

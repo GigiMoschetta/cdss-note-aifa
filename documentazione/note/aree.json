@@ -1,0 +1,272 @@
+{
+ "13": {
+  "area": "Ipolipemizzanti",
+  "complessita": "XL",
+  "farmaci": "11",
+  "indicazioni": "6",
+  "dati_paziente": "30",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "15": {
+  "area": "Albumina umana",
+  "complessita": "S",
+  "farmaci": "1",
+  "indicazioni": "2",
+  "dati_paziente": "8",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "media-bassa"
+ },
+ "28": {
+  "area": "Megestrolo e medrossiprogesterone",
+  "complessita": "S",
+  "farmaci": "2",
+  "indicazioni": "4",
+  "dati_paziente": "6",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "media"
+ },
+ "31": {
+  "area": "Sedativi della tosse",
+  "complessita": "S",
+  "farmaci": "2",
+  "indicazioni": "2",
+  "dati_paziente": "3",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "36": {
+  "area": "Testosterone",
+  "complessita": "S",
+  "farmaci": "1",
+  "indicazioni": "1",
+  "dati_paziente": "5",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "media"
+ },
+ "39": {
+  "area": "Ormone della crescita",
+  "complessita": "XL",
+  "farmaci": "2",
+  "indicazioni": "15",
+  "dati_paziente": "35",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "bassa"
+ },
+ "42": {
+  "area": "Bifosfonati (Paget, lesioni osteolitiche)",
+  "complessita": "S",
+  "farmaci": "2",
+  "indicazioni": "3",
+  "dati_paziente": "2",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "51": {
+  "area": "Analoghi e antagonisti del GnRH",
+  "complessita": "L",
+  "farmaci": "7",
+  "indicazioni": "7",
+  "dati_paziente": "12",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "media"
+ },
+ "55": {
+  "area": "Antibiotici iniettabili",
+  "complessita": "S",
+  "farmaci": "10",
+  "indicazioni": "2",
+  "dati_paziente": "5",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "56": {
+  "area": "Antibiotici di riserva",
+  "complessita": "S",
+  "farmaci": "4",
+  "indicazioni": "2",
+  "dati_paziente": "4",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "65": {
+  "area": "Sclerosi multipla",
+  "complessita": "M",
+  "farmaci": "6",
+  "indicazioni": "2",
+  "dati_paziente": "4",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "bassa"
+ },
+ "66": {
+  "area": "FANS",
+  "complessita": "M",
+  "farmaci": "23",
+  "indicazioni": "6",
+  "dati_paziente": "5",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "74": {
+  "area": "Gonadotropine, infertilità",
+  "complessita": "M",
+  "farmaci": "9",
+  "indicazioni": "3",
+  "dati_paziente": "8",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "bassa"
+ },
+ "75": {
+  "area": "Disfunzione erettile neurogena",
+  "complessita": "S",
+  "farmaci": "5",
+  "indicazioni": "3",
+  "dati_paziente": "6",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "bassa"
+ },
+ "79": {
+  "area": "Osteoporosi",
+  "complessita": "XL",
+  "farmaci": "10",
+  "indicazioni": "13",
+  "dati_paziente": "22",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "alta"
+ },
+ "82": {
+  "area": "Antileucotrienici, asma",
+  "complessita": "S",
+  "farmaci": "2",
+  "indicazioni": "2",
+  "dati_paziente": "5",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "83": {
+  "area": "Occhio secco nella sindrome di Sjögren",
+  "complessita": "S",
+  "farmaci": "2",
+  "indicazioni": "2",
+  "dati_paziente": "5",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "85": {
+  "area": "Alzheimer",
+  "complessita": "M",
+  "farmaci": "5",
+  "indicazioni": "4",
+  "dati_paziente": "7",
+  "piano_terapeutico": "sì",
+  "uso_medicina_generale": "media"
+ },
+ "87": {
+  "area": "Incontinenza urinaria neurologica",
+  "complessita": "S",
+  "farmaci": "4",
+  "indicazioni": "1",
+  "dati_paziente": "2",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "88": {
+  "area": "Cortisonici topici",
+  "complessita": "S",
+  "farmaci": "1",
+  "indicazioni": "1",
+  "dati_paziente": "4",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "media"
+ },
+ "89": {
+  "area": "Antistaminici",
+  "complessita": "S",
+  "farmaci": "12",
+  "indicazioni": "2",
+  "dati_paziente": "4",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "90": {
+  "area": "Stipsi da oppiacei",
+  "complessita": "M",
+  "farmaci": "3",
+  "indicazioni": "1",
+  "dati_paziente": "6",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "91": {
+  "area": "Febuxostat, gotta",
+  "complessita": "S",
+  "farmaci": "1",
+  "indicazioni": "1",
+  "dati_paziente": "5",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "95": {
+  "area": "Cheratosi attinica",
+  "complessita": "M",
+  "farmaci": "5",
+  "indicazioni": "6",
+  "dati_paziente": "7",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "media"
+ },
+ "96": {
+  "area": "Vitamina D",
+  "complessita": "M",
+  "farmaci": "3",
+  "indicazioni": "10",
+  "dati_paziente": "12",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "97": {
+  "area": "Anticoagulanti orali nella FANV",
+  "complessita": "L",
+  "farmaci": "6",
+  "indicazioni": "1",
+  "dati_paziente": "17",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "98": {
+  "area": "Anti-VEGF intravitreali",
+  "complessita": "M",
+  "farmaci": "5",
+  "indicazioni": "2",
+  "dati_paziente": "4",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "bassa"
+ },
+ "99": {
+  "area": "BPCO",
+  "complessita": "L",
+  "farmaci": "20",
+  "indicazioni": "1",
+  "dati_paziente": "10",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "100": {
+  "area": "Diabete di tipo 2",
+  "complessita": "L",
+  "farmaci": "31",
+  "indicazioni": "3",
+  "dati_paziente": "18",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ },
+ "n01": {
+  "area": "Inibitori di pompa protonica",
+  "complessita": "M",
+  "farmaci": "5",
+  "indicazioni": "7",
+  "dati_paziente": "16",
+  "piano_terapeutico": "no",
+  "uso_medicina_generale": "alta"
+ }
+}

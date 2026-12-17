@@ -1,0 +1,89 @@
+{
+  "nota": "56",
+  "area_terapeutica": "Antibiotici di riserva (uso ospedaliero con continuità ospedale-territorio)",
+  "fonte_testo_vigente": "pagina web (text/page_nota-56.txt; struttura verificata su pages/nota-56.html). Nessun PDF collegato.",
+  "ultimo_atto": {
+    "descrizione": "Determinazione 7 giugno 2011: modifiche alla nota AIFA 56 di cui alla determinazione del 15 ottobre 2009 (citata nel testo della pagina; atto non presente nel corpus)",
+    "data": "2011-06-07",
+    "gazzetta": "GU 30 giugno 2011, n. 150"
+  },
+  "in_vigore_dal": "1° luglio 2011 (data dichiarata nel testo per l'uscita di ertapenem e meropenem dalla Nota: 'a decorrere dal 1° luglio 2011')",
+  "farmaci": [
+    "Teicoplanina",
+    "Rifabutina",
+    "Imipenem + Cilastatina",
+    "Aztreonam"
+  ],
+  "farmaci_n": 4,
+  "farmaci_esclusi_espressamente": [
+    "ertapenem",
+    "meropenem (dal 1° luglio 2011 'prescrivibili a carico del SSN senza le limitazioni previste dalla Nota')"
+  ],
+  "indicazioni": [
+    "trattamento iniziato in ambito ospedaliero (con prosecuzione a domicilio a carico SSN per continuità ospedale-territorio)",
+    "trattamento iniziato dal Medico di Medicina Generale solo se sostenuto da un'adeguata indagine microbiologica (subordinato a documentata efficacia del farmaco e assenza di alternative terapeutiche)"
+  ],
+  "indicazioni_n": 2,
+  "indicazioni_nota": "Non sono indicazioni cliniche ma due percorsi di avvio della terapia; nessuna diagnosi è elencata.",
+  "tipi_condizione": [
+    "esame strumentale o di laboratorio richiesto",
+    "intolleranza o controindicazione ad altro",
+    "giudizio clinico non definito"
+  ],
+  "soglie_numeriche": [],
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "misto: avvio in ospedale (prosecuzione sul territorio) oppure avvio da parte del MMG con indagine microbiologica",
+    "frase_del_testo": "La prescrizione a carico del SSN è limitata: 1. al trattamento iniziato in ambito ospedaliero ... 2. al trattamento iniziato dal Medico di Medicina Generale solo se sostenuto da un'adeguata indagine microbiologica"
+  },
+  "piano_terapeutico": {
+    "valore": false,
+    "nota": "Non menzionato; la continuità ospedale-territorio non è legata nel testo ad alcun documento formale."
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": null
+  },
+  "durata_trattamento_nel_testo": false,
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [],
+    "altre_note": [],
+    "rcp": null,
+    "norme": [
+      "Determinazione 7 giugno 2011 (GU 30 giugno 2011, n. 150)",
+      "Determinazione del 15 ottobre 2009 (testo base della Nota 56)"
+    ],
+    "regioni": null,
+    "esterni": []
+  },
+  "termini_di_giudizio": [
+    "\"adeguata indagine microbiologica\"",
+    "\"documentata efficacia del farmaco\"",
+    "\"assenza di alternative terapeutiche\"",
+    "\"infezioni gravi\"",
+    "\"ove fosse necessario proseguire la terapia a domicilio\""
+  ],
+  "incoerenze_o_ambiguita": [
+    "Punto 1: 'dovrebbe essere riservata alle infezioni gravi e in assenza di alternative terapeutiche' è formulato al condizionale; non è chiaro se sia condizione di rimborsabilità o raccomandazione.",
+    "Punto 2: la frase 'solo se sostenuto da un'adeguata indagine microbiologica' e la successiva 'subordinato alla documentata efficacia del farmaco e all'assenza di alternative terapeutiche' si sovrappongono; non è specificato se serva un antibiogramma con sensibilità al farmaco.",
+    "Non è indicato come il MMG documenti l'avvio ospedaliero (lettera di dimissione, prescrizione specialistica): il testo non prevede alcun documento.",
+    "Non è menzionato il pediatra di libera scelta.",
+    "La pagina riporta come intestazione la determinazione di modifica 2011, ma nessun documento è collegato: non si può confrontare il testo web con l'atto."
+  ],
+  "variabili_paziente_stimate": 4,
+  "variabili_dettaglio": [
+    "principio attivo",
+    "trattamento iniziato in ospedale (sì/no)",
+    "indagine microbiologica disponibile con efficacia documentata (se avvio MMG)",
+    "assenza di alternative terapeutiche"
+  ],
+  "complessita": "S",
+  "motivo_complessita": "Quattro principi attivi e due percorsi alternativi; nessuna soglia né diagnosi elencata.",
+  "adatta_a_mmg": "alta: il MMG è nominato espressamente sia come prescrittore in continuità sia come possibile iniziatore con indagine microbiologica.",
+  "non_verificato": [
+    "Testo delle determinazioni 7 giugno 2011 e 15 ottobre 2009 (non presenti nel corpus).",
+    "Eventuali modifiche successive al 2011 (la pagina non ne cita)."
+  ]
+}

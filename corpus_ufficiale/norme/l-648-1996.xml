@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/legge/stato/1996-12-23/648/!main"/>
+                    <FRBRuri value="/akn/it/act/legge/stato/1996-12-23/648"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:legge:1996-12-23;648"/>
+                    <FRBRalias name="eli" value="eli/id/1996/12/23/096G0680/ORIGINAL"/>
+                    <FRBRdate date="1996-12-23" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/12/23/096G0680/ORIGINAL" aknrelname="eli/id/1996/12/23/096G0680/ORIGINAL">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content=" Conversione in legge del decreto-legge 21 ottobre 1996, n. 536, recante misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996. " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="096G0680" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#LEGGE"/>
+                            <nrdfa:span content="1996-12-23" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/legge/stato/1996-12-23/648/ita@1996-12-24/!main"/>
+                    <FRBRuri value="/akn/it/act/legge/stato/1996-12-23/648/ita@1996-12-24"/>
+                    <FRBRdate date="1996-12-24" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/12/23/096G0680/ORIGINAL/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/1996/12/23/096G0680/ORIGINAL"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/1996/12/23/096G0680/ORIGINAL/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/legge/stato/1996-12-23/648/ita@1996-12-24/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/legge/stato/1996-12-23/648/ita@1996-12-24.xml"/>
+                    <FRBRdate date="1996-12-23" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/12/23/096G0680/ORIGINAL/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="1996-12-23" name="" number="300" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="1996-12-23" eId="eventRef_0" source="ro1"/>
+            </lifecycle>
+            <workflow source="">
+                <step by="#senato" date="1996-12-23" refersTo="#S.1513"/>
+                <step by="#camera" date="1996-12-23" refersTo="#C.2731"/>
+            </workflow>
+            <analysis source="">
+                <activeModifications>
+                    <textualMod eId="amod_0" type="insertion">
+                        <source href="urn:nir:stato:legge:1996-12-23;648#1"/>
+                        <destination href="urn:nir:stato:decreto.legge:1996-10-21;536"/>
+                        <new>
+                            <nakn:text>ha disposto (con l'art. 1, comma 1) la conversione, senza modificazioni, del presente Decreto-legge.</nakn:text>
+                        </new>
+                    </textualMod>
+                </activeModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/LEGGE/stato/1996-12-23/648/!main" showAs=""/>
+                <passiveRef eId="S.1513" href="/akn/it/senato-it:parl:ddl:senato;13.legislatura;1513" showAs=""/>
+                <passiveRef eId="C.2731" href="/akn/it/camera-it:parlamento:scheda.progetto.legge:camera;13.legislatura;2731" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/1996/12/23/096G0680/ORIGINAL">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it"> Conversione in legge del decreto-legge 21 ottobre 1996, n. 536, recante misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996. </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>096G0680</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#LEGGE"/>
+                        <eli:date_document rdf:datatype="xsd:date">1996-12-23</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1996/12/23/096G0680/ORIGINAL/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/1996/12/23/096G0680/ORIGINAL"/>
+                        <eli:is_embodied_by rdf:resource="na:id/1996/12/23/096G0680/ORIGINAL/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1996/12/23/096G0680/ORIGINAL/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>LEGGE</docType>
+                <docDate date="1996-12-23">23 dicembre 1996</docDate>
+                <docNumber>648</docNumber>
+                <docTitle> Conversione in legge del decreto-legge 21 ottobre 1996, n. 536, recante misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996.
+</docTitle>
+            </p>
+            <p>
+                <authorialNote eId="atn1" placement="bottom">
+                    <p>Entrata in vigore della legge: 24-12-1996</p>
+                </authorialNote>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="primaDiFormulaInizialePreambolo">
+                <p>La Camera dei deputati ed il Senato della Repubblica hanno approvato;</p>
+            </formula>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <formula name="formulaFinalePreambolo">
+                <p>PROMULGA la seguente legge:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading/>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>E' convertito in legge il <ref eId="content__ref_1" href="/akn/it/act/decretoLegge/stato/1996-10-21/536/!main">decreto-legge 21 ottobre 1996, n. 536</ref>, recante misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996.
+ </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>La presente legge, munita del sigillo dello Stato, sara' inserita nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarla e di farla osservare come legge dello Stato.</p>
+            </formula>
+            <p> Data a Roma, addi' 23 dicembre 1996</p>
+            <p>SCALFARO PRODI, Presidente del Consiglio dei Ministri BINDI, Ministro della sanita' Visto, il Guardasigilli: FLICK</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

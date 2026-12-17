@@ -1,0 +1,75 @@
+{
+  "nota": "42",
+  "area_terapeutica": "Bifosfonati (malattie dell'osso: morbo di Paget, lesioni osteolitiche neoplastiche)",
+  "fonte_testo_vigente": "pagina web (text/page_nota-42.txt; struttura verificata su pages/nota-42.html). Nessun PDF collegato.",
+  "ultimo_atto": {
+    "descrizione": null,
+    "data": null,
+    "gazzetta": null,
+    "nota": "La pagina non cita né collega alcun atto. Unico indizio di datazione: bibliografia con '(accesso verificato il 07/03/2012)'."
+  },
+  "in_vigore_dal": null,
+  "farmaci": [
+    "Acido etidronico",
+    "Acido clodronico"
+  ],
+  "farmaci_n": 2,
+  "indicazioni": [
+    "morbo di Paget (solo acido etidronico)",
+    "trattamento delle lesioni osteolitiche da metastasi ossee (solo acido clodronico)",
+    "trattamento ... del mieloma multiplo (solo acido clodronico; nel testo è un'unica voce con la precedente)"
+  ],
+  "indicazioni_n": 3,
+  "indicazioni_nota": "Nel testo le voci sono 2 (una per farmaco); la seconda unisce metastasi ossee e mieloma multiplo.",
+  "tipi_condizione": [
+    "diagnosi"
+  ],
+  "soglie_numeriche": [],
+  "punteggi_o_carte": [],
+  "prescrittore": {
+    "chi": "non specificato (nessuna limitazione a specialisti: prescrivibile dal MMG)",
+    "frase_del_testo": "La prescrizione a carico del SSN è limitata alle seguenti condizioni:"
+  },
+  "piano_terapeutico": {
+    "valore": false,
+    "nota": "Non menzionato nel testo."
+  },
+  "scheda_o_registro": null,
+  "dosi_nel_testo": {
+    "valore": false,
+    "dove": null
+  },
+  "durata_trattamento_nel_testo": false,
+  "pagine_solo_immagine_rilevanti": [],
+  "rimandi": {
+    "allegati": [],
+    "altre_note": [],
+    "rcp": null,
+    "norme": [],
+    "regioni": null,
+    "esterni": [
+      "FDA, Information for healthcare professionals: bisphosphonates (7 gennaio 2008)",
+      "AIFA, Bollettino d'Informazione sui Farmaci 2006; 13: 79-81 (Analisi dei segnali: i bifosfonati)",
+      "Osteoporosis Society of Canada, Clinical practice guidelines, CMAJ 1996"
+    ]
+  },
+  "termini_di_giudizio": [],
+  "incoerenze_o_ambiguita": [
+    "Voce 'trattamento delle lesioni osteolitiche da metastasi ossee e del mieloma multiplo': non è chiaro se per il mieloma sia rimborsato il trattamento delle sole lesioni osteolitiche o del mieloma in quanto tale.",
+    "Il testo non specifica la via di somministrazione né la formulazione (clodronato orale/iniettabile).",
+    "Le 'Evidenze disponibili' dicono che l'etidronato nell'osteoporosi postmenopausale 'non è da considerare di sicura efficacia': è motivazione dell'esclusione, non una condizione; l'osteoporosi non è tra le indicazioni rimborsate.",
+    "La pagina non riporta né data né atto di riferimento: non è possibile datare il testo vigente dal corpus."
+  ],
+  "variabili_paziente_stimate": 2,
+  "variabili_dettaglio": [
+    "principio attivo prescritto",
+    "diagnosi (morbo di Paget / lesioni osteolitiche da metastasi ossee / mieloma multiplo)"
+  ],
+  "complessita": "S",
+  "motivo_complessita": "Due principi attivi, ciascuno legato a una diagnosi; nessuna soglia, nessun piano terapeutico.",
+  "adatta_a_mmg": "alta: nessuna riserva specialistica nel testo; il MMG deve solo verificare la diagnosi (di norma posta dallo specialista/oncologo/ematologo).",
+  "non_verificato": [
+    "Atto istitutivo/ultima modifica, Gazzetta e data di efficacia (non presenti nel corpus per questa Nota).",
+    "Coerenza fra il testo della pagina web e l'atto in Gazzetta (nessun atto collegato)."
+  ]
+}

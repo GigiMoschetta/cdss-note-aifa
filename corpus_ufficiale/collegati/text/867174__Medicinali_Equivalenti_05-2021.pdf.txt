@@ -1,0 +1,617 @@
+    I Medicinali
+    Equivalenti
+
+QUALITÀ, EFFICACIA E SICUREZZA
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+SOMMARIO
+
+
+
+
+PERCHÉ UNA GUIDA DEDICATA AI MEDICINALI EQUIVALENTI ......................................................................... 3
+I MEDICINALI EQUIVALENTI ............................................................................................................................... 4
+QUALITÀ, SICUREZZA ED EFFICACIA DEI MEDICINALI EQUIVALENTI ................................................................. 6
+   La qualità dei medicinali equivalenti ............................................................................................................. 6
+   La sicurezza dei medicinali equivalenti (prove precliniche) .......................................................................... 7
+   L’efficacia dei medicinali equivalenti............................................................................................................. 8
+IL CONCETTO DI BIOEQUIVALENZA (BE) .......................................................................................................... 10
+   Un esempio di studio di bioequivalenza...................................................................................................... 10
+IL COSTO DEI MEDICINALI EQUIVALENTI ......................................................................................................... 13
+
+
+
+
+                                                 Redatto dall’Agenzia Italiana del Farmaco
+                                                     - aggiornamento maggio 2021 -
+
+                                                               Prima versione 2015
+
+
+                                                                   a cura di:
+                                                        Ufﬁcio Informazione Scientiﬁca
+                                                          Direttore: Cinzia Berghella
+                                                 graﬁca, editing ed impaginazione:
+                                               Ufﬁcio Stampa e della Comunicazione
+                                      Ivano Comessatti, Filippo Pomponi, Saverio Antonio Vasta
+
+
+                                                                            2
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+PERCHÉ UNA GUIDA DEDICATA AI MEDICINALI EQUIVALENTI
+
+L’adozione dei medicinali equivalenti (o “generici”, da “generic medicinal product”) rappresenta in
+tutti i Paesi del mondo un’opportunità per garantire la presenza sul mercato di validi strumenti
+terapeutici e, contestualmente, liberare risorse economiche da investire nell’ingresso dei nuovi
+medicinali salvavita (biologici, biotecnologici, terapie avanzate), destinati a eradicare patologie a
+oggi incurabili.
+Il medicinale equivalente va pertanto visto in un’ottica di garanzia, dato che la sua verifica della
+sicurezza e dell’efficacia si arricchisce della grande quantità di dati aggiuntivi ottenuti dall’uso
+consolidato del medicinale di riferimento (brand) nel corso degli anni, consentendo quindi di
+valutare il profilo rischio/beneficio in modo più definito e delineato di quanto sia possibile per
+qualsiasi nuovo medicinale.
+La presente Guida nasce dall’esigenza, da parte dell’AIFA, di fornire una serie di chiarimenti a medici,
+farmacisti e pazienti in merito ai medicinali equivalenti, sulla base dei quesiti ricorrenti che vengono
+inviati al Servizio Farmaci-line. È nostro interesse far comprendere le complesse procedure alla base
+di qualsiasi autorizzazione di medicinali in commercio, sia che si tratti di medicinali “di marca” che
+di equivalenti.
+Chi volesse approfondire l’argomento, può contattare:
+Servizio Farmaci-line al Numero Verde 800-571661 oppure scrivere a farmaciline@aifa.gov.it.
+
+
+
+
+                                                   3
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+I MEDICINALI EQUIVALENTI
+
+Per medicinale equivalente (o generico) si intende un medicinale che, oltre a contenere nella propria
+formulazione la stessa quantità di principio attivo, ha anche una bioequivalenza, dimostrata da studi
+appropriati di biodisponibilità, con un altro medicinale di riferimento (noto anche come medicinale
+“di marca” o “griffato”) con brevetto scaduto.
+Un medicinale equivalente (generico) è pertanto una copia di un medicinale autorizzato per il quale
+si sia concluso il periodo di “data protection” previsto dalla normativa, vale a dire il periodo di
+tempo, che dura in genere 10 anni, in cui il Titolare dell’Autorizzazione all’Immissione in Commercio
+del medicinale di riferimento (“di marca”, o “brandizzato”) può far valere il diritto di proprietà
+intellettuale sui dati di sicurezza e di efficacia, al fine di rientrare nei costi sostenuti per gli studi di
+Ricerca e Sviluppo, necessari per la messa a punto del medicinale.
+Storicamente i medicinali generici vengono definiti per la prima volta in Italia nella Legge di
+conversione 425 del 8 agosto 1996, testo coordinato del Decreto legge 20.6.1996 n.323 - GU n.191
+del 16.8.1996, come “Medicinali a base di uno o più principi attivi, prodotti industrialmente, non
+protetti da brevetto o Certificato Protettivo Complementare (CPC), identificati dalla Denominazione
+Comune Internazionale (DCI) del principio attivo, seguita dal nome del titolare della AIC. Inoltre, sono
+distinti in generici branded [o specialità analoghe] e generici unbranded [principio attivo + nome
+produttore]”.
+Solo nel 2001, il medicinale generico fa il suo ingresso nel framework regolatorio europeo con la
+Direttiva 2001/83/CE del Parlamento e del Consiglio, recepito in Italia dal Decreto Legislativo 219
+del 2006 che all’articolo 10 comma 5 lettera b definisce come medicinale generico: “un medicinale
+che ha la stessa composizione qualitativa e quantitativa di sostanze attive e la stessa forma
+farmaceutica del medicinale di riferimento nonché una bioequivalenza con il medicinale di
+riferimento dimostrata da studi appropriati di biodisponibilità".
+I medicinali generici e quelli equivalenti sono esattamente la stessa cosa.
+Il termine “medicinale generico” è la traduzione italiana della definizione “generic medicinal
+product”, riportata della Direttiva 2001/83. A differenza della dicitura inglese, che rimanda
+esattamente alla definizione normativa, si è constatato che la traduzione letterale italiana risultava
+fuorviante. “Generico” veniva infatti frequentemente percepito come un rimedio non dotato di
+sufficiente specificità per una certa indicazione e, talvolta, come un prodotto di qualità inferiore
+rispetto ai medicinali di marca.
+Per sottolineare che i medicinali “generici” sono “equivalenti” a tutti gli effetti al medicinale di
+riferimento, con la Legge 149 del 26 luglio 2005 la denominazione di “medicinale generico” è stata
+di fatto sostituita con quella di “medicinale equivalente”.
+La procedura di autorizzazione dei medicinali equivalenti prevede che la Commissione Tecnico
+Scientifica (CTS) dell’AIFA esprima le proprie valutazioni sulla domanda entro novanta giorni dalla
+presentazione della stessa. L’AIFA adotta il provvedimento di autorizzazione all’immissione al
+commercio entro trenta giorni dalla delibera della CTS. Nel caso di offerta, da parte del produttore,
+di un generico con un prezzo di vendita inferiore di almeno il 20% di una corrispondente specialità
+medicinale con uguale dosaggio e via di somministrazione, classificata nelle classi A e H, il generico
+verrà posto nella medesima classe della specialità.
+I medicinali equivalenti e i loro medicinali di riferimento, quando rimborsati dal Servizio Sanitario
+Nazionale, sono inseriti nella Lista di Trasparenza, che l’AIFA aggiorna e pubblica mensilmente sul
+proprio portale istituzionale. Per maggiori dettagli si rimanda al paragrafo “Il costo dei medicinali
+equivalenti”.
+
+
+
+
+                                                     4
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+                   Come viene autorizzato un medicinale equivalente?
+       Un’azienda che desideri ottenere una autorizzazione all’immissione in commercio di un
+       equivalente (generico) può decidere: 1) di generare e far affidamento su propri dati
+       regolatori per dimostrare la sicurezza e l’efficacia di un medicinale, oppure 2) di
+       “accedere” ai dati di sicurezza ed efficacia presentati all’Autorità Regolatoria in
+       occasione della registrazione del medicinale di marca. Nel caso in cui l’azienda decida
+       di avvalersi dei dati ottenuti per il medicinale di marca dovrà dimostrare che il suo
+       prodotto generico è medicalmente equivalente al prodotto innovatore, presentando uno
+       studio di “bioequivalenza” in cui siano dimostrati i risultati di equivalente
+       “biodisponibilità” tra i due medicinali.
+
+                    I dati di sicurezza e/o di efficacia dei medicinali
+                  equivalenti sono inferiori rispetto a quelli disponibili
+                                per il medicinale di marca?
+       NO, perché nel primo caso gli studi di sicurezza ed efficacia vengono presentati ex novo
+       dall’azienda, mentre nel secondo il dossier di registrazione viene strutturato avvalendosi
+       dei dati di sicurezza ed efficacia già valutati dall’autorità competente in occasione della
+       registrazione del medicinale di riferimento.
+       Nel secondo caso i dati sono arricchiti anche di tutte le informazioni di effetti avversi e
+       di interazioni con altri medicinali o mancata efficacia, raccolte nel periodo di “data
+       protection” (circa 10 anni) del medicinale di riferimento, grazie alle segnalazioni di
+       farmacovigilanza valutate dall’AIFA e dall’Agenzia Europea per i Medicinali (EMA).
+       I medicinali equivalenti sono pertanto, a tutti gli effetti, uno strumento di maggiore
+       maneggevolezza terapeutica per il medico, essendo state acquisite numerose
+       informazioni in merito all’efficacia e alla sicurezza del principio attivo che consentono
+       una più affinata definizione del profilo rischio/beneficio.
+       Per poter essere autorizzato un medicinale equivalente deve inoltre dimostrare (oltre alla
+       bioequivalenza con il medicinale di riferimento) il prerequisito della “qualità”.
+
+                Tutti i generici sono riconoscibili dalla denominazione
+                                (dci + nome titolare aic)?
+       L’opzione DCI + Nome del titolare AIC non è obbligatoria, né l’unica possibile per la
+       denominazione di un medicinale equivalente.
+       La legge prevede infatti che il titolare possa scegliere, come per i medicinali griffati, un
+       nome commerciale di fantasia.
+
+         Come fa un paziente a riconoscere un medicinale equivalente?
+       Qualunque sia l’opzione scelta per la denominazione del medicinale equivalente, sono
+       tutti identificati dalla dicitura “Medicinale Equivalente” stampata sulla confezione
+       esterna.
+
+
+
+
+                                                    5
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+QUALITÀ, SICUREZZA ED EFFICACIA DEI MEDICINALI EQUIVALENTI
+La qualità, la sicurezza e l’efficacia sono i tre prerequisiti che qualsiasi medicinale deve possedere
+per ottenere l’Autorizzazione all’Immissione in Commercio, a prescindere che si tratti di un
+medicinale innovativo, di marca o equivalente.
+Ogni azienda farmaceutica è tenuta a presentare un dossier di registrazione che si compone di tre
+sezioni specificatamente dedicate alla qualità, sicurezza ed efficacia, che vengono valutate, in base
+al tipo di procedura, dagli Uffici e dalla Commissione Tecnico Scientifica (CTS) dell’AIFA o dal
+Committee for Medicinal Products for Human Use (CHMP) dell’EMA. Solo a seguito della verifica di
+conformità alla norma dei tre requisiti, può essere concessa l’AIC.
+
+La qualità dei medicinali equivalenti
+La qualità dei medicinali equivalenti viene verificata adottando gli stessi criteri di valutazione
+utilizzati per il medicinale di riferimento. Tale verifica viene condotta su due piani distinti: da una
+parte attraverso l’ispezione alle officine di produzione dei principi attivi e del medicinale finito per
+valutarne la conformità alle Good Manufacturing Practices (GMP)1, dall’altra mediante l’attento
+controllo della documentazione presentata nel dossier di registrazione.
+Le GMP, o Norme di Buona Fabbricazione (NBF), sono un insieme di procedure messe in atto dal
+fabbricante a partire dall’approvvigionamento delle materie prime fino al rilascio sul mercato di
+ciascun lotto del medicinale.
+Le GMP prevedono controlli:
+
+    -    sulle materie prime impiegate nella produzione, quali la concentrazione, la purezza e la
+         stabilità del principio attivo e degli eccipienti presenti nel medicinale. Per esempio, è stabilito
+         che il contenuto di principio attivo in un medicinale, rispetto al dichiarato, può oscillare da
+         un minimo del 95% a un massimo del 105%: ciò vuol dire che il lotto viene respinto e non
+         può essere commercializzato se durante i controlli analitici obbligatori, che precedono la
+         distribuzione del medicinale sul mercato, si riscontra un contenuto di principio attivo
+         inferiore al 95% o superiore al 105% rispetto a quello stabilito. Quanto sopra è applicabile a
+         tutti i medicinali, indipendentemente che si tratti di medicinali equivalenti o medicinali di
+         marca;
+    -    durante tutte le fasi della produzione, inclusa quella di confezionamento.
+
+I controlli relativi alla qualità, effettuati attraverso le attività di ispezione presso i siti di produzione
+di medicinali e di materie prime, devono rispondere a standard definiti a livello europeo. Le ispezioni
+sono condotte dagli ispettori GMP dell’AIFA, se per l’autorizzazione del medicinale viene seguita la
+procedura nazionale (cioè se la richiesta di AIC da parte della ditta viene presentata all’AIFA per un
+medicinale destinato al solo mercato italiano), oppure dai vari paesi membri dell’Unione Europea
+(Italia inclusa) se viene seguita la procedura di mutuo riconoscimento (MR) o decentrata (DC).
+Molti dei medicinali equivalenti in commercio in Italia sono stati autorizzati attraverso procedure di
+mutuo riconoscimento o decentrate e quindi sottoposti alla valutazione e ai controlli di esperti di
+più Agenzie regolatorie europee.
+La qualità è quindi uno dei requisiti più importanti da valutare per un medicinale, essendo questa
+strettamente correlata anche ai requisiti di sicurezza (es. il profilo di impurezze, solventi residui o la
+
+1
+  Direttiva 2003/94/CE della Commissione dell’8 ottobre 2003, che stabilisce i principi e le linee direttrici delle buone
+prassi di fabbricazione relative ai medicinali per uso umano e ai medicinali per uso umano in fase di sperimentazione. La
+direttiva è stata recepita in Italia col Decreto legislativo 24 aprile 2006, n. 219.
+
+
+                                                            6
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+sterilità per i medicinali iniettabili) e di efficacia (es. polimorfismo, diametro delle particelle,
+surdosaggi, contenuto del principio attivo).
+I medicinali equivalenti non hanno necessariamente la medesima composizione in eccipienti e
+spesso non sono formulati con lo stesso processo e la medesima tecnologia. Tuttavia, è necessario
+che l’azienda ne dimostri l’“equivalenza”.
+
+La sicurezza dei medicinali equivalenti (prove precliniche)
+Prima che un medicinale possa essere somministrato all’uomo, è necessario dimostrare che le
+sostanze di cui è composto, e in particolare il principio attivo, non siano dannose alle dosi che
+saranno impiegate nella pratica clinica. La dimostrazione della sicurezza è un requisito richiesto per
+ogni nuova sostanza attiva, ma anche per un eccipiente se questo non è mai stato usato in
+precedenza nella formulazione di un medicinale.
+Per fare ciò, la normativa impone che il medicinale sia prima sperimentato su un certo numero di
+specie animali (almeno 2) idonee (per es.: topi, ratti, cani e scimmie).
+Questi test, detti anche prove pre-cliniche, sono propedeutici alla conduzione degli studi sull’uomo
+(prove cliniche). Di conseguenza, il dossier per l’autorizzazione di un nuovo medicinale dovrà
+contenere tutta una serie di sperimentazioni e studi condotti sugli animali al fine di accertare la
+sicurezza dei principi attivi (uno o più di uno) che lo compongono. Gli esperti dell’AIFA hanno il
+compito di valutare di volta in volta i risultati di questi studi, in genere assai numerosi (tossicità acuta
+e cronica, mutagenesi e cancerogenesi, riproduzione, fertilità, potenziale sensibilizzante, impatto
+ambientale e così via).
+Le prove pre-cliniche, come è noto, comportano inevitabilmente il sacrificio di numerosi animali,
+proprio per questo la normativa farmaceutica comunitaria, ma anche quella della maggior parte dei
+Paesi del mondo, ha ritenuto non etica la ripetizione delle prove pre-cliniche già effettuate su una
+stessa sostanza ai fini registrativi, se già nota da anni. L’articolo 10 del DLgs 219/2006 dispone infatti
+che l’azienda farmaceutica non sia tenuta a fornire i risultati delle prove pre-cliniche se può
+dimostrare che il medicinale è un equivalente di un medicinale di riferimento autorizzato (o che è
+stato autorizzato da almeno otto anni in Italia o nell’Unione Europea).
+Nel caso dei medicinali equivalenti non si tratta infatti di un principio attivo nuovo, ma di una
+sostanza ben conosciuta, il cui uso clinico è risultato consolidato da numerosi anni di
+commercializzazione.
+Per questo motivo, e solo alle condizioni sopra indicate, la parte relativa alla sicurezza di un
+medicinale equivalente non contiene una documentazione originale, bensì un rapporto bibliografico
+in cui confluiscono anche i dati ottenuti dalle attività di Farmacovigilanza nel corso degli anni. La
+valutazione consiste pertanto nell’analisi puntuale dei risultati degli studi pubblicati sui dati originali
+e acquisiti nel tempo per il medicinale di riferimento.
+Un medicinale equivalente, al momento del suo ingresso in commercio, può usufruire quindi dei
+dati acquisiti durante i numerosi anni di commercializzazione (in genere più di dieci) del medicinale
+di riferimento. L’impiego clinico di un equivalente, pertanto, non è quasi mai associato all’insorgenza
+di reazioni avverse sconosciute, ma tende a riprodurre lo stesso profilo di sicurezza del medicinale
+originale, già noto e riportato dettagliatamente nel Riassunto delle Caratteristiche del Prodotto e
+nel Foglio Illustrativo.
+In ogni caso, anche per i medicinali equivalenti il monitoraggio del rapporto beneficio/rischio viene
+fatto regolarmente con il rilevamento, tramite le segnalazioni raccolte dalla Rete Nazionale di
+Farmacovigilanza, di reazioni avverse o di mancata efficacia associate ai medicinali.
+
+
+
+
+                                                     7
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+L’efficacia dei medicinali equivalenti
+A differenza dei medicinali innovativi, per cui sono richiesti studi clinici sul paziente per dimostrarne
+l’efficacia, il DLgs 219/2006 prevede una procedura semplificata per la registrazione di un
+medicinale equivalente.
+L’articolo 10 dispone infatti che il richiedente (azienda farmaceutica) non sia tenuto a fornire i
+risultati delle sperimentazioni cliniche se può dimostrare che il medicinale è un equivalente di un
+medicinale di riferimento che è autorizzato o che è stato autorizzato da almeno otto anni in Italia o
+nell’Unione europea. A differenza della documentazione sulla sicurezza (sostituita da una relazione
+sulla letteratura scientifica pubblicata per il medicinale di riferimento), per quanto riguarda
+l’efficacia, la documentazione è costituita da uno studio di bioequivalenza.
+
+                  Quali sono i requisiti di un medicinale equivalente?
+       Di seguito sono elencati i requisiti affinché un medicinale equivalente ottenga
+       l’Autorizzazione all’Immissione in Commercio (AIC).
+       • Deve esistere un medicinale originatore di riferimento già approvato, sulla base di un
+       dossier completo, da un’autorità regolatoria dell’UE. L’equivalente non può essere
+       immesso in commercio finché non siano trascorsi 10 anni dall’autorizzazione iniziale del
+       medicinale di riferimento.
+       • Il titolare deve:
+           o dimostrare che il medicinale è bioequivalente al medicinale di riferimento;
+           o documentare dettagliatamente la chimica, il processo di produzione e le misure
+                adottate relativamente al controllo di qualità, seguendo le indicazioni della
+                normativa e delle linee-guida europee per i principi attivi di uso consolidato;
+           o assicurare che le materie prime e il prodotto finito soddisfino le specifiche della
+                Farmacopea Europea;
+           o dimostrare che il medicinale equivalente abbia un profilo di impurezze
+                confrontabile a quello del medicinale di riferimento e che quindi non siano
+                necessari nuovi studi di sicurezza;
+           o dimostrare che il medicinale mantenga le caratteristiche di stabilità per il periodo
+                di validità indicato in etichetta e che il contenitore e il sistema di chiusura non
+                interagiscano con il medicinale. I titolari di medicinali sterili devono presentare
+                dati di sterilità che dimostrino l’integrità microbiologica dei prodotti.
+       • Il Riassunto delle Caratteristiche del Prodotto e il Foglio Illustrativo del medicinale
+       equivalente devono essere armonizzati a quelli del medicinale di riferimento.
+
+         Che cosa sono gli eccipienti e come mai possono essere diversi
+                nella formulazione dei medicinali equivalenti?
+       La normativa prevede che un medicinale equivalente possa contenere eccipienti diversi
+       da quelli del medicinale “di marca”.
+       Gli eccipienti sono sostanze inerti e non hanno proprietà terapeutiche, la loro funzione è
+       quella di rendere somministrabile un principio attivo, la componente del medicinale che
+       svolge azione terapeutica.
+       Due medicinali bioequivalenti possono presentare differenze per la loro composizione in
+       eccipienti con possibili ripercussioni in determinate categorie di pazienti. Ad esempio, la
+       presenza di glucosio può avere ripercussioni in pazienti diabetici, la presenza di amido
+       di grano in soggetti affetti da celiachia, la presenza di aspartame in pazienti affetti da
+       fenilchetonuria. Questi aspetti vengono gestiti attraverso una corretta informazione sul
+       Riassunto delle Caratteristiche del Prodotto (RCP) e sul Foglio Illustrativo (FI)
+       seguendo quanto previsto dalla linea guida europea in relazione al paragrafo
+
+
+                                                    8
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+       “AVVERTENZE SPECIALI: INFORMAZIONI IMPORTANTI SU ALCUNI ECCIPIENTI DEL MEDICINALE X”.
+       Tale indispensabile informazione consente sia al medico che al paziente di fare ricorso
+       all’impiego del medicinale equivalente con consapevolezza e tranquillità.
+
+               Quali sono i controlli che l’AIFA esegue sui medicinali
+               equivalenti dopo che questi sono entrati in commercio?
+       Gli equivalenti sono sottoposti agli stessi controlli post-marketing a cui sono sottoposti
+       tutti i medicinali in commercio in Italia. Infatti, sia i medicinali equivalenti che quelli di
+       marca sono monitorati anche dopo l’immissione sul mercato, sia a livello nazionale che
+       a livello europeo, e vengono sottoposti a programmi di farmacosorveglianza post-
+       marketing pianificati ed attuati dalle autorità regolatorie.
+       I controlli di qualità post-marketing vengono effettuati sia a seguito di segnalazioni di
+       potenziali difetti sia tramite il Programma di Controllo Annuale. Nello specifico, si tratta
+       di eseguire controlli analitici, presso i laboratori dell’Istituto Superiore di Sanità, su
+       medicinali prelevati dai NAS a campione tra quelli venduti in farmacia, al fine di
+       verificare la conformità dei parametri di qualità farmaceutica riportati nel dossier di
+       registrazione (depositato in AIFA).
+       Il Programma di Controllo Annuale viene definito dall’AIFA, sentito il parere della
+       Commissione Tecnico Scientifica, sulla base di criteri farmacologici, di qualità
+       (precedenti segnalazioni di difetti del prodotto o riferibili all’officina di produzione), di
+       sicurezza e di efficacia.
+
+
+
+
+                                                     9
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+IL CONCETTO DI BIOEQUIVALENZA (BE)
+Gli studi di bioequivalenza sono degli studi di farmacocinetica (dal greco kinesis, movimento, e
+pharmacon, medicinale) la cui finalità è quella di confrontare la biodisponibilità di due prodotti, ove
+per biodisponibilità si intende la quantità di medicinale che passa nella circolazione generale dopo
+somministrazione, in relazione alla velocità con cui questo avviene.
+La bioequivalenza tra due medicinali è, in sintesi, la dimostrazione dell’equivalenza terapeutica tra
+due formulazioni, essenzialmente simili, contenenti lo stesso principio attivo.
+Due medicinali sono bioequivalenti quando, con la stessa dose, i loro profili di concentrazione nel
+sangue rispetto al tempo sono così simili che è improbabile che essi possano produrre differenze
+rilevanti negli effetti di efficacia e sicurezza.
+In pratica, il concetto di medicinale equivalente si basa sull'assunto che, in uno stesso soggetto, la
+variabilità dell’andamento temporale della concentrazione plasmatica di sostanza attiva non superi
+un certo intervallo di variabilità ritenuta compatibile con l’equivalenza terapeutica; questo
+comporta una equivalente concentrazione di sostanza attiva nel sito di azione e, pertanto, un effetto
+terapeutico equivalente.
+Per poter autorizzare un medicinale equivalente si deve pertanto dimostrare un’adeguata qualità
+del medicinale e la sua bioequivalenza rispetto al medicinale originatore.
+
+Un esempio di studio di bioequivalenza
+Come già detto, in base a quanto riportato dalle linee guida dell’EMA, due prodotti sono considerati
+bioequivalenti quando i loro profili concentrazione/tempo, ottenuti in seguito alla stessa dose di
+medicinale assunto, sono così simili da non comportare differenze significative in termini di
+sicurezza e di efficacia.
+Quando si assume un medicinale per via orale, ad esempio una compressa o una capsula, questa
+una volta deglutita va incontro a processi di disgregazione e dissoluzione a livello gastrico per poi
+essere assorbita a livello gastro-intestinale ed andare spesso incontro a una serie di trasformazioni
+(metabolismo) prima di distribuirsi nel torrente ematico e raggiungere il sito dove eserciterà la sua
+azione terapeutica a livello di uno specifico recettore. Questo processo avviene in un arco di tempo
+che va da pochi minuti a numerose ore, in funzione di una serie complessa di fattori come le
+caratteristiche chimico-fisiche del principio attivo, la sua dimensione particellare, la forma
+farmaceutica, la modalità di rilascio del principio attivo dalla formulazione (immediato o ritardato)
+e altri ancora.
+Se prendiamo un medicinale noto (“di marca”), di cui conosciamo la solubilità del principio attivo, il
+tempo di assorbimento, i livelli di concentrazione ematica che raggiunge nel tempo, il tempo
+necessario perché venga eliminato al 50% e poi totalmente, abbiamo una serie di parametri che
+possiamo utilizzare per fare un confronto delle caratteristiche con un altro medicinale a base dello
+stesso principio attivo, con lo stesso dosaggio, di identica forma farmaceutica (per es. compressa) e
+stessa via di somministrazione.
+Un confronto di questo tipo ci consente di verificare se due medicinali di uguale composizione,
+forma e dosaggio sono in grado di esercitare un’azione terapeutica sovrapponibile, vale a dire se
+sono bioequivalenti.
+Uno studio di bioequivalenza consiste nel somministrare a un numero statisticamente adeguato di
+volontari sani una dose singola di due medicinali: il medicinale di riferimento e un medicinale di
+uguale composizione, forma e dosaggio, detto medicinale test (il nostro equivalente). I due
+medicinali sono somministrati al soggetto arruolato in due momenti intervallati tra loro da almeno
+una settimana (periodo di washout).
+
+
+
+                                                  10
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+Il numero minimo previsto di volontari per uno studio di bioequivalenza è di 12, sebbene per meri
+motivi statistici i risultati dello studio sono più affidabili con un numero di soggetti pari ad almeno
+24; in alcuni casi, quando viene rilevata una grande variabilità tra i soggetti in studio, il numero può
+essere anche superiore a 40.
+I volontari arruolati devono in genere avere un’età compresa tra i 18 e i 55 anni. Inoltre, lo studio
+deve essere condotto in doppio cieco, vale a dire né i volontari arruolati né l’operatore sanitario
+addetto alla somministrazione sanno quale dei due medicinali viene somministrato, il medicinale di
+riferimento o l’equivalente.
+Subito prima della somministrazione viene prelevato un campione di sangue per confermare
+l’assenza di qualsiasi traccia di medicinale. Dopo la somministrazione, a intervalli di tempo prefissati,
+ogni volontario è sottoposto a prelievi di sangue seriali, sui quali verrà ricercata e quantificata la
+molecola del principio attivo, per un periodo minimo di 24 ore. Il medicinale viene misurato
+mediante strumenti molto sofisticati e precisi chiamati cromatografi.
+Tale procedura viene esattamente ripetuta anche quando viene somministrato il secondo
+medicinale.
+Una volta ottenute le serie di provette di sangue prelevate dai volontari, si procede alla
+determinazione:
+
+    -    della concentrazione massima del medicinale nel sangue (Cmax);
+    -    del tempo impiegato dal medicinale a raggiungere la Cmax (Tmax);
+
+Sulla base di questi due parametri viene costruita una curva, detta Curva concentrazione/tempo,
+dove sono riportati i livelli del medicinale raggiunti nel sangue a ogni intervallo di prelievo. Dalla
+curva ottenuta viene calcolato un terzo parametro chiamato Area sotto la Curva
+concentrazione/tempo (AUC), che rappresenta la biodisponibilità del medicinale.
+L’accertamento della bioequivalenza si effettua confrontando Cmax, Tmax ed AUC del medicinale test
+(il nostro equivalente) con quelli del medicinale di riferimento. Per il confronto si fa uso di metodi
+statistico-matematici che ci permettono di ridurre al minimo, se non di eliminare, l’influenza di quei
+fattori (variabili) che possono introdurre errori sistematici nei risultati dello studio.
+
+               Chi verifica l’affidabilità degli studi di bioequivalenza?
+        La qualità, e quindi l’affidabilità, degli studi di bioequivalenza è, naturalmente, oggetto
+        di particolare attenzione da parte delle autorità regolatorie dei vari paesi. In questo
+        contesto, l’AIFA segue un metodo valutativo che prevede una prima fase istruttoria in cui
+        il valutatore, oltre a verificare la conformità dello studio alle linee guida di riferimento,
+        controlla che i dati siano plausibili e che la documentazione non presenti incongruenze
+        o risultati “anomali”. Nella valutazione complessiva, inoltre, tiene conto delle
+        caratteristiche biofarmaceutiche del medicinale oggetto dello studio e del suo indice
+        terapeutico. Al termine di questa prima fase, nel caso ci siano dubbi sulla qualità dello
+        studio di bioequivalenza, il valutatore coinvolge gli ispettori GCP (GOOD CLINICAL
+        PRACTICES), esperti in buone pratiche cliniche, e gli ispettori GPVP (GOOD
+        PHARMACOVIGILANCE PRACTICES), esperti in buone pratiche di farmacovigilanza,
+        dell’AIFA, che possono fornire un ulteriore contributo avendo criteri diversi e
+        complementari rispetto a quelli del valutatore stesso. Il gruppo di lavoro verifica se lo
+        studio o il Centro sono stati già ispezionati da altre autorità europee, se può essere
+        richiesta ulteriore documentazione oltre a quella standard e infine valuta se un’ispezione
+        può effettivamente risolvere i dubbi. Se ritenuto utile e necessario, quindi, si procede
+        all’ispezione.
+
+
+
+                                                     11
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+                   È vero che l’equivalente può contenere il 20%
+            di principio attivo in meno rispetto al medicinale di marca?
+       NO. Come già spiegato nel paragrafo riguardante la qualità, tutti i medicinali (anche gli
+       equivalenti) possono essere autorizzati solo ed esclusivamente se il contenuto di principio
+       attivo è compreso nell’ intervallo 95%-105% del quantitativo nominale indicato in
+       etichetta. Il requisito di non superare una ‘tolleranza’ del 20%, di cui spesso si parla,
+       non si riferisce né al contenuto in principio attivo del medicinale, né alla concentrazione
+       nel plasma del principio attivo (biodisponibilità), bensì fa riferimento ad un concetto
+       statistico-matematico, quello dell’intervallo di confidenza della stima di bioequivalenza.
+       La bioequivalenza viene stimata mettendo a confronto i parametri che caratterizzano la
+       biodisponibilità (la concentrazione plasmatica massima del medicinale [Cmax]; il tempo
+       al quale tale concentrazione viene raggiunta dopo la somministrazione del medicinale
+       [Tmax]; l’area sotto la curva [AUC], che rappresenta l’andamento della concentrazione
+       plasmatica nel tempo) e verificando che la media del rapporto tra tali parametri e le
+       dispersioni attorno ad essa rientrano con una probabilità del 90% nel range di
+       accettabilità (intervallo di confidenza) del +/- 20 %. Quindi, due medicinali sono
+       considerati equivalenti quando dal confronto statistico risulta che la media del rapporto
+       tra AUC e le dispersioni attorno ad essa rientrano, con una probabilità del 90%, in un
+       intervallo di accettabilità (ritenuto compatibile con l’equivalenza terapeutica) i cui limiti
+       sono 0,80 – 1,25 (o nel range ±20% se si fa riferimento alla differenza tra parametri
+       normalizzata per il parametro della formula standard). Occorre sottolineare che i
+       procedimenti statistici utilizzati sono comuni a tutte le agenzie regolatorie internazionali
+       e che tale intervallo non è né arbitrario né fissato da una legge italiana, ma è stato
+       stabilito convenzionalmente a livello internazionale e ritenuto congruo, tenendo conto
+       delle oscillazioni della biodisponibilità che possono presentarsi sia in uno stesso soggetto
+       sottoposto alla somministrazione del medesimo medicinale in momenti diversi sia in
+       soggetti diversi.
+
+
+
+
+                                                    12
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+IL COSTO DEI MEDICINALI EQUIVALENTI
+I medicinali equivalenti hanno un prezzo inferiore di almeno il 20% rispetto ai medicinali di
+riferimento, come diretta conseguenza della scadenza del brevetto del principio attivo.
+Con il venir meno della protezione brevettuale decadono i diritti di proprietà intellettuale che
+un’azienda detiene sul proprio principio attivo; si tratta, di fatto, di una tutela concessa all’Azienda
+per consentirle di rientrare nei costi degli investimenti fatti in ricerca e sviluppo.
+Scaduto il brevetto, chiunque sia in possesso dei mezzi tecnologici e delle strutture idonee, può
+riprodurre, fabbricare e vendere, previa autorizzazione dell’AIFA e avendone dimostrata l’essenziale
+similarità, un medicinale per il quale l’efficacia e la sicurezza sono ormai ben note e consolidate.
+L’immissione in commercio di un medicinale equivalente costituisce anche un notevole vantaggio
+per il SSN, dal momento che le quote di denaro pubblico risparmiate per il rimborso dei medicinali
+generici possono essere rese disponibili per investire sui nuovi medicinali innovativi, che
+rappresentano oggi le nuove frontiere per curare patologie rare o croniche di cui al momento non
+sono disponibili strumenti terapeutici risolutivi.
+Nel caso in cui il medico prescriva un medicinale “di marca”, il SSN copre la spesa fino al prezzo
+massimo di riferimento definito e lascia la rimanente quota alla compartecipazione del paziente.
+
+                                 Perché un generico costa di meno?
+       Le Aziende che producono medicinali equivalenti possono praticare prezzi molto più
+       competitivi rispetto a quelle titolari del prodotto di marca, perché:
+           non devono investire risorse nella ricerca sulla molecola (il principio attivo è
+              noto);
+           non devono condurre studi preclinici;
+           non devono condurre studi clinici per dimostrare l’efficacia e la sicurezza del
+              medicinale nell’uomo.
+
+                                 Cosa sono le liste di trasparenza?
+       La Lista di Trasparenza, ossia l’elenco dei medicinali equivalenti disponibili nel circuito
+       distributivo del territorio italiano, è nata in seguito all’entrata in vigore dell'art. 7 del
+       DL 18 settembre 2001, n. 347 che stabilisce la rimborsabilità da parte del SSN dei
+       medicinali non coperti da brevetto. Questi medicinali sono stati inseriti in una lista
+       compilata secondo criteri stabiliti dall’allora Commissione Unica del Medicinale (CUF),
+       vale a dire:
+            medicinali (prodotti innovatori e loro “licenze”) autorizzati da oltre 10 anni e
+               non più coperte da brevetto;
+            medicinali generici.
+       Da allora, quando i medicinali equivalenti entrano in commercio, vengono
+       contestualmente inseriti nella Lista di Trasparenza AIFA (https://www.aifa.gov.it/liste-
+       di-trasparenza) pubblicata ed aggiornata mensilmente.
+       L’elenco contiene quei medicinali che hanno, rispetto al medicinale di
+       riferimento, uguale composizione in principi attivi, forma farmaceutica, via di
+       somministrazione, modalità di rilascio, numero di unità posologiche e dosi unitarie
+       uguali.
+       Per ogni categoria omogenea di medicinali presente nelle liste di trasparenza viene
+       stabilito un prezzo massimo di riferimento, che rappresenta anche il limite di rimborso,
+       per quella categoria di medicinali, da parte del SSN. Il significato della Lista di
+       Trasparenza, oggi, è quello di far conoscere al pubblico non solo quali siano i medicinali
+       equivalenti in commercio a base di ogni singolo principio attivo ma, soprattutto, di
+
+
+                                                    13
+I medicinali equivalenti
+QUALITÀ, EFFICACIA E SICUREZZA
+
+
+
+       informare in merito a quale sia il prezzo di riferimento stabilito, importante da conoscere
+       perché corrispondente alla quota massima rimborsata dal SSN.
+       Attualmente i criteri per l’inserimento in Lista di Trasparenza sono definiti dalla
+       Determinazione DG 166/2021, disponibile sul portale istituzionale dell’AIFA.
+
+         La differenza tra il prezzo più basso (di riferimento) e il prezzo
+         del medicinale prescritto deve essere pagata da tutti i cittadini?
+       SÌ, in base al comma 4 dell’art. 7 della Legge n. 405/2001, ad eccezione dei pensionati
+       di guerra titolari di pensioni vitalizie.
+
+              È possibile che ci siano deroghe nella gestione locale dei
+               medicinali equivalenti rispetto a quanto previsto dalle
+                      indicazioni nazionali e sopra riportate?
+       SÌ, come recita l’articolo 7 della Legge n. 405/2001:
+       “i medicinali non coperti da brevetto aventi uguale composizione in principi attivi,
+       nonché forma farmaceutica, via di somministrazione, modalità di rilascio, numero di
+       unità posologiche e dosi unitarie uguali, sono rimborsati al farmacista dal Servizio
+       Sanitario Nazionale fino alla concorrenza del prezzo più basso del corrispondente
+       medicinale generico disponibile nel normale ciclo distributivo regionale, sulla base di
+       apposite direttive definite dalla regione”.
+       In sostanza, mentre la lista di trasparenza predisposta dall’AIFA ha significato
+       indicativo, di orientamento a livello nazionale, sono poi le Regioni e le Province
+       Autonome, mediante apposite direttive, a definire la presenza o meno di determinati
+       medicinali nel ciclo distributivo locale, compilando ciascuna una propria lista di
+       trasparenza.
+
+
+
+
+                                                   14
+

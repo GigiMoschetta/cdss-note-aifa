@@ -1,0 +1,110 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "97",
+ "stato": "bozza",
+ "fonte": {
+  "file": "docs/1728116__nota-97.pdf",
+  "sha256": "7afb94b77297d8fbe6d6a111b84e2768a9a92b9be721f92dfbc01943d2e7226b",
+  "url": "https://www.aifa.gov.it/documents/20142/1728116/nota-97.pdf",
+  "etichetta": "Nota 97 - in vigore dal 9 luglio 2026",
+  "in_vigore_dal": "2026-07-09",
+  "atto": "Determina AIFA (Presidente) n. 821/2026 del 17 giugno 2026, «Aggiornamento della Nota AIFA 97», pubblicata nella Gazzetta Ufficiale n. 144 del 24 giugno 2026 (codice 26A03203); ha effetto dal quindicesimo giorno successivo alla pubblicazione (9 luglio 2026)"
+ },
+ "variabili": {
+  "diagnosi_confermata_ecg": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi confermata da elettrocardiogramma",
+   "domanda": "La diagnosi di fibrillazione atriale non valvolare (FANV) è confermata da un elettrocardiogramma?"
+  },
+  "diagnosi_confermata_valutazione_clinica": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi confermata dalla valutazione clinica",
+   "domanda": "La diagnosi di fibrillazione atriale non valvolare (FANV) è confermata dalla valutazione clinica del paziente?"
+  },
+  "paziente_adulto": {
+   "tipo": "booleano",
+   "etichetta": "Paziente adulto",
+   "domanda": "Il paziente è adulto?",
+   "aiuto": "La Nota parla di «pazienti adulti con FANV» e non indica un'età.",
+   "giudizio": true
+  },
+  "valutazione_rischio_tromboembolico": {
+   "tipo": "booleano",
+   "etichetta": "Valutazione del rischio trombo-embolico",
+   "domanda": "La decisione di iniziare il trattamento anticoagulante è avvenuta dopo una accurata valutazione del rischio trombo-embolico del paziente?",
+   "aiuto": "La Nota non definisce «accurata valutazione». Per il rischio trombo-embolico indica il punteggio CHA2DS2-VASc (Tab. 1 e 2, pagina 1 della Nota).",
+   "giudizio": true
+  },
+  "valutazione_rischio_emorragico": {
+   "tipo": "booleano",
+   "etichetta": "Valutazione del rischio emorragico",
+   "domanda": "La decisione di iniziare il trattamento anticoagulante è avvenuta dopo una accurata valutazione del rischio emorragico del paziente?",
+   "aiuto": "La Nota non definisce «accurata valutazione» e non impone uno strumento. I fattori di rischio emorragico sono elencati nella Tab. 3 (pagina 2 della Nota).",
+   "giudizio": true
+  },
+  "punteggio_cha2ds2_vasc": {
+   "tipo": "numero",
+   "etichetta": "Punteggio CHA2DS2-VASc",
+   "domanda": "Qual è il punteggio CHA2DS2-VASc totale del paziente?",
+   "aiuto": "Inserire il punteggio già calcolato. La Nota spiega il calcolo nella Tab. 1 «Calcolo del punteggio CHA2DS2-VASc» (pagina 1); la Tab. 2 riporta i punteggi totali da 0 a 9.",
+   "unita": "punti",
+   "min": 0,
+   "max": 9,
+   "decimali": 0
+  },
+  "sesso": {
+   "tipo": "scelta",
+   "etichetta": "Sesso",
+   "domanda": "Qual è il sesso del paziente?",
+   "aiuto": "La soglia del punteggio CHA2DS2-VASc è diversa per maschi e femmine.",
+   "valori": [
+    {
+     "id": "m",
+     "etichetta": "Maschio"
+    },
+    {
+     "id": "f",
+     "etichetta": "Femmina"
+    }
+   ]
+  },
+  "protesi_valvolare_meccanica": {
+   "tipo": "booleano",
+   "etichetta": "Protesi valvolare cardiaca meccanica",
+   "domanda": "Il paziente è portatore di una protesi valvolare cardiaca meccanica?",
+   "aiuto": "Conta solo se prescrivi un NAO/DOAC: per i pazienti con protesi valvolari cardiache meccaniche la Nota indica gli AVK come unico trattamento anticoagulante."
+  }
+ },
+ "identificatori_farmaci": [
+  {
+   "id": "warfarin",
+   "nome": "Warfarin"
+  },
+  {
+   "id": "acenocumarolo",
+   "nome": "Acenocumarolo"
+  },
+  {
+   "id": "dabigatran",
+   "nome": "Dabigatran"
+  },
+  {
+   "id": "apixaban",
+   "nome": "Apixaban"
+  },
+  {
+   "id": "edoxaban",
+   "nome": "Edoxaban"
+  },
+  {
+   "id": "rivaroxaban",
+   "nome": "Rivaroxaban"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "titolo": "Fibrillazione atriale non valvolare (FANV) in pazienti adulti"
+  }
+ ]
+}

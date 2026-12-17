@@ -1,0 +1,346 @@
+                                                                                                                                              ALLEGATO P4 – Agosto 2022
+
+                                            FARMACI CON EVIDENZA SCIENTIFICA A SUPPORTO DELL’USO IN PEDIATRIA
+                                               PER INDICAZIONI TERAPEUTICHE DIVERSE DA QUELLE AUTORIZZATE
+
+       ATC = A (Gastrointestinali)
+Principio attivo   Indicazione Posologia pediatrica   Indicazioni       Uso off-label che si vuole   Evidenze a sostegno del             Presenza    BNF        Note
+                   pediatrica  autorizzata            terapeutiche      autorizzare                  bisogno terapeutico                 di almeno   Children
+                   autorizzata                        autorizzate                                                                        1 RCT       Guida
+                                                                                                                                         SI /NO      all'uso
+                                                                                                                                                     dei
+                                                                                                                                                     farmaci
+TROPISETRON        nessuna     no                     prevenzione e     Uso in età pediatrica        1) Tosun Z, Akin A, Dogan H,        SI                     Intraoperative
+                                                      controllo della                                Boyaci A. A randomized,                                    subhypnotic propofol
+                                                      nausea e del                                   placebo-controlled trial of a                              infusion combined with
+                                                      vomito                                         single dose of tropisetron for                             tropisetron is more
+                                                      (oncologia o                                   the prevention of vomiting after                           effective than tropisetron
+                                                      postoperatorio)                                strabismus surgery in children                             alone in reducing
+                                                                                                     Mt Sinai J Med. ;73(8):1106-                               postoperative vomiting
+                                                                                                     11.2006.(125 bambini 2-12                                  after tonsillectomy in
+                                                                                                     anni)                                                      children (Erdem AF et al.
+                                                                                                     2) Cappelli C, Ragni G, De                                 2009)
+                                                                                                     Pasquale MD, Gonfiantini M,
+                                                                                                     Russo D, Clerico A.
+                                                                                                     Tropisetron: optimal dosage for
+                                                                                                     children in prevention of
+                                                                                                     chemotherapy-induced
+                                                                                                     vomiting . Pediatr Blood
+                                                                                                     Cancer. ;45(1):48-53.2005.(50
+                                                                                                     bambini)
+                                                                                                     4) Bolton CM, Myles PS, Nolan
+                                                                                                     T, Sterne JA. Prophylaxis of
+                                                                                                     postoperative vomiting in
+                                                                                                     children undergoing
+                                                                                                     tonsillectomy: a systematic
+                                                                                                     review and meta-analysis. Br J
+                                                                                                     Anaesth.;97(5):593-604; 2006.
+                                                                                                     (118 bambini 2-14 anni)
+                                                                                                     5) Erdem AF, Yoruk O, Silbir F,
+                                                                                                     Alici HA, Cesur M, Dogan N,
+                                                                                                     Aktan B, Sutbeyaz
+                                                                                                     Y.Tropisetron plus subhypnotic
+                                                                                                     propofol infusion is more
+                                                                                                     effective than tropisetron alone
+                                                                                                     for the prevention of vomiting in
+                                                                                                     children after
+                                                                                                     tonsillectomy.,Anaesth
+                                                                                                     Intensive Care. 2009
+                                                                                                     Jan;37(1):54-9. (140 bambini
+                                                                                                     sani 4-12 anni)
+                                                                                                     6)Gross D, Reuss S, Dillier CM,
+
+                                                                                                                                                                                 1
+                                                                                                                                                                  ALLEGATO P4 – Agosto 2022
+
+Principio attivo   Indicazione Posologia pediatrica      Indicazioni       Uso off-label che si vuole                    Evidenze a sostegno del             Presenza    BNF         Note
+                   pediatrica  autorizzata               terapeutiche      autorizzare                                   bisogno terapeutico                 di almeno   Children
+                   autorizzata                           autorizzate                                                                                         1 RCT       Guida
+                                                                                                                                                             SI /NO      all'uso
+                                                                                                                                                                         dei
+                                                                                                                                                                         farmaci
+                                                                                                                         Gerber AC, Weiss M.Early vs
+                                                                                                                         late intraoperative
+                                                                                                                         administration of tropisetron for
+                                                                                                                         the prevention of nausea and
+                                                                                                                         vomiting in children undergoing
+                                                                                                                         tonsillectomy and/or
+                                                                                                                         adenoidectomy.Paediatr
+                                                                                                                         Anaesth.16(4):444-50.2006
+                                                                                                                         (120 bambini 1-12 anni)
+
+CALCITRIOLO        nessuna     1) no                     1) osteodistrofia osteodistrofia renale al fine di correggere   1) Wesseling-Perry K, Pereira     SI            non         scarse alternative
+                                                         renale al fine di l'anormale metabolismo di calcio e            RC, Sahney S, Gales B, Wang                     riportato   terapeutiche disponibili
+                                                         correggere        fosfato.                                      HJ, Elashoff R, Jüppner H,                                  citare lavoro Pediatr
+                                                         l'anormale                                                      Salusky IB.Calcitriol and                                   Nephrol. 2004
+                               2) Non c’è esperienza     metabolismo di                                                  doxercalciferol are equivalent in                           Jul;19(7):705-8. Epub
+                               sull’uso di SILKIS® nei   calcio e fosfato.                                               controlling bone turnover,                                  2004 May 13.
+                               bambini                                                                                   suppressing parathyroid                                     New Vitamin D analogues
+                                                         2) Trattamento                                                  hormone, and increasing                                     for osteodystrophy in
+                                                         topico della                                                    fibroblast growth factor-23 in                              chronic kidney disease.
+                                                         psoriasi a                                                      secondary                                                   Cunningham J.
+                                                         placche                                                         hyperparathyroidism. Kidney
+                                                         (SILKIS)                                                        Int. 79(1):112-9. 2011. (60
+                                                                                                                         bambini)
+                                                                                                                         2) Greenbaum LA, Grenda R,
+                                                                                                                         Qiu P, Restaino I, Wojtak A,
+                                                                                                                         Paredes A, Benador N, Melnick
+                                                                                                                         JZ, Williams LA, Salusky IB.
+                                                                                                                         Intravenous calcitriol for
+                                                                                                                         treatment of
+                                                                                                                         hyperparathyroidism in children
+                                                                                                                         on hemodialysis. Pediatr
+                                                                                                                         Nephrol. 20(5):622-30. 2005
+                                                                                                                         (21 bambini)
+                                                                                                                         3) Baskin E, Ozen S,
+                                                                                                                         Karçaaltincaba M, Besbas N,
+                                                                                                                         Saatci U, Düzova A, Agras PI,
+                                                                                                                         Haliloglu M, Bakkaloglu
+                                                                                                                         A.Beneficial role of intravenous
+                                                                                                                         calcitriol on bone mineral
+                                                                                                                         density in children with severe
+                                                                                                                         secondary
+                                                                                                                         hyperparathyroidism. Int Urol
+                                                                                                                         Nephrol.36(1):113-8.2004.(24
+
+                                                                                                                                                                                                    2
+                                                                                                                                                                ALLEGATO P4 – Agosto 2022
+
+Principio attivo   Indicazione Posologia pediatrica       Indicazioni      Uso off-label che si vuole                  Evidenze a sostegno del             Presenza    BNF         Note
+                   pediatrica  autorizzata                terapeutiche     autorizzare                                 bisogno terapeutico                 di almeno   Children
+                   autorizzata                            autorizzate                                                                                      1 RCT       Guida
+                                                                                                                                                           SI /NO      all'uso
+                                                                                                                                                                       dei
+                                                                                                                                                                       farmaci
+                                                                                                                       bambini 8-18 anni)
+                                                                                                                       4) Dahl E, Nordal KP, Halse
+                                                                                                                       J.Predialysis calcitriol
+                                                                                                                       administration: effects on pre-
+                                                                                                                       and post-transplant renal
+                                                                                                                       osteodystrophy. J Intern Med.
+                                                                                                                       239(6):537-40. 1996.
+DIIDROTACHISTER    nessuna     no                         ipoparatiroidism Uso in età pediatrica                       1) Chan JC, McEnery PT,         SI              non
+OLO                                                       o                                                            Chinchilli VM, Abitbol CL,                      riportato
+                                                                                                                       Boineau FG, Friedman AL, Lum
+                                                                                                                       GM, Roy S 3rd, Ruley EJ, Strife
+                                                                                                                       CF. A prospective, double-blind
+                                                                                                                       study of growth failure in
+                                                                                                                       children with chronic
+                                                                                                                       renal insufficiency and the
+                                                                                                                       effectiveness of treatment with
+                                                                                                                       calcitriol versus
+                                                                                                                       dihydrotachysterol. The Growth
+                                                                                                                       Failure in Children with Renal
+                                                                                                                       Diseases Investigators. J
+                                                                                                                       Pediatr.124(4):520-8.1994. (94
+                                                                                                                       bambini 1-10 anni)
+                                                                                                                       2) Mak RH, Turner C,
+                                                                                                                       Thompson T, Powell H,
+                                                                                                                       Haycock GB, Chantler
+                                                                                                                       C.Suppression of secondary
+                                                                                                                       hyperparathyroidism in children
+                                                                                                                       with chronic renal
+                                                                                                                       failure by high dose phosphate
+                                                                                                                       binders: calcium carbonate
+                                                                                                                       versus aluminium hydroxide. Br
+                                                                                                                       Med J 7;291(6496):623-7.
+                                                                                                                       1985.(12 bambini)
+
+MISOPROSTOLO       nessuna     no                         Ulcere           Prevenzione di ulcere gastroduodenali       Mulberg AE, Linz C, Bern E,         NO          NO          L'efficacia è stata
+                                                          duodenali e      indotte da FANS.Terapia di ulcere           Tucker L, Verhave M, Grand                                  documentata nella
+                                                          gastriche        gastroduodenali indotte da FANS in          RJ.Identification of nonsteroidal                           letteratura reperita solo in
+                                                                           pazienti artrosici.                         antiinflammatory drug-induced                               una popolazione di
+                                                                           Ulcere duodenali e gastriche nei pazienti   gastroduodenal                                              bambini affetti da artrite
+                                                                           pediatrici.                                 injury in children with juvenile                            reumatoide giovanile
+                                                                                                                       rheumatoid arthritis. J
+                                                                                                                       Pediatr.122(4):647-9.1993.
+PANTOPRAZOLO       Adulti ed   Adulti ed adolescenti di   reflusso         Trattamento della malattia da reflusso di   1) Tolia at al, "Multicenter,       SI          NO          Il principio attivo è
+
+                                                                                                                                                                                                      3
+                                                                                                                                                                       ALLEGATO P4 – Agosto 2022
+
+Principio attivo     Indicazione Posologia pediatrica             Indicazioni          Uso off-label che si vuole                    Evidenze a sostegno del     Presenza    BNF        Note
+                     pediatrica  autorizzata                      terapeutiche         autorizzare                                   bisogno terapeutico         di almeno   Children
+                     autorizzata                                  autorizzate                                                                                    1 RCT       Guida
+                                                                                                                                                                 SI /NO      all'uso
+                                                                                                                                                                             dei
+                                                                                                                                                                             farmaci
+                     adolescenti di 12 anni ed oltre              gastroesofageo       grado lieve e dei sintomi correlati (ad es.   randomized, double-blind study                     presente nella lista dei
+                     12 anni ed                                   e esofagiti da       pirosi, rigurgito acido, disfagia).           comparing 10, 20 and 40 mg                         Therapeutic needs 2007.
+                     oltre                                        reflusso             Trattamento a lungo termine e                 pantoprazole in children (5-11
+                     Sintomi da                                                        prevenzione delle recidive delle esofagiti    years) with symptomatic
+                     reflusso                                                          da reflusso gastroesofageo.                   gastroesophageal reflux
+                     gastroesofag                                                      Prevenzione delle ulcere gastriche e          disease."J Pediatr
+                     eo.                                                               duodenali indotte da farmaci                  Gastroenterol Nutr. 2006
+                     Trattamento                                                       antiinfiammatori non steroidei (FANS)         Apr;42(4):384-91.         2)
+                     a lungo                                                           non selettivi in pazienti a rischio, che      Baker R, Tsou VM, Tung J,
+                     termine e                                                         necessitino di un trattamento continuativo    Baker SS, Li H, Wang W, Rath
+                     prevenzione                                                       con FANS in pazienti pediatrici minori di     N, Maguire MK, Comer GM Clin
+                     delle recidive                                                    12 anni, con forma farmaceutica               Pediatr (Phila). 2010
+                     delle esofagiti                                                   adeguata.                                     Sep;49(9):852-65 (children 1-5
+                     da reflusso.                                                                                                    yrs);
+                                                                                                                                     3) Winter H, Kum-Nji P,
+                                                                                                                                     Mahomedy SH, Kierkus J, Hinz
+                                                                                                                                     M, Li H, Maguire MK, Comer
+                                                                                                                                     GM. J Pediatr Gastroenterol
+                                                                                                                                     Nutr. 2010 Jun;50(6):609-18
+                                                                                                                                     (infants: 1 through 11 months
+                                                                                                                                     with GERD);
+                                                                                                                                     4) Ward RM, Tammara B,
+                                                                                                                                     Sullivan SE, Stewart DL, Rath
+                                                                                                                                     N, Meng X, Maguire MK,
+                                                                                                                                     Comer GM. Eur J Clin
+                                                                                                                                     Pharmacol. 2010
+                                                                                                                                     Jun;66(6):555-61.(PK profile of
+                                                                                                                                     pantoprazole granules in
+                                                                                                                                     neonates and preterm infants
+                                                                                                                                     with GERD);
+                                                                                                                                     5) Kearns GL, Blumer J,
+                                                                                                                                     Schexnayder S, James LP,
+                                                                                                                                     Adcock KG, Reed MD, Daniel
+                                                                                                                                     JF, Gaedigk A, Paul J. J Clin
+                                                                                                                                     Pharmacol. 2008
+                                                                                                                                     Nov;48(11):1356-65. (PK of
+                                                                                                                                     single oral and intravenous
+                                                                                                                                     doses of pantoprazole in
+                                                                                                                                     children 2 to 16 years of age)
+PARACALCITOLO        nessuna        Impiego del farmaco in        Prevenzione-         In bb in dialisi con osteodistrofia renale    1) Greenbaum LA, Benador N, NO          NO
+19Nor.1,25(OH)2D2.                  pediatria (0-18 anni):La      cura                 da iperparatiroidismo secondario              Goldstein SL, Paredes A,
+                                    sicurezza e l’efficacia del   dell'iperparatiroi                                                 Melnick JZ, Mattingly S,
+                                    prodotto non sono state       dismo                                                              Amdahl M, Williams LA,
+                                    stabilite nei bambini. Non    secondario                                                         Salusky IB.Am J Kidney Dis.
+                                                                                                                                                                                                        4
+                                                                                                                                                         ALLEGATO P4 – Agosto 2022
+
+Principio attivo   Indicazione Posologia pediatrica         Indicazioni       Uso off-label che si vuole        Evidenze a sostegno del             Presenza    BNF         Note
+                   pediatrica  autorizzata                  terapeutiche      autorizzare                       bisogno terapeutico                 di almeno   Children
+                   autorizzata                              autorizzate                                                                             1 RCT       Guida
+                                                                                                                                                    SI /NO      all'uso
+                                                                                                                                                                dei
+                                                                                                                                                                farmaci
+                               sono disponibili dati su     associato in                                        2007 Jun;49(6):814-
+                               bambini al di sotto dei 5    insufficienza                                       23.(pediatric subjects receiving
+                               anni di età. I dati          renale cronica                                      hemodialysis); 2) Hernandez
+                               attualmente disponibili su   (osteodistrofia                                     JD, Wesseling K, Boechat MI,
+                               pazienti pediatrici sono     renale)                                             Gales B, Salusky IB. Nat Clin
+                               descritti nel paragrafo                                                          Pract Nephrol. 2007
+                               5.1.                                                                             Apr;3(4):227-32.(CASE STUDY
+                                                                                                                OF 17-year-old Filipino male
+                                                                                                                hemodialysis patient); 3)
+                                                                                                                Seeherunvong W, Nwobi O,
+                                                                                                                Abitbol CL, Chandar J, Strauss
+                                                                                                                J, Zilleruelo G. Pediatr Nephrol.
+                                                                                                                2006 Oct;21(10):1434-9. Epub
+                                                                                                                2006 Aug 10.(mean age 11.5+/-
+                                                                                                                5 years with SHPT);4) Tasic
+                                                                                                                V.Turk J Pediatr. 2005;47
+                                                                                                                Suppl:13-8.& Salusky IB.
+                                                                                                                Pediatr Nephrol. 2005
+                                                                                                                Mar;20(3):393-8.(REVIEWS)
+ESOMEPRAZOLO       nessuna     Non deve essere              prevenzione e   prevenzione e terapia di Reflusso   Presente nella lista dei                        non         Dati in letteratura
+40 MG CPR                      impiegato nei bambini in     terapia di                                          Therapeutic needs 2007                          riportato   suggeriscono impiego in
+                               quanto non sono              Reflusso e                                          1) Tolia V, Gilger MA, Barker                               bambini di età superiore a
+                               disponibili dati.            ulcere                                              PN, Illueca M. J Pediatr                                    1 anno. D'altra parte
+                                                            gastroduodenali                                     Gastroenterol Nutr. 2010                                    occorre sottolineare che
+                                                                                                                Nov;51(5):593-8.(children ages                              la procedura di work-
+                                                                                                                12 to 36 months with                                        sharing iniziata
+                                                                                                                endoscopically or histologically                            dall'EMA/CMDh (Marzo
+                                                                                                                proven gastroesophageal reflux                              2009) sul prodotto
+                                                                                                                disease);                                                   esomeprazolo di
+                                                                                                                2) Tolia V, Youssef NN, Gilger                              AstraZeneca ha portato a
+                                                                                                                MA, Traxler B, Illueca M. BMC                               raccomandare la ditta di
+                                                                                                                Pediatr. 2010 Jun                                           effettuare una variazione
+                                                                                                                11;10:41.(Children aged 1-11                                di type B delle sezioni 4.2
+                                                                                                                years with endoscopically or                                e 5.1 allo scopo di
+                                                                                                                histologically confirmed                                    armonizzazione a livello
+                                                                                                                gastroesophageal reflux                                     europeo. La variazione
+                                                                                                                disease)                                                    riguarda la seguente
+                                                                                                                                                                            riformulazione: Paediatric
+                                                                                                                                                                            patients: The experience
+                                                                                                                                                                            of treatment with
+                                                                                                                                                                            esomeprazole in infants <
+                                                                                                                                                                            1year is limited and
+                                                                                                                                                                            treatment is therefore not
+                                                                                                                                                                            recommended on the
+                                                                                                                                                                                             5
+                                                                                                                                 ALLEGATO P4 – Agosto 2022
+
+Principio attivo   Indicazione Posologia pediatrica   Indicazioni    Uso off-label che si vuole   Evidenze a sostegno del   Presenza    BNF        Note
+                   pediatrica  autorizzata            terapeutiche   autorizzare                  bisogno terapeutico       di almeno   Children
+                   autorizzata                        autorizzate                                                           1 RCT       Guida
+                                                                                                                            SI /NO      all'uso
+                                                                                                                                        dei
+                                                                                                                                        farmaci
+                                                                                                                                                   basis of clincal trial study.
+                                                                                                                                                   In details some
+                                                                                                                                                   pharmacokinetic
+                                                                                                                                                   information indicate that
+                                                                                                                                                   the doses proposed will
+                                                                                                                                                   give similar mean
+                                                                                                                                                   esomeprazole exposure
+                                                                                                                                                   (based on total
+                                                                                                                                                   concentrations) in
+                                                                                                                                                   children 1-11 months as
+                                                                                                                                                   in the older age groups
+                                                                                                                                                   with approved dose
+                                                                                                                                                   recommendations.
+                                                                                                                                                   However, the data on
+                                                                                                                                                   exposure over age as
+                                                                                                                                                   compared to children 12-
+                                                                                                                                                   24 months old indicate
+                                                                                                                                                   that children under 12
+                                                                                                                                                   months will receive a
+                                                                                                                                                   higher esomeprazole
+                                                                                                                                                   exposure. Thus, the
+                                                                                                                                                   available data are
+                                                                                                                                                   contradictive. Pooled data
+                                                                                                                                                   on protein binding is
+                                                                                                                                                   available from 5 patients
+                                                                                                                                                   in the 0-1 month age
+                                                                                                                                                   group and indicate that
+                                                                                                                                                   the free fraction is
+                                                                                                                                                   doubled. There is no data
+                                                                                                                                                   on the protein binding in
+                                                                                                                                                   patients in the 1-11
+                                                                                                                                                   months age group and it
+                                                                                                                                                   is not known whether
+                                                                                                                                                   patients in the lower
+                                                                                                                                                   range of this interval also
+                                                                                                                                                   have a reduced protein
+                                                                                                                                                   binding. As a reduced
+                                                                                                                                                   protein binding will lead to
+                                                                                                                                                   an overestimation of
+                                                                                                                                                   CLint, which determined
+                                                                                                                                                   the pharmacologically
+                                                                                                                                                   active, unbound,
+                                                                                                                                                   exposure, it is possible
+                                                                                                                                                   that the unbound
+
+                                                                                                                                                                     6
+                                                                                                                                 ALLEGATO P4 – Agosto 2022
+
+Principio attivo   Indicazione Posologia pediatrica   Indicazioni    Uso off-label che si vuole   Evidenze a sostegno del   Presenza    BNF        Note
+                   pediatrica  autorizzata            terapeutiche   autorizzare                  bisogno terapeutico       di almeno   Children
+                   autorizzata                        autorizzate                                                           1 RCT       Guida
+                                                                                                                            SI /NO      all'uso
+                                                                                                                                        dei
+                                                                                                                                        farmaci
+                                                                                                                                                   exposure is higher than
+                                                                                                                                                   the presented figures.
+                                                                                                                                                   The beneficial effect of
+                                                                                                                                                   esomeprazole in the
+                                                                                                                                                   treatment of preterm,
+                                                                                                                                                   neonates, infants and
+                                                                                                                                                   toddlers with symptoms
+                                                                                                                                                   of GERD is yet to be
+                                                                                                                                                   proven. The benefit risk
+                                                                                                                                                   balance for esomeprazole
+                                                                                                                                                   when used in older
+                                                                                                                                                   children, adolescents and
+                                                                                                                                                   adults remains positive.
+
+
+
+
+                                                                                                                                                                   7
+

@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1996-10-21/536/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1996-10-21/536"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:decreto.legge:1996-10-21;536"/>
+                    <FRBRalias name="eli" value="eli/id/1996/10/22/096G0564/CONSOLIDATED/20140521"/>
+                    <FRBRdate date="1996-10-21" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521" aknrelname="eli/id/1996/10/22/096G0564/CONSOLIDATED/20140521">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content=" Misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996. " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="096G0564" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                            <nrdfa:span content="1996-10-21" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1996-10-21/536/ita@2014-05-21/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1996-10-21/536/ita@2014-05-21"/>
+                    <FRBRdate date="2014-05-21" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1996-10-21/536/ita@2014-05-21/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1996-10-21/536/ita@2014-05-21.xml"/>
+                    <FRBRdate date="1996-10-21" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="1996-10-22" name="" number="248" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="1996-10-22" eId="eventRef_0" source="ro1"/>
+                <eventRef date="1996-12-23" eId="eventRef_1" source="rp1"/>
+                <eventRef date="2014-03-21" eId="eventRef_2" source="rp2"/>
+            </lifecycle>
+            <analysis source="">
+                <activeModifications>
+                    <textualMod eId="amod_0" type="insertion">
+                        <source href="urn:nir:stato:decreto.legge:1996-10-21;536#1"/>
+                        <destination href="urn:nir:stato:legge:1995-12-28;549#2"/>
+                        <new>
+                            <nakn:text>, convertito con modificazioni dalla L. 23 dicembre 1996, n. 648 (in G.U. 23/12/1996, n. 300) ha disposto (con l'art. 1, comma 2) la modifica dell'art. 2, comma 11-bis.</nakn:text>
+                        </new>
+                    </textualMod>
+                </activeModifications>
+                <passiveModifications>
+                    <textualMod eId="pmod_0" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_1"/>
+                        <new>
+                            <nakn:text>((4-bis. Anche se sussista altra alternativa terapeutica nell'ambito dei medicinali autorizzati, previa valutazione dell'Agenzia italiana del farmaco (AIFA), sono inseriti nell'elenco di cui al comma 4, con conseguente erogazione a carico del Servizio sanitario nazionale, i medicinali che possono essere utilizzati per un'indicazione terapeutica diversa da quella autorizzata, purche' tale indicazione sia nota e conforme a ricerche condotte nell'ambito della comunita' medico-scientifica nazionale e internazionale, secondo parametri di economicita' e appropriatezza. In tal caso l'AIFA attiva idonei strumenti di monitoraggio a tutela della sicurezza dei pazienti e assume tempestivamente le necessarie determinazioni))</nakn:text>
+                        </new>
+                    </textualMod>
+                </passiveModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/DECRETO-LEGGE/stato/1996-10-21/536/!main" showAs=""/>
+                <passiveRef eId="rp1" href="/akn/it/act/LEGGE/stato/1996-12-23/648/!main" showAs=""/>
+                <passiveRef eId="rp2" href="/akn/it/act/DECRETO-LEGGE/stato/2014-03-20/36/!main" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it"> Misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa per l'anno 1996. </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>096G0564</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                        <eli:date_document rdf:datatype="xsd:date">1996-10-21</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521"/>
+                        <eli:is_embodied_by rdf:resource="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1996/10/22/096G0564/CONSOLIDATED/20140521/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>DECRETO-LEGGE</docType>
+                <docDate date="1996-10-21">21 ottobre 1996</docDate>
+                <docNumber>536</docNumber>
+                <docTitle> Misure per il contenimento della spesa farmaceutica e la
+rideterminazione del tetto di spesa per l'anno 1996.
+</docTitle>
+            </p>
+            <p>
+                <authorialNote eId="atn1" placement="bottom">
+                    <p>Entrata in vigore del decreto: 23/10/1996.Decreto-Legge convertito dalla <ref eId="content__ref_1" href="/akn/it/act/legge/stato/1996-12-23/648/!main">L. 23 dicembre 1996, n. 648</ref> (in G.U. 23/12/1996, n.300).</p>
+                </authorialNote>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <citations eId="cits_1">
+                <citation eId="cits_1__cit_1">
+                    <p>Visti gli <ref eId="ref_2" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_77">articoli 77</ref> e <ref eId="ref_3" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87">87 della Costituzione</ref>;</p>
+                </citation>
+            </citations>
+            <p>Ritenuta la straordinaria necessita' ed urgenza di adottare misure per il contenimento della spesa farmaceutica e la rideterminazione del tetto di spesa farmaceutica dell'anno 1996;</p>
+            <citations eId="cits_2">
+                <citation eId="cits_2__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 18 ottobre 1996;</p>
+                </citation>
+            </citations>
+            <p>Sulla proposta del Presidente del Consiglio dei Ministri e del Ministro della sanita', di concerto con i Ministri del tesoro e del bilancio e della programmazione economica e delle finanze;</p>
+            <formula name="formulaFinalePreambolo">
+                <p>EMANA il seguente decreto-legge:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading/>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>La seconda fase dell'adeguamento al prezzo medio europeo dei farmaci rimborsabili dal Servizio sanitario nazionale, di cui alla delibera CIPE 8 agosto 1996, pubblicata nella Gazzetta Ufficiale n. 192 del 17 agosto 1996, avra' effetto dal 1 gennaio 1997. Restano valide le disposizioni sulle modalita' di applicazione dell'adeguamento al prezzo medio europeo previste al punto 3 della predetta delibera CIPE. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il <ref eId="content__ref_4" href="/akn/it/act/legge/stato/1995-12-28/549/!main#art_2-com11bis">comma 11-bis dell'articolo 2 della legge 28 dicembre 1995, n. 549</ref>, introdotto dal <ref eId="content__ref_5" href="/akn/it/act/decretoLegge/stato/1996-06-20/323/!main">decreto-legge 20 giugno 1996, n. 323</ref>, convertito, con modificazioni, dalla <ref eId="content__ref_6" href="/akn/it/act/legge/stato/1996-08-08/425/!main">legge 8 agosto 1996, n. 425</ref>, e' sostituito dal seguente: 
+ "11 -bis. In deroga alle disposizioni del comma 11, per il 1996 e per il 1997 l'onere a carico del Servizio sanitario nazionale per l'assistenza farmaceutica puo' registrare un incremento non superiore al 14 per cento rispetto a quanto previsto dal <ref eId="content__ref_7" href="/akn/it/act/legge/stato/1994-12-23/724/!main#art_7-com5">comma 5 dell'articolo 7 della legge 23 dicembre 1994, n. 724</ref>, fermo restando il mantenimento delle occorrenze finanziarie delle regioni nei limiti degli stanziamenti suddetti.". 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Per le cessioni e le importazioni dei farmaci appartenenti alla classe c) di cui all'<ref eId="content__ref_8" href="/akn/it/act/legge/stato/1993-12-24/537/!main#art_8-com10">articolo 8, comma 10, della legge 24 dicembre 1993, n. 537</ref>, l'aliquota dell'imposta sul valore aggiunto e' stabilita, fino al 31 dicembre 1996, nella misura del 10 per cento.
+Restano immutati i prezzi al pubblico dei medicinali predetti vigenti alla data del 1 ottobre 1996. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Qualora non esista valida alternativa terapeutica, sono erogabili a totale carico del Servizio sanitario nazionale, a partire dal 1 gennaio 1997, i medicinali innovativi la cui commercializzazione e' autorizzata in altri Stati ma non sul territorio nazionale, i medicinali non ancora autorizzati ma sottoposti a sperimentazione clinica e i medicinali da impiegare per un'indicazione terapeutica diversa da quella autorizzata, inseriti in apposito elenco predisposto e periodicamente aggiornato dalla Commissione unica del farmaco conformemente alle procedure ed ai criteri adottati dalla stessa. L'onere derivante dal presente comma, quantificato in lire 30 miliardi per anno, resta a carico del Servizio sanitario nazionale nell'ambito del tetto di spesa programmato per l'assistenza farmaceutica. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>((4-bis. Anche se sussista altra alternativa terapeutica nell'ambito dei medicinali autorizzati, previa valutazione dell'Agenzia italiana del farmaco (AIFA), sono inseriti nell'elenco di cui al comma 4, con conseguente erogazione a carico del Servizio sanitario nazionale, i medicinali che possono essere utilizzati per un'indicazione terapeutica diversa da quella autorizzata, purche' tale indicazione sia nota e conforme a ricerche condotte nell'ambito della comunita' medico-scientifica nazionale e internazionale, secondo parametri di economicita' e appropriatezza. In tal caso l'AIFA attiva idonei strumenti di monitoraggio a tutela della sicurezza dei pazienti e assume tempestivamente le necessarie determinazioni))</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>L'onere a carico del Servizio sanitario nazionale per l'assistenza farmaceutica, previsto per l'anno 1996 dall'<ref eId="content__ref_9" href="/akn/it/act/legge/stato/1994-12-23/724/!main#art_7-com5">articolo 7, comma 5, della legge 23 dicembre 1994, n. 724</ref>, e' rideterminato in lire 9.103 miliardi. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>Alla maggiore spesa per l'assistenza farmaceutica per l'anno 1996, pari a lire 103 miliardi, si provvede con le maggiori entrate derivanti dalle disposizioni di cui al comma 3. 
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>La somma prevista dal comma 6 e' ripartita fra le regioni in proporzione alla popolazione residente. Il Ministro del tesoro e' autorizzato ad apportare, con propri decreti, le occorrenti variazioni di bilancio. 
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_2">
+                <num>Art. 2.</num>
+                <heading/>
+                <paragraph eId="art_2__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il presente decreto entra in vigore il giorno successivo a quello della sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e sara' presentato alle Camere per la conversione in legge.
+ </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.</p>
+            </formula>
+            <p> Dato a Roma, addi' 21 ottobre 1996</p>
+            <p>SCALFARO PRODI, Presidente del Consiglio dei Ministri BINDI, Ministro della sanita' CIAMPI, Ministro del tesoro e del bilancio e della programmazione economica VISCO, Ministro delle finanze Visto, il Guardasigilli: FLICK</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

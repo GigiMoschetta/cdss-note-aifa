@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?><akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0" xmlns:eli="http://data.europa.eu/eli/ontology#" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:gu="http://www.gazzettaufficiale.it/eli/" xmlns:html="http://www.w3.org/1999/xhtml" xmlns:na="http://www.normattiva.it/eli/" xmlns:nakn="http://normattiva.it/akn/vocabulary" xmlns:nrdfa="http://www.normattiva.it/rdfa/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfa="http://www.w3.org/1999/xhtml#">
+    <act name="monovigente">
+        <meta>
+            <identification source="">
+                <FRBRWork>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1998-02-17/23/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1998-02-17/23"/>
+                    <FRBRalias name="urn:nir" value="urn:nir:stato:decreto.legge:1998-02-17;23"/>
+                    <FRBRalias name="eli" value="eli/id/1998/02/17/098G0060/CONSOLIDATED/20040101"/>
+                    <FRBRdate date="1998-02-17" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101" aknrelname="eli/id/1998/02/17/098G0060/CONSOLIDATED/20040101">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalResource"/>
+                            <nrdfa:span content=" Disposizioni urgenti in materia di sperimentazioni cliniche in campo oncologico e altre misure in materia sanitaria. " lang="it" property="eli:title" xml:lang="it"/>
+                            <nrdfa:span content="http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}" property="eli:uri_schema"/>
+                            <nrdfa:span content="098G0060" property="eli:id_local"/>
+                            <nrdfa:span property="eli:type_document" resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                            <nrdfa:span content="1998-02-17" datatype="xsd:date" property="eli:date_document"/>
+                            <nrdfa:span property="eli:version" resource="gu:tables/versions#ORIGINAL"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRcountry value="it"/>
+                </FRBRWork>
+                <FRBRExpression>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1998-02-17/23/ita@2004-01-01/!main"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1998-02-17/23/ita@2004-01-01"/>
+                    <FRBRdate date="2004-01-01" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita">
+                            <nrdfa:span property="rdf:type" resource="eli:LegalExpression"/>
+                            <nrdfa:span property="eli:realizes" resource="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101"/>
+                            <nrdfa:span property="eli:is_embodied_by" resource="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita/akn"/>
+                            <nrdfa:span property="eli:language" resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                            <nrdfa:span property="eli:publisher_agent" resource="http://www.ipzs.it"/>
+                        </nrdfa:eli>
+                    </preservation>
+                    <FRBRlanguage language="ita"/>
+                </FRBRExpression>
+                <FRBRManifestation>
+                    <FRBRthis value="/akn/it/act/decreto-legge/stato/1998-02-17/23/ita@2004-01-01/!main.xml"/>
+                    <FRBRuri value="/akn/it/act/decreto-legge/stato/1998-02-17/23/ita@2004-01-01.xml"/>
+                    <FRBRdate date="1998-02-17" name=""/>
+                    <FRBRauthor as="#author" href=""/>
+                    <preservation>
+                        <nrdfa:eli about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita/akn">
+                            <nrdfa:span property="rdf:type" resource="eli:Format"/>
+                            <nrdfa:span property="eli:format" resource="http://www.iana.org/assignments/media-types/xml"/>
+                        </nrdfa:eli>
+                    </preservation>
+                </FRBRManifestation>
+            </identification>
+            <publication date="1998-02-17" name="" number="39" showAs=""/>
+            <lifecycle source="">
+                <eventRef date="1998-02-17" eId="eventRef_0" source="ro1"/>
+                <eventRef date="1998-04-14" eId="eventRef_1" source="rp1"/>
+                <eventRef date="1998-06-03" eId="eventRef_2" source="rp2"/>
+                <eventRef date="2003-07-29" eId="eventRef_3" source="rp3"/>
+            </lifecycle>
+            <analysis source="">
+                <passiveModifications>
+                    <textualMod eId="pmod_0" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_1"/>
+                        <new>
+                            <nakn:text>((, ivi compresi quelli contenenti principi attivi non impiegati nei medicinali industriali in commercio,))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_1" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_2"/>
+                        <new>
+                            <nakn:text>((20 miliardi))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_2" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_3"/>
+                        <new>
+                            <nakn:text>((20 miliardi))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_3" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_4"/>
+                        <new>
+                            <nakn:text>((2))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_4" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_5"/>
+                        <new>
+                            <nakn:text>((2))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_5" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_6"/>
+                        <new>
+                            <nakn:text>((La ricetta, compilata secondo le indicazioni di cui al comma 3-bis dell'articolo 3, deve contenere esclusivamente l'annotazione: "Prescrizione in forma anonima effettuata ai sensi dell'articolo 3, comma 3, del decreto-legge 17 febbraio 1998, n. 23". Le stesse disposizioni si applicano anche alle prescrizioni di preparazioni magistrali.))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_6" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_7"/>
+                        <new>
+                            <nakn:text>(( e' oggetto di procedimento disciplinare ))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_7" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_8"/>
+                        <new>
+                            <nakn:text>((5-bis. Chiunque venda o ponga in vendita medicinali a prezzi superiori a quelli stabiliti ai sensi del comma 2 e' punito con la reclusione da tre a sette anni e con la multa da 20 a 50 milioni di lire. Nei casi di lieve entita' la pena e' ridotta fino alla meta'.
+Con la sentenza di condanna e' sempre ordinata la confisca dei proventi derivanti dalla cessione illecita dei medicinali. Alla condanna consegue la pena accessoria dell'interdizione permanente dai pubblici uffici.))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_8" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_9"/>
+                        <new>
+                            <nakn:text>((La prescizione di preparazioni magistrali per uso orale puo' includere principi attivi diversi da quelli previsti dal primo periodo del presente comma, qualora questi siano contenuti in prodotti non farmaceutici per uso orale, regolarmente in commercio nei Paesi dell'Unione europea; parimenti, la prescrizione di preparazioni magistrali per uso esterno puo' includere principi attivi diversi da quelli previsti dal primo periodo del presente comma, qualora questi siano contenuti in prodotti cosmetici regolarmente in commercio in detti Paesi. Sono fatti in ogni caso salvi i divieti e le limitazioni stabiliti dal Ministero della sanita' per esigenze di tutela della salute pubblica))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_9" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_10"/>
+                        <new>
+                            <nakn:text>(( 3. Il medico deve ottenere il consenso del paziente al trattamento medico e specificare nella ricetta le esigenze particolari che giustificano il ricorso alla prescrizione estemporanea. Nella ricetta il medico dovra' trascrivere, senza riportare le generalita' del paziente, un riferimento numerico o alfanumerico di collegamento a dati d'archivio in proprio possesso che consenta, in caso di richiesta da parte dell'autorita' sanitaria, di risalire all'identita' del paziente trattato))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_10" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_11"/>
+                        <new>
+                            <nakn:text>(( e' oggetto di procedimento disciplinare ))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_11" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_12"/>
+                        <new>
+                            <nakn:text>((e' acquisito unitamente al consenso relativo al trattamento dei dati personali.))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_12" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_13"/>
+                        <new>
+                            <nakn:text>(( (Contributi agli indigenti per spese sanitarie
+ particolarmente onerose). ))</nakn:text>
+                        </new>
+                    </textualMod>
+                    <textualMod eId="pmod_13" type="insertion">
+                        <source href="#"/>
+                        <destination href="#ins_14"/>
+                        <new>
+                            <nakn:text>(( 1. E' assegnato ai comuni, per l'anno 1998, uno stanziamento di lire 5 miliardi da destinare al finanziamento di contributi agli indigenti per spese sanitarie particolarmente onerose. La predetta somma e' ripartita fra i comuni tenendo conto del reddito medio pro capite, secondo modalita' e procedure da stabilire con decreto del Ministro dell'interno, di concerto con i Ministri della sanita' e per la solidarieta' sociale, sentita l'Associazione nazionale dei comuni italiani. 2. All'onere derivante dall'attuazione delle disposizioni di cui al comma 1, valutato in lire 5 miliardi per l'anno 1998, si provvede mediante l'utilizzo dell'autorizzazione di spesa relativa alla quota dello Stato dell'8 per mille IRPEF, iscritta nello stato di previsione del Ministero del tesoro, del bilancio e della programmazione economica per l'anno 1998, ai sensi dell'articolo 48 della legge 20 maggio 1985, n. 222. Il Ministro del tesoro, del bilancio e della programmazione economica e' autorizzato ad apportare, con propri decreti, le occorrenti variazioni di bilancio.))</nakn:text>
+                        </new>
+                    </textualMod>
+                </passiveModifications>
+            </analysis>
+            <references source="">
+                <original eId="ro1" href="/akn/it/act/DECRETO-LEGGE/stato/1998-02-17/23/!main" showAs=""/>
+                <passiveRef eId="rp1" href="/akn/it/act/LEGGE/stato/1998-04-08/94/!main" showAs=""/>
+                <passiveRef eId="rp2" href="" showAs=""/>
+                <passiveRef eId="rp3" href="/akn/it/act/DECRETO_LEGISLATIVO/stato/2003-06-30/196/!main" showAs=""/>
+            </references>
+            <proprietary source="">
+                <rdf:RDF>
+                    <rdf:Description rdf:about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101">
+                        <rdf:type rdf:resource="eli:LegalResource"/>
+                        <eli:title xml:lang="it"> Disposizioni urgenti in materia di sperimentazioni cliniche in campo oncologico e altre misure in materia sanitaria. </eli:title>
+                        <eli:uri_schema>http://www.normattiva.it/eli/id/{yyyy}/{mm}/{dd}/{codiceRedazionale}/{tipoVersione}</eli:uri_schema>
+                        <eli:id_local>098G0060</eli:id_local>
+                        <eli:type_document rdf:resource="gu:tables/resource-type#DECRETO-LEGGE"/>
+                        <eli:date_document rdf:datatype="xsd:date">1998-02-17</eli:date_document>
+                        <eli:version rdf:resource="gu:tables/versions#ORIGINAL"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita">
+                        <rdf:type rdf:resource="eli:LegalExpression"/>
+                        <eli:realizes rdf:resource="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101"/>
+                        <eli:is_embodied_by rdf:resource="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita/akn"/>
+                        <eli:language rdf:resource="http://publications.europa.eu/resource/authority/language/ITA"/>
+                        <eli:publisher_agent rdf:resource="http://www.ipzs.it"/>
+                    </rdf:Description>
+                    <rdf:Description rdf:about="na:id/1998/02/17/098G0060/CONSOLIDATED/20040101/ita/akn">
+                        <rdf:type rdf:resource="eli:format"/>
+                        <eli:format rdf:resource="http://www.iana.org/assignments/media-types/xml"/>
+                    </rdf:Description>
+                </rdf:RDF>
+            </proprietary>
+        </meta>
+        <preface>
+            <p>
+                <docType>DECRETO-LEGGE</docType>
+                <docDate date="1998-02-17">17 febbraio 1998</docDate>
+                <docNumber>23</docNumber>
+                <docTitle> Disposizioni urgenti in materia di sperimentazioni cliniche in
+campo oncologico e altre misure in materia sanitaria.
+</docTitle>
+            </p>
+            <p>
+                <authorialNote eId="atn1" placement="bottom">
+                    <p>Entrata in vigore del decreto: 17-2-1998. Decreto-Legge convertito con modificazioni dalla <ref eId="content__ref_1" href="/akn/it/act/legge/stato/1998-04-08/94/!main">L. 8 aprile 1998, n. 94</ref> (in G.U. 14/04/1998, n.86).</p>
+                </authorialNote>
+            </p>
+        </preface>
+        <preamble>
+            <formula name="formulaInizialePreambolo">
+                <p>IL PRESIDENTE DELLA REPUBBLICA</p>
+            </formula>
+            <citations eId="cits_1">
+                <citation eId="cits_1__cit_1">
+                    <p>Visti gli <ref eId="ref_2" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_77">articoli 77</ref> e <ref eId="ref_3" href="/akn/it/act/costituzione/stato/1947-12-27/const/!main#art_87">87 della Costituzione</ref>;</p>
+                </citation>
+            </citations>
+            <p>Ritenuta la straordinaria necessita' ed urgenza di emanare disposizioni volte a disciplinare, in via eccezionale, la sperimentazione clinica del "multitrattamento Di Bella" e l'impiego di medicinali per indicazioni terapeutiche non autorizzate, per far fronte a una situazione di carattere straordinario determinatasi nel Paese a seguito del frequente ricorso da parte dei medici, per il trattamento di patologie oncologiche, a farmaci autorizzati con diverse indicazioni terapeutiche ed alla conseguente pretesa degli interessati di ottenere, attraverso rimedi giurisdizionali, l'erogazione gratuita dei farmaci prescritti;</p>
+            <citations eId="cits_2">
+                <citation eId="cits_2__cit_1">
+                    <p>Vista la deliberazione del Consiglio dei Ministri, adottata nella riunione del 13 febbraio 1998;</p>
+                </citation>
+            </citations>
+            <p>Sulla proposta del Presidente del Consiglio dei Ministri e del Ministro della sanita', di concerto con il Ministro del tesoro, del bilancio e della programmazione economica;</p>
+            <formula name="formulaFinalePreambolo">
+                <p>Emana il seguente decreto-legge:</p>
+            </formula>
+        </preamble>
+        <body>
+            <article eId="art_1">
+                <num>Art. 1.</num>
+                <heading> Disciplina speciale
+ della sperimentazione clinica del MDB</heading>
+                <paragraph eId="art_1__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Al fine di verificare l'attivita' in campo oncologico dei
+ medicinali impiegati secondo il "multitrattamento Di Bella" (MDB), quale definito in atti sottoscritti e depositati presso il Ministero della sanita', il Ministro della sanita' concorda con le regioni e le province autonome un programma coordinato di sperimentazioni cliniche, anche in deroga alle disposizioni vigenti.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Le sperimentazioni di cui al comma 1 sono condotte, su pazienti che abbiano reso il proprio consenso informato, secondo protocolli approvati dalla Commissione oncologica nazionale, sentita la Commissione unica del farmaco, presso gli istituti di ricovero e cura a carattere scientifico ad indirizzo oncologico, nonche' presso strutture ospedaliere e universitarie, individuate dalle regioni e dalle province autonome, su richiesta del Ministro della sanita' e ritenute idonee, ai fini di tali sperimentazioni, dalla Commissione oncologica nazionale. Sui protocolli viene acquisito l'avviso di un comitato etico nazionale appositamente istituito con decreto del Ministro della sanita'.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>All'Istituto superiore di sanita' sono affidati il coordinamento dei centri che effettuano la sperimentazione, l'approvvigionamento, il controllo e la distribuzione dei farmaci <ins eId="ins_1">((, ivi compresi quelli contenenti principi attivi non impiegati nei medicinali industriali in commercio,))</ins> da sperimentare e l'istituzione di un centro di informazione per il pubblico. L'Istituto chimicofarmaceutico militare di Firenze provvede alla preparazione dei medicinali inclusi nel MDB che non corrispondono, per formulazione, a specialita' medicinali regolarmente in commercio.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Il Ministro della sanita' verifica la disponibilita' delle aziende produttrici dei medicinali a fornire gratuitamente i medicinali da sottoporre alle sperimentazioni di cui al comma 1 e adotta, in ogni caso, misure dirette a contenere gli oneri per la fornitura dei medicinali e per la loro distribuzione ai centri ai quali e' affidata la sperimentazione.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>I medicinali oggetto delle sperimentazioni cliniche di cui al presente articolo, sia considerati individualmente, sia nel loro insieme, non sono sottoposti agli accertamenti di cui all'<ref eId="content__ref_4" href="/akn/it/act/decretoDelPresidenteDellaRepubblica/stato/1994-09-21/754/!main#art_1-com1-letc">articolo 1, comma 1, lettera c), del decreto del Presidente della Repubblica 21 settembre 1994, n. 754</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>Gli oneri relativi alla fornitura, alla distribuzione dei medicinali e alle attivita' svolte dall'Amministrazione sanitaria centrale, ivi comprese quelle affidate all'Istituto superiore di sanita', sono a carico del Ministero della sanita' per un ammontare complessivo non superiore a lire <ins eId="ins_2">((20 miliardi))</ins> per l'anno 1998. Gli ulteriori oneri necessari per l'effettuazione delle sperimentazioni, compresi quelli per la copertura assicurativa dei pazienti sottoposti al trattamento sperimentale, sono a carico degli istituti di ricovero e cura a carattere scientifico e delle altre strutture presso le quali si effettuano le sperimentazioni, gravando, rispettivamente, sui finanziamenti erogati dal Ministero della sanita', ai sensi dell'<ref eId="content__ref_5" href="/akn/it/act/decretoLegislativo/stato/1992-12-30/502/!main#art_12-com2-leta-num3">articolo 12, comma 2, lettera a), n. 3), del decreto legislativo 30 dicembre 1992, n. 502</ref>, e successive modificazioni, e sulle assegnazioni ordinarie del Fondo sanitario nazionale.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_7">
+                    <num>7.</num>
+                    <content>
+                        <p>Alla copertura degli oneri derivanti dal primo periodo del comma 6, pari a <ins eId="ins_3">((20 miliardi))</ins> di lire per l'anno 1998, si provvede mediante riduzione dello stanziamento iscritto nell'ambito dell'unita' previsionale di base di parte corrente "Fondo speciale" dello stato di previsione del Ministero del tesoro, del bilancio e della programmazione economica per lo stesso anno, all'uopo utilizzando l'accantonamento relativo al Ministero della sanita'.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_8">
+                    <num>8.</num>
+                    <content>
+                        <p>Sono validi ed efficaci i provvedimenti e gli atti posti in essere, ai fini della sperimentazione clinica del MDB, anteriormente alla data di entrata in vigore del presente decreto, purche' conformi alla disciplina del presente articolo.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_1__para_9">
+                    <num>9.</num>
+                    <content>
+                        <p>I risultati ottenuti dalle sperimentazioni eseguite in conformita' di quanto previsto dal presente articolo sono sottoposti alla Commissione unica del farmaco per le determinazioni di competenza, ai sensi dell'<ref eId="content__ref_6" href="/akn/it/act/decretoLegge/stato/1996-10-21/536/!main#art_1-com4">articolo 1, comma 4, del decreto-legge 21 ottobre 1996, n. 536</ref>, convertito dalla <ref eId="content__ref_7" href="/akn/it/act/legge/stato/1996-12-23/648/!main">legge 23 dicembre 1996, n. 648</ref>.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_2">
+                <num>Art. 2.</num>
+                <heading> Conferma delle competenze della Commissione unica del farmaco di
+ cui all'articolo 1, comma 4, del decreto legge 21 ottobre 1996, n.
+ 536, convertito dalla legge 23 dicembre 1996, n. 648.</heading>
+                <paragraph eId="art_2__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>La effettuazione di sperimentazioni ai sensi dell'articolo 1 non costituisce riconoscimento della utilita' di impiego del medicinale per gli effetti di cui all'<ref eId="content__ref_8" href="/akn/it/act/decretoLegge/stato/1996-10-21/536/!main#art_1-com4">articolo 1, comma 4, del decreto-legge 21 ottobre 1996, n. 536</ref>, convertito dalla legge 23 dicembre l996, n. 648. Resta ferma, pertanto, la competenza della Commissione unica del farmaco a valutare, sulla base dei criteri tecnici dalla stessa adottati, se ricorrano i presupposti per l'applicazione della disciplina prevista dalla richiamata disposizione di legge. In nessun caso, comunque, possono essere inseriti nell'elenco previsto dall'articolo 1, comma 4, del citato <ref eId="content__ref_9" href="/akn/it/act/decretoLegge/stato/1996/536/!main">decreto-legge n. 536 del 1996</ref>, medicinali per i quali non siano gia' disponibili risultati di studi clinici di fase seconda. <ins eId="ins_4">((2))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>---------------</p>
+                        <p>AGGIORNAMENTO(2)</p>
+                        <p> La Corte Costituzionale con sentenza 20 - 26 maggio 1998 n. 185 (in G.U. 1a s.s del 03/06/1998 n. 22) ha dichiarato " l'illegittimita' costituzionale del combinato disposto dell'art. 2, comma 1, ultima proposizione, e dell'<ref eId="10" href="/akn/it/act/decretoLegge/stato/1998-02-17/23/!main#art_3-com4">art. 3, comma 4, del d.-l. 17 febbraio 1998, n. 23</ref> (Disposizioni urgenti in materia di sperimentazioni cliniche in campo oncologico e altre misure in materia sanitaria), convertito, con modificazioni, nella <ref eId="11" href="/akn/it/act/legge/stato/1998-04-08/94/!main">legge 8 aprile 1998, n. 94</ref>, nella parte in cui non prevede l'erogazione a carico del servizio sanitario nazionale dei medicinali impiegati nella cura delle patologie tumorali, per le quali e' disposta la sperimentazione di cui all'art. 1, a favore di coloro che versino in condizioni di insufficienti disponibilita' economiche, secondo i criteri stabiliti dal legislatore, nei limiti oggettivi, soggettivi e temporali di cui in motivazione".</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_3">
+                <num>Art. 3.</num>
+                <heading> Osservanza delle indicazioni terapeutiche autorizzate</heading>
+                <paragraph eId="art_3__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Fatto salvo il disposto dei commi 2 e 3, il medico, nel prescrivere una specialita' medicinale o altro medicinale prodotto industrialmente, si attiene alle indicazioni terapeutiche, alle vie e alle modalita' di somministrazione previste dall'autorizzazione all'immissione in commercio rilasciata dal Ministero della sanita'.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>In singoli casi il medico puo', sotto la sua diretta responsabilita' e previa informazione del paziente e acquisizione del consenso dello stesso, impiegare un medicinale prodotto industrialmente per un'indicazione o una via di somministrazione o una modalita' di somministrazione o di utilizzazione diversa da quella autorizzata, ovvero riconosciuta agli effetti dell'applicazione dell'<ref eId="content__ref_12" href="/akn/it/act/decretoLegge/stato/1996-10-21/536/!main#art_1-com4">articolo 1, comma 4, del decreto-legge 21 ottobre 1996, n. 536</ref>, convertito dalla <ref eId="content__ref_13" href="/akn/it/act/legge/stato/1996-12-23/648/!main">legge 23 dicembre 1996, n. 648</ref>, qualora il medico stesso ritenga, in base a dati documentabili, che il paziente non possa essere utilmente trattato con medicinali per i quali sia gia' approvata quella indicazione terapeutica o quella via o modalita' di somministrazione e purche' tale impiego sia noto e conforme a lavori apparsi su pubblicazioni scientifiche accreditate in campo internazionale.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Fino al termine della sperimentazione di cui all'articolo 1, sono fatti salvi gli atti del medico che, limitatamente al campo oncologico, abbia impiegato o impieghi medicinali a base di octreotide o di somatostatina, purche' il paziente renda per iscritto il proprio consenso dal quale risulti che i medicinali impiegati sono sottoposti a sperimentazione.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_3-bis">
+                    <num>3-bis.</num>
+                    <content>
+                        <p>Nelle ipotesi disciplinate dai commi 2 e 3 il medico trascrive sulla ricetta, senza riportare le generalita' del paziente, un riferimento numerico o alfanumerico di collegamento a dati d'archivio in proprio possesso che consenta, in caso di richiesta da parte dell'autorita' sanitaria, di risalire all'identita' del paziente trattato.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>In nessun caso il ricorso, anche improprio, del medico alla facolta' prevista dai commi 2 e 3 puo' costituire riconoscimento del diritto del paziente alla erogazione dei medicinali a carico del Servizio sanitario nazionale, al di fuori dell'ipotesi disciplinata dall'<ref eId="content__ref_14" href="/akn/it/act/decretoLegge/stato/1996-10-21/536/!main#art_1-com4">articolo 1, comma 4, del decreto-legge 21 ottobre 1996, n. 536</ref>, convertito dalla <ref eId="content__ref_15" href="/akn/it/act/legge/stato/1996-12-23/648/!main">legge 23 dicembre 1996, n. 648</ref>. <ins eId="ins_5">((2))</ins>
+                        </p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_3__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>La violazione, da parte del medico, delle disposizioni del presente articolo e' oggetto di procedimento disciplinare)) ai sensi del <ref eId="content__ref_16" href="/akn/it/act/decreto.legislativo/capo.provvisorio.stato/1946-09-13/233/!main">decreto legislativo del Capo provvisorio dello Stato 13 settembre 1946, n. 233</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>---------------</p>
+                        <p>AGGIORNAMENTO(2)</p>
+                        <p> La Corte Costituzionale con sentenza 20 - 26 maggio 1998 n. 185 (in G.U. 1a s.s del 03/06/1998 n. 22) ha dichiarato " l'illegittimita' costituzionale del combinato disposto dell'art. 2, comma 1, ultima proposizione, e dell'<ref eId="17" href="/akn/it/act/decretoLegge/stato/1998-02-17/23/!main#art_3-com4">art. 3, comma 4, del d.-l. 17 febbraio 1998, n. 23</ref> (Disposizioni urgenti in materia di sperimentazioni cliniche in campo oncologico e altre misure in materia sanitaria), convertito, con modificazioni, nella <ref eId="18" href="/akn/it/act/legge/stato/1998-04-08/94/!main">legge 8 aprile 1998, n. 94</ref>, nella parte in cui non prevede l'erogazione a carico del servizio sanitario nazionale dei medicinali impiegati nella cura delle patologie tumorali, per le quali e' disposta la sperimentazione di cui all'art. 1, a favore di coloro che versino in condizioni di insufficienti disponibilita' economiche, secondo i criteri stabiliti dal legislatore, nei limiti oggettivi, soggettivi e temporali di cui in motivazione".</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_4">
+                <num>Art. 4.</num>
+                <heading> Cessione al pubblico di specialita' medicinali
+ facenti parte del MDB</heading>
+                <paragraph eId="art_4__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Per agevolare il trattamento dei pazienti nell'ipotesi di carattere eccezionale disciplinata dal comma 3 dell'articolo 3, il Ministro della sanita' concorda con le aziende farmaceutiche titolari delle autorizzazioni all'immissione in commercio o con l'associazione di appartenenza il prezzo di cessione al Servizio sanitario nazionale di specialita' medicinali o, senza pregiudizio della tutela brevettuale, di medicinali generici a base di somatostatina e di octreotide.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Il prezzo concordato costituisce, in deroga alla normativa vigente, anche il prezzo di vendita al pubblico dei medicinali a base di octreotide e di somatostatina prescritti dai medici ai sensi dell'articolo 3, comma 3.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_3">
+                    <num>3.</num>
+                    <content>
+                        <p>Sulla base di accordi stipulati dal Ministro della sanita' con le associazioni delle farmacie pubbliche e private, le farmacie consegnano al cliente, in nome e per conto delle aziende USL, senza alcuna remunerazione o rimborso per la propria attivita' professionale, i medicinali di cui al comma 2, previa presentazione di ricetta medica, che deve essere trattenuta dal farmacista. <ins eId="ins_6">((La ricetta, compilata secondo le indicazioni di cui al comma 3-bis dell'articolo 3, deve contenere esclusivamente l'annotazione: "Prescrizione in forma anonima effettuata ai sensi dell'articolo 3, comma 3, del decreto-legge 17 febbraio 1998, n. 23". Le stesse disposizioni si applicano anche alle prescrizioni di preparazioni magistrali.))</ins> I clienti, all'atto del prelievo dei suddetti medicinali, corrispondono il prezzo di cui al comma 2, che viene incassato dalle farmacie in nome e per conto delle aziende USL.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>I farmacisti sono tenuti a trasmettere al Ministero della sanita', con cadenza quindicinale, copia delle ricette di medicinali a base di somatostatina e di octreotide trattenute ai sensi del comma 3.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>La violazione, da parte del farmacista, delle disposizioni del presente articolo <ins eId="ins_7">(( e' oggetto di procedimento disciplinare ))</ins> ai sensi del <ref eId="content__ref_19" href="/akn/it/act/decreto.legislativo/capo.provvisorio.stato/1946-09-13/233/!main">decreto legislativo del Capo provvisorio dello Stato 13 settembre 1946, n. 233</ref>.</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>((</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_4__para_5-bis">
+                    <num>5-bis.</num>
+                    <content>
+                        <p>Chiunque venda o ponga in vendita medicinali a prezzi superiori a quelli stabiliti ai sensi del comma 2 e' punito con la reclusione da tre a sette anni e con la multa da 20 a 50 milioni di lire. Nei casi di lieve entita' la pena e' ridotta fino alla meta'.
+Con la sentenza di condanna e' sempre ordinata la confisca dei proventi derivanti dalla cessione illecita dei medicinali. Alla condanna consegue la pena accessoria dell'interdizione permanente dai pubblici uffici.</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>))</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_5">
+                <num>Art. 5.</num>
+                <heading> Prescrizione di preparazioni magistrali</heading>
+                <paragraph eId="art_5__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Fatto salvo il disposto del comma 2, i medici possono prescrivere preparazioni magistrali esclusivamente a base di principi attivi descritti nelle farmacopee dei Paesi dell'Unione europea o contenuti in medicinali prodotti industrialmente di cui e' autorizzato il commercio in Italia o in altro Paese dell'Unione europea. <ins eId="ins_9">((La prescizione di preparazioni magistrali per uso orale puo' includere principi attivi diversi da quelli previsti dal primo periodo del presente comma, qualora questi siano contenuti in prodotti non farmaceutici per uso orale, regolarmente in commercio nei Paesi dell'Unione europea; parimenti, la prescrizione di preparazioni magistrali per uso esterno puo' includere principi attivi diversi da quelli previsti dal primo periodo del presente comma, qualora questi siano contenuti in prodotti cosmetici regolarmente in commercio in detti Paesi. Sono fatti in ogni caso salvi i divieti e le limitazioni stabiliti dal Ministero della sanita' per esigenze di tutela della salute pubblica))</ins>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>E' consentita la prescrizione di preparazioni magistrali a base di principi attivi gia' contenuti in specialita' medicinali la cui autorizzazione all'immissione in commercio sia stata revocata o non confermata per motivi non attinenti ai rischi di impiego del principio attivo.</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>(( 3. Il medico deve ottenere il consenso del paziente al trattamento medico e specificare nella ricetta le esigenze particolari che giustificano il ricorso alla prescrizione estemporanea. Nella ricetta il medico dovra' trascrivere, senza riportare le generalita' del paziente, un riferimento numerico o alfanumerico di collegamento a dati d'archivio in proprio possesso che consenta, in caso di richiesta da parte dell'autorita' sanitaria, di risalire all'identita' del paziente trattato))</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5__para_4">
+                    <num>4.</num>
+                    <content>
+                        <p>Le ricette di cui al comma 3, in originale o in copia, sono trasmesse mensilmente dal farmacista all'azienda unita' sanitaria locale o all'azienda ospedaliera, che le inoltrano al Ministero della sanita' per le opportune verifiche, anche ai fini dell'eventuale applicazione dell'<ref eId="content__ref_20" href="/akn/it/act/decretoLegislativo/stato/1991-05-29/178/!main#art_25-com8">articolo 25, comma 8, del decreto legislativo 29 maggio 1991, n. 178</ref>.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5__para_5">
+                    <num>5.</num>
+                    <content>
+                        <p>Le disposizioni dei commi 3 e 4 non si applicano quando il medicinale e' prescritto per indicazioni terapeutiche corrispondenti a quelle dei medicinali industriali autorizzati a base dello stesso principio attivo.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5__para_6">
+                    <num>6.</num>
+                    <content>
+                        <p>La violazione, da parte del medico o del farmacista, delle disposizioni del presente articolo <ins eId="ins_11">(( e' oggetto di procedimento disciplinare ))</ins> ai sensi del <ref eId="content__ref_21" href="/akn/it/act/decreto.legislativo/capo.provvisorio.stato/1946-09-13/233/!main">decreto legislativo del Capo provvisorio dello Stato 13 settembre 1946, n. 233</ref>.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_5-bis">
+                <num>Art. 5-bis.</num>
+                <heading>(Consenso al trattamento dei dati personali)</heading>
+                <paragraph eId="art_5-bis__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il consenso reso dal paziente ai sensi dell'articolo 3, commi 2 e 3, e dell'articolo 5, comma 3, <ins eId="ins_12">((e' acquisito unitamente al consenso relativo al trattamento dei dati personali.))</ins> A tal fine il medico e' tenuto a informare il paziente che i dati personali desumibili dalla ricetta e quelli ad essi strettamente correlati potranno essere utilizzati presso le aziende sanitarie locali e presso il Ministero della sanita' a fini di verifiche amministrative e per scopi epidemiologici e di ricerca.
+</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5-bis__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>Nel quadro delle misure adottate per la sicurezza dei dati ai sensi dell'<ref eId="content__ref_22" href="/akn/it/act/legge/stato/1996-12-31/675/!main#art_15">articolo 15 della legge 31 dicembre 1996, n. 675</ref>, il Ministero della sanita' e le aziende sanitarie locali stabiliscono procedure dirette ad assicurare che le ricette siano esaminate soltanto dal personale incaricato di svolgere i compiti previsti dal comma 1.
+</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_5-ter">
+                <num>Art. 5-ter.</num>
+                <heading>
+                    <ins eId="ins_13">(( (Contributi agli indigenti per spese sanitarie
+ particolarmente onerose). ))</ins>
+                </heading>
+                <paragraph>
+                    <content>
+                        <p>((</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5-ter__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>E' assegnato ai comuni, per l'anno 1998, uno stanziamento di lire 5 miliardi da destinare al finanziamento di contributi agli indigenti per spese sanitarie particolarmente onerose. La predetta somma e' ripartita fra i comuni tenendo conto del reddito medio pro capite, secondo modalita' e procedure da stabilire con decreto del Ministro dell'interno, di concerto con i Ministri della sanita' e per la solidarieta' sociale, sentita l'Associazione nazionale dei comuni italiani.</p>
+                    </content>
+                </paragraph>
+                <paragraph eId="art_5-ter__para_2">
+                    <num>2.</num>
+                    <content>
+                        <p>All'onere derivante dall'attuazione delle disposizioni di cui al comma 1, valutato in lire 5 miliardi per l'anno 1998, si provvede mediante l'utilizzo dell'autorizzazione di spesa relativa alla quota dello Stato dell'8 per mille IRPEF, iscritta nello stato di previsione del Ministero del tesoro, del bilancio e della programmazione economica per l'anno 1998, ai sensi dell'<ref eId="content__ref_23" href="/akn/it/act/legge/stato/1985-05-20/222/!main#art_48">articolo 48 della legge 20 maggio 1985, n. 222</ref>. Il Ministro del tesoro, del bilancio e della programmazione economica e' autorizzato ad apportare, con propri decreti, le occorrenti variazioni di bilancio.</p>
+                    </content>
+                </paragraph>
+                <paragraph>
+                    <content>
+                        <p>))</p>
+                    </content>
+                </paragraph>
+            </article>
+            <article eId="art_6">
+                <num>Art. 6.</num>
+                <heading> Entrata in vigore</heading>
+                <paragraph eId="art_6__para_1">
+                    <num>1.</num>
+                    <content>
+                        <p>Il presente decreto entra in vigore il giorno stesso della sua pubblicazione nella Gazzetta Ufficiale della Repubblica italiana e sara' presentato alle Camere per la conversione in legge.
+ </p>
+                    </content>
+                </paragraph>
+            </article>
+        </body>
+        <conclusions>
+            <formula name="formulaFinaleConclusioni">
+                <p>Il presente decreto, munito del sigillo dello Stato, sara' inserito nella Raccolta ufficiale degli atti normativi della Repubblica italiana. E' fatto obbligo a chiunque spetti di osservarlo e di farlo osservare.</p>
+            </formula>
+            <p> Dato a Roma, addi' 17 febbraio 1998</p>
+            <p>SCALFARO Prodi, Presidente del Consiglio dei Ministri Bindi, Ministro della sanita' Ciampi, Ministro del tesoro, del bilancio e della programmazione economica Visto, il Guardasigilli: Flick</p>
+        </conclusions>
+    </act>
+</akomaNtoso>

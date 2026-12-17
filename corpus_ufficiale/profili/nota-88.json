@@ -1,0 +1,85 @@
+{
+ "nota": "88",
+ "area_terapeutica": "Dermatologia: corticosteroidi topici in patologie cutanee gravi e croniche",
+ "fonte_testo_vigente": "pagina web (text/page_nota-88.txt); nessun PDF collegato",
+ "ultimo_atto": {
+  "descrizione": null,
+  "data": null,
+  "gazzetta": null
+ },
+ "in_vigore_dal": null,
+ "farmaci": [
+  "Corticosteroidi, preparati dermatologici (classe; nel riquadro non è elencato alcun principio attivo)"
+ ],
+ "farmaci_n": 1,
+ "farmaci_nota": "Il riquadro indica solo la classe. Il Background cita come esempi, per classi di potenza: idrocortisone, prednisone, clobetasone butirrato (I); triamcinolone acetonide, betametasone benzoato e valerato (II); diflucortolone valerato, betametasone dipropionato, fluocinamide (III); clobetasolo propionato (IV); nelle evidenze: mometasone, fluticasone propionato. Non è un elenco dei farmaci rimborsati.",
+ "indicazioni": [
+  "Patologie cutanee gravi e croniche (ad es. psoriasi, dermatite atopica)"
+ ],
+ "indicazioni_n": 1,
+ "tipi_condizione": [
+  "diagnosi",
+  "giudizio clinico non definito"
+ ],
+ "soglie_numeriche": [
+  "Nessuna nel riquadro. Solo Background, non vincolante: psoriasi 'per lesioni di estensione limitata, in genere inferiore al 10% della superficie corporea'"
+ ],
+ "punteggi_o_carte": [
+  "Classificazione di potenza degli steroidi topici: classi I-IV (deboli, moderatamente potenti, potenti, molto potenti) e classificazione alternativa 1-7 (solo Background, non usata come criterio di rimborso)"
+ ],
+ "prescrittore": {
+  "chi": "Misto: diagnosi dello specialista (tipo di specialista non indicato); prescrizione secondo modalità regionali, quindi in genere anche MMG su diagnosi specialistica",
+  "frase": "\"La prescrizione a carico del SSN, su diagnosi di specialisti, secondo modalità adottate dalle Regioni e dalle Province Autonome di Trento e Bolzano, è limitata alle seguenti condizioni\""
+ },
+ "piano_terapeutico": {
+  "richiesto": false,
+  "nota": "Non previsto dal testo nazionale; le 'modalità adottate dalle Regioni' possono prevedere piano o attestazione della diagnosi specialistica (non verificabile dal corpus)"
+ },
+ "scheda_o_registro": null,
+ "dosi_nel_testo": {
+  "presenti": false,
+  "dove": "Nessuna posologia; solo schemi di studi citati nelle Evidenze (es. mometasone 3 applicazioni settimanali; fluticasone 2 giorni consecutivi a settimana per 16 settimane)"
+ },
+ "durata_trattamento_nel_testo": false,
+ "pagine_solo_immagine_rilevanti": [],
+ "rimandi": {
+  "allegati": [],
+  "altre_note": [],
+  "rcp": null,
+  "norme": [],
+  "regioni": "Vincolante: 'secondo modalità adottate dalle Regioni e dalle Province Autonome di Trento e Bolzano' (chi certifica la diagnosi, validità, eventuale modulistica: definiti a livello regionale)",
+  "esterni": [
+   "Bibliografia 1998-2007 (Cochrane, Health Technol Assess, Drug Ther Bull, The Medical Letter); nessuna linea guida richiamata come vincolante"
+  ]
+ },
+ "termini_di_giudizio": [
+  "\"patologie cutanee gravi e croniche\" (né gravità né cronicità sono definite)",
+  "\"ad es. psoriasi, dermatite atopica\" (elenco esemplificativo)",
+  "\"su diagnosi di specialisti\" (specialità, forma e validità temporale della diagnosi non definite)",
+  "\"lesioni di estensione limitata\"; \"applicazioni protratte\"; \"aree estese\" (Background/avvertenze)"
+ ],
+ "incoerenze_o_ambiguita": [
+  "Riquadro: richiede patologie 'gravi e croniche', mentre il Background afferma che gli steroidi topici controllano la malattia 'soprattutto quando le lesioni abbiano estensione limitata' (psoriasi <10% della superficie): tensione fra 'grave' e 'estensione limitata', nessun criterio di gravità.",
+  "Riquadro: 'ad es. psoriasi, dermatite atopica'; il Background elenca anche eczemi da contatto, pemfigoide bolloso, lichen planus, lupus eritematoso discoide cronico, vitiligine: non è detto se siano rimborsate (dipende da 'gravi e croniche').",
+  "Nessun elenco di principi attivi, ATC o confezioni: il perimetro dei farmaci in Nota va ricavato dalle liste di classe A (esterno).",
+  "'su diagnosi di specialisti' non dice chi prescrive né se la diagnosi vada rinnovata; tutto rinviato alle Regioni.",
+  "Background: 'prednisone' citato fra gli steroidi topici deboli (probabile refuso: non è un topico) e 'fluocinamide' (probabile refuso per fluocinonide): non incidono sulla regola ma sugli elenchi di esempio.",
+  "La pagina non riporta data, determina né Gazzetta di riferimento."
+ ],
+ "variabili_paziente_stimate": 4,
+ "variabili_paziente_dettaglio": [
+  "diagnosi dermatologica",
+  "gravità (giudizio)",
+  "cronicità (giudizio)",
+  "esistenza di diagnosi specialistica documentata",
+  " (più la Regione di assistenza per le modalità)"
+ ],
+ "complessita": "S",
+ "motivo_complessita": "Una classe di farmaci e una sola condizione generica; la difficoltà non è nella logica ma nei termini non definiti ('gravi e croniche') e nella dipendenza dalle modalità regionali.",
+ "adatta_a_mmg": "media: il MMG di norma prescrive, ma solo su diagnosi specialistica e con modalità che variano per Regione; il motore può solo verificare la presenza della diagnosi specialistica e chiedere conferma di gravità/cronicità.",
+ "non_verificato": [
+  "Atto istitutivo/ultimo atto e Gazzetta (non riportati nella pagina; la Determina 04-01-2007 non è stata letta e una ricerca testuale di 'Nota 88' nel suo testo estratto non dà risultati)",
+  "Modalità adottate dalle singole Regioni e Province Autonome",
+  "Elenco dei medicinali/confezioni soggetti a Nota 88"
+ ]
+}

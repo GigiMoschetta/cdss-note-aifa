@@ -1,0 +1,83 @@
+                                                                                                        NOTA 96 – Allegato 1
+
+
+
+Allegato 1 - Guida alla misurazione della 25(OH)D e alla successiva prescrizione della
+             Vitamina D
+Diagramma di flusso applicabile a persone ≥18 anni per la prescrizione appropriata del dosaggio della 25(OH)
+Vitamina D (25OHD).
+La flowchart non è applicabile nelle seguenti condizioni per le quali è indicata una valutazione specialistica:
+insufficienza renale (eGFR<30 mmol/L), urolitiasi, ipercalcemia, sarcoidosi, neoplasie metastatiche, linfomi.
+
+Il dosaggio della 25OHD non deve essere inteso come procedura di screening o un’indagine di routine e NON è
+indicato sistemati-camente in tutte le possibili situazioni di rischio note.
+La correzione dell’ipovitaminosi in assenza di sintomi o terapie/patologie correlate non riduce il rischio di
+frattura.
+                                                                                                                   (adattato da NICE 2018)
+
+ 1. Esiste almeno un sintomo persistente fra quelli elencati suggestivo per carenza di vitamina D?
+               Sintomi di osteomalacia come: dolenzia in sedi ossee o dolore (anche pulsante) lombosacrale, pelvico o agli arti
+                inferiori; senso di impedimento fisico; dolori o debolezza muscolare (anche di grado elevato) soprattutto ai
+                quadricipiti ed ai glutei con difficoltà ad alzarsi da seduto o andatura ondeggiante;
+               Propensione alle cadute immotivate.
+
+ 2.     È prevista una terapia di lunga durata con farmaci interferenti col metabolismo della vitamina D (ed es. antiepilettici,
+        glucocorticoidi, anti-retrovirali, anti-micotici, colestiramina, orlistat etc.) oppure esiste una condizione di
+        malassorbimento (ad es. fibrosi cistica, celiachia, m. Crohn, chirurgia bariatrica, etc.)?
+
+ 3.     Esiste una patologia ossea accertata (osteoporosi, osteomalacia, malattia di Paget, osteogenesi imperfetta) che necessita
+        di terapia remineralizzante?
+
+ 4.     Esiste un riscontro di PTH elevato?
+
+                                   SI (ad almeno 1 domanda)                                                   NO
+
+          Il dosaggio della 25OHD è appropriato                                       Il dosaggio della 25OHD NON è appropriato
+ Nell’interpretazione dei risultati considerare:
+ - che il laboratorio potrebbe indicare unità di misura
+    e/o livelli di normalità diversi;
+ - che è ragionevole accettare uno scostamento di 2-
+    3 ng/mL nelle varie determinazioni in rapporto alla
+    stagionalità.
+
+                                                                Livelli di 25OHD
+         0-12 ng/mL (0-30 nmol/L)                        13-20 ng/mL (30-50 nmol/L)                  >20 ng/mL (50 nmol/L)
+ Prescrizione di colecalciferolo in dose            Quando       previsto   dalla     Nota   La supplementazione con vitamina D non
+ cumulativa di 300.000 UI somministrabile in        (trattamenti        con       farmaci,   è raccomandata e pertanto non
+                                                                                             rimborsata dal SSN. Se presenti sintomi
+ un periodo massimo di 12 settimane,                malassorbimento etc.) prescrizione di
+                                                                                             considerare altre possibili cause.
+ suddivisibili in dosi giornaliere, settimanali o   colecalciferolo in dose giornaliera di
+                                                                                             Solo in caso di patologie ossee
+ mensili (non oltre le 100.000 UI/dose per          750-1.000 UI o - in alternativa - dosi
+                                                                                             riconosciute, osteoporosi, osteomalacia o
+ motivi di sicurezza)                               corrispondenti settimanali o mensili     iperparatiroidismo      prescrizione     di
+ oppure                                             oppure                                   colecalciferolo in dose giornaliera di 750-
+                                                                                             1.000 UI o – in alternativa – dosi
+ Prescrizione di calcifediolo                       Prescrizione di calcifediolo
+ (1cps 0,266 mg 2 volte/mese)                                                                corrispondenti settimanali o mensili
+                                                    (1cps 0,266 mg/mese)
+                                                                                             oppure
+                                                                                             prescrizione di calcifediolo
+                                                                                             (1cps 0,266 mg/mese)
+
+
+
+ Verifica dei livelli di 25OHD a circa 3 mesi, soprattutto nel caso non vi sia risoluzione
+ dei sintomi di partenza
+                                                                                          NOTA 96 – Allegato 1
+
+
+
+La supplementazione con vitamina D, dopo la eventuale fase intensiva iniziale, prevede:
+
+  -    l’interruzione del trattamento dopo la correzione dei sintomi; in caso di ricomparsa degli stessi, considerare
+       una terapia di mantenimento;
+  -    la prosecuzione con dosi di mantenimento per tutta la durata delle terapie remineralizzanti;
+  -    la prosecuzione con dosi di mantenimento per la durata delle terapie interferenti col metabolismo della vit.
+       D (antiepilettici etc.);
+  -    la prosecuzione con dosi di mantenimento in caso di malassorbimento, osteomalacia, osteoporosi e malattia
+       di Paget.
+NB: la verifica periodica sistematica del livello di 25OHD non è indicata; un prelievo di controllo può essere utile in
+caso di modifiche del quadro clinico-terapeutico.
+

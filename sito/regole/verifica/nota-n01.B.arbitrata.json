@@ -1,0 +1,492 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "N01",
+ "stato": "bozza",
+ "fonte": {
+  "file": "docs/3471001__nota-N01.pdf",
+  "sha256": "c34b38d67a26ed8668912599f9471f78e4a41248e4773f521afd77e18dd53b9d",
+  "url": "https://www.aifa.gov.it/documents/20142/3471001/nota-N01.pdf",
+  "etichetta": "Nota N01",
+  "in_vigore_dal": "2026-03-22",
+  "atto": "Determina del Presidente AIFA n. 238/2026 del 4 marzo 2026, «Istituzione della Nota AIFA N01 e contestuale abrogazione delle Note AIFA n. 1 e 48», Gazzetta Ufficiale - Serie generale n. 55 del 7 marzo 2026 (codice 26A01195); ha effetto dal quindicesimo giorno successivo alla pubblicazione (data calcolata: 22 marzo 2026)"
+ },
+ "variabili": {
+  "malattia_reflusso": {
+   "tipo": "booleano",
+   "etichetta": "Malattia da reflusso gastroesofageo",
+   "domanda": "Il paziente ha una malattia da reflusso gastroesofageo?",
+   "aiuto": "Chiarimenti AIFA (Q&A del giugno 2026, nn. 19 e 20): l'esofago di Barrett è una complicanza della malattia da reflusso; l'esofagite eosinofila rientra nella Nota solo se associata a malattia da reflusso."
+  },
+  "settimane_trattamento": {
+   "tipo": "numero",
+   "etichetta": "Durata del periodo di trattamento con IPP",
+   "domanda": "Quante settimane dura in tutto questo periodo di trattamento con IPP, compresa la prescrizione di oggi?",
+   "aiuto": "La Nota indica 4-8 settimane, con rivalutazione al termine del periodo. Qui si controlla solo il limite di 8 settimane, che il chiarimento AIFA (Q&A n. 2) chiama «durata massima». La Nota non dice come contare periodi di trattamento ripetuti.",
+   "unita": "settimane",
+   "min": 1,
+   "max": 520,
+   "decimali": 0
+  },
+  "recidive_frequenti": {
+   "tipo": "booleano",
+   "etichetta": "Recidive frequenti",
+   "domanda": "Il paziente ha recidive frequenti della malattia da reflusso?",
+   "aiuto": "La Nota non dice quante recidive, né in quanto tempo, siano «frequenti»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "sintomi_refrattari_sospensione": {
+   "tipo": "booleano",
+   "etichetta": "Sintomatologia refrattaria alla sospensione",
+   "domanda": "Il paziente ha una sintomatologia refrattaria alla sospensione del trattamento?",
+   "aiuto": "La Nota non definisce il termine. Chiarimento AIFA (Q&A n. 6): persistenza della sintomatologia alla sospensione del trattamento iniziale di 4-8 settimane.",
+   "giudizio": true
+  },
+  "malattia_complicata": {
+   "tipo": "booleano",
+   "etichetta": "Malattia da reflusso complicata",
+   "domanda": "Il paziente ha una malattia da reflusso complicata (esofagite erosiva moderata-severa, stenosi esofagee)?",
+   "aiuto": "La Nota non dice come graduare l'esofagite «moderata-severa». Il chiarimento AIFA (Q&A n. 19) considera complicanza della malattia da reflusso anche l'esofago di Barrett.",
+   "giudizio": true
+  },
+  "eta": {
+   "tipo": "numero",
+   "etichetta": "Età",
+   "domanda": "Quanti anni ha il paziente?",
+   "unita": "anni",
+   "min": 0,
+   "max": 120,
+   "decimali": 0
+  },
+  "cirrosi_ipertensione_portale": {
+   "tipo": "booleano",
+   "etichetta": "Cirrosi epatica con ipertensione portale",
+   "domanda": "Il paziente ha una cirrosi epatica con ipertensione portale?"
+  },
+  "insufficienza_renale_avanzata": {
+   "tipo": "booleano",
+   "etichetta": "Insufficienza renale cronica avanzata",
+   "domanda": "Il paziente ha un'insufficienza renale cronica avanzata?",
+   "aiuto": "La Nota non definisce «avanzata» (non indica uno stadio né un valore di filtrato): lo valuta il medico.",
+   "giudizio": true
+  },
+  "comorbidita_gravi": {
+   "tipo": "booleano",
+   "etichetta": "Comorbidità gravi che danno alto rischio di sanguinamento o perforazione",
+   "domanda": "Il paziente ha comorbidità gravi (scompenso cardiaco, neoplasie, diabete non controllato, ecc.) che lo rendono ad alto rischio di sanguinamento e/o perforazione gastrointestinale?",
+   "aiuto": "L'elenco della Nota è aperto («etc.») e la gravità non è definita: valuta il medico. Chiarimenti AIFA (Q&A nn. 12-16): avere scompenso cardiaco, diabete o una neoplasia non basta da solo; serve una valutazione complessiva del singolo paziente. Esempi dati dal Q&A: scompenso con grave disfunzione ventricolare (classe NYHA III-IV), paziente allettato o con altri fattori di rischio; diabete non controllato se HbA1c >75 mmol/mol, considerando anche le complicanze croniche; neoplasie a localizzazione gastrointestinale o in trattamento con farmaci gastrolesivi o che aumentano il rischio di sanguinamento.",
+   "giudizio": true
+  },
+  "fans_volte_settimana": {
+   "tipo": "numero",
+   "etichetta": "FANS: volte alla settimana",
+   "domanda": "Quante volte alla settimana il paziente assume FANS? (0 se non li assume)",
+   "unita": "volte/settimana",
+   "min": 0,
+   "max": 28,
+   "decimali": 0
+  },
+  "fans_mesi": {
+   "tipo": "numero",
+   "etichetta": "FANS: durata del trattamento",
+   "domanda": "Quanti mesi dura in tutto il trattamento con FANS a questa frequenza?",
+   "aiuto": "La Nota dice «per almeno tre mesi» e non precisa se i tre mesi devono essere già trascorsi o possono essere quelli previsti: vedi le interpretazioni.",
+   "unita": "mesi",
+   "min": 0,
+   "max": 600,
+   "decimali": 0
+  },
+  "terapia_anticoagulanti": {
+   "tipo": "booleano",
+   "etichetta": "Terapia cronica con anticoagulanti",
+   "domanda": "Il paziente è in terapia cronica con anticoagulanti?",
+   "aiuto": "La Nota non definisce «cronica» per gli anticoagulanti. Chiarimento AIFA (Q&A n. 8): trattamento cronico con antagonisti della vitamina K (AVK) o con anticoagulanti orali ad azione diretta (DOAC).",
+   "giudizio": true
+  },
+  "doppia_antiaggregazione": {
+   "tipo": "booleano",
+   "etichetta": "Doppia antiaggregazione",
+   "domanda": "Il paziente è in trattamento cronico con doppia antiaggregazione?",
+   "aiuto": "La Nota non definisce «cronico» per la doppia antiaggregazione. Chiarimento AIFA (Q&A n. 9): ASA a basse dosi (<300 mg/die) associata a un altro antiaggregante (es. clopidogrel, prasugrel o ticagrelor).",
+   "giudizio": true
+  },
+  "corticosteroidi_sistemici": {
+   "tipo": "booleano",
+   "etichetta": "Corticosteroidi per via orale o parenterale, trattamento cronico",
+   "domanda": "Il paziente è in trattamento cronico con corticosteroidi per via orale o parenterale?",
+   "aiuto": "La Nota non indica durata né dose che rendano «cronico» il trattamento: lo valuta il medico.",
+   "giudizio": true
+  },
+  "anamnesi_ulcera": {
+   "tipo": "booleano",
+   "etichetta": "Anamnesi di ulcera peptica o sanguinamento da ulcera",
+   "domanda": "Il paziente ha in anamnesi un'ulcera peptica o un sanguinamento da ulcera?"
+  },
+  "terapia_cronica_fans": {
+   "tipo": "booleano",
+   "etichetta": "Terapia cronica con FANS",
+   "domanda": "Il paziente è in terapia cronica con FANS?",
+   "aiuto": "Per la profilassi secondaria la Nota non ripete la definizione data per la profilassi primaria («almeno 3 volte/settimana per almeno tre mesi»): lo valuta il medico.",
+   "giudizio": true
+  },
+  "asa_basse_dosi": {
+   "tipo": "booleano",
+   "etichetta": "Terapia cronica con ASA a basse dosi",
+   "domanda": "Il paziente è in terapia cronica con ASA a basse dosi?",
+   "aiuto": "La Nota non definisce «basse dosi». Il chiarimento AIFA (Q&A n. 9) indica <300 mg/die.",
+   "giudizio": true
+  },
+  "ulcera_peptica": {
+   "tipo": "booleano",
+   "etichetta": "Ulcera peptica da trattare",
+   "domanda": "Il paziente ha un'ulcera peptica da trattare?"
+  },
+  "infezione_hp_documentata": {
+   "tipo": "booleano",
+   "etichetta": "Infezione da Helicobacter pylori documentata",
+   "domanda": "Il paziente ha un'infezione da Helicobacter pylori documentata?",
+   "aiuto": "La Nota non dice con quale esame l'infezione deve essere documentata."
+  },
+  "ipp_con_antibiotici": {
+   "tipo": "booleano",
+   "etichetta": "IPP insieme agli antibiotici per l'eradicazione",
+   "domanda": "L'IPP è prescritto in combinazione con gli antibiotici per l'eradicazione dell'Helicobacter pylori?"
+  },
+  "patologia_ipersecretoria": {
+   "tipo": "booleano",
+   "etichetta": "Patologia ipersecretoria",
+   "domanda": "Il paziente ha una patologia ipersecretoria, come la sindrome di Zollinger-Ellison?",
+   "aiuto": "La Nota nomina solo la sindrome di Zollinger-Ellison come esempio e non elenca le altre patologie ipersecretorie: lo valuta il medico.",
+   "giudizio": true
+  }
+ },
+ "farmaci": [
+  {
+   "id": "esomeprazolo",
+   "nome": "Esomeprazolo"
+  },
+  {
+   "id": "lansoprazolo",
+   "nome": "Lansoprazolo"
+  },
+  {
+   "id": "omeprazolo",
+   "nome": "Omeprazolo"
+  },
+  {
+   "id": "pantoprazolo",
+   "nome": "Pantoprazolo"
+  },
+  {
+   "id": "rabeprazolo",
+   "nome": "Rabeprazolo"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I1.C1",
+     "condizione": {
+      "vero": "malattia_reflusso"
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Trattamento della Malattia da Reflusso"
+     }
+    },
+    {
+     "id": "I1.C2",
+     "condizione": {
+      "cfr": "settimane_trattamento",
+      "op": "<=",
+      "valore": 8
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Durata del trattamento: 4-8 settimane di IPP, con"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I2.C1",
+     "condizione": {
+      "vero": "malattia_reflusso"
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Trattamento della Malattia da Reflusso"
+     }
+    },
+    {
+     "id": "I2.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "recidive_frequenti"
+       },
+       {
+        "vero": "sintomi_refrattari_sospensione"
+       },
+       {
+        "vero": "malattia_complicata"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "con recidive frequenti o sintomatologia refrattaria alla sospensione. In questi casi, la terapia di"
+     },
+     "altre_citazioni": [
+      {
+       "pagina": 1,
+       "testo": "inoltre, in pazienti con malattia complicata (esofagite erosiva moderata-severa, stenosi esofagee)."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I3.C1",
+     "condizione": {
+      "o": [
+       {
+        "vero": "cirrosi_ipertensione_portale"
+       },
+       {
+        "vero": "insufficienza_renale_avanzata"
+       },
+       {
+        "vero": "comorbidita_gravi"
+       },
+       {
+        "cfr": "eta",
+        "op": ">=",
+        "valore": 65
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Profilassi primaria: è rimborsabile solo in pazienti ad alto rischio di sanguinamento e/o perforazione gastrointestinale [cirrosi epatica con ipertensione portale, insufficienza renale cronica avanzata, comorbidità gravi (scompenso cardiaco, neoplasie, diabete non controllato, etc.)] e/o un’età ≥65 anni, nelle seguenti condizioni:"
+     }
+    },
+    {
+     "id": "I3.C2",
+     "condizione": {
+      "o": [
+       {
+        "e": [
+         {
+          "cfr": "fans_volte_settimana",
+          "op": ">=",
+          "valore": 3
+         },
+         {
+          "cfr": "fans_mesi",
+          "op": ">=",
+          "valore": 3
+         }
+        ]
+       },
+       {
+        "vero": "terapia_anticoagulanti"
+       },
+       {
+        "vero": "doppia_antiaggregazione"
+       },
+       {
+        "vero": "corticosteroidi_sistemici"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "A. Pazienti in trattamento cronico con FANS (almeno 3 volte/settimana per almeno tre mesi); B. Pazienti in terapia con Anticoagulanti; C. Pazienti in trattamento con doppia antiaggregazione;"
+     },
+     "altre_citazioni": [
+      {
+       "pagina": 2,
+       "testo": "D. Pazienti in trattamento cronico con corticosteroidi per via orale o parenterale."
+      },
+      {
+       "pagina": 1,
+       "testo": "Profilassi delle complicanze gravi del tratto gastrointestinale superiore nei pazienti in terapia cronica con: FANS, ANTICOAGULANTI, DOPPIA ANTIAGGREGAZIONE, CORTICOSTEROIDI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I4.C1",
+     "condizione": {
+      "vero": "anamnesi_ulcera"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Profilassi secondaria: In pazienti con anamnesi di ulcera peptica o sanguinamento da ulcera"
+     }
+    },
+    {
+     "id": "I4.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "terapia_cronica_fans"
+       },
+       {
+        "vero": "terapia_anticoagulanti"
+       },
+       {
+        "vero": "asa_basse_dosi"
+       },
+       {
+        "vero": "doppia_antiaggregazione"
+       },
+       {
+        "vero": "corticosteroidi_sistemici"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "l’uso di IPP va mantenuto per tutta la durata della terapia con FANS, Anticoagulanti, ASA a basse dosi o doppia antiaggregazione, corticosteroidi per via orale o parenterale."
+     },
+     "altre_citazioni": [
+      {
+       "pagina": 1,
+       "testo": "Profilassi delle complicanze gravi del tratto gastrointestinale superiore nei pazienti in terapia cronica con: FANS, ANTICOAGULANTI, DOPPIA ANTIAGGREGAZIONE, CORTICOSTEROIDI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "I5",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I5.C1",
+     "condizione": {
+      "vero": "ulcera_peptica"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Trattamento dell’ulcera peptica"
+     }
+    },
+    {
+     "id": "I5.C2",
+     "condizione": {
+      "cfr": "settimane_trattamento",
+      "op": "<=",
+      "valore": 8
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "4-8 settimane di IPP a dosaggio standard con rivalutazione clinica e/o strumentale al termine del periodo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I6",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I6.C1",
+     "condizione": {
+      "vero": "infezione_hp_documentata"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "per l’eradicazione di Helicobacter pylori nei pazienti con infezione documentata"
+     }
+    },
+    {
+     "id": "I6.C2",
+     "condizione": {
+      "vero": "ipp_con_antibiotici"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Gli IPP sono rimborsati in combinazione con gli antibiotici per l’eradicazione di Helicobacter pylori"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I7",
+   "farmaci": [
+    "esomeprazolo",
+    "lansoprazolo",
+    "omeprazolo",
+    "pantoprazolo",
+    "rabeprazolo"
+   ],
+   "criteri": [
+    {
+     "id": "I7.C1",
+     "condizione": {
+      "vero": "patologia_ipersecretoria"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Nei casi di patologie ipersecretorie come la sindrome di Zollinger-Ellison, il trattamento a lungo termine con IPP è giustificato per il controllo della secrezione gastrica."
+     }
+    }
+   ]
+  }
+ ],
+ "arbitrato": "Copia di nota-n01.B.json con la sola decisione presa a favore della prima formalizzazione: tolto I6.C3 (durata dell'eradicazione come condizione). Vedi ARBITRATO.md."
+}

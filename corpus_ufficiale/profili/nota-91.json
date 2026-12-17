@@ -1,0 +1,89 @@
+{
+ "nota": "91",
+ "area_terapeutica": "Reumatologia / metabolismo: iperuricemia cronica con gotta (febuxostat)",
+ "fonte_testo_vigente": "pagina web (text/page_nota-91.txt); nessun PDF collegato",
+ "ultimo_atto": {
+  "descrizione": "Determinazione 2 novembre 2010 'Modifiche, relative all'inserimento della Nota 91, alla determinazione 4 gennaio 2007: Note AIFA 2006-2007 per l'uso appropriato dei farmaci' (come dichiarato nella pagina)",
+  "data": "2010-11-02",
+  "gazzetta": "GU n. 265 del 12/11/2010"
+ },
+ "in_vigore_dal": null,
+ "in_vigore_nota": "Non dichiarato. La pagina riporta 'Data ultimo aggiornamento: 20 giugno 2011'.",
+ "farmaci": [
+  "Febuxostat"
+ ],
+ "farmaci_n": 1,
+ "indicazioni": [
+  "Trattamento dell'iperuricemia cronica con anamnesi o presenza di tofi e/o di artrite gottosa in soggetti che non siano adeguatamente controllati con allopurinolo o siano ad esso intolleranti"
+ ],
+ "indicazioni_n": 1,
+ "tipi_condizione": [
+  "diagnosi",
+  "linea di terapia o fallimento precedente",
+  "intolleranza o controindicazione ad altro",
+  "giudizio clinico non definito"
+ ],
+ "soglie_numeriche": [
+  "Nessuna nel riquadro (nessun valore di uricemia). Solo Background: allopurinolo 'dose media giornaliera ... 300 mg al giorno'; 'fino ad un massimo di 800 mg suddivisa in 2-3 somministrazioni giornaliere'"
+ ],
+ "punteggi_o_carte": [],
+ "prescrittore": {
+  "chi": "Non specificato: qualunque medico SSN, MMG incluso",
+  "frase": "\"La prescrizione a carico del SSN è limitata alle seguenti condizioni\" (nessun riferimento a specialisti, centri o piano terapeutico)"
+ },
+ "piano_terapeutico": {
+  "richiesto": false,
+  "nota": "Non menzionato"
+ },
+ "scheda_o_registro": null,
+ "dosi_nel_testo": {
+  "presenti": false,
+  "dove": "Nessuna posologia di febuxostat (80 mg e 120 mg compaiono solo come bracci degli studi); nel Background solo le dosi di allopurinolo"
+ },
+ "durata_trattamento_nel_testo": false,
+ "pagine_solo_immagine_rilevanti": [],
+ "rimandi": {
+  "allegati": [],
+  "altre_note": [],
+  "rcp": "\"Per tutte le altre informazioni per l'uso efficace e sicuro di febuxostat si veda il Riassunto delle caratteristiche del prodotto autorizzato.\"",
+  "norme": [
+   "Determinazione 2 novembre 2010 (GU 12 novembre 2010, n. 265)",
+   "Determinazione 4 gennaio 2007 'Note AIFA 2006-2007 per l'uso appropriato dei farmaci'"
+  ],
+  "regioni": null,
+  "esterni": [
+   "Solo bibliografia (Becker 2005 e 2009, Schumacher 2008, Ernst 2009); nessuna linea guida"
+  ]
+ },
+ "termini_di_giudizio": [
+  "\"non siano adeguatamente controllati con allopurinolo\" (nessun target di uricemia, dose o durata minima di allopurinolo)",
+  "\"intolleranti\": definita come \"presenza di eventi avversi la cui severità è tale da richiedere l'interruzione del trattamento ovvero da impedirne l'aumento del dosaggio fino al conseguimento del dosaggio giornaliero ottimale\"",
+  "\"dosaggio giornaliero ottimale\" (non definito)",
+  "\"iperuricemia cronica\" (nessuna soglia)",
+  "\"non è raccomandato nei pazienti con cardiopatia ischemica o con scompenso cardiaco congestizio\""
+ ],
+ "incoerenze_o_ambiguita": [
+  "Riquadro: due vie d'accesso (non adeguato controllo con allopurinolo; intolleranza). Il Background ne aggiunge una terza: soggetti 'nei quali l'allopurinolo sia controindicato (ipersensibilità nota)'. Non è chiaro se la controindicazione senza previo tentativo rientri nel riquadro.",
+  "'adeguatamente controllati' senza criterio: il Background ricorda che l'allopurinolo può salire fino a 800 mg, ma non dice a quale dose o dopo quanto tempo il controllo si considera inadeguato, né quale uricemia è il bersaglio.",
+  "Riquadro: 'anamnesi o presenza di tofi e/o di artrite gottosa': va letta come (tofi O artrite gottosa), attuali o pregressi; il Background esclude espressamente 'il trattamento dell'iperuricemia asintomatica'.",
+  "Avvertenze: 'non è raccomandato' in cardiopatia ischemica o scompenso congestizio: avvertenza di sicurezza, non condizione di rimborso; decidere se trattarla come avviso.",
+  "Evidenze: 'Non sono disponibili dati sufficienti ... compromissione grave del fegato o del rene; ciononostante, si ritiene che questo farmaco possa essere gravato da maggior rischio ... a carico del cuore': nesso logico incongruo ('ciononostante').",
+  "Testo datato (ultimo aggiornamento dichiarato 20 giugno 2011); il rimando all'RCP per 'tutte le altre informazioni' rende l'RCP corrente parte necessaria del controllo."
+ ],
+ "variabili_paziente_stimate": 5,
+ "variabili_paziente_dettaglio": [
+  "iperuricemia cronica",
+  "tofi (presenti o in anamnesi)",
+  "artrite gottosa (presente o in anamnesi)",
+  "controllo non adeguato con allopurinolo",
+  "intolleranza (o controindicazione) all'allopurinolo"
+ ],
+ "complessita": "S",
+ "motivo_complessita": "Un solo farmaco e una sola indicazione con struttura logica semplice: diagnosi E (tofi O artrite gottosa) E (fallimento O intolleranza ad allopurinolo). Unico nodo: 'adeguatamente controllati' non è quantificato.",
+ "adatta_a_mmg": "alta: gotta e iperuricemia sono gestite in medicina generale; nessun vincolo specialistico né piano terapeutico.",
+ "non_verificato": [
+  "Testo della Determinazione 2 novembre 2010 e della GU n. 265/2010 (non presenti fra i documenti collegati: estremi presi dalla pagina)",
+  "Eventuali atti successivi al 2011 (la pagina non ne elenca)",
+  "RCP vigente di febuxostat (richiamato ma non nel corpus)"
+ ]
+}
