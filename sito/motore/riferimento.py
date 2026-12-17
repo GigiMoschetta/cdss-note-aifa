@@ -6,7 +6,7 @@ generazione dei casi, confronto con il motore del browser.
 Nessuna dipendenza oltre alla libreria standard.
 """
 from __future__ import annotations
-import hashlib, json
+import hashlib, json, re
 from decimal import Decimal
 
 VERSIONE_MOTORE = "1.0.0"
@@ -162,6 +162,18 @@ def convalida(pacchetto, valori):
     return errori
 
 
+def farmaco_sospeso(voce, opzioni=None):
+    s = (voce or {}).get("sospeso")
+    if not s:
+        return False
+    if not s.get("dal"):
+        return True
+    oggi = (opzioni or {}).get("oggi")
+    if not isinstance(oggi, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", oggi):
+        return True
+    return oggi >= s["dal"]
+
+
 def valuta(pacchetto, caso, opzioni=None):
     opzioni = opzioni or {}
     base = {
@@ -191,7 +203,7 @@ def valuta(pacchetto, caso, opzioni=None):
     voce = next((f for f in pacchetto["farmaci"] if f["id"] == farmaco), None)
     if voce is None:
         return fine("fuori_nota", "farmaco_non_in_nota")
-    if voce.get("sospeso"):
+    if farmaco_sospeso(voce, opzioni):
         return fine("nota_sospesa", "farmaco_sospeso")
     if caso.get("indicazione") == INDICAZIONE_ALTRO:
         return fine("fuori_nota", "uso_non_regolato_dalla_nota")

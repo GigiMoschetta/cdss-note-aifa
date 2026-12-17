@@ -178,8 +178,9 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
     <li><a href="#costi">Costo per utente</a></li>
     <li><a href="#architettura">Architettura</a></li>
     <li><a href="#tracciabilita">Tracciabilità</a></li>
-    <li><a href="#infrastruttura">Server di casa</a></li>
+    <li><a href="#infrastruttura">Dove gira il servizio</a></li>
     <li><a href="#ux">Interfaccia</a></li>
+    <li><a href="#webapp">Web app e verifica</a></li>
     <li><a href="#tutte">Tutte le Note</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#decisioni">Decisioni tue</a></li>
@@ -189,7 +190,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 
 <main>
 <header class="doc">
-  <div class="kicker">cdss-note-aifa · 16 dicembre 2026 · rev. 10: tracciabilità di ogni risposta, server di casa come fabbrica, revisione del progetto rispetto alla tesi · solo progetto, nulla eseguito sul server · codice della tesi non modificato</div>
+  <div class="kicker">cdss-note-aifa · 17 dicembre 2026 · rev. 11: web app costruita e provata, quattro Note verificate con due motori e due letture indipendenti, VPS in Italia al posto del server di casa · nulla è in linea, nessun clinico ha ancora firmato · codice della tesi non modificato</div>
   <h1>Piano per il servizio Note AIFA</h1>
   <p class="lead">Prima rendere inattaccabile il sistema sulle quattro Note, poi estenderlo a tutte. Per questa revisione ho fatto controllare ogni regola contro il suo PDF, ho eseguito il motore su migliaia di casi limite e ho scaricato dal sito AIFA l'intero corpus ufficiale: le pagine di tutte le Note e i 133 documenti collegati, letti uno per uno.</p>
 </header>
@@ -209,7 +210,9 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <li><strong>Il corpus completo ora c'è.</strong> Tutte le 41 pagine delle Note (30 in vigore, 11 abolite) e i 133 documenti collegati, 1.065 pagine, sono scaricati, impronta per impronta, insieme a 82 atti in Gazzetta, 21 norme e 22 pagine AIFA sul contesto. Ogni Nota in vigore ha una scheda di lettura. Tutto è nel repository. Dentro i testi ufficiali ci sono 245 punti ambigui o in contraddizione: è il lavoro vero dell'estensione, e nessun automatismo lo risolve da solo.</li>
   <li><strong>L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio</strong>, come hai chiesto: nessun compito pianificato su servizi esterni. Un processo sempre acceso chiede al database che cosa va ricontrollato e registra l'esito; la sospensione degli esiti quando una fonte cambia è una regola scritta nel database. Schema e processo sono nel repository e sono stati provati sulle fonti vere.</li>
   <li><strong>Ogni risposta si può ricostruire fino alla frase della fonte.</strong> Una catena di sette anelli, ciascuno con un identificatore stabile: documento, frase, interpretazione, regola, pacchetto, valutazione, verbale. Il verbale nasce nel browser del medico, non contiene l'identità del paziente e chiunque può rieseguirlo per ottenere lo stesso esito. Niente di ciò che riguarda un caso viene registrato dal sito.</li>
-  <li><strong>La fabbrica sta sul tuo server di casa, la vetrina fuori.</strong> Database, ingestion, lavori in coda e revisione girano in casa e non sono esposti; il sito pubblico è fatto di pagine statiche su un servizio esterno. Se il server di casa si ferma il sito resta in linea, e dopo una durata prefissata smette di dare esiti sul caso. Per ora è solo progetto: sul server non è stato eseguito nulla.</li>
+  <li><strong>La web app esiste e funziona in locale.</strong> Consultazione di tutte le 41 Note, ricerca per farmaco, verifica guidata su quattro Note (97, 66, N01, 13) con verbale rieseguibile. Tutto il calcolo avviene nel browser e una regola tecnica vieta alla pagina di contattare altri siti. Non è in linea.</li>
+  <li><strong>La logica è verificata in sette strati, e il confine è dichiarato.</strong> Due motori scritti in modo indipendente danno lo stesso esito su oltre 800.000 casi; ogni frase citata è ritrovata alla lettera nel testo ufficiale; ogni Nota è stata tradotta in regole due volte da lettori che non si sono visti, e le differenze sono state decise sul testo. Manca il settimo strato, che nessun programma sostituisce: la firma di un clinico. Senza quella firma il sito pubblico non accende nessun esito.</li>
+  <li><strong>Un VPS in un datacenter italiano al posto del server di casa</strong>, come hai proposto: è la mia raccomandazione, non ancora una tua decisione. Il VPS ospita sito, database e ingestion; il server di casa diventa il guardiano che controlla da fuori che i file serviti siano quelli pubblicati. Per ora è solo progetto: non è stato eseguito nulla su nessun server.</li>
   <li><strong>La domanda del medico sono cinque domande.</strong> Quale Nota riguarda questa confezione, se il paziente rientra, chi può prescrivere e con quali adempimenti, per quanto vale, se vale ancora oggi. La tesi rispondeva alla seconda. Il piano aggiunge un canale per gli adempimenti, le norme transitorie come regole con scadenza e sette esiti distinti al posto di tre.</li>
   <li><strong>Il costo per ogni medico in più è vicino a zero</strong>, perché calcolo, lettura dei documenti e spiegazioni avvengono sul suo dispositivo o sono preparati prima. I costi veri sono fissi: revisione clinica, soggetto responsabile, assicurazione.</li>
 </ol>
@@ -780,7 +783,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <tr><td>Spiegazione</td><td>Generata e verificata alla costruzione, letta dal browser</td><td>Zero</td><td>Pochi euro a ogni nuova versione di una Nota</td></tr>
 <tr><td>Lettura e oscuramento dei documenti</td><td>Browser del medico</td><td>Zero. Uno scarico di modelli di qualche decina di megabyte, una volta, solo per chi usa la funzione</td><td>Nessuno</td></tr>
 <tr><td>Pagine del sito e pacchetti di regole</td><td>Rete di distribuzione di contenuti statici</td><td>Trascurabile: pochi megabyte, poi copia locale</td><td>Da zero a poche decine di euro al mese</td></tr>
-<tr><td>Ingestion e database delle fonti</td><td>Server di casa, già acceso per altri progetti; non esposto a internet</td><td>Zero</td><td>Nessun canone. Copie di sicurezza fuori casa: pochi euro al mese</td></tr>
+<tr><td>Sito, ingestion e database delle fonti</td><td>VPS in un datacenter italiano (raccomandato); database non esposto a internet</td><td>Zero</td><td>Canone di pochi euro al mese, da verificare sul listino del fornitore. Seconda copia di sicurezza sul server di casa</td></tr>
 <tr><td>Lettura ottica e prima scrematura dei documenti ufficiali</td><td>Schede video di casa, a chiamata</td><td>Zero</td><td>Corrente</td></tr>
 <tr><td>Agente con browser e analisi delle modifiche</td><td>Modello via API, settimanale e a ogni cambiamento</td><td>Zero</td><td>Alcune decine di euro al mese</td></tr>
 <tr><td>Consultazione a domande libere</td><td>Unico servizio con costo per uso</td><td>Frazioni di centesimo, ridotte conservando le risposte frequenti; limite per utente</td><td>Variabile; può restare spenta senza toccare il resto</td></tr>
@@ -788,7 +791,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 </tbody>
 </table>
 </div>
-<p>I medici di medicina generale in Italia sono qualche decina di migliaia: anche se lo usassero tutti ogni giorno, il traffico resterebbe modesto per un sito statico. <strong>Con la fabbrica sul server di casa l'infrastruttura scende a poche decine di euro al mese</strong>, quasi tutte per i modelli di frontiera usati alla costruzione, e non dipende dal numero di utenti. È una stima da confermare con i listini. Il prezzo del risparmio è la dipendenza da una sola macchina in casa: la regola che lo rende accettabile è nella sezione <a href="#infrastruttura">Server di casa</a>.</p>
+<p>I medici di medicina generale in Italia sono qualche decina di migliaia: anche se lo usassero tutti ogni giorno, il traffico resterebbe modesto per un sito statico. <strong>Con un VPS piccolo l'infrastruttura resta a poche decine di euro al mese</strong>, quasi tutte per i modelli di frontiera usati alla costruzione, e non dipende dal numero di utenti. È una stima da confermare con i listini. Il confronto con il server di casa è nella sezione <a href="#infrastruttura">Dove gira il servizio</a>.</p>
 <p>I costi che contano sono altri, e sono fissi:</p>
 <ul>
   <li><strong>Revisione clinica</strong>: ore di medico o farmacista per ogni Nota e per ogni modifica. È la voce che determina la qualità e non va compressa. La doppia formalizzazione automatica serve proprio a portare al clinico solo i punti di disaccordo.</li>
@@ -915,36 +918,38 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 </section>
 
 <section id="infrastruttura">
-<h2>Server di casa: fabbrica in casa, vetrina fuori</h2>
-<p>Hai chiesto di usare il tuo server di casa. Ne ho letto la descrizione senza eseguire nulla. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in <code>documentazione/infrastruttura.md</code>. I dettagli della tua rete restano nel tuo repository privato e non compaiono in questo, che è pubblico.</p>
+<h2>Dove gira il servizio: un VPS in Italia, il server di casa come guardiano</h2>
+<p>Hai detto che al posto del server di casa forse compreresti un VPS. È la scelta che raccomando. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in <code>documentazione/infrastruttura.md</code>, che conserva anche la variante «tutto in casa». Non è stato eseguito nulla su nessun server.</p>
 <div class="table-wrap">
 <table>
-<thead><tr><th>Caratteristica del server</th><th>Conseguenza per il progetto</th></tr></thead>
+<thead><tr><th>Domanda</th><th>Server di casa</th><th>VPS in un datacenter italiano</th></tr></thead>
 <tbody>
-<tr><td>Non è raggiungibile da internet e non ha porte aperte</td><td>Non può ospitare il sito pubblico. Ospita ciò che non deve essere esposto</td></tr>
-<tr><td>È in casa: corrente e linea possono mancare</td><td>Il sito pubblico non deve dipendere dal server per restare in linea</td></tr>
-<tr><td>Ospita già altri servizi, con memoria limitata</td><td>Tetto di circa 3 GB per tutto il progetto; nessun modello linguistico sul server</td></tr>
-<tr><td>Le schede video sono su altre macchine di casa</td><td>Lettura ottica e modelli locali prelevano i lavori dalla coda quando sono accese</td></tr>
-<tr><td>Le copie di sicurezza fuori casa non sono ancora attive</td><td>Vanno attivate prima di mettere in esercizio il database</td></tr>
+<tr><td>Può servire il sito pubblico</td><td>No: non è esposto a internet, e non deve esserlo</td><td>Sì, con indirizzo fisso e certificato</td></tr>
+<tr><td>Continuità</td><td>Corrente e linea di casa</td><td>Alimentazione e rete del datacenter</td></tr>
+<tr><td>Intestazioni di sicurezza scelte da noi</td><td>Dipende dal servizio esterno di pagine statiche</td><td>Sì: è la garanzia tecnica che i dati inseriti non lascino il browser</td></tr>
+<tr><td>Contratto sul trattamento dei dati</td><td>Con il servizio esterno</td><td>Con un solo fornitore, in Italia</td></tr>
+<tr><td>Costo</td><td>Già pagato</td><td>Pochi euro al mese; prezzi da verificare sul sito del fornitore</td></tr>
+<tr><td>Superficie d'attacco</td><td>Nessuna porta aperta</td><td>Una macchina esposta, da tenere aggiornata</td></tr>
 </tbody>
 </table>
 </div>
 <div class="table-wrap">
 <table>
-<thead><tr><th>Dove</th><th>Che cosa gira</th><th>Esposto a internet</th></tr></thead>
+<thead><tr><th>Dove</th><th>Che cosa fa</th></tr></thead>
 <tbody>
-<tr><td>Server di casa</td><td>PostgreSQL, ingestion, esecutori dei lavori, interfaccia di revisione, costruzione del sito</td><td>No. Solo connessioni in uscita</td></tr>
-<tr><td>Altre macchine di casa</td><td>Lettura ottica e modelli locali, a chiamata</td><td>No</td></tr>
-<tr><td>Servizio esterno di pagine statiche, con dominio proprio</td><td>Sito di consultazione, pacchetti firmati, attestato di freschezza, pagina di stato</td><td>Sì, ed è l'unica parte</td></tr>
-<tr><td>Browser del medico</td><td>Motore, domande, verbale, lettura dei documenti del paziente</td><td>Non invia nulla</td></tr>
+<tr><td>VPS</td><td>Serve il sito con le intestazioni di sicurezza; PostgreSQL e ingestion in ascolto solo all'interno; lettura ottica su processore</td></tr>
+<tr><td>Tuo computer</td><td>Firma i pacchetti di regole e l'etichetta di rilascio. La chiave non sta mai sul VPS</td></tr>
+<tr><td>Server di casa</td><td>Guardiano: scarica il sito da fuori e confronta le impronte dei file con quelle pubblicate; controlla freschezza e certificato; tiene la seconda copia di sicurezza cifrata</td></tr>
+<tr><td>Browser del medico</td><td>Motore, domande, verbale. Non invia nulla</td></tr>
 </tbody>
 </table>
 </div>
-<div class="callout"><strong>Attestato di freschezza.</strong> A ogni passata riuscita il server firma e pubblica una dichiarazione breve: «fonti verificate fino a questo momento, pacchetto in vigore questo». Il browser la controlla prima di dare un esito sul caso. Se è più vecchia della durata stabilita (proposta: 72 ore) il sito mostra solo la consultazione e dice perché. Un guasto in casa non lascia in linea esiti non più verificati.</div>
+<div class="callout"><strong>Il rilascio è un prelievo, non una spinta.</strong> Il VPS scarica dal repository l'etichetta firmata, ne controlla la firma e solo allora pubblica. Sul VPS non c'è nessuna credenziale che permetta di scrivere altrove, e nessuna macchina esterna ha una credenziale per scrivere sul VPS.</div>
 <ul>
-  <li><strong>Il sito esce di casa con una spinta dal server</strong> verso il servizio esterno, con una credenziale che può solo pubblicare lì. Nessun esecutore automatico di casa viene collegato a questo repository pubblico.</li>
-  <li><strong>Quattro servizi</strong>, ciascuno nel suo contenitore con versione fissata e limite di memoria: database, ingestion, lavori, revisione.</li>
-  <li><strong>Limiti dichiarati</strong>: una sola macchina; manutenzione ridotta al minimo; la rete privata gratuita che collega le macchine è per uso non commerciale. Quando il servizio avrà utenti paganti o un soggetto responsabile, la fabbrica si sposta su un server in affitto senza cambiare nulla del resto.</li>
+  <li><strong>Dimensione</strong>: 2 processori virtuali, 4 GB di memoria, 40 GB di disco bastano per sito, database e ingestion.</li>
+  <li><strong>Riservatezza</strong>: l'indirizzo IP nei registri di accesso è un dato personale. Non lo registriamo, oppure lo tronchiamo. Nessun cookie, nessuna statistica di terzi. Contratto di responsabile del trattamento con il fornitore.</li>
+  <li><strong>Limite dichiarato</strong>: chi prendesse il controllo del VPS potrebbe servire un programma modificato. Il guardiano se ne accorge e avvisa; non lo impedisce. È il motivo per cui il guardiano sta su un'altra macchina e in un'altra rete.</li>
+  <li><strong>Attestato di freschezza</strong>: resta. A ogni passata riuscita dell'ingestion si pubblica «fonti verificate fino a questo momento»; se è più vecchio della durata stabilita (proposta: 72 ore) il sito mostra solo la consultazione e dice perché. Non è ancora costruito.</li>
 </ul>
 </section>
 
@@ -982,6 +987,61 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <li>«Segnala un errore» su ogni regola e ogni esito.</li>
   <li>Sempre visibili: versione della norma, data dell'ultima verifica, natura di supporto dello strumento.</li>
   <li>Prototipo provato con cinque–otto medici di base prima di scrivere il codice; prove d'uso registrate, che servono anche al fascicolo tecnico.</li>
+</ul>
+</section>
+
+<section id="webapp">
+<h2>Web app e verifica: che cosa esiste oggi</h2>
+<p>Questa sezione non è progetto: descrive ciò che è stato costruito e provato. Sta nella cartella <code>sito/</code> del repository. Il resoconto completo è in <code>documentazione/analisi-approfondita.md</code>.</p>
+<h3>Che cosa vede il medico</h3>
+<ul>
+  <li><strong>Una casella di ricerca</strong>: nome del farmaco o numero di Nota. 205 principi attivi, 30 Note in vigore e 11 abolite.</li>
+  <li><strong>Una pagina per Nota</strong>: farmaci, condizioni, chi prescrive, documenti ufficiali con il collegamento alla fonte.</li>
+  <li><strong>Verifica guidata</strong> su quattro Note: farmaco, indicazione, poche domande con la risposta «non so» sempre disponibile. L'esito arriva appena i dati bastano, con ogni condizione accanto alla frase ufficiale che la fonda.</li>
+  <li><strong>Verbale</strong> da copiare in cartella: non contiene l'identità del paziente, porta l'impronta delle regole usate e chiunque può rieseguirlo.</li>
+  <li><strong>Quando il sistema non sa, lo dice</strong>: «non determinabile» con l'elenco dei dati mancanti, oppure «nessun esito» con il motivo quando le fonti non concordano.</li>
+</ul>
+<h3>I sette strati di verifica</h3>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Strato</th><th>Che cosa garantisce</th><th>Stato</th></tr></thead>
+<tbody>
+<tr><td>1 · Specifica scritta prima del codice</td><td>Si sa che cosa il motore deve fare, compresa la precedenza fra tredici esiti</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>2 · Due motori indipendenti</td><td>Un errore di programmazione dovrebbe essere identico in due linguaggi per passare</td><td><span class="pill ok">0 esiti diversi</span></td></tr>
+<tr><td>3 · Griglia completa dei valori di confine</td><td>Ogni soglia è provata un passo sotto, sopra e sul valore, con «non so» per ogni dato</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>4 · Citazioni alla lettera</td><td>Ogni frase citata esiste nel documento ufficiale, alla pagina indicata, e il documento è quello scaricato</td><td><span class="pill ok">200 su 200</span></td></tr>
+<tr><td>5 · Doppia formalizzazione</td><td>Due lettori traducono la stessa Nota senza vedersi</td><td><span class="pill ok">quattro Note</span></td></tr>
+<tr><td>6 · Arbitrato sul testo</td><td>Ogni differenza è decisa sulla frase ufficiale e messa a registro</td><td><span class="pill ok">fatto</span></td></tr>
+<tr><td>7 · Firma clinica legata all'impronta del file</td><td>Un clinico risponde della lettura</td><td><span class="pill crit">manca</span></td></tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrap">
+<table>
+<thead><tr><th>Nota</th><th>Casi provati sui due motori</th><th>Citazioni</th><th>Seconda lettura</th></tr></thead>
+<tbody>
+<tr><td><span class="nota">97</span></td><td>91.884</td><td>35</td><td>Nessuna differenza di sostanza</td></tr>
+<tr><td><span class="nota">66</span></td><td>6.854</td><td>34</td><td>Nessuna differenza</td></tr>
+<tr><td><span class="nota">N01</span></td><td>158.399</td><td>64</td><td>Una differenza, decisa per la prima lettura</td></tr>
+<tr><td><span class="nota">13</span></td><td>558.316</td><td>67</td><td>Tre punti: due decisi per la seconda lettura, uno per la prima</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Che cosa hanno trovato i controlli</h3>
+<ul>
+  <li><span class="nota">97</span> Nel testo vigente il punto C è una frase monca: «la terapia anticoagulante dovrà essere:» senza il verbo. La versione precedente diceva «iniziata». Il sistema applica la soglia e scrive l'alternativa accanto.</li>
+  <li><span class="nota">66</span> La pagina di AIFA elenca 26 principi attivi, l'atto in Gazzetta del 2018 ne elenca 21. Per i cinque contesi il sistema non dà alcun esito e mostra il perché.</li>
+  <li><span class="nota">13</span> Un comunicato AIFA annuncia l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio 2027. Il sistema dà l'esito fino al 31 dicembre con l'avviso, e dal 1° gennaio non lo dà più. Manca l'atto in Gazzetta.</li>
+  <li><span class="nota">13</span> La seconda lettura ha corretto la prima in due punti: il target del colesterolo LDL vale per tutte le categorie di rischio, e i fibrati non sono ammessi nel rischio basso.</li>
+  <li>Un limite del metodo, visto sul campo: nessuno dei due lettori della Nota 97 aveva la condizione sulla protesi valvolare meccanica. Due letture uguali non sono una prova.</li>
+</ul>
+<div class="callout"><strong>Che cosa vuol dire «corretto al 100%».</strong> Un programma può garantire che il calcolo segua le regole e che le regole citino il testo: questo è verificato. Non può garantire che la lettura di una frase ambigua sia quella che AIFA intendeva. Lì il sistema non indovina: mostra il dubbio con la sua alternativa, oppure non dà esito. E nessuna regola va in linea senza la firma di un clinico: nella costruzione pubblica, oggi, la verifica guidata è spenta per tutte le Note.</div>
+<h3>Che cosa non c'è ancora</h3>
+<ul>
+  <li>Firma clinica, parere legale, prova con medici veri.</li>
+  <li>Le altre 26 Note in verifica guidata.</li>
+  <li>Lettura e oscuramento dei documenti del paziente, spiegazioni generate, quale Nota riguarda una confezione.</li>
+  <li>Attestato di freschezza firmato e guardiano.</li>
 </ul>
 </section>
 
@@ -1040,7 +1100,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <section id="roadmap">
 <h2>Roadmap</h2>
 <p>Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore clinico qualche ora a settimana. Ogni fase ha un criterio di uscita: finché non è raggiunto non si passa oltre.</p>
-<div class="callout"><strong>Ordine di costruzione, aggiornato il 16 dicembre.</strong> Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sul server di casa, con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in <code>documentazione/revisione-del-progetto.md</code>.</div>
+<div class="callout"><strong>Ordine di costruzione, aggiornato il 17 dicembre.</strong> Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sulla macchina scelta (VPS raccomandato), con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica, già costruiti e provati sulle quattro Note; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in <code>documentazione/revisione-del-progetto.md</code>.</div>
 
 <div class="phase">
   <h3>Fase 0 · Decisioni e fonti</h3>
@@ -1057,7 +1117,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <h3>Subito · Sito di consultazione in linea</h3>
   <div class="when">3–5 settimane, in parallelo alle fasi 0 e 1</div>
   <ul>
-    <li>Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica.</li>
+    <li>Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica. <span class="pill ok">costruito</span> Funziona in locale; non è in linea.</li>
     <li>Ricerca per farmaco e per Nota; storico delle modifiche; avvisi via email.</li>
     <li>Database e ingestion in esercizio: sorveglianza di pagine, documenti, Gazzetta e norme con il processo già scritto.</li>
     <li>Nome e grafica propri, condizioni d'uso, informativa sui dati, dichiarazione che non è un servizio di AIFA. Nessun esito sul caso.</li>
@@ -1070,7 +1130,7 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
   <ul>
     <li>Motore v2: tre canali, indicazioni, validazione degli ingressi, intervalli senza buchi, proprietà di prudenza, vettori di conformità.</li>
     <li>Registro delle interpretazioni compilato e firmato.</li>
-    <li>N01 nuova, 97 nuova, 13 completa, 66 corretta, con doppia formalizzazione.</li>
+    <li>N01 nuova, 97 nuova, 13 completa, 66 corretta, con doppia formalizzazione. <span class="pill ok">fatto in bozza</span> Due motori, griglia dei confini, citazioni alla lettera e arbitrato sono superati; manca la firma clinica.</li>
     <li>Casi dei clinici, casi di confine generati, test di alterazione.</li>
     <li>Spiegazioni per firma generate e verificate.</li>
     <li>Pulizia del progetto e integrazione continua.</li>
@@ -1145,8 +1205,9 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 <tr><td>Un cambiamento sfugge, anche in un documento collegato</td><td>Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale</td></tr>
 <tr><td>Una dose mancante viene letta come dose piena</td><td>Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi</td></tr>
 <tr><td>Un valore letto male da un documento cambia l'esito</td><td>Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria</td></tr>
-<tr><td>Il server di casa si ferma o resta isolato</td><td>Il sito resta in linea perché è altrove; attestato di freschezza con scadenza; avviso al primo controllo mancato</td></tr>
-<tr><td>Qualcuno entra nel server di casa</td><td>La chiave che firma le regole non è sul server; registri sigillati ogni giorno in git; nessun dato di pazienti da sottrarre</td></tr>
+<tr><td>Il VPS si ferma</td><td>Il sito non risponde: nessun esito sbagliato, solo servizio assente. Il guardiano avvisa; ripristino da copia su un'altra macchina, provato prima di andare in linea</td></tr>
+<tr><td>L'ingestion si ferma e il sito resta in linea</td><td>Attestato di freschezza con scadenza: oltre la durata stabilita il sito mostra solo la consultazione</td></tr>
+<tr><td>Qualcuno entra nel VPS</td><td>La chiave che firma le regole non è sul VPS; il guardiano confronta da fuori i file serviti con quelli pubblicati e avvisa; nessun dato di pazienti da sottrarre. Limite: il guardiano rileva, non impedisce</td></tr>
 <tr><td>Si perde il database</td><td>Copie di sicurezza fuori casa, con prova di ripristino, prima della messa in esercizio; regole e documentazione sono comunque in git</td></tr>
 <tr><td>«Fuori dalla Nota» o «non coperto» vengono letti come «non rimborsabile»</td><td>Sette esiti distinti, ciascuno con la sua dicitura</td></tr>
 <tr><td>Nessun revisore clinico stabile</td><td>Prerequisito della fase 0</td></tr>
@@ -1163,16 +1224,17 @@ footer { margin-top: 48px; font-size: 13.5px; color: var(--muted); border-top: 1
 
 <section id="decisioni">
 <h2>Decisioni che spettano a te</h2>
-<p><span class="pill ok">deciso</span> Tutte le funzioni della tesi. <span class="pill ok">deciso</span> Prima la base sulle quattro Note. <span class="pill ok">deciso</span> Poi tutte le Note e i documenti collegati. <span class="pill ok">deciso</span> Documenti letti e oscurati in locale. <span class="pill ok">deciso</span> Tutto in regola e nessuna responsabilità personale. <span class="pill ok">deciso</span> Dosi e sicurezza sul paziente fuori dalla versione pubblica. <span class="pill ok">deciso</span> Pubblichi tu il sito. <span class="pill ok">deciso</span> Corpus e documentazione completi nel repository, documenti ufficiali compresi. <span class="pill ok">deciso</span> Fonti sempre aggiornate in automatico. <span class="pill ok">deciso</span> Il repository tiene traccia di tutto il lavoro. <span class="pill ok">deciso</span> Ingestion automatica con database PostgreSQL proprio, senza compiti pianificati su servizi esterni. <span class="pill ok">deciso</span> Database e ingestion girano sul tuo server di casa. <span class="pill ok">deciso</span> Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.</p>
+<p><span class="pill ok">deciso</span> Tutte le funzioni della tesi. <span class="pill ok">deciso</span> Prima la base sulle quattro Note. <span class="pill ok">deciso</span> Poi tutte le Note e i documenti collegati. <span class="pill ok">deciso</span> Documenti letti e oscurati in locale. <span class="pill ok">deciso</span> Tutto in regola e nessuna responsabilità personale. <span class="pill ok">deciso</span> Dosi e sicurezza sul paziente fuori dalla versione pubblica. <span class="pill ok">deciso</span> Pubblichi tu il sito. <span class="pill ok">deciso</span> Corpus e documentazione completi nel repository, documenti ufficiali compresi. <span class="pill ok">deciso</span> Fonti sempre aggiornate in automatico. <span class="pill ok">deciso</span> Il repository tiene traccia di tutto il lavoro. <span class="pill ok">deciso</span> Ingestion automatica con database PostgreSQL proprio, senza compiti pianificati su servizi esterni. <span class="pill warn">da confermare</span> Dove girano database, ingestion e sito: avevi scelto il server di casa, ora valuti un VPS. <span class="pill ok">deciso</span> La logica deve essere verificata e corretta in ogni strato. <span class="pill ok">deciso</span> Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.</p>
 <p>Restano aperte:</p>
 <ol>
   <li><strong>Con quale forma pubblichi.</strong> Hai deciso di pubblicare tu. Resta da scegliere se come persona o con una società: consiglio la consultazione subito, e la società prima di accendere l'esito sul caso.</li>
   <li><strong>Chi è il revisore clinico</strong> che firma regole e interpretazioni. Senza di lui la fase 1 non può chiudersi.</li>
   <li><strong>Per quanto vale l'attestato di freschezza.</strong> Propongo 72 ore: copre un fine settimana di guasto senza lasciare esiti vecchi di una settimana.</li>
-  <li><strong>Quale servizio ospita le pagine statiche, e con quale dominio.</strong> Deve stare nell'Unione europea o offrire garanzie equivalenti, e accettare una pubblicazione spinta dal server.</li>
-  <li><strong>Dove sta la chiave che firma i pacchetti di regole.</strong> Propongo una chiave fisica presso di te, mai sul server.</li>
+  <li><strong>VPS oppure server di casa, e con quale dominio.</strong> Hai detto «forse un VPS»: lo raccomando, in un datacenter italiano, con il server di casa come guardiano. Va confermato prima di comprare.</li>
+  <li><strong>Dove sta la chiave che firma i pacchetti di regole.</strong> Propongo una chiave fisica presso di te, mai sul VPS.</li>
+  <li><strong>Tre punti dei testi ufficiali che aspettano una persona.</strong> Nota 97, punto C: la soglia è condizione di rimborso o solo obbligo di trattare. Nota 66: i cinque principi attivi presenti sulla pagina e assenti dall'atto del 2018. Nota 13: nel rischio molto alto con colesterolo LDL sotto 70, se conta la riduzione del 50%. Sono nel registro dell'arbitrato.</li>
   <li><strong>Il quarto canale, gli adempimenti</strong> (chi prescrive, piano terapeutico, scheda, durata, rinnovo): lo propongo dentro l'esito pubblico, perché è informazione procedurale presa dal testo della Nota. Va confermato insieme al parere legale.</li>
-  <li><strong>Chi altro amministra il server va informato</strong>, e l'intervento annotato nel registro del server, prima del primo passo.</li>
+  <li><strong>Chi altro amministra il server di casa va informato</strong>, e l'intervento annotato nel registro del server, prima di installarvi il guardiano.</li>
   <li><strong>Come ottenere schede tecniche e dati per confezione.</strong> Dati aperti di AIFA o richiesta diretta: la banca dati non accetta programmi.</li>
   <li><strong>Regole regionali.</strong> Dichiararle fuori perimetro all'inizio (consigliato) oppure partire da una regione. Incidono su dodici Note.</li>
   <li><strong>Fino a dove seguire le schede tecniche.</strong> Consiglio: sorvegliarle tutte, formalizzare solo i paragrafi a cui la Nota rimanda.</li>

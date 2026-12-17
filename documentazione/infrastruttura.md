@@ -1,8 +1,151 @@
-# Infrastruttura: il server di casa
+# Infrastruttura: un VPS in Italia, con il server di casa come guardiano
 
-Decisione dell'autore, 16 dicembre 2026: il sistema gira sul suo server di casa. Questo documento dice come, con quali limiti e in che ordine. È un piano: nulla è stato installato o eseguito sul server.
+Il 16 dicembre 2026 l'autore aveva deciso di usare il server di casa. Il 17 dicembre ha detto che preferirebbe comprare un VPS su Aruba. Questo documento confronta le due strade, raccomanda il VPS come macchina di esercizio e riassegna al server di casa un compito più adatto. È un piano: nulla è stato comprato, installato o eseguito.
 
-La descrizione del server sta in un repository privato dell'autore, letto in sola lettura. Qui non sono riportati nomi di macchine, indirizzi, chiavi o persone: questo repository è pubblico.
+La descrizione del server di casa sta in un repository privato dell'autore, letto in sola lettura. Qui non sono riportati nomi di macchine, indirizzi, chiavi o persone: questo repository è pubblico.
+
+## La scelta in breve
+
+| | Server di casa | VPS in un centro dati italiano |
+|---|---|---|
+| Raggiungibile da internet | No: serve un fornitore esterno per il sito | Sì: può servire anche il sito |
+| Continuità | Una casa, una linea, una presa; la corrente è già mancata | Centro dati con alimentazione e rete ridondate; resta una macchina sola |
+| Altri servizi e altri amministratori sulla stessa macchina | Sì | No: la macchina fa solo questo |
+| Costo | Zero in più | Qualche euro al mese |
+| Scheda video per modelli locali | Su altre macchine di casa | No |
+| Superficie esposta | Nessuna | Porte 80 e 443 aperte: va protetta e sorvegliata |
+| Registri di accesso al sito | Li tiene il fornitore delle pagine | Li teniamo noi, e possiamo non tenerli |
+
+**Raccomandazione.** Il VPS per tutto l'esercizio: database, ingestion, costruzione e pubblicazione del sito. Il server di casa non ospita più il sistema: lo guarda da fuori, ne tiene una copia e, se serve, presta la scheda video. Sono i tre compiti in cui una seconda macchina indipendente vale di più.
+
+Il motivo non è la potenza: il sistema è piccolo. È che un servizio per medici non dovrebbe dipendere dalla corrente di una casa, e che su una macchina dedicata nessun altro progetto e nessun altro amministratore può toccarlo.
+
+## Che cosa comprare
+
+| Voce | Scelta | Perché |
+|---|---|---|
+| Tipo di prodotto | VPS con accesso completo, non «hosting» condiviso | Servono PostgreSQL, un programma sempre attivo e lavori pianificati |
+| Dimensione | 2 processori virtuali, 4 GB di memoria, 40 GB di disco o più | Database di decine di megabyte, poche centinaia di richieste al giorno verso le fonti, sito statico. Si può partire dal taglio inferiore e salire |
+| Sede | Centro dati in Italia | Dati e registri restano in Italia; un solo fornitore con cui firmare l'accordo sul trattamento |
+| Sistema | Debian stabile o Ubuntu LTS | Aggiornamenti di sicurezza automatici per anni |
+| Opzioni | Istantanee o copie del fornitore, se a basso costo | Sono la prima copia; la seconda sta altrove |
+| Dominio | Un nome proprio, registrato a parte | Permette di cambiare macchina o fornitore senza che i medici se ne accorgano |
+
+Ordine di grandezza dei prezzi, da una ricerca del 17 dicembre 2026 su pagine pubbliche che non concordano fra loro: da circa 3 euro al mese per il taglio minimo a circa 6–12 euro al mese più IVA per 2 processori e 4 GB. Il dominio costa nell'ordine di 10–15 euro l'anno. **I prezzi vanno letti sul sito del fornitore al momento dell'acquisto.** Pagine consultate: [arubacloud.com/vps](https://www.arubacloud.com/vps/), [listino VPS](https://www.arubacloud.com/pricing/bare-metale-vps/vps-server-virtuali-privati), [listino cloud di aruba.it](https://www.aruba.it/en/cloud-price-list.aspx).
+
+Aruba non è l'unica scelta possibile: qualunque VPS in un centro dati dell'Unione europea, con le stesse caratteristiche, va bene allo stesso modo. Nulla nel sistema dipende dal fornitore.
+
+## Chi fa che cosa
+
+| Parte | Dove | Esposta a internet |
+|---|---|---|
+| Sito: pagine, pacchetti di regole, motore | VPS, server web con HTTPS automatico | Sì, sola lettura |
+| Database delle fonti (PostgreSQL 16) | VPS | No: ascolta solo sulla macchina |
+| Ingestion e costruzione del sito | VPS | No: apre solo connessioni in uscita verso i siti ufficiali |
+| Lettura ottica dei documenti di sole immagini | VPS, su processore | No |
+| Interfaccia di revisione | VPS, raggiungibile solo con tunnel cifrato o rete privata | No |
+| **Valutazione sul caso** | Browser del medico | I dati del paziente non escono |
+| **Firma delle regole** | Computer o chiave fisica dell'autore | Mai sul VPS |
+| Guardiano: controllo del sito da fuori | Server di casa | No |
+| Seconda copia di sicurezza, cifrata | Server di casa o spazio di archiviazione separato | No |
+| Modelli locali pesanti, se serviranno | Macchina di casa con scheda video, che prende i lavori dalla coda | No |
+
+La lettura ottica non richiede la scheda video: in prova, le otto pagine dell'atto del 2018 della Nota 66 sono state lette su processore in meno di un minuto.
+
+## Come esce una versione del sito
+
+Nessuna credenziale di pubblicazione da custodire: il VPS non riceve file, li va a prendere.
+
+1. L'autore firma con la sua chiave un'etichetta di versione nel repository. La chiave non è sul VPS.
+2. Il VPS vede la nuova etichetta, controlla la firma con la chiave pubblica dell'autore e, se è valida, costruisce il sito da quel commit.
+3. La costruzione rilancia la verifica di ogni pacchetto di regole e scarta ciò che non passa (lo fa già `sito/costruisci.py`).
+4. Il sito costruito sostituisce il precedente in un solo passaggio; il precedente resta per tornare indietro.
+5. L'elenco dei file con le loro impronte viene pubblicato nel repository: è ciò con cui il guardiano confronta il sito in linea.
+
+L'ingestion aggiorna da sola ciò che è meccanico: elenco dei documenti, date, avvisi di cambiamento, attestato di freschezza. Non cambia mai una regola.
+
+## Sicurezza del VPS
+
+Una macchina in internet viene sondata in continuazione. Le misure, in ordine di importanza:
+
+| Misura | Scopo |
+|---|---|
+| Accesso amministrativo solo con chiave, mai con parola d'ordine; utente amministratore diretto disattivato | Togliere di mezzo il tentativo più comune |
+| Barriera di rete del fornitore e della macchina: aperte solo 80 e 443; l'accesso amministrativo ristretto a rete privata o a indirizzi noti | Ridurre ciò che è raggiungibile |
+| Aggiornamenti di sicurezza automatici, con riavvio notturno | Non dipendere dalla memoria di una persona |
+| Database e servizi in ascolto solo sulla macchina; contenitori con versioni fissate e utente senza privilegi | Un difetto in un servizio non apre gli altri |
+| Il server web serve una cartella in sola lettura, con le intestazioni di `sito/servizio/intestazioni.json` | La pagina non può contattare altri siti: i dati inseriti non possono uscire |
+| Nessuna chiave di firma delle regole sulla macchina | Chi entra non può pubblicare una regola valida |
+| Nessun dato di pazienti sulla macchina | Non esiste un punto del sistema che li riceva |
+
+**Il limite da dichiarare.** Chi prendesse il controllo del VPS potrebbe servire ai medici un programma modificato: la firma delle regole non protegge da questo, perché a controllarla è il programma stesso. Nessuna misura sul VPS lo impedisce del tutto. Per questo esiste il guardiano.
+
+### Il guardiano
+
+Una seconda macchina, indipendente dalla prima, che ogni pochi minuti scarica il sito come farebbe un medico e controlla:
+
+- che ogni file abbia l'impronta pubblicata nel repository per la versione in corso;
+- che l'attestato di freschezza non sia scaduto;
+- che il certificato HTTPS non stia per scadere.
+
+Se qualcosa non torna, avvisa l'autore sul telefono. È il compito adatto al server di casa: ha già monitoraggio e avvisi attivi, non deve essere raggiungibile da fuori, e se resta spento per un giorno il sito continua a funzionare. Il guardiano scopre una manomissione in pochi minuti; non la impedisce.
+
+## Riservatezza
+
+| Punto | Che cosa comporta |
+|---|---|
+| I dati del paziente restano nel browser | Sul VPS non c'è trattamento di dati sanitari |
+| Ogni richiesta porta con sé l'indirizzo di rete di chi consulta | È un dato personale. Il server web si configura per non registrarlo, o per troncarlo e cancellare i registri dopo pochi giorni |
+| Il fornitore del VPS tratta quei dati per conto del titolare del sito | Va accettato il suo accordo sul trattamento dei dati (articolo 28 del Regolamento generale sulla protezione dei dati) |
+| Nessun marcatore di navigazione, nessuna statistica di terzi | Non serve alcun banner di consenso |
+| Informativa | Breve e vera: chi è il titolare, quali dati tecnici passano, per quanto restano |
+
+Sono indicazioni di progetto, non un parere legale: il parere scritto già previsto nei prossimi passi copre anche questo punto.
+
+## Copie di sicurezza
+
+Tre copie, su due luoghi, di cui una fuori dal fornitore.
+
+| Che cosa | Dove | Ogni quanto |
+|---|---|---|
+| Database, esportazione completa cifrata | Sul VPS e, cifrata, sulla seconda sede | Ogni notte |
+| Archivio dei file originali | Idem, solo il nuovo | Ogni notte |
+| Regole, interpretazioni, firme, registro delle revisioni | Nel repository | A ogni modifica |
+| Istantanea della macchina | Dal fornitore | Ogni settimana, se l'opzione costa poco |
+
+Obiettivi: perdere al massimo un giorno di registri; tornare in linea entro un giorno su un'altra macchina. Il ripristino si prova una volta al mese su una macchina vuota.
+
+## Se il VPS è fermo
+
+Il sito non risponde. Non c'è il rischio di esiti sbagliati: c'è il rischio di nessun servizio. Poiché il sito è una cartella di file, una copia di riserva su un secondo fornitore di pagine statiche si può accendere cambiando l'indirizzo del dominio. Si prepara quando gli esiti sul caso saranno accesi; prima non serve.
+
+Se si ferma solo l'ingestion, il sito resta in linea ma l'attestato di freschezza scade e gli esiti sul caso si sospendono da soli: è il comportamento descritto più sotto, e vale identico sul VPS.
+
+## Passi con il VPS
+
+In ordine. Ogni passo ha una verifica. Nessuno è stato eseguito.
+
+| # | Passo | Verifica |
+|---|---|---|
+| 1 | Comprare VPS e dominio; accettare l'accordo sul trattamento dei dati | Accesso con chiave riuscito; accesso con parola d'ordine rifiutato |
+| 2 | Chiusura della macchina: barriera di rete, aggiornamenti automatici, utente senza privilegi | Da fuori rispondono solo le porte 80 e 443 |
+| 3 | PostgreSQL 16, schema, primo carico dal repository | Le prove dello schema passano; una passata di ingestion con zero falsi cambiamenti |
+| 4 | Ingestion pianificata, con avviso se fallisce | Un guasto finto produce l'avviso |
+| 5 | Server web con HTTPS e intestazioni di sicurezza; sito di sola consultazione | La prova nel browser non vede errori né contatti con altri siti |
+| 6 | Pubblicazione da etichetta firmata | Un'etichetta non firmata viene ignorata |
+| 7 | Copie di sicurezza cifrate sulla seconda sede | Un ripristino riuscito su macchina vuota |
+| 8 | Guardiano sul server di casa | Un file alterato a mano sul VPS produce l'avviso |
+| 9 | Attestato di freschezza firmato e controllato dal browser | Con l'ingestion ferma oltre la durata, l'esito si spegne |
+| 10 | Interfaccia di revisione dietro tunnel cifrato | Non è raggiungibile da internet |
+| 11 | Accensione degli esiti, Nota per Nota, dopo la firma clinica | Solo le Note firmate danno esiti |
+
+I passi 1–5 bastano per mettere in linea la consultazione di tutte le Note, che non ha bisogno di firme cliniche.
+
+---
+
+# Variante: tutto sul server di casa
+
+Quanto segue è il piano del 16 dicembre, valido se non si compra il VPS. Le parti su attestato di freschezza, sicurezza delle firme e copie valgono in entrambi i casi.
 
 ## Che cosa conta, del server
 
@@ -149,8 +292,9 @@ I passi 1–5 mettono in esercizio ciò che è già scritto. I passi 6–8 porta
 
 ## Decisioni aperte
 
+0. **VPS o server di casa.** Raccomandato il VPS, con il server di casa come guardiano.
 1. **Durata dell'attestato di freschezza.** Proposta: 72 ore.
-2. **Fornitore di pagine statiche e nome del dominio.**
+2. **Nome del dominio** (e, solo nella variante di casa, fornitore di pagine statiche).
 3. **Dove sta la chiave di pubblicazione**: su una chiave fisica o su un computer personale non collegato al server.
 4. **Come la macchina con scheda video raggiunge la coda**: serve aprire una porta in più nella rete privata o passare per il collegamento già ammesso.
 5. **Informare l'altro amministratore** e annotare la scelta nel registro del server.

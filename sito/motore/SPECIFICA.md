@@ -83,7 +83,7 @@ Una foglia su una variabile non inserita vale `non_noto`.
 | `fonte` | il documento con il testo vigente; `sha256` e `url` devono coincidere con il manifesto del corpus |
 | `citazioni` | `file` è un percorso dentro `corpus_ufficiale/`: `docs/….pdf` (con `pagina`), `pages/nota-XX.html` o `gu_atti/XXXXXXXX.txt`. `testo` deve trovarsi alla lettera nel testo estratto, a meno di spazi e ritorni a capo |
 | `variabili` | ogni variabile ha `etichetta`, `domanda` e la `citazione` della frase che la rende necessaria. `giudizio: true` segnala un termine che la Nota non definisce e che il medico dichiara |
-| `farmaci` | `id`, `nome`, facoltativo `gruppo`. Facoltativo `sospeso: {motivo, citazione}`: le fonti ufficiali non concordano sul fatto che il farmaco sia nella Nota; per quel farmaco il motore non dà alcun esito finché una persona non decide |
+| `farmaci` | `id`, `nome`, facoltativo `gruppo`. Facoltativo `sospeso: {motivo, citazione}`: le fonti ufficiali non concordano sul fatto che il farmaco sia nella Nota, oppure un atto annunciato ne cambia il regime; per quel farmaco il motore non dà alcun esito finché una persona non decide. Con `dal` (data `AAAA-MM-GG`) la sospensione comincia quel giorno: le date si confrontano come testo con `opzioni.oggi`, la data del giorno dichiarata da chi chiama |
 | `indicazioni` | alternative fra loro: il medico ne sceglie una. I `criteri` di un'indicazione devono essere tutti veri |
 | `criteri` | ogni criterio ha il testo leggibile, la condizione e la citazione |
 | `adempimenti` | `tipo` fra `prescrittore`, `piano_terapeutico`, `scheda`, `durata`, `rivalutazione`, `ricetta`, `altro`. Con `se` vale solo quando la condizione non è falsa |
@@ -104,7 +104,7 @@ Una foglia su una variabile non inserita vale `non_noto`.
 | 4 | pacchetto non firmato, senza `opzioni.ammetti_bozza` | `non_coperto` | `regole_non_firmate` |
 | 5 | un dato non rispetta tipo, intervallo o decimali | `ingresso_non_valido` | `dati_non_validi` |
 | 6 | il farmaco non è fra quelli della Nota | `fuori_nota` | `farmaco_non_in_nota` |
-| 7 | il farmaco è segnato `sospeso` nel pacchetto | `nota_sospesa` | `farmaco_sospeso` |
+| 7 | il farmaco è segnato `sospeso` nel pacchetto; se la sospensione ha `dal`, solo quando `opzioni.oggi` è quel giorno o un giorno successivo, oppure manca o è scritta male | `nota_sospesa` | `farmaco_sospeso` |
 | 8 | indicazione `altro` | `fuori_nota` | `uso_non_regolato_dalla_nota` |
 | 9 | indicazione inesistente | `ingresso_non_valido` | `indicazione_sconosciuta` |
 | 10 | il farmaco non è previsto per l'indicazione | `non_rimborsabile` | `farmaco_non_previsto_per_indicazione` |

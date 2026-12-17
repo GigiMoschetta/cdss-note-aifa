@@ -152,46 +152,81 @@ Registro di ciò che è stato fatto, trovato e deciso, in ordine di tempo. Ogni 
 - Nessuna installazione, nessuna prova sul server. Nessuna riga di codice nuovo: solo documenti di progetto.
 - Le assunzioni elencate in [revisione-del-progetto.md](revisione-del-progetto.md) restano da verificare.
 
-## 16 dicembre 2026 · Web app, motore verificato e doppia formalizzazione (lavoro interrotto, da riprendere)
+## 16–17 dicembre 2026 · Web app, logica verificata in sette strati, VPS
 
-**Richiesta.** Un'analisi più approfondita, una web app semplice per i medici su tutte le Note, logica verificata «al 100%», e la valutazione di un VPS Aruba al posto del server di casa. Il lavoro è stato fermato a metà su richiesta dell'autore: questo è lo stato esatto.
+**Richiesta.** Un'analisi più approfondita del progetto; migliorarlo; una web app semplice e intuitiva per i medici, basata sulla tesi ma su tutto l'argomento Note AIFA. «Piuttosto del mio server comprerei forse un VPS su Aruba.» Poi, a lavoro in corso: la logica deve essere verificata e corretta al 100%, perché il settore è medico e l'avvertenza non basta alla qualità del prodotto; per ogni aspetto pensare a che cosa farebbe il massimo esperto. Il lavoro è stato fermato una volta su richiesta dell'autore (salvataggio intermedio `3e69c9e`) e ripreso il giorno dopo.
 
-**Fatto e verificato**
+**Costruito**
 
-- `sito/motore/`: motore di valutazione a tre valori in due scritture indipendenti (`motore.js` per il browser, `riferimento.py` di controllo) e `SPECIFICA.md`. `python3 sito/prove/verifica.py motore`: superato (tabelle di verità, 1.500 espressioni generate su 18.000 casi senza differenze fra i due motori, confini numerici, impronte uguali).
-- `sito/prove/verifica.py`: per ogni pacchetto di regole controlla fonte (impronta sul manifesto e sul file), citazioni alla lettera, tutti i casi ai valori di confine, uguaglianza dei due motori. `confronta` mette a confronto due formalizzazioni indipendenti e distingue differenze di sostanza e di sola forma.
-- `sito/regole/nota-97.json`: verifica superata (91.854 casi, 35 citazioni). Doppia formalizzazione: nessuna differenza di sostanza. Dall'arbitrato è nata una condizione in più: un NAO/DOAC a un paziente con protesi valvolare cardiaca meccanica dà «non rimborsabile» (punto D della Nota).
-- `sito/regole/nota-66.json`: doppia formalizzazione senza differenze di sostanza.
-- `sito/regole/nota-n01.json`: prima formalizzazione, verifica superata (158.399 casi, 64 citazioni). La seconda formalizzazione era in corso ed è stata fermata.
-- `sito/`: web app statica (`costruisci.py`, `sorgente/`, `servi.py`). Provata nel browser con le intestazioni di sicurezza di produzione: nessun errore, nessun contatto con altri siti, esiti corretti alle soglie, verbale rieseguibile, manomissione del verbale rilevata. Nel sito pubblico entra solo ciò che è firmato per la sua impronta in `sito/revisioni.json`; le bozze si vedono solo con `--anteprima`.
-- `corpus_ufficiale/strumenti/ripara_legature.py` e `text_riparato/`: il PDF della Nota 97 ha le legature tipografiche dichiarate male; il testo è stato riparato. `lettura_ottica.py` e `text_ocr/`: lettura ottica dell'atto del 2018 della Nota 66, che è di sole immagini.
+- `sito/motore/`: motore a tre valori in due scritture indipendenti (`motore.js` per il browser, `riferimento.py` di controllo) e `SPECIFICA.md`, scritta prima del codice. Tredici righe di precedenza fra gli esiti.
+- `sito/prove/verifica.py`: tre comandi. `motore` prova i due motori uno contro l'altro. `pacchetto` controlla un pacchetto di regole: fonte (impronta sul manifesto e sul file), citazioni alla lettera, tutti i casi ai valori di confine, uguaglianza dei due motori. `confronta` mette a confronto due formalizzazioni e distingue differenze di sostanza e di forma.
+- `sito/regole/`: pacchetti delle Note 97, 66, N01 e 13, tutti in stato di bozza. `sito/regole/verifica/`: per ogni Nota lo scheletro, la seconda formalizzazione, i rapporti dei lettori, e [`ARBITRATO.md`](../sito/regole/verifica/ARBITRATO.md).
+- `sito/`: web app statica (`costruisci.py`, `sorgente/`, `servi.py`, `servizio/intestazioni.json`). Consultazione di 41 Note, ricerca su 205 principi attivi, verifica guidata su quattro Note, verbale rieseguibile, pagina di verifica del verbale.
+- `corpus_ufficiale/strumenti/ripara_legature.py` e `lettura_ottica.py`, con i testi riparati e letti.
+- Documenti: [`analisi-approfondita.md`](analisi-approfondita.md), [`infrastruttura.md`](infrastruttura.md) riscritto intorno al VPS, [`../sito/README.md`](../sito/README.md), piano alla revisione 11 con la nuova sezione «Web app e verifica».
+
+**Tre meccanismi nati dai casi reali**
+
+- **Farmaco sospeso.** Un pacchetto può dire, per un singolo farmaco, «nessun esito» con motivo e citazione, anche a partire da una data. Senza data d'oggi valida il farmaco è sospeso: si chiude, non si apre.
+- **Cancello di pubblicazione.** Nel sito pubblico una regola compare solo se è firmata, se la firma in `sito/revisioni.json` corrisponde all'impronta del file e se `verifica.py pacchetto` passa al momento della costruzione.
+- **Intestazioni di sicurezza.** La pagina non può contattare altri siti: è la garanzia tecnica che i dati inseriti non lascino il dispositivo.
+
+**Controlli eseguiti il 17 dicembre, tutti da capo**
+
+| Controllo | Risultato |
+|---|---|
+| `verifica.py motore` | superato |
+| `verifica.py pacchetto`, Nota 97 | superato: 91.884 casi sui due motori, 0 diversi; 35 citazioni |
+| Nota 66 | superato: 6.854 casi; 34 citazioni |
+| Nota N01 | superato: 158.399 casi; 64 citazioni |
+| Nota 13 | superato: 558.316 casi; 67 citazioni |
+| `confronta`, Note 97 e 66 contro la seconda lettura | coincidono nella sostanza |
+| `confronta`, Note N01 e 13 contro la seconda lettura arbitrata | coincidono nella sostanza |
+| Costruzione pubblica | 30 Note in vigore, 11 abolite, 0 pacchetti di regole: la verifica guidata è spenta, come deve essere senza firme |
+| Costruzione di anteprima | 4 pacchetti, 205 principi attivi, 200 voci delle schede ritrovate su 200 nel testo ufficiale |
+| Browser, con le intestazioni di produzione | nessun errore; nessun sito contattato oltre al proprio; esiti corretti alle soglie; numero scritto male rifiutato; verbale rieseguito con lo stesso esito; verbale manomesso riconosciuto; nessuno sbordo a 390 punti di larghezza |
+| Browser, cambio di data | PUFA-N3: rimborsabile con avviso alle 23:30 del 31 dicembre, nessun esito alle 00:30 del 1° gennaio, ora italiana |
 
 **Scoperte sui testi ufficiali**
 
-- Nota 97, punto C: la frase è monca anche nell'originale («dovrà essere:» senza participio). La versione precedente diceva «dovrà essere INIZIATA», con le stesse soglie. Resta da decidere se la soglia del punteggio è condizione di rimborsabilità o solo obbligo di trattare.
-- Nota 66: la pagina AIFA elenca 26 principi attivi in monoterapia, l'atto in Gazzetta del 2018 ne elenca 21. Mancano acemetacina, acido mefenamico, fentiazac, furprofene, sulindac. Per questi cinque il motore non dà alcun esito («farmaco sospeso»), finché una persona non decide.
+- Nota 97, punto C: frase monca nell'originale («dovrà essere:» senza participio). La versione precedente diceva «iniziata», con le stesse soglie.
+- Nota 97: il PDF ha le legature tipografiche dichiarate male; il testo estratto va riparato.
+- Nota 66: la pagina AIFA elenca 26 principi attivi, l'atto in Gazzetta del 2018 ne elenca 21. Per i cinque contesi nessun esito.
+- Nota 13: comunicato AIFA sugli omega-3 fuori dalla rimborsabilità dal 1° gennaio 2027; manca l'atto in Gazzetta.
 
-**Lasciato a metà: da sistemare alla ripresa**
+**Decisioni dell'arbitrato** (dettaglio e frasi ufficiali in `ARBITRATO.md`)
 
-1. `verifica.py pacchetto sito/regole/nota-66.json` **non passa** dopo l'ultima modifica (farmaci sospesi): il verificatore conta come errori i casi di prova dei farmaci sospesi. È un difetto del verificatore appena modificato, non ancora corretto.
-2. `sito/regole/nota-13.json`: scritto da una formalizzazione interrotta. **Non verificato, da considerare incompleto.**
-3. Seconda formalizzazione di N01 e di 13: da rifare.
-4. `sito/sorgente/app.js` non mostra ancora il motivo quando un farmaco è sospeso.
-5. Non scritti: `sito/README.md`, `documentazione/analisi-approfondita.md`, la variante VPS Aruba in `infrastruttura.md`, la revisione 11 del piano.
-6. La web app non è stata pubblicata da nessuna parte.
+- N01, eradicazione di Helicobacter pylori: la durata di 10-14 giorni è un adempimento, non una condizione. Tenuta la prima lettura.
+- Nota 13: il target del colesterolo LDL vale per tutte le categorie di rischio; i fibrati non sono ammessi nel rischio basso. Adottata la seconda lettura, pacchetto corretto.
+- Nota 13: per l'ezetimibe in associazione vale la sola frase di pagina 6. Tenuta la prima lettura.
+- Nota 97: condizione sulla protesi valvolare meccanica aggiunta dopo il confronto. Nessuno dei due lettori l'aveva.
 
-**Non verificato.** Correttezza clinica: nessun clinico ha rivisto le regole, che restano bozze. Nulla è stato eseguito su alcun server.
+**Errori nostri fermati dai controlli.** Sette: sono elencati in `analisi-approfondita.md`. Uno era nel verificatore stesso.
+
+**Infrastruttura.** Raccomandato un VPS in un datacenter italiano come macchina di produzione, con rilascio per prelievo di un'etichetta firmata e il server di casa come guardiano esterno. L'autore ha detto «forse»: non è una decisione. I prezzi non sono stati verificati sul listino.
+
+**Non verificato, non fatto**
+
+- Correttezza clinica: nessun clinico ha rivisto nulla. Tutte le regole sono bozze. Le due letture e l'arbitrato sono stati fatti con un assistente AI.
+- Parere legale. Prova con medici.
+- La configurazione del server web di produzione non è stata provata: le intestazioni sono state provate con `sito/servi.py`.
+- Attestato di freschezza firmato e guardiano: progettati, non costruiti.
+- Lettura e oscuramento dei documenti del paziente, spiegazioni generate, legame confezione-Nota: non sono nella web app.
+- Il rapporto del primo lettore della Nota 13 non esiste (lavoro interrotto prima della consegna).
+- Nulla è in linea. Nulla è stato eseguito su alcun server.
 
 ## Prossimi passi
 
-1. Decidere i cinque punti aperti di [infrastruttura.md](infrastruttura.md): durata dell'attestato di freschezza, servizio per le pagine statiche e dominio, custodia della chiave di pubblicazione, collegamento delle schede video alla coda, avviso a chi altro amministra il server.
-2. Quando l'autore dà il via: eseguire gli undici passi di [infrastruttura.md](infrastruttura.md), a partire dalle copie di sicurezza e dalla prova dello schema sulla versione di PostgreSQL del server.
-3. Estendere lo schema con le tabelle della catena del perché (frasi, regole, legami regola-frase, approvazioni, chiamate ai modelli, spiegazioni, sigilli, errata) e scriverne le prove.
-4. Scrivere gli esecutori dei lavori in coda, a partire dalla ricostruzione del sito di consultazione dal database, dalla pagina di stato e dalla lettura ottica.
-5. Scrivere la specifica del formato delle regole (indicazioni, adempimenti, norme transitorie, sette esiti) e i vettori di conformità per i due motori.
-6. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA (dati aperti o richiesta diretta); scaricare a mano i quattro regolamenti europei.
-7. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
-8. Riallineare la Nota 13 dopo l'uscita degli omega-3 dalla rimborsabilità dal 1° gennaio.
-9. Individuare il revisore clinico e avviare la decisione delle 245 voci del registro delle ambiguità, a partire dalle quattro Note del prototipo.
-10. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità, sugli adempimenti nell'esito e sul calcolo dei punteggi clinici.
-11. Scegliere nome e forma di pubblicazione del sito di consultazione.
+1. **Trovare il revisore clinico.** È il passo che sblocca tutto: senza firma nessun esito va in linea. Cominciare dai cinque punti della tabella in fondo ad `ARBITRATO.md`.
+2. **Omega-3, Nota 13**: leggere l'atto in Gazzetta appena esce e sostituirlo al comunicato come fonte, prima del 1° gennaio 2027.
+3. **Nota 66**: procurarsi l'atto del 2018 completo di articoli, o chiedere ad AIFA quale elenco vale.
+4. Decidere: VPS o server di casa, e il dominio; durata dell'attestato di freschezza (proposta: 72 ore); dove sta la chiave di firma.
+5. Quando la macchina è scelta: eseguire gli undici passi di [infrastruttura.md](infrastruttura.md), a partire dalle copie di sicurezza.
+6. Pubblicare la sola consultazione (nessun esito sul caso), con nome proprio e la dichiarazione che il sito è indipendente da AIFA.
+7. Prova con cinque–otto medici di base sulla web app di anteprima.
+8. Estendere la verifica guidata alle altre 26 Note, una alla volta, con lo stesso metodo: scheletro, due letture, confronto, arbitrato, firma.
+9. Costruire attestato di freschezza e guardiano.
+10. Estendere lo schema del database con le tabelle della catena del perché e scrivere gli esecutori dei lavori in coda.
+11. Ottenere schede tecniche e dati per confezione da un canale ammesso da AIFA; scaricare a mano i quattro regolamenti europei.
+12. Cercare in Gazzetta gli atti del 2026 delle Note 31, 51 e 85 e gli atti delle nove Note pubblicate solo come pagina web.
+13. Chiedere il parere scritto sulla qualifica dell'esito di rimborsabilità, sugli adempimenti nell'esito e sul calcolo dei punteggi clinici.

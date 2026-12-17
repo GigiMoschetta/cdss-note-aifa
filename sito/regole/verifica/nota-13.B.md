@@ -1,0 +1,98 @@
+# Nota 13 — seconda formalizzazione indipendente (B)
+
+File: `sito/regole/verifica/nota-13.B.json` (bozza). Vocabolario copiato senza modifiche da `nota-13.scheletro.json`.
+
+**Fonti lette.** `corpus_ufficiale/docs/1728026__nota-13.pdf` (testo estratto `text/1728026__nota-13.pdf.txt`, pagine 1-11; le tabelle delle pagine 1-4 rilette anche sull'immagine della pagina); `gu_atti/23A00572.txt` (l'allegato in Gazzetta è solo «Parte di provvedimento in formato grafico»: il testo dell'atto non contiene la Nota); `text/page_nota-13.txt` (stesso elenco di 11 principi attivi, «aggiornamento del 19/01/2023»). Per controllo ho incrociato il riquadro e le frasi usate con il testo della determina del 19/01/2023 (`text/1728026__Determina_19_01_2013_nota13.pdf.txt`): coincide nella sostanza; dove il testo estratto della determina ha «>40 mg» e «score >10%» l'immagine mostra «≥» (segno sottolineato perso dall'estrazione). Non ho letto la formalizzazione A, i profili, la documentazione delle note né il prototipo.
+
+Le pagine indicate sono quelle del testo estratto (separate da `\f`).
+
+## 1. Indicazioni: farmaci e criteri
+
+Blocchi comuni all'area «ipercolesterolemia non corretta dalla sola dieta» (I1-I4):
+
+- **Non rischio basso**: `categoria_rischio` fra medio, moderato, alto, molto alto. «(*) Per i pazienti con livello di rischio basso (score 0-1%) è indicata solamente la modifica dello stile di vita.» (p. 2)
+- **Dieta**: `ipercolesterolemia_non_corretta_dieta` = sì, **oppure** rischio molto alto con LDL senza farmaci >70, **oppure** rischio alto con LDL senza farmaci >100. «La prescrizione a carico del SSN è limitata ai pazienti affetti da: Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi°,» (p. 1) e «(°) La terapia dovrebbe essere intrapresa contemporaneamente alla modifica dello stile di vita nei pazienti a rischio molto alto con livelli di C-LDL >70 mg/dL e in quelli a rischio alto con livelli di C-LDL >100 mg/dL.» (p. 2)
+- **Target non raggiunto prima dei farmaci** (`ldl_senza_farmaci`): medio ≥130, moderato ≥115, alto ≥100, molto alto ≥70 (il target è «<130», «<115», «<100», «<70»: non raggiunto vuol dire ≥). Celle «Colesterolo LDL <130» (p. 1), «<115», «<100», «<70» (p. 2); «La tabella in box definisce i criteri per l'ammissione iniziale dei pazienti alla terapia rimborsabile, associando alla stratificazione del rischio il relativo target terapeutico (TT) e, in funzione di entrambi, la relativa proposta di trattamento rimborsabile.» (p. 5)
+- **Rischio medio: stile di vita per 6 mesi** (`stile_vita_sei_mesi`): nel rischio medio il 1° livello è «Modifica dello stile di vita per almeno 6 mesi» e i farmaci sono 2° livello; «per tali pazienti è indicata la modifica dello stile di vita per almeno 6 mesi prima di prendere in esame il trattamento farmacologico» (p. 6).
+- **Regola dei farmaci di seconda scelta** (passaggio di livello): «L'impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali.» (p. 5). Dove il riquadro dà un target numerico (I2, I3): (`primo_livello_adeguato` e `ldl_con_primo_livello` ≥ target: alto 100, molto alto 70) oppure `effetti_collaterali_primo_livello`. Dove non lo dà (I5-I8, I10): `primo_livello_insufficiente` oppure `effetti_collaterali_primo_livello`.
+- **Ezetimibe più statine**: «l'associazione tra ezetimibe e statine sia in forma precostituita che estemporanea è utile e rimborsata dal SSN solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico.» (p. 6)
+- **Ezetimibe in monoterapia**: «(**) Nei pazienti che siano intolleranti alle statine, per il conseguimento del target terapeutico è rimborsato il trattamento con ezetimibe in monoterapia» (p. 3).
+
+| Ind. | Farmaci | Criteri (tutti veri) |
+|---|---|---|
+| I1 | simvastatina, pravastatina, fluvastatina, lovastatina, atorvastatina | non rischio basso; dieta; target non raggiunto prima dei farmaci (soglia della categoria); nel rischio medio, stile di vita per 6 mesi. Nessuna differenza fra le cinque statine («preferenzialmente atorvastatina», § dose elevata: non sono condizioni). |
+| I2 | rosuvastatina | rischio alto o molto alto (nelle righe medio e moderato non compare); dieta; target non raggiunto prima dei farmaci; **alto** (2° livello): regola di seconda scelta con target 100; **molto alto** (colonna 1° livello): `effetti_collaterali_severi_statine` — «rosuvastatina nei pazienti in cui ci sia stata evidenza di effetti collaterali severi nei primi 6 mesi di terapia con altre statine» (p. 2). Nel rischio molto alto l'insufficienza delle altre statine **non** apre la rosuvastatina (il 2° livello è solo ezetimibe più statine). |
+| I3 | ezetimibe | non rischio basso; dieta; target non raggiunto prima dei farmaci; nel medio, 6 mesi di stile di vita; **monoterapia** → `intolleranza_statine` (tutte e quattro le categorie: il richiamo (**) c'è in ogni riga); **associazione** → solo rischio alto o molto alto (uniche righe con «ezetimibe più statine» al 2° livello), `statine_dose_ottimale` e `ldl_con_primo_livello` ≥100 (alto) / ≥70 (molto alto), e regola di seconda scelta. |
+| I4 | bezafibrato, fenofibrato, gemfibrozil | non rischio basso; dieta; `in_trattamento_statine`; (maschio e HDL <40) o (femmina e HDL <50) o trigliceridi >200 — «Pazienti in trattamento con statine con HDL basse (<40 mg nei M e 50 nelle F) e/o trigliceridi elevati (>200mg/dL)» (p. 2). Fibrati in colonna 1° livello: nessuna regola di passaggio. |
+| I5 | sei statine (anche rosuvastatina, 1° livello), ezetimibe | `diagnosi_fh` — «Dislipidemie familiari secondo i criteri specificati al relativo paragrafo» (p. 3); statine: nient'altro; ezetimibe in associazione (2° livello): `statine_ottimali_target_non_raggiunto` e (`primo_livello_insufficiente` o `effetti_collaterali_primo_livello`); ezetimibe in monoterapia: `intolleranza_statine`. |
+| I6 | cinque statine (1° livello); rosuvastatina, PUFA-N3, ezetimibe (2° livello) | `diagnosi_fch`; rosuvastatina e PUFA-N3: `primo_livello_insufficiente` o `effetti_collaterali_primo_livello`; ezetimibe come in I5. |
+| I7 | cinque statine e i tre fibrati (1° livello); rosuvastatina, ezetimibe (2° livello) | `diagnosi_disbetalipoproteinemia`; rosuvastatina: regola di seconda scelta; ezetimibe come in I5. |
+| I8 | tre fibrati, PUFA-N3 | `diagnosi_iperchilomicronemia`; se fibrato e PUFA-N3 sono in associazione (2° livello: «fibrati in associazione a PUFA N3»): `primo_livello_insufficiente` o `effetti_collaterali_primo_livello`. |
+| I9 | PUFA-N3 | FG fra 15 e 59 («insufficienza renale cronica moderata e grave», p. 3; Precisazioni p. 1: «IRC moderata (FG 30-59 ml/min/1.73m2)», «IRC grave (FG 15-29 ml/min/1.73m2)»); trigliceridi ≥500 — «per livelli di Trigliceridi ≥500 mg/dL» (p. 3). |
+| I10 | simvastatina, ezetimibe (I scelta); pravastatina, fluvastatina, lovastatina, atorvastatina, rosuvastatina (II scelta) | FG fra 15 e 59; `ldl_senza_farmaci` ≥130 — «per livelli di LDL-C ≥130 mg/dL»; simvastatina ed ezetimibe: solo in associazione fra loro (`associazione_simvastatina_ezetimibe`) — «I scelta: simvastatina + ezetimibe»; altre statine: `statina_minima_escrezione_renale` e regola di seconda scelta — «II scelta: altre statine a minima escrezione renale*». |
+| I11 | sei statine, tre fibrati, ezetimibe | `iperlipidemia_indotta_farmaci`; `iperlipidemia_farmaci_non_corretta_dieta` (titolo, p. 4); fibrati: `ipertrigliceridemia_predominante` — «Fibrati nel caso sia predominante l'iperTG.»; ezetimibe: monoterapia e (`intolleranza_statine` o `statine_non_eseguibili`) — «Ezetimibe in monoterapia per i pazienti che non tollerano il trattamento con statine o non possono eseguirlo.» (p. 4). PUFA-N3 non previsti. |
+| I12 | atorvastatina, rosuvastatina | `paziente_adulto`; `dislipidemia_inclusa_nota`; `gia_controllato_stessi_principi`; la combinazione scelta è una delle cinque elencate e contiene il farmaco del caso (atorvastatina: con perindopril e amlodipina, con ramipril e amlodipina; rosuvastatina: con amlodipina, con acido acetilsalicilico, con ramipril) (p. 11). |
+
+## 2. Osservazioni sullo scheletro
+
+**Variabili che il testo richiederebbe e che mancano**
+
+1. **Età e prevenzione primaria/secondaria.** «La rimborsabilità si intende estesa, in prevenzione primaria, fino agli 80 anni. Oltre tale età, invece, non esistono evidenze sufficienti a sostegno dell'opportunità del trattamento. Nei pazienti con età >65 anni ma con evidenza di malattia coronarica, vascolare o diabete mellito la rimborsabilità dei farmaci ipolipemizzanti è a carico del SSN per definizione» (p. 7). È una frase sulla rimborsabilità (fuori dal riquadro) e lo scheletro non ha né l'età né la distinzione primaria/secondaria: il limite degli 80 anni non è esprimibile.
+2. **Riduzione percentuale del colesterolo LDL** (target del rischio molto alto: «<70 (riduzione di almeno il 50% del colesterolo LDL)»; regola di seconda scelta: «e/o della riduzione di almeno il 50%»). Il formato non fa calcoli fra due variabili e non c'è una variabile per la riduzione ottenuta: ho usato solo il valore assoluto.
+3. **Esclusione delle dislipidemie secondarie** per I1-I4: «dopo aver escluso le dislipidemie dovute ad altre patologie (ad esempio l'ipotiroidismo) si può valutare l'inizio della terapia farmacologica» (p. 5).
+4. **Quale statina accompagna ezetimibe** (I3, I5-I7): «ezetimibe più statine» non dice quali. Non si può esprimere se, per esempio, la rosuvastatina è rimborsata come compagna di ezetimibe nel rischio molto alto, dove da sola è ammessa solo dopo effetti collaterali severi.
+5. **I11, «criteri esplicativi specificati al relativo paragrafo»**: terapia che induce l'iperlipidemia non sostituibile («laddove non sia proponibile l'utilizzo di uno schema alternativo di terapia antirigetto», «non sia sostituibile la terapia antiretrovirale in atto», pp. 10-11) e classe del farmaco che la induce («Nei pazienti in trattamento con farmaci anti-retrovirali il trattamento con simvastatina è controindicato»: controindicazione, ma senza la classe non si può nemmeno avvertire in modo mirato).
+6. **I12**: «in aderenza alle indicazioni terapeutiche riportate nei rispettivi RCP».
+7. **Trattamento sostitutivo della funzione renale** (stadio 5: «GFR < 15 ml/min o in trattamento sostitutivo della funzione renale», p. 10): il FG <15 è escluso dall'intervallo, la dialisi non è chiedibile.
+
+**Variabili ridondanti o da rivedere**
+
+- `primo_livello_insufficiente` e `statine_ottimali_target_non_raggiunto` chiedono al medico quasi la stessa cosa; così `primo_livello_adeguato` e `statine_dose_ottimale`. Le ho usate tutte perché le due frasi («seconda scelta» p. 5; «ezetimibe e statine» p. 6) pongono ciascuna un «solo», ma un medico potrebbe dare risposte incoerenti.
+- `ipercolesterolemia_non_corretta_dieta` (giudizio) convive con il confronto numerico sul target: possibili risposte in contrasto (sì, ma LDL sotto il target).
+- `ldl_senza_farmaci` serve in I10 per «LDL-C ≥130»: la tabella IRC non dice se il valore è prima o durante la terapia.
+- `categoria_rischio`: l'etichetta di «alto» riporta «score >5%» (riquadro), le Precisazioni dicono «≥5%» (vedi 3.1).
+
+**Indicazioni e farmaci**
+
+- Le 12 indicazioni coprono il riquadro. Nessuna di troppo.
+- Le **resine sequestranti gli acidi biliari** (3° livello in FH e disbetalipoproteinemia: «Aggiunta di resine sequestranti gli acidi biliari») non sono fra i principi attivi dell'intestazione della Nota né nello scheletro: non formalizzate.
+- Farmaci dello scheletro: tutti e 11 usati, coincidono con l'intestazione del PDF e con la pagina web.
+
+## 3. Punti ambigui, incompleti o contraddittori
+
+1. **Confini delle categorie di rischio.** Riquadro: moderato «score 4-5%», alto «score >5% <10%»; Precisazioni (p. 1) e p. 7: alto «≥5% e <10%». Medio: «score 2-3%» nel riquadro, «>1% e <4%» a p. 6. La categoria la dichiara il medico; uno score pari a 5% resta indeciso.
+2. **Il target è una condizione di ammissione?** Lettura scelta: sì (I1-I3 chiedono LDL senza farmaci ≥ target della categoria), perché i farmaci sono «prescrivibili a carico del SSN in funzione del raggiungimento del target terapeutico» e la tabella «definisce i criteri per l'ammissione iniziale». Alternativa: basta il giudizio «ipercolesterolemia non corretta dalla sola dieta». L'ho chiesta anche per i farmaci di 2° livello (I2, I3 in associazione): alternativa, lì basta il valore in corso di 1° livello.
+3. **Uguale sul target.** Target «<100» e «<70» (non raggiunto a 100 e a 70), ma la nota (°) parla di «>100» e «>70»: a 100 esatto (alto) e a 70 esatto (molto alto) ho letto «ammesso, ma dopo i tre mesi di dieta».
+4. **Nota (°): «dovrebbe».** Letta come eccezione ai tre mesi di dieta (è agganciata proprio a «seguita per almeno tre mesi°»). Alternativa: raccomandazione clinica che non tocca la condizione.
+5. **Rischio molto alto con LDL <70 senza farmaci** (per esempio dopo infarto): con la mia lettura non rimborsabile; il target però dice anche «riduzione di almeno il 50%» e p. 7 dice che in prevenzione secondaria la rimborsabilità è «per definizione». Da decidere da una persona.
+6. **Regola di seconda scelta (p. 5).** Sta nel paragrafo 1 degli approfondimenti (ipercolesterolemia), ma parla di «terza scelta», che esiste solo nella tabella delle dislipidemie familiari, e di «scelta», termine della tabella IRC: l'ho applicata a tutti i «2° livello» e alla «II scelta». Alternativa: vale solo per I1-I4, e nelle altre tabelle il passaggio di livello non ha condizioni formali. «Riduzione attesa» non è definita: nelle righe con target numerico l'ho letta come target non raggiunto. La via «effetti collaterali» apre il 2° livello anche a target raggiunto (letterale); per l'associazione fibrati + PUFA-N3 (I8) è poco sensata ma è ciò che la frase dice.
+7. **Ezetimibe più statine.** Tabella: solo rischio alto e molto alto. Testo (p. 6): rimborsata «solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target», senza limite di categoria (quindi anche moderato). Scelta: vale il riquadro. Ho messo in congiunzione la frase di p. 6 e la regola di seconda scelta; alternativa: basta la frase di p. 6.
+8. **Rosuvastatina.** Nel rischio molto alto è nella colonna del 1° livello ma solo dopo «effetti collaterali severi nei primi 6 mesi di terapia con altre statine»; nel rischio alto è 2° livello; in medio e moderato non c'è. «Altre statine» e «severi» non sono definiti.
+9. **Fibrati (I4).** Riquadro: HDL «<40 mg nei M e 50 nelle F» (per le femmine manca il segno: letto <50, come a p. 8 «<50 mg/dL F»; «mg» letto mg/dL) «e/o» trigliceridi «>200». Approfondimento (p. 5): «dislipidemia aterogenica (TG>200 mg/dL, HDL<34 mg/dL)» e fibrati «di seconda linea», mentre nel riquadro stanno nella colonna del 1° livello. Scelta: riquadro. Ho applicato a I4 anche «non rischio basso» e la dieta (stessa tabella, stesso titolo); alternativa: per chi è già in trattamento con statine bastano statine + HDL/trigliceridi.
+10. **Ezetimibe in monoterapia.** Il richiamo (**) c'è anche nelle righe medio e moderato: ammessa in tutte le categorie non basse, alle condizioni di ammissione delle statine («per il conseguimento del target terapeutico»). Nella tabella IRC il richiamo non c'è: in I10 ezetimibe solo con simvastatina.
+11. **Dislipidemie familiari.** Il riquadro non dà target; le Precisazioni li mettono nel rischio alto (LDL <100); p. 8: «portare la colesterolemia a valori più bassi possibile». Usate le variabili di giudizio. Per «iperchilomicronemie e gravi ipertrigliceridemie» non c'è il «relativo paragrafo» con i criteri. Nell'iperlipidemia combinata i fibrati non sono previsti, i PUFA-N3 sì (2° livello).
+12. **IRC.** (a) «altre statine a minima escrezione renale*»: l'asterisco non ha nota; quali statine non è detto. (b) «altre» esclude la simvastatina da sola: letteralmente la simvastatina senza ezetimibe non è prevista. (c) Sovrapposizione con I1: le Precisazioni mettono l'IRC moderata nel rischio alto (target <100) e la grave nel molto alto (<70), ma la tabella IRC parte da LDL ≥130: un paziente con IRC e LDL 110 è fuori da I10 e, se classificato «alto», dentro I1. (d) Stadio 5: «evidenze … non favorevoli», senza un divieto esplicito; escluso perché il titolo dice «moderata e grave».
+13. **Iperlipidemie da farmaci.** «Statine» senza elenco: lette tutte e sei; p. 11 aggiunge «In questi casi si possono utilizzare statine di 2° livello» (HIV), espressione che il riquadro non definisce. Ezetimibe solo in monoterapia. Vedi anche 2.5.
+14. **«e ipercolesterolemia poligenica secondo i criteri specificati al relativo paragrafo»**: il paragrafo 1 non dà criteri diagnostici per la forma poligenica; letto come un'unica area, non come condizione aggiuntiva.
+15. **Combinazioni fisse (I12).** «pazienti adulti» senza età; «dislipidemie già incluse nella Nota 13» rinvia agli altri ambiti senza dire se ne vanno verificate le condizioni.
+
+## 4. Frasi sulla rimborsabilità non formalizzate
+
+- Limite degli 80 anni in prevenzione primaria e rimborsabilità «per definizione» in prevenzione secondaria (p. 7): mancano le variabili.
+- «(riduzione di almeno il 50% del colesterolo LDL)» e «e/o della riduzione di almeno il 50%»: non esprimibile.
+- «dopo aver escluso le dislipidemie dovute ad altre patologie» (p. 5); per le familiari «escludere preliminarmente tutte le forme di iperlipidemia secondaria o da farmaci» (p. 8, lasciato dentro la diagnosi dichiarata dal medico).
+- «Aggiunta di resine sequestranti gli acidi biliari» (3° livello): farmaco non in elenco.
+- «È sempre necessario assicurare l'ottimizzazione del dosaggio della statina prima di prendere in considerazione la sua sostituzione o la sua associazione.» (p. 5): coperta solo in parte da `primo_livello_adeguato` / `statine_dose_ottimale`.
+- I11: condizioni del paragrafo (terapia non sostituibile, fattori di rischio modificabili); I12: aderenza agli RCP.
+- «L'uso dei farmaci ipolipemizzanti deve essere continuativo e non occasionale» (p. 4): adempimento, non criterio.
+- Preferenze e dosi, volutamente fuori: «Preferenzialmente atorvastatina se necessaria riduzione del colesterolo LDL >50%»; § atorvastatina ≥40 mg; ^ fenofibrato di prima scelta e rischio di miopatia con gemfibrozil; simvastatina controindicata con antiretrovirali.
+
+## Controlli eseguiti
+
+- JSON valido; `fonte` e `variabili` identiche allo scheletro; 12 indicazioni, 57 criteri.
+- Ogni condizione usa solo variabili dello scheletro (tutte usate almeno una volta), id di farmaci dello scheletro presenti nell'indicazione e operatori della specifica; soglie dentro i limiti delle variabili.
+- Ogni citazione trovata alla lettera (a meno di spazi) nella pagina dichiarata del testo estratto. Le citazioni di cella sono frammenti contigui del testo estratto, quindi con le colonne intrecciate (per esempio «Pazienti con Colesterolo LDL <100 simvastatina rosuvastatina rischio alto:»).
+- 59 casi scritti a mano valutati con `sito/motore/riferimento.py`: esito atteso in tutti.
+- Non eseguito `verifica.py confronta`, come richiesto.
+
+Da far controllare a una persona sull'originale: le righe della tabella di pagina 1-2 (in particolare la collocazione di rosuvastatina e dei richiami (**)), lette da immagine; la corrispondenza del PDF del sito (creato il 20/02/2023) con l'allegato grafico pubblicato in Gazzetta.

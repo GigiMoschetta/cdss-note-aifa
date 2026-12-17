@@ -1,11 +1,11 @@
 // Interfaccia della Guida alle Note AIFA. Nessuna dipendenza, nessuna richiesta a terzi.
 // I dati inseriti dal medico vivono solo in memoria: non vengono inviati né salvati.
-import { valuta, variabiliDi, canonico, impronta, VERSIONE_MOTORE, ESITI, VERO, FALSO, INDICAZIONE_ALTRO } from './motore.js';
+import { valuta, farmacoSospeso, variabiliDi, canonico, impronta, VERSIONE_MOTORE, ESITI, VERO, FALSO, INDICAZIONE_ALTRO } from './motore.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const piega = (s) => String(s).toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
-const data = (iso) => (iso ? new Date(iso).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+const data = (iso) => (iso ? new Date(iso).toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', ...(iso.length === 10 ? { timeZone: 'UTC' } : {}) }) : '');
 const dataOra = (iso) => new Date(iso).toLocaleString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit' });
 
 const S = { indice: null, q: '', linguetta: {}, caso: null, cache: new Map(), ricerca: null };
@@ -269,7 +269,7 @@ async function disegnaNota(slug) {
 function citazione(pac, id) {
   const c = pac.citazioni[id];
   if (!c) return '';
-  const dove = c.file.startsWith('docs/') ? `${pac.fonte.file === c.file ? pac.fonte.etichetta : c.file.replace(/^docs\/\d+__/, '')}${c.pagina ? ', pagina ' + c.pagina : ''}` : c.file.startsWith('pages/') ? 'Pagina AIFA della Nota' : 'Gazzetta Ufficiale, atto ' + c.file.replace(/^gu_atti\/|\.txt$/g, '');
+  const dove = c.file.startsWith('docs/') ? `${pac.fonte.file === c.file ? pac.fonte.etichetta : c.file.replace(/^docs\/\d+__/, '')}${c.pagina ? ', pagina ' + c.pagina : ''}` : c.file.startsWith('pages/') ? 'Pagina AIFA della Nota' : c.file.startsWith('collegati/') ? 'Documento AIFA: ' + c.file.replace(/^collegati\/(docs|pages)\/(\d+__)?/, '').replace(/[_-]+/g, ' ').replace(/\.(pdf|html)$/, '') + (c.pagina ? ', pagina ' + c.pagina : '') : 'Gazzetta Ufficiale, atto ' + c.file.replace(/^gu_atti\/|\.txt$/g, '');
   return `<blockquote class="citazione"><q>${esc(c.testo)}</q><span class="fonte">${esc(dove)}</span></blockquote>`;
 }
 
@@ -281,6 +281,13 @@ function leggiNumero(s) {
 }
 
 const MOTIVI = { atteso_numero: 'non è un numero', fuori_intervallo: 'è fuori dai valori ammessi', troppi_decimali: 'ha troppi decimali', atteso_si_no: 'deve essere sì o no', valore_non_previsto: 'non è fra i valori previsti', variabile_sconosciuta: 'dato non previsto' };
+
+// La data di oggi in Italia (AAAA-MM-GG): serve alle sospensioni che cominciano a una data.
+function oggiInItalia() {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+  return `${p.year}-${p.month}-${p.day}`;
+}
+const opzioniMotore = () => ({ ammetti_bozza: S.indice.anteprima, fonti_verificate: fontiVerificate(), oggi: oggiInItalia() });
 
 function variabiliIndicazione(pac, ind) {
   const vs = [];
@@ -303,7 +310,9 @@ function disegnaCaso(P, N, pac) {
   }
   const gruppi = new Map();
   for (const f of pac.farmaci) { const g = f.gruppo || ''; if (!gruppi.has(g)) gruppi.set(g, []); gruppi.get(g).push(f); }
-  const inds = K.farmaco ? pac.indicazioni.filter((i) => i.farmaci.includes(K.farmaco)) : [];
+  const sospeso = farmacoSospeso(pac.farmaci.find((f) => f.id === K.farmaco), opzioniMotore());
+  if (sospeso) K.indicazione = null;
+  const inds = K.farmaco && !sospeso ? pac.indicazioni.filter((i) => i.farmaci.includes(K.farmaco)) : [];
   if (K.indicazione && K.indicazione !== INDICAZIONE_ALTRO && !inds.some((i) => i.id === K.indicazione)) K.indicazione = null;
   const ind = pac.indicazioni.find((i) => i.id === K.indicazione);
   const vs = ind ? variabiliIndicazione(pac, ind) : [];
@@ -326,9 +335,9 @@ function disegnaCaso(P, N, pac) {
     <div class="caso">
       <div class="passi">
         <div class="passo"><h3><span class="n">1</span>Quale farmaco?</h3>
-          ${[...gruppi].map(([g, fs]) => `<div class="gruppo-farmaci">${g ? `<span>${esc(g)}</span>` : ''}<div class="scelte">${fs.map((f) => `<button type="button" class="scelta" data-farmaco="${esc(f.id)}" aria-pressed="${K.farmaco === f.id}">${esc(f.nome)}</button>`).join('')}</div></div>`).join('')}
+          ${[...gruppi].map(([g, fs]) => `<div class="gruppo-farmaci">${g ? `<span>${esc(g)}</span>` : ''}<div class="scelte">${fs.map((f) => `<button type="button" class="scelta" data-farmaco="${esc(f.id)}" aria-pressed="${K.farmaco === f.id}">${esc(f.nome)}${farmacoSospeso(f, opzioniMotore()) ? '<small>nessun esito: vedi perché</small>' : f.sospeso?.dal ? `<small>cambia dal ${esc(data(f.sospeso.dal))}</small>` : ''}</button>`).join('')}</div></div>`).join('')}
         </div>
-        ${K.farmaco ? `<div class="passo"><h3><span class="n">2</span>Per quale uso lo prescrivi?</h3>
+        ${K.farmaco && !sospeso ? `<div class="passo"><h3><span class="n">2</span>Per quale uso lo prescrivi?</h3>
           <div class="scelte colonna">${inds.map((i) => `<button type="button" class="scelta" data-ind="${esc(i.id)}" aria-pressed="${K.indicazione === i.id}">${esc(i.titolo)}${i.descrizione ? `<small>${esc(i.descrizione)}</small>` : ''}</button>`).join('')}
           <button type="button" class="scelta" data-ind="${INDICAZIONE_ALTRO}" aria-pressed="${K.indicazione === INDICAZIONE_ALTRO}">Un altro uso<small>Non è fra quelli che la Nota ${esc(N.codice)} prevede per questo farmaco</small></button></div>
         </div>` : ''}
@@ -373,11 +382,19 @@ function aggiornaEsito(P, N, pac) {
     e.textContent = msg; inp.setAttribute('aria-invalid', String(!!msg));
     if (msg) erroriCampo = true;
   }
+  const fSel = pac.farmaci.find((f) => f.id === K.farmaco);
+  if (farmacoSospeso(fSel, opzioniMotore())) {
+    const barra = $('#barra-esito', P);
+    barra.hidden = false; barra.className = 'barra-esito forse'; barra.textContent = 'Nessun esito per questo farmaco · vedi perché';
+    box.innerHTML = `<div class="verdetto forse"><strong>Nessun esito per ${esc(fSel.nome)}</strong><span>${esc(fSel.sospeso.motivo)}</span></div>${citazione(pac, fSel.sospeso.citazione)}<p class="piccolo">Il punto è descritto nella linguetta «Punti aperti». Per gli altri farmaci della Nota la verifica funziona.</p>`;
+    return;
+  }
   if (!K.farmaco || !K.indicazione) {
+    const barra = $('#barra-esito', P); if (barra) barra.hidden = true;
     box.innerHTML = `<div class="verdetto"><strong>Nessun esito ancora</strong><span>${K.farmaco ? 'Scegli l\'uso per cui prescrivi il farmaco.' : 'Scegli il farmaco.'}</span></div><p class="piccolo">La verifica confronta i dati che inserisci con le condizioni scritte nella Nota ${esc(N.codice)}. Non calcola dosi e non valuta se la terapia è appropriata.</p>`;
     return;
   }
-  const opzioni = { ammetti_bozza: S.indice.anteprima, fonti_verificate: fontiVerificate() };
+  const opzioni = opzioniMotore();
   const caso = { farmaco: K.farmaco, indicazione: K.indicazione, valori: { ...K.valori } };
   const R = erroriCampo ? { esito: ESITI.INGRESSO_NON_VALIDO, motivo: 'dati_non_validi', criteri: [], mancanti: [], adempimenti: [], errori: [] } : valuta(pac, caso, opzioni);
   const nomeF = pac.farmaci.find((f) => f.id === K.farmaco)?.nome;
@@ -409,6 +426,7 @@ function aggiornaEsito(P, N, pac) {
   barra.hidden = false; barra.className = 'barra-esito ' + T[0]; barra.textContent = T[1] + ' · vedi il dettaglio';
   box.innerHTML = `
     <div class="verdetto ${T[0]}"><strong>${esc(T[1])}</strong><span>${esc(T[2])}</span></div>
+    ${fSel?.sospeso?.dal ? `<div class="avviso"><strong>Cambia dal ${esc(data(fSel.sospeso.dal))}.</strong> ${esc(fSel.sospeso.motivo)}</div>` : ''}
     <p class="piccolo">${esc(nomeF)}${ind ? ' · ' + esc(ind.titolo) : K.indicazione === INDICAZIONE_ALTRO ? ' · un altro uso' : ''}</p>
     ${criteri ? `<h4>Condizioni della Nota</h4><ul class="criteri">${criteri}</ul>` : ''}
     ${adempimenti.length ? `<h4>Per prescrivere a carico del Servizio sanitario</h4><ul>${adempimenti.map((a) => `<li>${esc(a.testo)}</li>`).join('')}</ul>` : ''}

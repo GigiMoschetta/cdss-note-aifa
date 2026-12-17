@@ -14,7 +14,7 @@ FILES={'sintesi':('00-sintesi','In sintesi'),'fonti-ufficiali':('01-fonti-uffici
 'funzioni':('06-funzioni-della-tesi','Le funzioni della tesi'),'catena':('07-catena-dei-documenti','Catena dei documenti e agente con browser'),'documenti':('08-documenti-del-paziente','Documenti del paziente in locale'),
 'responsabilita':('09-responsabilita','Responsabilità'),'costi':('10-costi','Costo per utente'),'architettura':('11-architettura','Architettura'),'ux':('12-interfaccia','Interfaccia'),
 'tutte':('13-tutte-le-note','Estensione a tutte le Note'),'roadmap':('14-roadmap','Roadmap'),'decisioni':('15-decisioni','Decisioni'),'fonti':('16-fonti','Fonti'),
-'tracciabilita':('17-tracciabilita','Tracciabilità e osservabilità'),'infrastruttura':('18-infrastruttura','Server di casa')}
+'tracciabilita':('17-tracciabilita','Tracciabilità e osservabilità'),'infrastruttura':('18-infrastruttura','Dove gira il servizio'),'webapp':('19-web-app-e-verifica','Web app e verifica')}
 anchor={k:v[0]+'.md' for k,v in FILES.items()}
 figs=iter(['catena-nota-97','architettura'])
 def prep(b):

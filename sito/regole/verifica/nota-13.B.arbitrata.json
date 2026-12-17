@@ -1,0 +1,1825 @@
+{
+ "formato": "regole-nota/1",
+ "nota": "13",
+ "stato": "bozza",
+ "fonte": {
+  "file": "docs/1728026__nota-13.pdf",
+  "sha256": "83c327ea2fe8d757afd21488bafce50810dcd3667b5772e89104c5c008731a18",
+  "url": "https://www.aifa.gov.it/documents/20142/1728026/nota-13.pdf",
+  "etichetta": "Nota 13",
+  "in_vigore_dal": "2023-02-08",
+  "atto": "Determina AIFA n. DG/26/2023 del 19 gennaio 2023, «Aggiornamento della Nota AIFA n. 13 di cui alla determina n. DG 560 del 1° dicembre 2022», Gazzetta Ufficiale, Serie generale, n. 31 del 7 febbraio 2023 (23A00572)"
+ },
+ "variabili": {
+  "categoria_rischio": {
+   "tipo": "scelta",
+   "etichetta": "Categoria di rischio cardiovascolare",
+   "domanda": "In quale categoria di rischio cardiovascolare la Nota 13 colloca il paziente?",
+   "aiuto": "Il servizio non calcola il rischio: la categoria la stabilisce il medico. La Nota la definisce nel riquadro (colonna «Classificazione dei pazienti»), nelle Precisazioni di pagina 1 e nel paragrafo «Classificazione in base al livello di rischio» (pagine 6-7); la carta del rischio è a pagina 4. Il calcolo secondo le carte va effettuato solo per i pazienti senza evidenza di malattia. Per definizione sono a rischio alto: risk score ≥5% e <10% per CVD fatale a 10 anni, dislipidemie familiari, ipertensione severa, diabete senza fattori di rischio CV e senza danno d'organo, IRC moderata (FG 30-59 ml/min/1.73m2). Sono a rischio molto alto: score ≥10%, malattia coronarica, stroke ischemico, arteriopatie periferiche, pregresso infarto, bypass aorto-coronarico, diabete con uno o più fattori di rischio CV e/o markers di danno d'organo (come la microalbuminuria), IRC grave (FG 15-29 ml/min/1.73m2). Attenzione: per uno score pari a 5% il testo non è coerente (riquadro: moderato «4-5%», alto «>5% <10%»; Precisazioni: alto «≥5% e <10%»).",
+   "valori": [
+    {
+     "id": "basso",
+     "etichetta": "Rischio basso (score 0-1%)"
+    },
+    {
+     "id": "medio",
+     "etichetta": "Rischio medio (score 2-3%)"
+    },
+    {
+     "id": "moderato",
+     "etichetta": "Rischio moderato (score 4-5%)"
+    },
+    {
+     "id": "alto",
+     "etichetta": "Rischio alto (score >5% e <10%, oppure una delle condizioni che la Nota considera a rischio alto)"
+    },
+    {
+     "id": "molto_alto",
+     "etichetta": "Rischio molto alto (score ≥10%, oppure una delle condizioni che la Nota considera a rischio molto alto)"
+    }
+   ]
+  },
+  "ipercolesterolemia_non_corretta_dieta": {
+   "tipo": "booleano",
+   "etichetta": "Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi",
+   "domanda": "Dopo la sola dieta, seguita per almeno tre mesi, l'ipercolesterolemia è rimasta non corretta?",
+   "aiuto": "Rispondere «sì» solo se la dieta è stata seguita per almeno tre mesi e l'ipercolesterolemia non è stata corretta. La Nota non definisce quando l'ipercolesterolemia è «corretta»; il riquadro indica per ogni categoria di rischio un target di colesterolo LDL (rischio medio <130, moderato <115, alto <100, molto alto <70 mg/dL).",
+   "giudizio": true
+  },
+  "ldl_senza_farmaci": {
+   "tipo": "numero",
+   "etichetta": "Colesterolo LDL prima della terapia farmacologica",
+   "domanda": "Qual è il valore di colesterolo LDL prima di iniziare la terapia ipolipemizzante (ultimo valore senza farmaci)?",
+   "aiuto": "È il valore su cui si decide l'ammissione alla terapia: non il valore ottenuto in corso di trattamento farmacologico.",
+   "unita": "mg/dL",
+   "min": 10,
+   "max": 1000,
+   "decimali": 0
+  },
+  "stile_vita_sei_mesi": {
+   "tipo": "booleano",
+   "etichetta": "Modifica dello stile di vita per almeno 6 mesi",
+   "domanda": "La modifica dello stile di vita è stata seguita per almeno 6 mesi?"
+  },
+  "ldl_con_primo_livello": {
+   "tipo": "numero",
+   "etichetta": "Colesterolo LDL in corso di trattamento di 1° livello (statine)",
+   "domanda": "Qual è il valore di colesterolo LDL in corso di trattamento con le statine di 1° livello?",
+   "aiuto": "Serve a stabilire se il target terapeutico della categoria di rischio (alto: colesterolo LDL <100 mg/dL; molto alto: <70 mg/dL) è stato raggiunto con il trattamento di 1° livello.",
+   "unita": "mg/dL",
+   "min": 10,
+   "max": 1000,
+   "decimali": 0
+  },
+  "primo_livello_adeguato": {
+   "tipo": "booleano",
+   "etichetta": "Trattamento di 1° livello a dosaggio adeguato e per un congruo periodo di tempo",
+   "domanda": "Il trattamento di 1° livello è stato condotto a dosaggio adeguato e per un congruo periodo di tempo?",
+   "aiuto": "La Nota non precisa quale dosaggio sia «adeguato» né quale periodo sia «congruo»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "primo_livello_insufficiente": {
+   "tipo": "booleano",
+   "etichetta": "Trattamento di prima linea insufficiente",
+   "domanda": "Il trattamento di prima linea (1° livello o I scelta), a dosaggio adeguato e per un congruo periodo di tempo, si è dimostrato insufficiente?",
+   "aiuto": "La Nota parla di trattamento «insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL». Per le dislipidemie familiari e per l'insufficienza renale cronica il riquadro non indica un target numerico in funzione del quale passare al livello successivo; le Precisazioni collocano i pazienti con dislipidemie familiari e con IRC moderata nel rischio alto (target colesterolo LDL <100 mg/dL) e quelli con IRC grave nel rischio molto alto (target <70 mg/dL). La valutazione è del medico.",
+   "giudizio": true
+  },
+  "effetti_collaterali_primo_livello": {
+   "tipo": "booleano",
+   "etichetta": "Effetti collaterali indotti dal trattamento di prima linea",
+   "domanda": "Il trattamento di prima linea (1° livello o I scelta) ha indotto effetti collaterali?"
+  },
+  "effetti_collaterali_severi_statine": {
+   "tipo": "booleano",
+   "etichetta": "Effetti collaterali severi nei primi 6 mesi di terapia con altre statine",
+   "domanda": "C'è stata evidenza di effetti collaterali severi nei primi 6 mesi di terapia con altre statine?",
+   "aiuto": "La Nota non definisce quali effetti collaterali siano «severi»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "modalita_ezetimibe": {
+   "tipo": "scelta",
+   "etichetta": "Modalità di prescrizione di ezetimibe",
+   "domanda": "Ezetimibe è prescritto in associazione a una statina o in monoterapia?",
+   "valori": [
+    {
+     "id": "associazione_statine",
+     "etichetta": "In associazione a una statina (estemporanea o precostituita)"
+    },
+    {
+     "id": "monoterapia",
+     "etichetta": "In monoterapia"
+    }
+   ]
+  },
+  "intolleranza_statine": {
+   "tipo": "booleano",
+   "etichetta": "Intolleranza alle statine",
+   "domanda": "Il paziente è intollerante alle statine?",
+   "aiuto": "La Nota non definisce l'intolleranza alle statine: lo valuta il medico.",
+   "giudizio": true
+  },
+  "statine_dose_ottimale": {
+   "tipo": "booleano",
+   "etichetta": "Statine a dose considerata ottimale",
+   "domanda": "La terapia con statine con cui è stato misurato il colesterolo LDL è a dose considerata ottimale?",
+   "aiuto": "La Nota non precisa quale dose sia «considerata ottimale»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "statine_ottimali_target_non_raggiunto": {
+   "tipo": "booleano",
+   "etichetta": "Target non raggiunto con statine a dose considerata ottimale",
+   "domanda": "Le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico?",
+   "aiuto": "Per le dislipidemie familiari il riquadro non indica un target numerico. Le Precisazioni collocano i pazienti con dislipidemie familiari nel rischio alto, con target di colesterolo LDL <100 mg/dL; il paragrafo sulle dislipidemie familiari indica come obiettivo «portare la colesterolemia a valori più bassi possibile». La valutazione è del medico.",
+   "giudizio": true
+  },
+  "in_trattamento_statine": {
+   "tipo": "booleano",
+   "etichetta": "Paziente in trattamento con statine",
+   "domanda": "Il paziente è in trattamento con statine?"
+  },
+  "sesso": {
+   "tipo": "scelta",
+   "etichetta": "Sesso",
+   "domanda": "Qual è il sesso del paziente?",
+   "aiuto": "La soglia del colesterolo HDL è diversa per maschi e femmine.",
+   "valori": [
+    {
+     "id": "m",
+     "etichetta": "Maschio"
+    },
+    {
+     "id": "f",
+     "etichetta": "Femmina"
+    }
+   ]
+  },
+  "colesterolo_hdl": {
+   "tipo": "numero",
+   "etichetta": "Colesterolo HDL",
+   "domanda": "Qual è il valore di colesterolo HDL in corso di trattamento con statine, prima di iniziare il fibrato?",
+   "unita": "mg/dL",
+   "min": 1,
+   "max": 200,
+   "decimali": 0
+  },
+  "trigliceridi": {
+   "tipo": "numero",
+   "etichetta": "Trigliceridi",
+   "domanda": "Qual è il valore dei trigliceridi prima di iniziare il farmaco che si sta valutando?",
+   "unita": "mg/dL",
+   "min": 10,
+   "max": 15000,
+   "decimali": 0
+  },
+  "diagnosi_fh": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi di ipercolesterolemia familiare monogenica (FH)",
+   "domanda": "Il paziente ha una diagnosi di ipercolesterolemia familiare monogenica (FH) secondo i criteri del paragrafo della Nota?",
+   "aiuto": "Il servizio non verifica i criteri diagnostici: la diagnosi è del medico. Paragrafo «Ipercolesterolemia familiare monogenica, o FH» (pagine 8-9): la diagnosi certa si ottiene con l'analisi molecolare; nella pratica clinica i cardini dei criteri includono colesterolemia LDL superiore a 190 mg/dL più trasmissione verticale della malattia, documentata dalla presenza di analoga alterazione biochimica nei familiari del probando. In assenza di informazioni sul profilo lipidico dei familiari il sospetto è molto forte se, insieme alla colesterolemia LDL superiore a 190 mg/dL, si osservano xantomatosi tendinea nel probando, oppure anamnesi positiva per cardiopatia ischemica precoce (prima dei 55 anni negli uomini, prima dei 60 nelle donne) nel probando o nei familiari di I e II grado, o grave ipercolesterolemia in figli in età prepubere. Vanno prima escluse le forme di iperlipidemia secondaria o da farmaci."
+  },
+  "diagnosi_fch": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi di iperlipidemia familiare combinata (FCH)",
+   "domanda": "Il paziente ha una diagnosi di iperlipidemia familiare combinata secondo i criteri del paragrafo della Nota?",
+   "aiuto": "Il servizio non verifica i criteri diagnostici: la diagnosi è del medico. Paragrafo «Iperlipidemia combinata familiare, o FCH» (pagina 9): colesterolemia LDL superiore a 160 mg/dL e/o trigliceridemia superiore a 200 mg/dL, più documentazione nei membri della stessa famiglia (I e II grado) di più casi di ipercolesterolemia e/o ipertrigliceridemia (fenotipi multipli). In assenza di documentazione sui familiari, la dislipidemia familiare è fortemente sospetta in presenza di una diagnosi anamnestica o clinica o strumentale di arteriosclerosi precoce. Vanno escluse le famiglie in cui siano presenti unicamente ipercolesterolemia o ipertrigliceridemia, e prima ancora le forme di iperlipidemia secondaria o da farmaci."
+  },
+  "diagnosi_disbetalipoproteinemia": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi di disbetalipoproteinemia familiare",
+   "domanda": "Il paziente ha una diagnosi di disbetalipoproteinemia familiare secondo i criteri del paragrafo della Nota?",
+   "aiuto": "Il servizio non verifica i criteri diagnostici: la diagnosi è del medico. Paragrafo «Disbetalipoproteinemia familiare» (pagine 9-10): valori sia di colesterolemia che di trigliceridemia intorno ai 400-500 mg/dL più presenza di larga banda beta alla elettroforesi delle lipoproteine; la presenza di xantomi tuberosi o di xantomi striati palmari aumenta la validità della diagnosi. Vanno prima escluse le forme di iperlipidemia secondaria o da farmaci."
+  },
+  "diagnosi_iperchilomicronemia": {
+   "tipo": "booleano",
+   "etichetta": "Diagnosi di iperchilomicronemia o di grave ipertrigliceridemia familiare",
+   "domanda": "Il paziente ha una diagnosi di iperchilomicronemia o di grave ipertrigliceridemia, fra le dislipidemie familiari?",
+   "aiuto": "La Nota elenca queste forme fra le dislipidemie familiari ma non riporta un paragrafo con i loro criteri diagnostici e non definisce quando un'ipertrigliceridemia è «grave»: la diagnosi è del medico. Vanno prima escluse le forme di iperlipidemia secondaria o da farmaci.",
+   "giudizio": true
+  },
+  "associazione_fibrati_pufa": {
+   "tipo": "booleano",
+   "etichetta": "Fibrato e PUFA-N3 in associazione",
+   "domanda": "Fibrato e PUFA-N3 sono prescritti in associazione fra loro?"
+  },
+  "filtrato_glomerulare": {
+   "tipo": "numero",
+   "etichetta": "Filtrato glomerulare (FG)",
+   "domanda": "Qual è il filtrato glomerulare (FG) del paziente?",
+   "aiuto": "Le Precisazioni della Nota definiscono l'IRC moderata come FG 30-59 ml/min/1.73m2 e l'IRC grave come FG 15-29 ml/min/1.73m2.",
+   "unita": "ml/min/1.73m2",
+   "min": 0,
+   "max": 200,
+   "decimali": 0
+  },
+  "associazione_simvastatina_ezetimibe": {
+   "tipo": "booleano",
+   "etichetta": "Simvastatina ed ezetimibe in associazione",
+   "domanda": "Simvastatina ed ezetimibe sono prescritti in associazione fra loro?"
+  },
+  "statina_minima_escrezione_renale": {
+   "tipo": "booleano",
+   "etichetta": "Statina a minima escrezione renale",
+   "domanda": "La statina prescritta è una statina «a minima escrezione renale»?",
+   "aiuto": "Il riquadro rinvia con un asterisco a una nota che nel testo vigente non c'è: la Nota non elenca quali statine siano «a minima escrezione renale». A pagina 10 dice soltanto che una parte minore, meno del 13%, viene eliminata attraverso il rene, in percentuale diversa a seconda della statina. La valutazione è del medico.",
+   "giudizio": true
+  },
+  "iperlipidemia_indotta_farmaci": {
+   "tipo": "booleano",
+   "etichetta": "Iperlipidemia indotta da immunosoppressori, antiretrovirali o inibitori dell'aromatasi",
+   "domanda": "L'iperlipidemia è indotta da farmaci immunosoppressori, antiretrovirali o inibitori dell'aromatasi?"
+  },
+  "iperlipidemia_farmaci_non_corretta_dieta": {
+   "tipo": "booleano",
+   "etichetta": "Iperlipidemia indotta da farmaci non corretta dalla sola dieta",
+   "domanda": "L'iperlipidemia indotta da farmaci è rimasta non corretta dalla sola dieta?",
+   "aiuto": "Per questo ambito il riquadro non indica una durata minima della dieta né un valore al di sotto del quale l'iperlipidemia è «corretta»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "ipertrigliceridemia_predominante": {
+   "tipo": "booleano",
+   "etichetta": "Ipertrigliceridemia predominante",
+   "domanda": "È predominante l'ipertrigliceridemia (iperTG)?",
+   "aiuto": "La Nota non indica una soglia per dire «predominante»: lo valuta il medico.",
+   "giudizio": true
+  },
+  "statine_non_eseguibili": {
+   "tipo": "booleano",
+   "etichetta": "Trattamento con statine non eseguibile",
+   "domanda": "Il paziente non può eseguire il trattamento con statine?",
+   "aiuto": "La Nota non precisa i casi in cui il trattamento con statine non può essere eseguito: lo valuta il medico.",
+   "giudizio": true
+  },
+  "paziente_adulto": {
+   "tipo": "booleano",
+   "etichetta": "Paziente adulto",
+   "domanda": "Il paziente è adulto?",
+   "aiuto": "La Nota parla di «pazienti adulti» e non indica un'età.",
+   "giudizio": true
+  },
+  "dislipidemia_inclusa_nota": {
+   "tipo": "booleano",
+   "etichetta": "Dislipidemia già inclusa nella Nota 13",
+   "domanda": "Il paziente è affetto da una dislipidemia già inclusa nella Nota 13?",
+   "aiuto": "Sono gli ambiti del riquadro: ipercolesterolemia non corretta dalla sola dieta e ipercolesterolemia poligenica; dislipidemie familiari; iperlipidemie in pazienti con insufficienza renale cronica moderata e grave; iperlipidemie indotte da farmaci (immunosoppressori, antiretrovirali, inibitori dell'aromatasi). Le condizioni di ciascun ambito si verificano scegliendo l'indicazione corrispondente."
+  },
+  "gia_controllato_stessi_principi": {
+   "tipo": "booleano",
+   "etichetta": "Già adeguatamente trattato e controllato con gli stessi principi attivi agli stessi dosaggi",
+   "domanda": "Il paziente è già adeguatamente trattato e controllato dall'assunzione contemporanea ed estemporanea dei medesimi principi attivi, agli stessi dosaggi, presenti nella combinazione fissa?",
+   "aiuto": "La Nota non definisce quando il paziente è «adeguatamente» trattato e controllato: lo valuta il medico.",
+   "giudizio": true
+  },
+  "combinazione_fissa": {
+   "tipo": "scelta",
+   "etichetta": "Combinazione a dose fissa prescritta",
+   "domanda": "Quale combinazione a dose fissa viene prescritta?",
+   "valori": [
+    {
+     "id": "atorvastatina_perindopril_amlodipina",
+     "etichetta": "Atorvastatina, perindopril e amlodipina"
+    },
+    {
+     "id": "rosuvastatina_amlodipina",
+     "etichetta": "Rosuvastatina e amlodipina"
+    },
+    {
+     "id": "rosuvastatina_acido_acetilsalicilico",
+     "etichetta": "Rosuvastatina e acido acetilsalicilico"
+    },
+    {
+     "id": "rosuvastatina_ramipril",
+     "etichetta": "Rosuvastatina e ramipril"
+    },
+    {
+     "id": "ramipril_amlodipina_atorvastatina",
+     "etichetta": "Ramipril, amlodipina e atorvastatina"
+    },
+    {
+     "id": "altra",
+     "etichetta": "Un'altra combinazione a dose fissa con farmaci non ipolipemizzanti"
+    }
+   ]
+  }
+ },
+ "farmaci": [
+  {
+   "id": "bezafibrato",
+   "nome": "Bezafibrato"
+  },
+  {
+   "id": "fenofibrato",
+   "nome": "Fenofibrato"
+  },
+  {
+   "id": "gemfibrozil",
+   "nome": "Gemfibrozil"
+  },
+  {
+   "id": "simvastatina",
+   "nome": "Simvastatina"
+  },
+  {
+   "id": "pravastatina",
+   "nome": "Pravastatina"
+  },
+  {
+   "id": "fluvastatina",
+   "nome": "Fluvastatina"
+  },
+  {
+   "id": "lovastatina",
+   "nome": "Lovastatina"
+  },
+  {
+   "id": "atorvastatina",
+   "nome": "Atorvastatina"
+  },
+  {
+   "id": "rosuvastatina",
+   "nome": "Rosuvastatina"
+  },
+  {
+   "id": "pufa_n3",
+   "nome": "PUFA-N3"
+  },
+  {
+   "id": "ezetimibe",
+   "nome": "Ezetimibe"
+  }
+ ],
+ "indicazioni": [
+  {
+   "id": "I1",
+   "farmaci": [
+    "simvastatina",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina"
+   ],
+   "criteri": [
+    {
+     "id": "I1.C1",
+     "condizione": {
+      "in": "categoria_rischio",
+      "valori": [
+       "medio",
+       "moderato",
+       "alto",
+       "molto_alto"
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "(*) Per i pazienti con livello di rischio basso (score 0-1%) è indicata solamente la modifica dello stile di vita."
+     }
+    },
+    {
+     "id": "I1.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "ipercolesterolemia_non_corretta_dieta"
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "molto_alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 70
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 100
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "La prescrizione a carico del SSN è limitata ai pazienti affetti da: Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi°,"
+     }
+    },
+    {
+     "id": "I1.C3",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "moderato",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 130
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Pazienti con Colesterolo LDL <130 Modifica dello stile simvastatina rischio medio:"
+     }
+    },
+    {
+     "id": "I1.C4",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 115
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <115 simvastatina rischio moderato:"
+     }
+    },
+    {
+     "id": "I1.C5",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "moderato",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 100
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <100 simvastatina rosuvastatina rischio alto:"
+     }
+    },
+    {
+     "id": "I1.C6",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "moderato",
+         "alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 70
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <70 atorvastatina§ ezetimibe più rischio molto alto:"
+     }
+    },
+    {
+     "id": "I1.C7",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "moderato",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "vero": "stile_vita_sei_mesi"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "I pazienti con risk score >1% e <4% sono da considerare a rischio medio; per tali pazienti è indicata la modifica dello stile di vita per almeno 6 mesi prima di prendere in esame il trattamento farmacologico."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I2",
+   "farmaci": [
+    "rosuvastatina"
+   ],
+   "criteri": [
+    {
+     "id": "I2.C1",
+     "condizione": {
+      "in": "categoria_rischio",
+      "valori": [
+       "alto",
+       "molto_alto"
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <100 simvastatina rosuvastatina rischio alto:"
+     }
+    },
+    {
+     "id": "I2.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "ipercolesterolemia_non_corretta_dieta"
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "molto_alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 70
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 100
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "La prescrizione a carico del SSN è limitata ai pazienti affetti da: Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi°,"
+     }
+    },
+    {
+     "id": "I2.C3",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 100
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <100 simvastatina rosuvastatina rischio alto:"
+     }
+    },
+    {
+     "id": "I2.C4",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 70
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <70 atorvastatina§ ezetimibe più rischio molto alto:"
+     }
+    },
+    {
+     "id": "I2.C5",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "molto_alto"
+        ]
+       },
+       {
+        "e": [
+         {
+          "vero": "primo_livello_adeguato"
+         },
+         {
+          "cfr": "ldl_con_primo_livello",
+          "op": ">=",
+          "valore": 100
+         }
+        ]
+       },
+       {
+        "vero": "effetti_collaterali_primo_livello"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 5,
+      "testo": "L’impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali."
+     }
+    },
+    {
+     "id": "I2.C6",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "alto"
+        ]
+       },
+       {
+        "vero": "effetti_collaterali_severi_statine"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "rosuvastatina nei pazienti in cui ci sia stata evidenza di effetti collaterali severi nei primi 6 mesi di terapia con altre statine"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I3",
+   "farmaci": [
+    "ezetimibe"
+   ],
+   "criteri": [
+    {
+     "id": "I3.C1",
+     "condizione": {
+      "in": "categoria_rischio",
+      "valori": [
+       "medio",
+       "moderato",
+       "alto",
+       "molto_alto"
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "(*) Per i pazienti con livello di rischio basso (score 0-1%) è indicata solamente la modifica dello stile di vita."
+     }
+    },
+    {
+     "id": "I3.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "ipercolesterolemia_non_corretta_dieta"
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "molto_alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 70
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 100
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "La prescrizione a carico del SSN è limitata ai pazienti affetti da: Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi°,"
+     }
+    },
+    {
+     "id": "I3.C3",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "moderato",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 130
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "Pazienti con Colesterolo LDL <130 Modifica dello stile simvastatina rischio medio:"
+     }
+    },
+    {
+     "id": "I3.C4",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 115
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <115 simvastatina rischio moderato:"
+     }
+    },
+    {
+     "id": "I3.C5",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "moderato",
+         "molto_alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 100
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <100 simvastatina rosuvastatina rischio alto:"
+     }
+    },
+    {
+     "id": "I3.C6",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "medio",
+         "moderato",
+         "alto"
+        ]
+       },
+       {
+        "cfr": "ldl_senza_farmaci",
+        "op": ">=",
+        "valore": 70
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <70 atorvastatina§ ezetimibe più rischio molto alto:"
+     }
+    },
+    {
+     "id": "I3.C7",
+     "condizione": {
+      "o": [
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "basso",
+         "moderato",
+         "alto",
+         "molto_alto"
+        ]
+       },
+       {
+        "vero": "stile_vita_sei_mesi"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "I pazienti con risk score >1% e <4% sono da considerare a rischio medio; per tali pazienti è indicata la modifica dello stile di vita per almeno 6 mesi prima di prendere in esame il trattamento farmacologico."
+     }
+    },
+    {
+     "id": "I3.C8",
+     "condizione": {
+      "o": [
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "associazione_statine"
+        ]
+       },
+       {
+        "vero": "intolleranza_statine"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "(**) Nei pazienti che siano intolleranti alle statine, per il conseguimento del target terapeutico è rimborsato il trattamento con ezetimibe in monoterapia"
+     }
+    },
+    {
+     "id": "I3.C9",
+     "condizione": {
+      "o": [
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "monoterapia"
+        ]
+       },
+       {
+        "in": "categoria_rischio",
+        "valori": [
+         "alto",
+         "molto_alto"
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti con Colesterolo LDL <70 atorvastatina§ ezetimibe più rischio molto alto:"
+     }
+    },
+    {
+     "id": "I3.C10",
+     "condizione": {
+      "o": [
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "monoterapia"
+        ]
+       },
+       {
+        "e": [
+         {
+          "vero": "statine_dose_ottimale"
+         },
+         {
+          "o": [
+           {
+            "e": [
+             {
+              "in": "categoria_rischio",
+              "valori": [
+               "alto"
+              ]
+             },
+             {
+              "cfr": "ldl_con_primo_livello",
+              "op": ">=",
+              "valore": 100
+             }
+            ]
+           },
+           {
+            "e": [
+             {
+              "in": "categoria_rischio",
+              "valori": [
+               "molto_alto"
+              ]
+             },
+             {
+              "cfr": "ldl_con_primo_livello",
+              "op": ">=",
+              "valore": 70
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "l’associazione tra ezetimibe e statine sia in forma precostituita che estemporanea è utile e rimborsata dal SSN solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I4",
+   "farmaci": [
+    "bezafibrato",
+    "fenofibrato",
+    "gemfibrozil"
+   ],
+   "criteri": [
+    {
+     "id": "I4.C1",
+     "condizione": {
+      "in": "categoria_rischio",
+      "valori": [
+       "medio",
+       "moderato",
+       "alto",
+       "molto_alto"
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "(*) Per i pazienti con livello di rischio basso (score 0-1%) è indicata solamente la modifica dello stile di vita."
+     }
+    },
+    {
+     "id": "I4.C2",
+     "condizione": {
+      "o": [
+       {
+        "vero": "ipercolesterolemia_non_corretta_dieta"
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "molto_alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 70
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "categoria_rischio",
+          "valori": [
+           "alto"
+          ]
+         },
+         {
+          "cfr": "ldl_senza_farmaci",
+          "op": ">",
+          "valore": 100
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 1,
+      "testo": "La prescrizione a carico del SSN è limitata ai pazienti affetti da: Ipercolesterolemia non corretta dalla sola dieta, seguita per almeno tre mesi°,"
+     }
+    },
+    {
+     "id": "I4.C3",
+     "condizione": {
+      "vero": "in_trattamento_statine"
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "Pazienti in fibrati^ trattamento con statine con HDL basse (<40 mg nei M e 50 nelle F) e/o trigliceridi elevati (>200mg/dL)"
+     }
+    },
+    {
+     "id": "I4.C4",
+     "condizione": {
+      "o": [
+       {
+        "e": [
+         {
+          "in": "sesso",
+          "valori": [
+           "m"
+          ]
+         },
+         {
+          "cfr": "colesterolo_hdl",
+          "op": "<",
+          "valore": 40
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "sesso",
+          "valori": [
+           "f"
+          ]
+         },
+         {
+          "cfr": "colesterolo_hdl",
+          "op": "<",
+          "valore": 50
+         }
+        ]
+       },
+       {
+        "cfr": "trigliceridi",
+        "op": ">",
+        "valore": 200
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 2,
+      "testo": "HDL basse (<40 mg nei M e 50 nelle F) e/o trigliceridi elevati (>200mg/dL)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I5",
+   "farmaci": [
+    "simvastatina",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina",
+    "rosuvastatina",
+    "ezetimibe"
+   ],
+   "criteri": [
+    {
+     "id": "I5.C1",
+     "condizione": {
+      "vero": "diagnosi_fh"
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Dislipidemie familiari secondo i criteri specificati al relativo paragrafo"
+     }
+    },
+    {
+     "id": "I5.C2",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "associazione_statine"
+        ]
+       },
+       {
+        "vero": "intolleranza_statine"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "(**) Nei pazienti che siano intolleranti alle statine, per il conseguimento del target terapeutico è rimborsato il trattamento con ezetimibe in monoterapia"
+     }
+    },
+    {
+     "id": "I5.C3",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "monoterapia"
+        ]
+       },
+       {
+        "vero": "statine_ottimali_target_non_raggiunto"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "l’associazione tra ezetimibe e statine sia in forma precostituita che estemporanea è utile e rimborsata dal SSN solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I6",
+   "farmaci": [
+    "simvastatina",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina",
+    "rosuvastatina",
+    "pufa_n3",
+    "ezetimibe"
+   ],
+   "criteri": [
+    {
+     "id": "I6.C1",
+     "condizione": {
+      "vero": "diagnosi_fch"
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Dislipidemie familiari secondo i criteri specificati al relativo paragrafo"
+     }
+    },
+    {
+     "id": "I6.C2",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina"
+        ]
+       },
+       {
+        "farmaco_in": [
+         "ezetimibe"
+        ]
+       },
+       {
+        "vero": "primo_livello_insufficiente"
+       },
+       {
+        "vero": "effetti_collaterali_primo_livello"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 5,
+      "testo": "L’impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali."
+     }
+    },
+    {
+     "id": "I6.C3",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina",
+         "pufa_n3"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "associazione_statine"
+        ]
+       },
+       {
+        "vero": "intolleranza_statine"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "(**) Nei pazienti che siano intolleranti alle statine, per il conseguimento del target terapeutico è rimborsato il trattamento con ezetimibe in monoterapia"
+     }
+    },
+    {
+     "id": "I6.C4",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina",
+         "pufa_n3"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "monoterapia"
+        ]
+       },
+       {
+        "vero": "statine_ottimali_target_non_raggiunto"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "l’associazione tra ezetimibe e statine sia in forma precostituita che estemporanea è utile e rimborsata dal SSN solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I7",
+   "farmaci": [
+    "simvastatina",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina",
+    "bezafibrato",
+    "fenofibrato",
+    "gemfibrozil",
+    "rosuvastatina",
+    "ezetimibe"
+   ],
+   "criteri": [
+    {
+     "id": "I7.C1",
+     "condizione": {
+      "vero": "diagnosi_disbetalipoproteinemia"
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Dislipidemie familiari secondo i criteri specificati al relativo paragrafo"
+     }
+    },
+    {
+     "id": "I7.C2",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "bezafibrato",
+         "fenofibrato",
+         "gemfibrozil"
+        ]
+       },
+       {
+        "farmaco_in": [
+         "ezetimibe"
+        ]
+       },
+       {
+        "vero": "primo_livello_insufficiente"
+       },
+       {
+        "vero": "effetti_collaterali_primo_livello"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 5,
+      "testo": "L’impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali."
+     }
+    },
+    {
+     "id": "I7.C3",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "bezafibrato",
+         "fenofibrato",
+         "gemfibrozil",
+         "rosuvastatina"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "associazione_statine"
+        ]
+       },
+       {
+        "vero": "intolleranza_statine"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "(**) Nei pazienti che siano intolleranti alle statine, per il conseguimento del target terapeutico è rimborsato il trattamento con ezetimibe in monoterapia"
+     }
+    },
+    {
+     "id": "I7.C4",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "bezafibrato",
+         "fenofibrato",
+         "gemfibrozil",
+         "rosuvastatina"
+        ]
+       },
+       {
+        "in": "modalita_ezetimibe",
+        "valori": [
+         "monoterapia"
+        ]
+       },
+       {
+        "vero": "statine_ottimali_target_non_raggiunto"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 6,
+      "testo": "l’associazione tra ezetimibe e statine sia in forma precostituita che estemporanea è utile e rimborsata dal SSN solo nei pazienti nei quali le statine a dose considerata ottimale non consentono di raggiungere il target terapeutico."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I8",
+   "farmaci": [
+    "bezafibrato",
+    "fenofibrato",
+    "gemfibrozil",
+    "pufa_n3"
+   ],
+   "criteri": [
+    {
+     "id": "I8.C1",
+     "condizione": {
+      "vero": "diagnosi_iperchilomicronemia"
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Dislipidemie familiari secondo i criteri specificati al relativo paragrafo"
+     }
+    },
+    {
+     "id": "I8.C2",
+     "condizione": {
+      "o": [
+       {
+        "falso": "associazione_fibrati_pufa"
+       },
+       {
+        "vero": "primo_livello_insufficiente"
+       },
+       {
+        "vero": "effetti_collaterali_primo_livello"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 5,
+      "testo": "L’impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I9",
+   "farmaci": [
+    "pufa_n3"
+   ],
+   "criteri": [
+    {
+     "id": "I9.C1",
+     "condizione": {
+      "tra": "filtrato_glomerulare",
+      "min": 15,
+      "max": 59
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Iperlipidemie in pazienti con insufficienza renale cronica moderata e grave"
+     }
+    },
+    {
+     "id": "I9.C2",
+     "condizione": {
+      "cfr": "trigliceridi",
+      "op": ">=",
+      "valore": 500
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "per livelli di Trigliceridi ≥500 mg/dL PUFA-N3"
+     }
+    }
+   ]
+  },
+  {
+   "id": "I10",
+   "farmaci": [
+    "simvastatina",
+    "ezetimibe",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina",
+    "rosuvastatina"
+   ],
+   "criteri": [
+    {
+     "id": "I10.C1",
+     "condizione": {
+      "tra": "filtrato_glomerulare",
+      "min": 15,
+      "max": 59
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "Iperlipidemie in pazienti con insufficienza renale cronica moderata e grave"
+     }
+    },
+    {
+     "id": "I10.C2",
+     "condizione": {
+      "cfr": "ldl_senza_farmaci",
+      "op": ">=",
+      "valore": 130
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "per livelli di LDL-C ≥130 mg/dL I scelta: simvastatina + ezetimibe"
+     }
+    },
+    {
+     "id": "I10.C3",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina"
+        ]
+       },
+       {
+        "vero": "associazione_simvastatina_ezetimibe"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "I scelta: simvastatina + ezetimibe"
+     }
+    },
+    {
+     "id": "I10.C4",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "ezetimibe"
+        ]
+       },
+       {
+        "vero": "statina_minima_escrezione_renale"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 3,
+      "testo": "II scelta: altre statine a minima escrezione renale*"
+     }
+    },
+    {
+     "id": "I10.C5",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "ezetimibe"
+        ]
+       },
+       {
+        "vero": "primo_livello_insufficiente"
+       },
+       {
+        "vero": "effetti_collaterali_primo_livello"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 5,
+      "testo": "L’impiego di farmaci di seconda ed eventualmente terza scelta può essere ammesso solo quando il trattamento di prima linea a dosaggio adeguato e per un congruo periodo di tempo si sia dimostrato insufficiente al raggiungimento della riduzione attesa del colesterolo LDL e/o della riduzione di almeno il 50% del colesterolo LDL o abbia indotto effetti collaterali."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I11",
+   "farmaci": [
+    "simvastatina",
+    "pravastatina",
+    "fluvastatina",
+    "lovastatina",
+    "atorvastatina",
+    "rosuvastatina",
+    "bezafibrato",
+    "fenofibrato",
+    "gemfibrozil",
+    "ezetimibe"
+   ],
+   "criteri": [
+    {
+     "id": "I11.C1",
+     "condizione": {
+      "vero": "iperlipidemia_indotta_farmaci"
+     },
+     "citazione": {
+      "pagina": 10,
+      "testo": "Iperlipidemia indotte da farmaci (immunosoppressori, antiretrovirali e inibitori della aromatasi)"
+     }
+    },
+    {
+     "id": "I11.C2",
+     "condizione": {
+      "vero": "iperlipidemia_farmaci_non_corretta_dieta"
+     },
+     "citazione": {
+      "pagina": 4,
+      "testo": "Iperlipidemie indotte da farmaci non corrette dalla sola dieta secondo i criteri esplicativi specificati al relativo paragrafo"
+     }
+    },
+    {
+     "id": "I11.C3",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina",
+         "ezetimibe"
+        ]
+       },
+       {
+        "vero": "ipertrigliceridemia_predominante"
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 4,
+      "testo": "Fibrati nel caso sia predominante l’iperTG."
+     }
+    },
+    {
+     "id": "I11.C4",
+     "condizione": {
+      "o": [
+       {
+        "farmaco_in": [
+         "simvastatina",
+         "pravastatina",
+         "fluvastatina",
+         "lovastatina",
+         "atorvastatina",
+         "rosuvastatina",
+         "bezafibrato",
+         "fenofibrato",
+         "gemfibrozil"
+        ]
+       },
+       {
+        "e": [
+         {
+          "in": "modalita_ezetimibe",
+          "valori": [
+           "monoterapia"
+          ]
+         },
+         {
+          "o": [
+           {
+            "vero": "intolleranza_statine"
+           },
+           {
+            "vero": "statine_non_eseguibili"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 4,
+      "testo": "Ezetimibe in monoterapia per i pazienti che non tollerano il trattamento con statine o non possono eseguirlo."
+     }
+    }
+   ]
+  },
+  {
+   "id": "I12",
+   "farmaci": [
+    "atorvastatina",
+    "rosuvastatina"
+   ],
+   "criteri": [
+    {
+     "id": "I12.C1",
+     "condizione": {
+      "vero": "paziente_adulto"
+     },
+     "citazione": {
+      "pagina": 11,
+      "testo": "limitatamente a pazienti adulti affetti da dislipidemie già incluse nella Nota 13"
+     }
+    },
+    {
+     "id": "I12.C2",
+     "condizione": {
+      "vero": "dislipidemia_inclusa_nota"
+     },
+     "citazione": {
+      "pagina": 11,
+      "testo": "limitatamente a pazienti adulti affetti da dislipidemie già incluse nella Nota 13"
+     }
+    },
+    {
+     "id": "I12.C3",
+     "condizione": {
+      "vero": "gia_controllato_stessi_principi"
+     },
+     "citazione": {
+      "pagina": 11,
+      "testo": "esclusivamente nei casi in cui il paziente sia già adeguatamente trattato e controllato dall’assunzione contemporanea ed estemporanea dei medesimi principi attivi, agli stessi dosaggi, presenti nelle combinazioni fisse"
+     }
+    },
+    {
+     "id": "I12.C4",
+     "condizione": {
+      "o": [
+       {
+        "e": [
+         {
+          "farmaco_in": [
+           "atorvastatina"
+          ]
+         },
+         {
+          "in": "combinazione_fissa",
+          "valori": [
+           "atorvastatina_perindopril_amlodipina",
+           "ramipril_amlodipina_atorvastatina"
+          ]
+         }
+        ]
+       },
+       {
+        "e": [
+         {
+          "farmaco_in": [
+           "rosuvastatina"
+          ]
+         },
+         {
+          "in": "combinazione_fissa",
+          "valori": [
+           "rosuvastatina_amlodipina",
+           "rosuvastatina_acido_acetilsalicilico",
+           "rosuvastatina_ramipril"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     "citazione": {
+      "pagina": 11,
+      "testo": "Sono ammesse alla rimborsabilità le seguenti combinazioni di principi attivi a dose fissa"
+     }
+    }
+   ]
+  }
+ ],
+ "arbitrato": "Copia di nota-13.B.json con la sola decisione presa a favore della prima formalizzazione: tolta la seconda condizione sull'ezetimibe in associazione (I3.C11, I5.C4, e la parte relativa all'ezetimibe di I6.C2 e I7.C2). Vedi ARBITRATO.md."
+}

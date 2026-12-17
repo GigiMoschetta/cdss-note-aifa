@@ -188,6 +188,18 @@ export function convalida(pacchetto, valori) {
 // caso = { farmaco, indicazione, valori }
 // opzioni = { ammetti_bozza: boolean, fonti_verificate: boolean }
 
+// Un farmaco è sospeso se il pacchetto lo segna «sospeso». Se la sospensione ha una data
+// di inizio («dal», AAAA-MM-GG), vale da quel giorno: chi chiama dichiara la data di oggi
+// in opzioni.oggi. Senza una data di oggi ben scritta la sospensione vale comunque.
+export function farmacoSospeso(farmaco, opzioni = {}) {
+  const s = farmaco && farmaco.sospeso;
+  if (!s) return false;
+  if (!s.dal) return true;
+  const oggi = opzioni.oggi;
+  if (typeof oggi !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(oggi)) return true;
+  return oggi >= s.dal;
+}
+
 export function valuta(pacchetto, caso, opzioni = {}) {
   const base = {
     formato: 'esito/1',
@@ -218,7 +230,7 @@ export function valuta(pacchetto, caso, opzioni = {}) {
   const farmaco = pacchetto.farmaci.find((f) => f.id === caso.farmaco);
   if (!farmaco) return fine(ESITI.FUORI_NOTA, 'farmaco_non_in_nota');
   // Farmaco su cui le fonti ufficiali non concordano: nessun esito, qualunque sia il caso.
-  if (farmaco.sospeso) return fine(ESITI.NOTA_SOSPESA, 'farmaco_sospeso');
+  if (farmacoSospeso(farmaco, opzioni)) return fine(ESITI.NOTA_SOSPESA, 'farmaco_sospeso');
   if (caso.indicazione === INDICAZIONE_ALTRO) return fine(ESITI.FUORI_NOTA, 'uso_non_regolato_dalla_nota');
 
   const ind = pacchetto.indicazioni.find((i) => i.id === caso.indicazione);

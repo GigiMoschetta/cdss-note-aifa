@@ -2,7 +2,7 @@
 
 Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore clinico qualche ora a settimana. Ogni fase ha un criterio di uscita: finché non è raggiunto non si passa oltre.
 
-> **Ordine di costruzione, aggiornato il 16 dicembre.** Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sul server di casa, con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in `documentazione/revisione-del-progetto.md`.
+> **Ordine di costruzione, aggiornato il 17 dicembre.** Le fasi sotto restano; dentro di esse si procede così: (A) database e ingestion in esercizio sulla macchina scelta (VPS raccomandato), con copie di sicurezza e avvisi; (B) sito di consultazione costruito dal database, con pagina di stato e attestato di freschezza; (C) catena del perché sulle quattro Note, con regole riscritte e interpretazioni firmate; (D) i due motori, il verbale e la pagina di verifica, già costruiti e provati sulle quattro Note; (E) spiegazioni generate e verificate; (F) prova chiusa con medici, parere legale, forma di pubblicazione; (G) le altre Note, una alla volta. I passi A e B non dipendono né dal revisore clinico né dal parere legale. Il dettaglio è in `documentazione/revisione-del-progetto.md`.
 
 ## Fase 0 · Decisioni e fonti
 
@@ -19,7 +19,7 @@ Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore 
 
 *3–5 settimane, in parallelo alle fasi 0 e 1*
 
-- Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica.
+- Una pagina per ciascuna delle 30 Note, costruita dal corpus già scaricato: testo ufficiale collegato alla fonte, documenti con stato e impronta, data dell'ultima verifica. **\[costruito\]** Funziona in locale; non è in linea.
 - Ricerca per farmaco e per Nota; storico delle modifiche; avvisi via email.
 - Database e ingestion in esercizio: sorveglianza di pagine, documenti, Gazzetta e norme con il processo già scritto.
 - Nome e grafica propri, condizioni d'uso, informativa sui dati, dichiarazione che non è un servizio di AIFA. Nessun esito sul caso.
@@ -32,7 +32,7 @@ Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore 
 
 - Motore v2: tre canali, indicazioni, validazione degli ingressi, intervalli senza buchi, proprietà di prudenza, vettori di conformità.
 - Registro delle interpretazioni compilato e firmato.
-- N01 nuova, 97 nuova, 13 completa, 66 corretta, con doppia formalizzazione.
+- N01 nuova, 97 nuova, 13 completa, 66 corretta, con doppia formalizzazione. **\[fatto in bozza\]** Due motori, griglia dei confini, citazioni alla lettera e arbitrato sono superati; manca la firma clinica.
 - Casi dei clinici, casi di confine generati, test di alterazione.
 - Spiegazioni per firma generate e verificate.
 - Pulizia del progetto e integrazione continua.
@@ -99,20 +99,21 @@ Durate stimate per una persona che sviluppa a tempo quasi pieno con un revisore 
 
 ## Rischi principali
 
-| Rischio                                                                                 | Contromisura                                                                                                                         |
-|-----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| Una regola sbagliata arriva a un medico                                                 | Dieci controlli, doppia formalizzazione, firma clinica, segnalazione in un clic                                                      |
-| Un cambiamento sfugge, anche in un documento collegato                                  | Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale                                                |
-| Una dose mancante viene letta come dose piena                                           | Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi                                                              |
-| Un valore letto male da un documento cambia l'esito                                     | Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria                                                                 |
-| Il server di casa si ferma o resta isolato                                              | Il sito resta in linea perché è altrove; attestato di freschezza con scadenza; avviso al primo controllo mancato                     |
-| Qualcuno entra nel server di casa                                                       | La chiave che firma le regole non è sul server; registri sigillati ogni giorno in git; nessun dato di pazienti da sottrarre          |
-| Si perde il database                                                                    | Copie di sicurezza fuori casa, con prova di ripristino, prima della messa in esercizio; regole e documentazione sono comunque in git |
-| «Fuori dalla Nota» o «non coperto» vengono letti come «non rimborsabile»                | Sette esiti distinti, ciascuno con la sua dicitura                                                                                   |
-| Nessun revisore clinico stabile                                                         | Prerequisito della fase 0                                                                                                            |
-| Pubblicazione a tuo nome senza società né assicurazione                                 | In linea solo la consultazione finché non ci sono; l'esito sul caso aspetta                                                          |
-| I testi ufficiali sono ambigui o si contraddicono                                       | Registro delle interpretazioni firmato e mostrato; dove la lettura resta incerta l'esito è «da valutare», non una scelta nascosta    |
-| La verifica della rimborsabilità sul caso viene comunque considerata dispositivo medico | Parere scritto in fase 0; in caso negativo in pubblico resta la consultazione                                                        |
-| «Rimborsabile» viene letto come «appropriato»                                           | Dicitura esplicita sull'esito e testo della Nota su dosi e cautele sempre accanto                                                    |
-| AIFA abroga altre Note o pubblica un proprio strumento                                  | Prodotto costruito sulla prescrivibilità, con le Note come primo strato                                                              |
-| Il sito AIFA cambia struttura o blocca gli accessi automatici                           | Agente con browser come seconda via, Gazzetta come fonte alternativa, frequenza rispettosa                                           |
+| Rischio                                                                                 | Contromisura                                                                                                                                                                                                 |
+|-----------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Una regola sbagliata arriva a un medico                                                 | Dieci controlli, doppia formalizzazione, firma clinica, segnalazione in un clic                                                                                                                              |
+| Un cambiamento sfugge, anche in un documento collegato                                  | Sorveglianza dell'intera chiusura, due vie indipendenti, sospensione al primo segnale                                                                                                                        |
+| Una dose mancante viene letta come dose piena                                           | Quattro stati espliciti, mai il silenzio; regole scadute non danno dosi                                                                                                                                      |
+| Un valore letto male da un documento cambia l'esito                                     | Ritaglio accanto al valore, unità, intervalli, conferma obbligatoria                                                                                                                                         |
+| Il VPS si ferma                                                                         | Il sito non risponde: nessun esito sbagliato, solo servizio assente. Il guardiano avvisa; ripristino da copia su un'altra macchina, provato prima di andare in linea                                         |
+| L'ingestion si ferma e il sito resta in linea                                           | Attestato di freschezza con scadenza: oltre la durata stabilita il sito mostra solo la consultazione                                                                                                         |
+| Qualcuno entra nel VPS                                                                  | La chiave che firma le regole non è sul VPS; il guardiano confronta da fuori i file serviti con quelli pubblicati e avvisa; nessun dato di pazienti da sottrarre. Limite: il guardiano rileva, non impedisce |
+| Si perde il database                                                                    | Copie di sicurezza fuori casa, con prova di ripristino, prima della messa in esercizio; regole e documentazione sono comunque in git                                                                         |
+| «Fuori dalla Nota» o «non coperto» vengono letti come «non rimborsabile»                | Sette esiti distinti, ciascuno con la sua dicitura                                                                                                                                                           |
+| Nessun revisore clinico stabile                                                         | Prerequisito della fase 0                                                                                                                                                                                    |
+| Pubblicazione a tuo nome senza società né assicurazione                                 | In linea solo la consultazione finché non ci sono; l'esito sul caso aspetta                                                                                                                                  |
+| I testi ufficiali sono ambigui o si contraddicono                                       | Registro delle interpretazioni firmato e mostrato; dove la lettura resta incerta l'esito è «da valutare», non una scelta nascosta                                                                            |
+| La verifica della rimborsabilità sul caso viene comunque considerata dispositivo medico | Parere scritto in fase 0; in caso negativo in pubblico resta la consultazione                                                                                                                                |
+| «Rimborsabile» viene letto come «appropriato»                                           | Dicitura esplicita sull'esito e testo della Nota su dosi e cautele sempre accanto                                                                                                                            |
+| AIFA abroga altre Note o pubblica un proprio strumento                                  | Prodotto costruito sulla prescrivibilità, con le Note come primo strato                                                                                                                                      |
+| Il sito AIFA cambia struttura o blocca gli accessi automatici                           | Agente con browser come seconda via, Gazzetta come fonte alternativa, frequenza rispettosa                                                                                                                   |

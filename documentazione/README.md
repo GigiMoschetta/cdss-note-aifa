@@ -2,7 +2,7 @@
 
 Questa cartella raccoglie tutto ciò che serve per portare in linea il progetto di tesi ed estenderlo all'intero catalogo delle Note AIFA e al contesto normativo che le circonda. È studio, piano e materiale di partenza. Il codice nuovo scritto finora sta in [`../database/`](../database/README.md) e [`../ingestione/`](../ingestione/README.md). Il codice della tesi in `Note_AIFA/` non è stato modificato.
 
-Stato al 16 dicembre 2026.
+Stato al 17 dicembre 2026.
 
 ## Obiettivo
 
@@ -26,7 +26,10 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | Come il sistema resta aggiornato quando le fonti cambiano | [aggiornamento-continuo.md](aggiornamento-continuo.md) |
 | Come sono fatti il database e l'ingestion, e che cosa è stato provato | [ingestione-e-database.md](ingestione-e-database.md) |
 | Come si ricostruisce il perché di ogni risposta | [tracciabilita-e-osservabilita.md](tracciabilita-e-osservabilita.md) |
-| Come si usa il server di casa, e in che ordine | [infrastruttura.md](infrastruttura.md) |
+| Dove far girare il servizio: VPS in Italia, server di casa come guardiano | [infrastruttura.md](infrastruttura.md) |
+| Che cosa è successo costruendo la web app e verificando quattro Note | [analisi-approfondita.md](analisi-approfondita.md) |
+| Come si prova la web app e come si rifanno i controlli | [`../sito/README.md`](../sito/README.md) |
+| Dove le due letture delle Note divergevano e che cosa è stato deciso | [`../sito/regole/verifica/ARBITRATO.md`](../sito/regole/verifica/ARBITRATO.md) |
 | Che cosa cambia rispetto alla tesi, e che cosa non è ancora verificato | [revisione-del-progetto.md](revisione-del-progetto.md) |
 | Che cosa è stato fatto finora e che cosa viene dopo | [DIARIO.md](DIARIO.md) |
 
@@ -52,7 +55,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [Decisioni](piano/15-decisioni.md) | Decise e aperte |
 | [Fonti](piano/16-fonti.md) | Fonti e ciò che non è stato verificato |
 | [Tracciabilità](piano/17-tracciabilita.md) | Catena del perché, verbale di valutazione, tre piani di osservabilità |
-| [Server di casa](piano/18-infrastruttura.md) | Fabbrica in casa, vetrina fuori; attestato di freschezza |
+| [Dove gira il servizio](piano/18-infrastruttura.md) | VPS in Italia, server di casa come guardiano, attestato di freschezza |
+| [Web app e verifica](piano/19-web-app-e-verifica.md) | Che cosa esiste oggi, i sette strati di verifica, che cosa hanno trovato i controlli |
 
 ## Le altre parti
 
@@ -65,7 +69,9 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 | [aggiornamento-continuo.md](aggiornamento-continuo.md) | Fonti sorvegliate, segnali di cambiamento, che cosa succede quando una fonte cambia, primo controllo eseguito |
 | [ingestione-e-database.md](ingestione-e-database.md) | Perché PostgreSQL, che cosa contiene, regole che fa rispettare, come lavora l'ingestion, prove eseguite, ciò che manca |
 | [tracciabilita-e-osservabilita.md](tracciabilita-e-osservabilita.md) | I sette anelli dalla fonte al verbale, identificatori, verbale rieseguibile, registro dei modelli, due chiavi, sigillo giornaliero, errata, indicatori e allarmi, prove di accettazione |
-| [infrastruttura.md](infrastruttura.md) | Che cosa gira in casa e che cosa fuori, comportamento a server fermo, risorse, sicurezza, copie, undici passi con verifica, limiti, decisioni aperte |
+| [infrastruttura.md](infrastruttura.md) | VPS in Italia come produzione, rilascio con etichetta firmata, server di casa come guardiano, riservatezza, copie, undici passi; in coda la variante «tutto in casa» |
+| [analisi-approfondita.md](analisi-approfondita.md) | Che cosa è stato costruito, i sette strati di verifica, i risultati, gli errori trovati nei testi ufficiali e nel nostro lavoro, che cosa non è verificato |
+| [`../sito/`](../sito/README.md) | La web app: consultazione di tutte le Note, verifica guidata su quattro, due motori, regole, controlli, registro dell'arbitrato |
 | [revisione-del-progetto.md](revisione-del-progetto.md) | Le cinque domande del medico, che cosa la tesi ha impostato bene, dove non basta, diciotto punti nuovi, assunzioni da verificare, indicatori, ordine di costruzione |
 | [`../database/`](../database/README.md) | Schema PostgreSQL, primo carico del corpus, prove delle regole |
 | [`../ingestione/`](../ingestione/README.md) | Il processo di ingestion e gli adattatori per tipo di fonte |
@@ -83,7 +89,8 @@ Diventare il sito di riferimento per i medici, soprattutto di medicina generale,
 - Le fonti devono essere sempre le più aggiornate, con controllo automatico dei cambiamenti.
 - Il repository tiene traccia di tutto il lavoro.
 - L'aggiornamento è un'ingestion automatica con un database PostgreSQL proprio, senza compiti pianificati su servizi esterni.
-- Database e ingestion girano sul server di casa dell'autore; il sito pubblico sta su un servizio esterno di pagine statiche.
+- Dove gira il servizio non è deciso: il 16 dicembre l'autore aveva scelto il server di casa, il 17 dicembre ha detto che forse comprerà un VPS. La raccomandazione è il VPS, con il server di casa come guardiano.
+- La logica deve essere verificata e corretta: nessuna regola va in linea senza i controlli automatici superati e senza la firma di un clinico.
 - Ogni risposta deve essere tracciabile fino alla fonte e il sistema osservabile.
 
 ## Avvertenze

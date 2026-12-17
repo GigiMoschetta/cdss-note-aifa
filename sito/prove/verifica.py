@@ -56,6 +56,14 @@ def testo_fonte(file):
         p = os.path.join(CORPUS, "text", "page_" + base.replace(".html", "") + ".txt")
         if os.path.exists(p):
             return [open(p, encoding="utf-8").read()]
+    elif file.startswith("collegati/docs/"):
+        p = os.path.join(CORPUS, "collegati", "text", base + ".txt")
+        if os.path.exists(p):
+            return open(p, encoding="utf-8").read().split("\f")
+    elif file.startswith("collegati/pages/"):
+        p = os.path.join(CORPUS, "collegati", "text", "page_" + base.replace(".html", "") + ".txt")
+        if os.path.exists(p):
+            return [open(p, encoding="utf-8").read()]
     elif file.startswith("gu_atti/"):
         p = os.path.join(CORPUS, file)
         if os.path.exists(p):
@@ -64,6 +72,15 @@ def testo_fonte(file):
 
 
 # ---------------------------------------------------------------- struttura
+# I casi di prova si valutano con una data di oggi precedente a ogni sospensione datata,
+# così le condizioni dei farmaci con sospensione futura vengono comunque provate tutte.
+OPZ = {"ammetti_bozza": True, "oggi": "0001-01-01"}
+
+
+def sospeso_sempre(f):
+    return bool(f.get("sospeso")) and not f["sospeso"].get("dal")
+
+
 TIPI_ADEMPIMENTO = {"prescrittore", "piano_terapeutico", "scheda", "durata", "rivalutazione", "ricetta", "altro"}
 OPERATORI = {">=", ">", "<=", "<", "==", "!="}
 
@@ -160,6 +177,7 @@ def controlla_struttura(pac):
         if "sospeso" in f:
             s = f["sospeso"]
             if not isinstance(s, dict) or not s.get("motivo") or s.get("citazione") not in pac["citazioni"]: err.append(f"farmaco {f.get('id')}: «sospeso» richiede motivo e una citazione esistente")
+            elif set(s) - {"motivo", "citazione", "dal"} or ("dal" in s and not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", str(s["dal"]))): err.append(f"farmaco {f.get('id')}: «sospeso» ammette solo motivo, citazione e dal (AAAA-MM-GG)")
     if not pac["indicazioni"]: err.append("nessuna indicazione")
     for ind in pac["indicazioni"]:
         iid = ind.get("id")
@@ -229,7 +247,7 @@ def controlla_citazioni(pac):
         if pagine is None:
             err.append(f"citazione {cid}: testo di {c['file']} non disponibile nel corpus"); continue
         cerca = normalizza(c["testo"])
-        if c["file"].startswith("docs/"):
+        if c["file"].startswith(("docs/", "collegati/docs/")):
             p = c.get("pagina")
             if not isinstance(p, int) or not (1 <= p <= len(pagine)):
                 err.append(f"citazione {cid}: pagina {p!r} non valida (il documento ha {len(pagine)} pagine)"); continue
@@ -291,7 +309,7 @@ def griglia(pac, ind, variabili=None, seme=0):
                 for v in R.variabili_di(a["se"]):
                     if v not in variabili: variabili.append(v)
     dom = [dominio(pac, v, sg) + [None] for v in variabili]
-    sosp = {f["id"] for f in pac["farmaci"] if f.get("sospeso")}
+    sosp = {f["id"] for f in pac["farmaci"] if sospeso_sempre(f)}
     attivi = [f for f in ind["farmaci"] if f not in sosp] or ind["farmaci"]
     farmaci = attivi if usa_farmaco(ind) else attivi[:1]
     n = len(farmaci)
@@ -312,7 +330,7 @@ def analisi_statica(pac, percorso):
     err, note = [], []
     righe = [{"pacchetto": os.path.abspath(percorso)}]
     attese = []
-    opz = {"ammetti_bozza": True}
+    opz = dict(OPZ)
     for ind in pac["indicazioni"]:
         casi, completa, variabili, dom = griglia(pac, ind)
         ris = {}
@@ -369,12 +387,25 @@ def analisi_statica(pac, percorso):
     # stati del pacchetto e ingressi non validi
     ind0 = pac["indicazioni"][0]; f0 = ind0["farmaci"][0]
     # un farmaco sospeso non deve mai ricevere un esito, in nessuna indicazione e con qualunque dato
+    # Sospensione senza data: sempre. Con data: dal giorno indicato, e anche quando la data di oggi manca.
+    sospesi = []
     for f in pac["farmaci"]:
-        if f.get("sospeso"):
-            for ind in pac["indicazioni"] + [{"id": "altro"}]:
-                r = R.valuta(pac, {"farmaco": f["id"], "indicazione": ind["id"], "valori": {}}, opz)
-                if r["esito"] != "nota_sospesa": err.append(f"farmaco sospeso {f['id']}: esito {r['esito']} nell'indicazione {ind['id']}")
-    extra = [({"farmaco": f["id"], "indicazione": i["id"], "valori": {}}, opz) for f in pac["farmaci"] if f.get("sospeso") for i in pac["indicazioni"]] + [({"farmaco": f0, "indicazione": ind0["id"], "valori": {}}, {}),
+        if not f.get("sospeso"): continue
+        dal = f["sospeso"].get("dal")
+        prove = [({"ammetti_bozza": True}, True), ({"ammetti_bozza": True, "oggi": "9999-12-31"}, True), ({"ammetti_bozza": True, "oggi": "non una data"}, True)]
+        if dal:
+            import datetime
+            prima = (datetime.date.fromisoformat(dal) - datetime.timedelta(days=1)).isoformat()
+            prove += [({"ammetti_bozza": True, "oggi": dal}, True), ({"ammetti_bozza": True, "oggi": prima}, False)]
+        else:
+            prove.append((opz, True))
+        for ind in pac["indicazioni"] + [{"id": "altro"}]:
+            for o, atteso in prove:
+                caso = {"farmaco": f["id"], "indicazione": ind["id"], "valori": {}}
+                r = R.valuta(pac, caso, o)
+                if (r["esito"] == "nota_sospesa") != atteso: err.append(f"farmaco sospeso {f['id']}: esito {r['esito']} nell'indicazione {ind['id']} con opzioni {o}")
+                sospesi.append((caso, o))
+    extra = [({"farmaco": f0, "indicazione": ind0["id"], "valori": {}}, {}),
              ({"farmaco": f0, "indicazione": ind0["id"], "valori": {}}, {"ammetti_bozza": True, "fonti_verificate": False}),
              ({"farmaco": "farmaco_inesistente", "indicazione": ind0["id"], "valori": {}}, opz),
              ({"farmaco": f0, "indicazione": "altro", "valori": {}}, opz),
@@ -390,7 +421,7 @@ def analisi_statica(pac, percorso):
                 extra.append(({"farmaco": f0, "indicazione": ind0["id"], "valori": {vid: x}}, opz))
         else:
             extra.append(({"farmaco": f0, "indicazione": ind0["id"], "valori": {vid: "valore_inesistente"}}, opz))
-    for caso, o in extra:
+    for caso, o in extra + sospesi:
         righe.append({"caso": caso, "opzioni": o}); attese.append(R.valuta(pac, caso, o))
     for caso, o in extra[5:]:
         if R.valuta(pac, caso, o)["esito"] != "ingresso_non_valido": err.append(f"ingresso non valido accettato: {caso['valori']}")
@@ -428,7 +459,7 @@ def cmd_pacchetto(percorsi):
 def cmd_confronta(a, b):
     A = json.load(open(a, encoding="utf-8")); B = json.load(open(b, encoding="utf-8"))
     ok = True
-    opz = {"ammetti_bozza": True}
+    opz = dict(OPZ)
     if set(A["variabili"]) != set(B["variabili"]):
         print("   variabili solo in A:", sorted(set(A["variabili"]) - set(B["variabili"])), "| solo in B:", sorted(set(B["variabili"]) - set(A["variabili"])))
     idsA = [i["id"] for i in A["indicazioni"]]; idsB = [i["id"] for i in B["indicazioni"]]
@@ -439,7 +470,7 @@ def cmd_confronta(a, b):
         if ib is None: continue
         if set(ia["farmaci"]) != set(ib["farmaci"]):
             print(f"   ERRORE indicazione {ia['id']}: farmaci diversi", sorted(set(ia["farmaci"]) ^ set(ib["farmaci"]))); ok = False
-        sosp = {f["id"] for P in (A, B) for f in P["farmaci"] if f.get("sospeso")}
+        sosp = {f["id"] for P in (A, B) for f in P["farmaci"] if sospeso_sempre(f)}
         comuni = [f for f in ia["farmaci"] if f in ib["farmaci"] and f not in sosp]
         if sosp & set(ia["farmaci"]): print(f"   indicazione {ia['id']}: farmaci sospesi, esclusi dal confronto: {sorted(sosp & set(ia['farmaci']))}")
         # griglia sull'unione delle variabili e delle soglie delle due formalizzazioni

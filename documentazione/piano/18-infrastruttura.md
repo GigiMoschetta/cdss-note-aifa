@@ -1,24 +1,26 @@
-# Server di casa: fabbrica in casa, vetrina fuori
+# Dove gira il servizio: un VPS in Italia, il server di casa come guardiano
 
-Hai chiesto di usare il tuo server di casa. Ne ho letto la descrizione senza eseguire nulla. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in `documentazione/infrastruttura.md`. I dettagli della tua rete restano nel tuo repository privato e non compaiono in questo, che è pubblico.
+Hai detto che al posto del server di casa forse compreresti un VPS. È la scelta che raccomando. Qui c'è il progetto; i passi, ciascuno con la sua verifica, sono in `documentazione/infrastruttura.md`, che conserva anche la variante «tutto in casa». Non è stato eseguito nulla su nessun server.
 
-| Caratteristica del server                               | Conseguenza per il progetto                                                      |
-|---------------------------------------------------------|----------------------------------------------------------------------------------|
-| Non è raggiungibile da internet e non ha porte aperte   | Non può ospitare il sito pubblico. Ospita ciò che non deve essere esposto        |
-| È in casa: corrente e linea possono mancare             | Il sito pubblico non deve dipendere dal server per restare in linea              |
-| Ospita già altri servizi, con memoria limitata          | Tetto di circa 3 GB per tutto il progetto; nessun modello linguistico sul server |
-| Le schede video sono su altre macchine di casa          | Lettura ottica e modelli locali prelevano i lavori dalla coda quando sono accese |
-| Le copie di sicurezza fuori casa non sono ancora attive | Vanno attivate prima di mettere in esercizio il database                         |
+| Domanda                                 | Server di casa                                   | VPS in un datacenter italiano                                        |
+|-----------------------------------------|--------------------------------------------------|----------------------------------------------------------------------|
+| Può servire il sito pubblico            | No: non è esposto a internet, e non deve esserlo | Sì, con indirizzo fisso e certificato                                |
+| Continuità                              | Corrente e linea di casa                         | Alimentazione e rete del datacenter                                  |
+| Intestazioni di sicurezza scelte da noi | Dipende dal servizio esterno di pagine statiche  | Sì: è la garanzia tecnica che i dati inseriti non lascino il browser |
+| Contratto sul trattamento dei dati      | Con il servizio esterno                          | Con un solo fornitore, in Italia                                     |
+| Costo                                   | Già pagato                                       | Pochi euro al mese; prezzi da verificare sul sito del fornitore      |
+| Superficie d'attacco                    | Nessuna porta aperta                             | Una macchina esposta, da tenere aggiornata                           |
 
-| Dove                                                     | Che cosa gira                                                                               | Esposto a internet             |
-|----------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------|
-| Server di casa                                           | PostgreSQL, ingestion, esecutori dei lavori, interfaccia di revisione, costruzione del sito | No. Solo connessioni in uscita |
-| Altre macchine di casa                                   | Lettura ottica e modelli locali, a chiamata                                                 | No                             |
-| Servizio esterno di pagine statiche, con dominio proprio | Sito di consultazione, pacchetti firmati, attestato di freschezza, pagina di stato          | Sì, ed è l'unica parte         |
-| Browser del medico                                       | Motore, domande, verbale, lettura dei documenti del paziente                                | Non invia nulla                |
+| Dove               | Che cosa fa                                                                                                                                                                 |
+|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| VPS                | Serve il sito con le intestazioni di sicurezza; PostgreSQL e ingestion in ascolto solo all'interno; lettura ottica su processore                                            |
+| Tuo computer       | Firma i pacchetti di regole e l'etichetta di rilascio. La chiave non sta mai sul VPS                                                                                        |
+| Server di casa     | Guardiano: scarica il sito da fuori e confronta le impronte dei file con quelle pubblicate; controlla freschezza e certificato; tiene la seconda copia di sicurezza cifrata |
+| Browser del medico | Motore, domande, verbale. Non invia nulla                                                                                                                                   |
 
-> **Attestato di freschezza.** A ogni passata riuscita il server firma e pubblica una dichiarazione breve: «fonti verificate fino a questo momento, pacchetto in vigore questo». Il browser la controlla prima di dare un esito sul caso. Se è più vecchia della durata stabilita (proposta: 72 ore) il sito mostra solo la consultazione e dice perché. Un guasto in casa non lascia in linea esiti non più verificati.
+> **Il rilascio è un prelievo, non una spinta.** Il VPS scarica dal repository l'etichetta firmata, ne controlla la firma e solo allora pubblica. Sul VPS non c'è nessuna credenziale che permetta di scrivere altrove, e nessuna macchina esterna ha una credenziale per scrivere sul VPS.
 
-- **Il sito esce di casa con una spinta dal server** verso il servizio esterno, con una credenziale che può solo pubblicare lì. Nessun esecutore automatico di casa viene collegato a questo repository pubblico.
-- **Quattro servizi**, ciascuno nel suo contenitore con versione fissata e limite di memoria: database, ingestion, lavori, revisione.
-- **Limiti dichiarati**: una sola macchina; manutenzione ridotta al minimo; la rete privata gratuita che collega le macchine è per uso non commerciale. Quando il servizio avrà utenti paganti o un soggetto responsabile, la fabbrica si sposta su un server in affitto senza cambiare nulla del resto.
+- **Dimensione**: 2 processori virtuali, 4 GB di memoria, 40 GB di disco bastano per sito, database e ingestion.
+- **Riservatezza**: l'indirizzo IP nei registri di accesso è un dato personale. Non lo registriamo, oppure lo tronchiamo. Nessun cookie, nessuna statistica di terzi. Contratto di responsabile del trattamento con il fornitore.
+- **Limite dichiarato**: chi prendesse il controllo del VPS potrebbe servire un programma modificato. Il guardiano se ne accorge e avvisa; non lo impedisce. È il motivo per cui il guardiano sta su un'altra macchina e in un'altra rete.
+- **Attestato di freschezza**: resta. A ogni passata riuscita dell'ingestion si pubblica «fonti verificate fino a questo momento»; se è più vecchio della durata stabilita (proposta: 72 ore) il sito mostra solo la consultazione e dice perché. Non è ancora costruito.

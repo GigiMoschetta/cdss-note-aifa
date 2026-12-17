@@ -156,17 +156,19 @@ L'impronta ora considera solo i contenuti propri della pagina e, per gli elenchi
 
 ## Dove farlo girare
 
-Deciso dall'autore il 16 dicembre 2026: sul suo server di casa. Database, ingestion, esecutori dei lavori e interfaccia di revisione girano lì, non esposti a internet; il sito pubblico resta fatto di pagine statiche su un servizio esterno.
+Il 16 dicembre 2026 l'autore aveva scelto il suo server di casa. Il 17 dicembre ha detto che forse comprerà un VPS: non è ancora una decisione.
 
-Il carico è minimo: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file. Nessun dato personale è coinvolto.
+[infrastruttura.md](infrastruttura.md) descrive entrambe le strade e raccomanda il VPS in un datacenter italiano come macchina di produzione: database e ingestion lì, non esposti a internet, accanto al sito. Il server di casa resta utile come guardiano esterno e come seconda copia di sicurezza.
 
-La scelta porta tre conseguenze, descritte in [infrastruttura.md](infrastruttura.md):
+Il carico è minimo in entrambi i casi: poche centinaia di richieste al giorno verso l'esterno, un database di decine di megabyte, qualche centinaio di megabyte di file. Nessun dato personale è coinvolto.
 
-- il sito non deve dipendere dal server per restare in linea, e un **attestato di freschezza** con scadenza spegne gli esiti sul caso se il server resta fermo troppo a lungo;
-- le copie di sicurezza fuori casa sono un prerequisito della messa in esercizio;
-- lo schema va riprovato sulla versione di PostgreSQL del server, più recente di quella usata per le prove.
+Tre cose valgono qualunque sia la macchina:
 
-Per ora è solo progetto: sul server non è stato eseguito nulla.
+- un **attestato di freschezza** con scadenza spegne gli esiti sul caso se l'ingestion resta ferma troppo a lungo;
+- le copie di sicurezza fuori dalla macchina sono un prerequisito della messa in esercizio;
+- lo schema va riprovato sulla versione di PostgreSQL installata, se diversa da quella usata per le prove.
+
+Per ora è solo progetto: non è stato eseguito nulla su nessun server.
 
 ## Come si prova in locale
 
